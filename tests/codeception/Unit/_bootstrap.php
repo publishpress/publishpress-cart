@@ -503,6 +503,13 @@ if (! function_exists('update_user_meta')) {
     }
 }
 
+if (! function_exists('get_posts')) {
+    function get_posts($args = null)
+    {
+        return WordPressStubContext::invoke('get_posts', func_get_args());
+    }
+}
+
 if (! function_exists('get_post')) {
     function get_post($post_id)
     {

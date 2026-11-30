@@ -48,16 +48,12 @@ if ($temp_order_id && $temp_order_id !== $response_order_id) {
     wp_send_json_error([ 'error' => __('Invalid Request', 'publishpress-cart') ]);
 }
 
-if ($this->is_finalized_temp_order_response($temp_order_id, $response_order_id)) {
-    $this->clear_temp_order_meta($temp_order_id);
-    $order_id = isset($response['order_id']) ? absint($response['order_id']) : 0;
-    if ($order_id) {
-        $response['ppcart_access'] = PPCart_Order::ensure_invoice_access_token($order_id);
-    }
+if (! $response_order_id) {
     wp_send_json($response);
 }
 
-if ($temp_order_id) {
+// A finalized checkout has no temp token left; an open one must present it.
+if ($temp_order_id && ! $this->is_finalized_temp_order_response($temp_order_id, $response_order_id)) {
     $stored_temp_token = ppcart_get_post_meta($temp_order_id, 'temp_order_token', true);
 
     if (! is_string($stored_temp_token) || '' === $stored_temp_token || '' === $temp_token || ! hash_equals($stored_temp_token, $temp_token)) {
@@ -65,19 +61,29 @@ if ($temp_order_id) {
     }
 }
 
-// Do integrations if charge status = suceeded
-if (isset($payment_intent['status']) && 'succeeded' === $payment_intent['status'] && isset($response['order_id'])) {
-    $order_id = absint($response['order_id']);
-    $cart_order = new PPCart_Order($order_id);
-    $cart_order->status = 'paid';
-    $cart_order->payment_status = $payment_intent['status'];
-    ppcart_store_stripe_owned_record($cart_order);
-    $this->clear_temp_order_meta($order_id);
+// The order is the caller's, and paid, only when Stripe says the PaymentIntent the
+// browser confirmed is this order's payment. Nothing below trusts paymentIntent[status].
+$intent_id = isset($_POST['intent_id']) && is_string($_POST['intent_id']) // phpcs:ignore WordPress.Security.NonceVerification.Missing -- Nonce is verified at the top of this handler.
+    ? sanitize_text_field(wp_unslash($_POST['intent_id'])) // phpcs:ignore WordPress.Security.NonceVerification.Missing -- Nonce is verified at the top of this handler.
+    : '';
+if ('' === $intent_id && isset($payment_intent['id']) && is_string($payment_intent['id'])) {
+    $intent_id = $payment_intent['id'];
 }
 
-$order_id = isset($response['order_id']) ? absint($response['order_id']) : 0;
-if ($order_id) {
-    $response['ppcart_access'] = PPCart_Order::ensure_invoice_access_token($order_id);
+$cart_order = new PPCart_Order($response_order_id);
+
+if (! $this->stripe_payment_proves_order($cart_order, $intent_id)) {
+    wp_send_json_error([ 'error' => __('Invalid Request', 'publishpress-cart') ]);
 }
+
+// Do integrations once Stripe confirms the charge. A settled or refunded order keeps its status.
+if (! in_array($cart_order->status, [ 'paid', 'completed', 'refunded' ], true)) {
+    $cart_order->status = 'paid';
+    $cart_order->payment_status = 'succeeded';
+    ppcart_store_stripe_owned_record($cart_order);
+}
+$this->clear_temp_order_meta($response_order_id);
+
+$response['ppcart_access'] = PPCart_Order::ensure_invoice_access_token($response_order_id);
 
 wp_send_json($response);
