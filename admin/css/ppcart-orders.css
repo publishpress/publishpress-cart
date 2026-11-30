@@ -450,7 +450,7 @@ body.post-type-ppcart_product .wp-list-table .column-wpseo-linked{
   }
 
   body.post-type-ppcart_subscription .wp-list-table .column-sub_id{
-    width: 4%;
+    width: 190px;
   }
 
   body.post-type-ppcart_subscription .wp-list-table .column-status{
@@ -735,6 +735,12 @@ body.post-type-ppcart_product .wp-list-table .column-shortcode code{
   line-height: 1.2;
   min-width: 0;
   overflow-wrap: anywhere;
+}
+
+.ppcart-customer-metric small {
+  color: var(--pp-co-muted);
+  font-size: 12px;
+  line-height: 1.4;
 }
 
 .ppcart-customer-metric .ppcart-Price-currencySymbol,
@@ -1488,7 +1494,8 @@ body.post-type-ppcart_subscription .ppcart-status.pending,
 body.post-type-ppcart_subscription .ppcart-status.pending-payment,
 body.post-type-ppcart_subscription .ppcart-status.past_due,
 body.post-type-ppcart_subscription .ppcart-status.paused,
-body.post-type-ppcart_subscription .ppcart-status.trialing{
+body.post-type-ppcart_subscription .ppcart-status.trialing,
+body.post-type-ppcart_subscription .ppcart-status.pending-cancellation{
   background: var(--pp-co-warning-soft);
   border-color: rgba(185, 91, 0, .24);
   color: var(--pp-co-warning);

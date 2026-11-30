@@ -1,7 +1,5 @@
 <?php
-if (! defined('ABSPATH')) {
-    exit;
-}
+defined('ABSPATH') || exit;
 
 foreach ($setting_tabs as $tab_slug => $tab_label) :
     $description = $tab_meta[$tab_slug]['description'] ?? '';
@@ -17,6 +15,12 @@ foreach ($setting_tabs as $tab_slug => $tab_label) :
         </div>
 
         <?php
+    if ('shortcodes' === $tab_slug) {
+        require __DIR__ . '/shortcodes.php';
+        echo '</section>';
+        continue;
+    }
+
             // Render each WP settings section as its own modern card.
 
             // Locked tabs come in two flavours: complex tabs (Tax) blur
@@ -96,6 +100,54 @@ foreach ($setting_tabs as $tab_slug => $tab_label) :
                                             <?php
                         if (class_exists('PPCart_Secrets')) {
                             echo wp_kses(PPCart_Secrets::render_maintenance_secret_storage_html(), ppcart_admin_allowed_html());
+                        }
+                ?>
+                                        </div>
+                                    <?php
+                                        continue;
+            }
+
+            if ('maintenance' === $tab_slug && $plugin_name . '-maintenance-stripe-import' === $section['id']) {
+                ?>
+                                        <div class="ppcart-settings__card ppcart-settings__card--plain ppcart-settings__maintenance-stripe-import" data-section-id="<?php echo esc_attr($section['id']); ?>">
+                                            <?php if (! empty($section['title'])) : ?>
+                                                <h2 class="ppcart-settings__card-title"><?php echo esc_html($section['title']); ?></h2>
+                                            <?php endif; ?>
+                                            <?php
+                        if (class_exists('PPCart_Admin_Stripe_Import')) {
+                            PPCart_Admin_Stripe_Import::render_maintenance_card();
+                        }
+                ?>
+                                        </div>
+                                    <?php
+                                        continue;
+            }
+
+            if ('maintenance' === $tab_slug && $plugin_name . '-maintenance-stripe-payment-import' === $section['id']) {
+                ?>
+                                        <div class="ppcart-settings__card ppcart-settings__card--plain ppcart-settings__maintenance-stripe-payment-import" data-section-id="<?php echo esc_attr($section['id']); ?>">
+                                            <?php if (! empty($section['title'])) : ?>
+                                                <h2 class="ppcart-settings__card-title"><?php echo esc_html($section['title']); ?></h2>
+                                            <?php endif; ?>
+                                            <?php
+                        if (class_exists('PPCart_Admin_Stripe_Import')) {
+                            PPCart_Admin_Stripe_Import::render_payment_card();
+                        }
+                ?>
+                                        </div>
+                                    <?php
+                                        continue;
+            }
+
+            if ('maintenance' === $tab_slug && $plugin_name . '-maintenance-stripe-fees' === $section['id']) {
+                ?>
+                                        <div class="ppcart-settings__card ppcart-settings__card--plain ppcart-settings__maintenance-stripe-fees" data-section-id="<?php echo esc_attr($section['id']); ?>">
+                                            <?php if (! empty($section['title'])) : ?>
+                                                <h2 class="ppcart-settings__card-title"><?php echo esc_html($section['title']); ?></h2>
+                                            <?php endif; ?>
+                                            <?php
+                        if (class_exists('PPCart_Admin_Stripe_Fees')) {
+                            PPCart_Admin_Stripe_Fees::render_maintenance_card();
                         }
                 ?>
                                         </div>
@@ -290,11 +342,24 @@ foreach ($setting_tabs as $tab_slug => $tab_label) :
                     }
                 }
 
-                // Card state classes only — integration status badges are intentionally not rendered.
+                $status_label = '';
+                $status_class = 'is-disabled';
+
                 if (! empty($enable_options)) {
-                    $card_classes[] = $is_enabled_status ? 'is-enabled' : 'is-disabled';
+                    $status_class = $is_enabled_status ? 'is-enabled' : 'is-disabled';
+                    $status_label = $is_enabled_status ? __('Enabled', 'publishpress-cart') : __('Disabled', 'publishpress-cart');
+                    $card_classes[] = $status_class;
                 } else {
                     $card_classes[] = $is_configured ? 'is-configured' : 'is-not-configured';
+
+                    if (! empty($configured_options)) {
+                        $status_class = $is_configured ? 'is-enabled' : 'is-disabled';
+                        $status_label = $is_configured ? __('Configured', 'publishpress-cart') : __('Not configured', 'publishpress-cart');
+                    } elseif (! empty($integration_info['required_class'])) {
+                        $plugin_active = class_exists($integration_info['required_class']);
+                        $status_class = $plugin_active ? 'is-enabled' : 'is-disabled';
+                        $status_label = $plugin_active ? __('Plugin active', 'publishpress-cart') : __('Plugin inactive', 'publishpress-cart');
+                    }
                 }
                 ?>
                                         <div class="<?php echo esc_attr(implode(' ', $card_classes)); ?>"
@@ -312,7 +377,12 @@ foreach ($setting_tabs as $tab_slug => $tab_label) :
                                                 <?php endif; ?>
                                             </span>
                                             <span class="ppcart-settings__integration-summary ppcart-settings__payment-summary">
-                                                <span class="ppcart-settings__integration-title ppcart-settings__payment-title"><?php echo esc_html($integration_title); ?></span>
+                                                <span class="ppcart-settings__integration-title ppcart-settings__payment-title">
+                                                    <?php echo esc_html($integration_title); ?>
+                                                    <?php if ($status_label) : ?>
+                                                        <span class="ppcart-settings__payment-status <?php echo esc_attr($status_class); ?>"><?php echo esc_html($status_label); ?></span>
+                                                    <?php endif; ?>
+                                                </span>
                                                 <?php if ($description) : ?>
                                                     <span class="ppcart-settings__integration-desc ppcart-settings__payment-desc"><?php echo esc_html($description); ?></span>
                                                 <?php endif; ?>

@@ -13,6 +13,10 @@ trait PPCart_Checkout_Renderer_Request
 
     public function can_preview_checkout_product(WP_REST_Request $request)
     {
+        if ('cart' === $request->get_param('pid')) {
+            return $this->can_edit_checkout_products();
+        }
+
         $product_id = absint($request->get_param('pid'));
 
         if (! $product_id) {
@@ -49,11 +53,14 @@ trait PPCart_Checkout_Renderer_Request
                 continue;
             }
 
+            $checkout_product = ppcart_setup_product($product->ID);
+            $plans = $this->get_product_plans($checkout_product);
+
             $data[] = [
                 'id'                  => $product->ID,
                 'title'               => html_entity_decode(get_the_title($product), ENT_QUOTES, get_bloginfo('charset')),
-                'plans'               => $this->get_product_plans($product->ID),
-                'sectionAvailability' => $this->get_product_section_availability($product->ID),
+                'plans'               => $plans,
+                'sectionAvailability' => $this->get_product_section_availability($product->ID, $checkout_product, $plans),
                 'defaultTemplate'     => $this->get_product_default_template($product->ID),
             ];
         }
@@ -63,6 +70,19 @@ trait PPCart_Checkout_Renderer_Request
 
     public function get_preview(WP_REST_Request $request)
     {
+        if ('cart' === $request->get_param('pid')) {
+            return rest_ensure_response(
+                [
+                    'title'       => __('Cart', 'publishpress-cart'),
+                    'pluginTitle' => apply_filters('ppcart_plugin_title', 'PublishPress Cart'),
+                    'template'    => '',
+                    'plan'        => '',
+                    'coupon'      => '',
+                    'html'        => $this->render_preview_html($request),
+                ]
+            );
+        }
+
         $product_id = absint($request->get_param('pid'));
 
         if ($product_id && ! $this->can_access_product($product_id)) {
@@ -94,6 +114,10 @@ trait PPCart_Checkout_Renderer_Request
     public function render($attributes, $content = '')
     {
         $attributes = wp_parse_args($attributes, $this->get_default_attributes());
+        if ('cart' === $attributes['pid']) {
+            return $this->render_shopping_cart_checkout($attributes);
+        }
+
         $block_id   = $this->get_block_id($attributes);
         $shortcode  = $this->build_shortcode($attributes);
 
@@ -126,6 +150,26 @@ trait PPCart_Checkout_Renderer_Request
         $checkout_output = ppcart_kses_frontend_html($checkout_output);
 
         return sprintf('<div %1$s>%2$s%3$s</div>', $wrapper_attributes, $styles, $checkout_output);
+    }
+
+    /**
+     * @param array $attributes Block attributes.
+     * @param bool  $is_preview True in the block editor.
+     * @return string
+     */
+    private function render_shopping_cart_checkout($attributes, $is_preview = false)
+    {
+        $output = (new PPCart_Public_Cart_Checkout_Controller())->render($attributes, $is_preview);
+        if ('' === $output || $is_preview || ! function_exists('get_block_wrapper_attributes')) {
+            return $output;
+        }
+
+        $wrapper = [ 'class' => 'publishpress-cart-shopping-cart-checkout' ];
+        if (! empty($attributes['anchor'])) {
+            $wrapper['id'] = trim(sanitize_text_field($attributes['anchor']));
+        }
+
+        return sprintf('<div %1$s>%2$s</div>', get_block_wrapper_attributes($wrapper), $output);
     }
 
     private function build_shortcode($attributes, $is_preview = false)
@@ -196,6 +240,7 @@ trait PPCart_Checkout_Renderer_Request
                 'contentOrder' => $content_order,
                 'template'     => $template,
                 'textSettings' => $text_settings,
+                'coupon'       => $context['atts']['coupon'] ?? '',
             ];
         };
 
@@ -208,6 +253,13 @@ trait PPCart_Checkout_Renderer_Request
 
     private function render_preview_html(WP_REST_Request $request)
     {
+        if ('cart' === $request->get_param('pid')) {
+            return $this->render_shopping_cart_checkout(
+                [ 'styleSettings' => $this->decode_style_settings($request->get_param('style_settings')) ],
+                true
+            );
+        }
+
         $attributes = [
             'pid'         => (string) absint($request->get_param('pid')),
             'hide_labels' => rest_sanitize_boolean($request->get_param('hide_labels')),
@@ -272,37 +324,36 @@ trait PPCart_Checkout_Renderer_Request
         return $this->normalize_template($template);
     }
 
-    private function get_product_plans($product_id)
+    private function get_product_plans($product)
     {
-        $plans   = [];
-        $options = ppcart_get_post_meta($product_id, 'pay_options');
+        $plans = [];
+        if (! $product) {
+            return $plans;
+        }
 
-        foreach ($options as $option_group) {
-            if (! is_array($option_group)) {
+        $options = apply_filters('ppcart_checkout_form_pay_options', $product->pay_options ?? [], $product);
+        foreach (is_array($options) ? $options : [] as $option) {
+            if (! is_array($option) || empty($option['option_id']) || isset($option['is_hidden'])) {
                 continue;
             }
 
-            foreach ($option_group as $option) {
-                if (! is_array($option) || empty($option['option_id'])) {
-                    continue;
-                }
-
-                $plans[] = [
-                    'value' => sanitize_text_field($option['option_id']),
-                    'label' => isset($option['option_name']) && '' !== $option['option_name'] ? sanitize_text_field($option['option_name']) : sanitize_text_field($option['option_id']),
-                ];
+            if (isset($product->show_optin) && 'free' !== ($option['product_type'] ?? '')) {
+                continue;
             }
+
+            $value = sanitize_text_field($option['option_id']);
+            $plans[] = [
+                'value' => $value,
+                'label' => isset($option['option_name']) && '' !== $option['option_name'] ? sanitize_text_field($option['option_name']) : $value,
+            ];
         }
 
         return $plans;
     }
 
-    private function get_product_section_availability($product_id)
+    private function get_product_section_availability($product_id, $product, $plans)
     {
         global $ppcart_stripe;
-
-        $product = function_exists('ppcart_setup_product') ? ppcart_setup_product($product_id) : null;
-        $plans   = $this->get_product_plans($product_id);
 
         $payment_methods = [];
         if (apply_filters('ppcart_checkout_payment_method_enabled', true, 'stripe', $product_id)) {
@@ -325,7 +376,7 @@ trait PPCart_Checkout_Renderer_Request
         $payment_methods = apply_filters('ppcart_payment_methods', $payment_methods, $product_id);
 
         $sections = [
-            'payment_plan'   => $product ? empty($product->hide_plans) && count($plans) > 1 : count($plans) > 1,
+            'payment_plan'   => empty($product->hide_plans) && count($plans) > 1,
             'coupon'         => false,
             'contact_info'   => true,
             'payment_method' => ! empty($payment_methods),

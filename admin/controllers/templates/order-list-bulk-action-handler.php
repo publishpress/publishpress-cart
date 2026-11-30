@@ -14,37 +14,75 @@ $bulk_actions = [
     'bulk_ppcart_make_completed',
 ];
 $redirect = remove_query_arg(
-    array_merge($bulk_actions, [ 'bulk_ppcart_sync_stripe', 'bulk_ppcart_sync_stripe_failed' ]),
+    array_merge($bulk_actions, [ 'bulk_ppcart_sync_stripe', 'bulk_ppcart_sync_stripe_failed', 'bulk_ppcart_sync_stripe_skipped' ]),
     $redirect
 );
 
 if ('ppcart_sync_stripe' === $doaction) {
-    $synced = 0;
+    $synced  = 0;
     $failed  = 0;
+    $skipped = 0;
 
     // Each sync makes several Stripe calls, so the batch is capped to keep the
     // request inside the PHP time limit and away from Stripe rate limits.
-    $sync_limit = (int) apply_filters('ppcart_bulk_sync_subscription_limit', 20);
+    $sync_limit       = (int) apply_filters('ppcart_bulk_sync_subscription_limit', 20);
+    $order_sync_limit = (int) apply_filters('ppcart_bulk_sync_order_limit', 20);
 
     foreach ($object_ids as $object_id) {
-        if ($synced + $failed >= $sync_limit) {
-            break;
-        }
-
         if (! current_user_can('edit_post', $object_id)) {
             continue;
         }
 
-        if (! ppcart_is_subscription_post_type(get_post_type($object_id))) {
+        $object_type = get_post_type($object_id);
+        $is_order    = ppcart_is_order_post_type($object_type);
+
+        if (! $is_order && ! ppcart_is_subscription_post_type($object_type)) {
             continue;
+        }
+
+        if ($synced + $failed >= ($is_order ? $order_sync_limit : $sync_limit)) {
+            break;
         }
 
         if (! class_exists('PPCart_Stripe_Sync')) {
             break;
         }
 
+        if ($is_order) {
+            $ppcart_order = new PPCart_Order($object_id);
+
+            // Orders paid by another gateway, or without a Stripe charge or
+            // payment intent ID, have nothing in Stripe to sync from.
+            if (! PPCart_Stripe_Sync::get_order_sync_payment_id($ppcart_order)) {
+                $skipped++;
+                continue;
+            }
+
+            try {
+                PPCart_Stripe_Sync::sync_order_by_local($ppcart_order);
+                ppcart_log_entry(
+                    $object_id,
+                    PPCart_Stripe_Sync::refund_needs_check()
+                        ? __('Order synced from Stripe by admin. The refund needs a check.', 'publishpress-cart')
+                        : __('Order synced from Stripe by admin', 'publishpress-cart')
+                );
+                $synced++;
+            } catch (Exception $e) {
+                /* translators: %s: error message. */
+                ppcart_log_entry($object_id, sprintf(__('Error syncing order from Stripe! Message: %s', 'publishpress-cart'), $e->getMessage()));
+                $failed++;
+            }
+
+            continue;
+        }
+
         try {
-            PPCart_Stripe_Sync::sync_subscription_by_local(new PPCart_Subscription($object_id));
+            // A merchant starts this sync to reconcile past records.
+            PPCart_Stripe_Sync_Context::run_manual(
+                function () use ($object_id) {
+                    return PPCart_Stripe_Sync::sync_subscription_by_local(new PPCart_Subscription($object_id));
+                }
+            );
             ppcart_log_entry($object_id, __('Subscription synced from Stripe by admin', 'publishpress-cart'));
             $synced++;
         } catch (Exception $e) {
@@ -58,6 +96,10 @@ if ('ppcart_sync_stripe' === $doaction) {
 
     if ($failed) {
         $redirect = add_query_arg('bulk_ppcart_sync_stripe_failed', $failed, $redirect);
+    }
+
+    if ($skipped) {
+        $redirect = add_query_arg('bulk_ppcart_sync_stripe_skipped', $skipped, $redirect);
     }
 
     return $redirect;
@@ -105,7 +147,13 @@ if (in_array('bulk_' . $doaction, $bulk_actions)) {
                             PPCart_Subscription::update($ppcart_subscription);
                         }
                     } else {
-                        $out = ppcart_do_cancel_subscription($ppcart_subscription, $ppcart_subscription->subscription_id, $now = true, $echo = false);
+                        $out = ppcart_do_cancel_subscription(
+                            $ppcart_subscription,
+                            $ppcart_subscription->subscription_id,
+                            true,
+                            false,
+                            [ 'allow_local_cancel' => true ]
+                        );
                         if ($out == 'OK') {
                             ppcart_log_entry($ppcart_subscription->id, __("Subscription canceled by admin", 'publishpress-cart'));
                         } else {

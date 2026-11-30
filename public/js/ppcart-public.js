@@ -1,6 +1,24 @@
 (function($) {
     'use strict';
 
+    // Extension points for code that shows the checkout in another context, such as
+    // a frame on another website. Define either function before this script runs to
+    // replace it.
+    //
+    // ppcartNavigate(url): the one entry point for checkout navigations.
+    if (typeof window.ppcartNavigate !== 'function') {
+        window.ppcartNavigate = function(url) {
+            window.location.href = url;
+        };
+    }
+
+    // ppcartReturnUrl(): the address a payment page sends the buyer back to.
+    if (typeof window.ppcartReturnUrl !== 'function') {
+        window.ppcartReturnUrl = function() {
+            return window.location.href;
+        };
+    }
+
     /**
      * All of the code for your public-facing JavaScript source
      * should reside in this file.
@@ -528,25 +546,37 @@
             clearPreparedPaymentIntent(form);
             updateSubmitButtonState(form);
             schedulePaymentIntentPreload(form);
-            // Payment Element: a stripe method needs a mounted element; remount if switched to stripe.
+            // Payment Element: a stripe method needs a mounted element; mount it if switched to stripe.
             if (ppcart.is_payment_element && $('[name="pay-method"]:checked', form).val() === 'stripe') {
-                schedulePaymentElementRemount(form);
+                schedulePaymentElementRefresh(form);
             }
         });
 
         $(document).on('input change blur', '#ppcart-payment-form input, #ppcart-payment-form select, #ppcart-payment-form textarea', function() {
             var form = getFormWrapperFromElement(this);
-            clearPreparedPaymentIntent(form);
+            var state = getCheckoutIntentState(form);
+            var fingerprint = buildPaymentIntentFingerprint(form);
+
             updateSubmitButtonState(form);
+
+            // A blur or an event that changes no value keeps the prepared intent. Each new
+            // intent creates a pending order, so only a changed form may ask for one.
+            if ((state.intent && state.fingerprint === fingerprint) || (state.pending && state.pendingFingerprint === fingerprint)) {
+                return;
+            }
+
+            clearPreparedPaymentIntent(form);
             schedulePaymentIntentPreload(form);
         });
 
         $(document).on('change', 'input[name=ppcart_product_option]', function() {
             var form = '#' + $(this).closest('form').parent().attr('id');
             update_pwyw(form);
-            // Plan switch can change intent type/amount; remount the element.
+            // Refresh the order summary and total for the newly selected plan.
+            update_form(form);
+            // Plan switch can change intent type/amount; refresh the element.
             if (ppcart.is_payment_element) {
-                schedulePaymentElementRemount(form);
+                schedulePaymentElementRefresh(form);
             }
         });
 
@@ -701,6 +731,10 @@
                                     $label.text(labelText);
                                 }
 
+                                if (typeof item.description === 'string' && item.description !== '') {
+                                    $label.append($('<small>').text(item.description));
+                                }
+
                                 $row.append($label);
                                 $row.append($('<span class="price">').text(item.subtotal));
                                 container.append($row);
@@ -735,6 +769,10 @@
                     updateSubmitButtonState('#'+wrap_id);
                     clearPreparedPaymentIntent(wrap_id);
                     schedulePaymentIntentPreload('#'+wrap_id);
+                    // Every total change (coupon, order bump, quantity, plan) ends here; keep the Payment Element amount in step.
+                    if (ppcart.is_payment_element) {
+                        schedulePaymentElementRefresh('#'+wrap_id);
+                    }
 					return resp.success;
 				} else {
 					showCheckoutErrorSummary('#'+wrap_id, ppcart_translate_frontend.order_update_failed);
@@ -795,9 +833,35 @@
             update_form(form);
 
             if (ppcart.is_payment_element) {
-                // Amount-only change: sync the mounted intent instead of remounting.
-                schedulePaymentElementAmountSync(form);
+                // A bump can change the amount or turn the checkout into a subscription.
+                schedulePaymentElementRefresh(form);
             }
+        });
+
+        // Quantity: recalculate the order summary when the customer changes the number.
+        var qtyTimer;
+        $(document).on('input change', 'input[name^="ppcart_qty"]', function(e) {
+            var $input = $(this),
+                form = $input.closest('form').parent().attr('id');
+
+            clearTimeout(qtyTimer);
+            qtyTimer = setTimeout(function() {
+                // One product needs at least 1. A collection item can be 0 (not bought).
+                var value = parseInt($input.val(), 10),
+                    min = ('ppcart_qty' === $input.attr('name')) ? 1 : 0;
+                if (isNaN(value)) {
+                    return;
+                }
+                if (value < min) {
+                    $input.val(min);
+                }
+
+                update_form(form);
+
+                if (ppcart.is_payment_element) {
+                    schedulePaymentElementRefresh(form);
+                }
+            }, 'change' === e.type ? 0 : 400);
         });
 
         /* Change Vat Customer Type */
@@ -1152,6 +1216,158 @@
             }
         });
 
+        var existingAccountResults = {};
+        var existingAccountTimer = null;
+
+        function existingAccountFieldGroups($form) {
+            // Wrappers without the data attribute are matched by their inputs, for Pro versions that predate it.
+            return $form.find('[data-ppcart-account-field]')
+                .add($form.find('#ppcart-wpuserid, input.ppcart-password').closest('.ppcart-form-group'));
+        }
+
+        function setExistingAccount($email, email) {
+            var $form = $email.closest('form');
+            var $notice = $email.closest('.ppcart-form-group').find('.ppcart-existing-account-notice');
+            var $groups = existingAccountFieldGroups($form);
+            var exists = '' !== email;
+
+            if (!$notice.length || (!exists && $notice.prop('hidden'))) {
+                return;
+            }
+
+            $notice.data('email', email).prop('hidden', !exists);
+            $notice.find('.ppcart-existing-account-error').prop('hidden', true).text('');
+
+            if (exists) {
+                $notice.find('.ppcart-existing-account-reset').attr('href', function(i, href) {
+                    var url = new URL(href, window.location.href);
+                    url.searchParams.set('user_login', email);
+                    return url.toString();
+                });
+                $notice.find('.ppcart-existing-account-login-page').attr('href', function(i, href) {
+                    var url = new URL(href, window.location.href);
+                    url.searchParams.set('redirect_to', window.ppcartReturnUrl());
+                    return url.toString();
+                });
+                $groups.hide();
+                $groups.find('input, select, textarea').not(':disabled').prop('disabled', true).attr('data-ppcart-account-disabled', '1');
+            } else {
+                $notice.find('.ppcart-existing-account-login').prop('hidden', true);
+                $notice.find('.ppcart-existing-account-login-toggle').attr('aria-expanded', 'false');
+                $groups.show();
+                $groups.find('[data-ppcart-account-disabled]').prop('disabled', false).removeAttr('data-ppcart-account-disabled');
+            }
+        }
+
+        function checkExistingAccount($email) {
+            var email = $.trim(String($email.val() || '')).toLowerCase();
+
+            clearTimeout(existingAccountTimer);
+            if (!regExEmail.test(email)) {
+                setExistingAccount($email, '');
+                return;
+            }
+            if (Object.prototype.hasOwnProperty.call(existingAccountResults, email)) {
+                setExistingAccount($email, existingAccountResults[email] ? email : '');
+                return;
+            }
+
+            existingAccountTimer = setTimeout(async function() {
+                var $form = $email.closest('form');
+                var params = new FormData();
+                var exists = false;
+
+                params.append('action', 'ppcart_check_email');
+                params.append('email', email);
+                params.append('ppcart_product_id', $('input[name=ppcart_product_id]', $form).val() || '');
+                params.append('ppcart-nonce', $('input[name=ppcart-nonce]', $form).val() || '');
+
+                try {
+                    const response = await fetch(ppcart.ajax, { method: 'POST', body: params });
+                    if (response.ok) {
+                        const resp = await response.json();
+                        exists = !!(resp && resp.success && resp.data && true === resp.data.exists);
+                    }
+                } catch (error) {
+                    exists = false;
+                }
+
+                existingAccountResults[email] = exists;
+                if ($.trim(String($email.val() || '')).toLowerCase() === email) {
+                    setExistingAccount($email, exists ? email : '');
+                }
+            }, 300);
+        }
+
+        async function existingAccountLogin($button) {
+            var $notice = $button.closest('.ppcart-existing-account-notice');
+            var $form = $button.closest('form');
+            var $password = $notice.find('.ppcart-existing-account-password');
+            var $error = $notice.find('.ppcart-existing-account-error');
+            var message = ppcart_translate_frontend.existing_account_login_failed;
+            var params = new FormData();
+
+            $error.prop('hidden', true).text('');
+            if (!$password.val()) {
+                $password.trigger('focus');
+                return;
+            }
+
+            params.append('action', 'ppcart_checkout_login');
+            params.append('email', $notice.data('email') || '');
+            params.append('password', $password.val());
+            params.append('ppcart_product_id', $('input[name=ppcart_product_id]', $form).val() || '');
+            params.append('ppcart-nonce', $('input[name=ppcart-nonce]', $form).val() || '');
+            $button.prop('disabled', true);
+
+            try {
+                const response = await fetch(ppcart.ajax, { method: 'POST', body: params });
+                const resp = await response.json();
+                if (resp && resp.success) {
+                    window.location.reload();
+                    return;
+                }
+                if (resp && resp.data && resp.data.error) {
+                    message = resp.data.error;
+                }
+            } catch (error) {
+                message = ppcart_translate_frontend.existing_account_login_failed;
+            }
+
+            $error.text(message).prop('hidden', false);
+            $button.prop('disabled', false);
+        }
+
+        $(document).on('blur', '#ppcart-payment-form input[data-ppcart-account-check]', function() {
+            checkExistingAccount($(this));
+        });
+
+        $(document).on('input', '#ppcart-payment-form input[data-ppcart-account-check]', function() {
+            var $notice = $(this).closest('.ppcart-form-group').find('.ppcart-existing-account-notice');
+            if (!$notice.prop('hidden') && $.trim(String($(this).val() || '')).toLowerCase() !== $notice.data('email')) {
+                setExistingAccount($(this), '');
+            }
+        });
+
+        $(document).on('click', '.ppcart-existing-account-login-toggle', function() {
+            var $login = $(this).closest('.ppcart-existing-account-notice').find('.ppcart-existing-account-login');
+            $login.prop('hidden', false);
+            $(this).attr('aria-expanded', 'true');
+            $login.find('.ppcart-existing-account-password').trigger('focus');
+        });
+
+        $(document).on('click', '.ppcart-existing-account-login-submit', function() {
+            existingAccountLogin($(this));
+        });
+
+        $(document).on('keydown', '.ppcart-existing-account-password', function(event) {
+            if ('Enter' === event.key) {
+                event.preventDefault();
+                event.stopPropagation();
+                existingAccountLogin($(this).closest('.ppcart-existing-account-login').find('.ppcart-existing-account-login-submit'));
+            }
+        });
+
         // check phone number
         $(document).on('blur', '#ppcart-payment-form input[type="tel"]', function() {
             if ($(this).val().length < 1) return;
@@ -1255,7 +1471,7 @@
             });
 
             // check username
-            if ($('#'+form_wrapper+' #ppcart-wpuserid').length > 0) {
+            if ($('#'+form_wrapper+' #ppcart-wpuserid:not(:disabled)').length > 0) {
                 var $username = $('#'+form_wrapper+' #ppcart-wpuserid');
                 if (($username.val().length > 0)) {
                     var check = await checkUsername($username);
@@ -1293,7 +1509,7 @@
 
 
             // check password
-            $('#'+form_wrapper+' input.ppcart-password').each(function () {
+            $('#'+form_wrapper+' input.ppcart-password:not(:disabled)').each(function () {
                 if ($(this).val().length) {
                     var validPass = updatePasswordRules($(this));
                     if (!validPass) {
@@ -1395,7 +1611,7 @@
 
             if ($('.ppcart-stripe #card-element', form).length > 0 && ppcart.is_payment_element) {
 
-                // Mount a Payment Element bound to a fresh PaymentIntent (one-time) or SetupIntent (subscription).
+                // Mount a Payment Element in deferred-intent mode; the intent is created when the buyer clicks Pay.
                 mountPaymentElement(form);
 
                 // Elementor popup re-init: namespace per form and off() first so handlers don't stack.
@@ -1598,7 +1814,7 @@
                                 $btn.find('span.text').text(originalText);
                             } else {
                                 if ('undefined' !== typeof response.redirect) {
-                                    window.location.href = response.redirect;
+                                    window.ppcartNavigate(response.redirect);
                                 } else {
                                     // var formEl = document.getElementById(form_wrapper).firstChild;
 
@@ -1623,7 +1839,7 @@
                             var response = ppcart_parse_json_response(res);
 
                             if (response && response.success && response.data && response.data.url) {
-                                window.location = response.data.url;
+                                window.ppcartNavigate(response.data.url);
                                 return;
                             }
 
@@ -1640,74 +1856,17 @@
                         return false;
                     }
 
-                    // Payment Element: confirm inline against the mounted intent.
+                    // Payment Element: create the intent now, then confirm inline.
                     if (ppcart.is_payment_element) {
-                        var peState = getCheckoutIntentState(form_wrapper);
-                        var peIntent = peState.peIntent;
-
-                        if (!peIntent || !peIntent.clientSecret) {
-                            // The element/intent is not ready yet; (re)mount and ask to retry.
-                            mountPaymentElement(form);
-                            $btn.removeClass('running').removeAttr("disabled");
-                            $btn.find('span.text').text(originalText);
-                            updateSubmitButtonState(form);
-                            showCheckoutErrorSummary(form, ppcart_translate_frontend.payment_not_ready);
-                            return false;
-                        }
-
-                        // Capture element/intent atomically and suppress remounts while confirm is in flight.
-                        var peElements = paymentElements[form_wrapper];
-                        peState.confirmInFlight = true;
-
-                        var proceedPaymentElement = function() {
-                            confirmPaymentElement(peIntent, form_wrapper, peElements);
-                        };
-
-                        // Subscriptions use a SetupIntent (no amount to reconcile).
-                        if (is_subscription || peIntent.is_setup_intent === '1') {
-                            proceedPaymentElement();
-                            return;
-                        }
-
-                        // Reconcile the PaymentIntent amount (order bumps) before confirming, then fetchUpdates().
-                        var peUpdateParams = $('#ppcart-payment-form', form).serializeArray();
-                        peUpdateParams.push(
-                            { name: "action", value: "ppcart_update_payment_intent_amt" },
-                            { name: "intent_id", value: peIntent.intent_id }
-                        );
-
-                        $.post(ppcart.ajax, peUpdateParams, function(amt) {
-                            var updatedAmount = $.trim(String(amt));
-
-                            if (updatedAmount !== '' && !isNaN(updatedAmount)) {
-                                amount = updatedAmount;
-                                peIntent.amount = updatedAmount;
-                            } else if (updatedAmount) {
-                                peState.confirmInFlight = false;
-                                alert(updatedAmount);
-                                $btn.removeClass('running').removeAttr("disabled");
-                                $btn.find('span.text').text(originalText);
-                                return;
-                            }
-
-                            if (peElements && typeof peElements.fetchUpdates === 'function') {
-                                peElements.fetchUpdates().then(function() {
-                                    proceedPaymentElement();
-                                });
-                            } else {
-                                proceedPaymentElement();
-                            }
-                        }).fail(function() {
-                            // Abort rather than confirm against a possibly-stale amount.
-                            peState.confirmInFlight = false;
-                            displayError(ppcart_translate_frontend.try_again, form_wrapper);
-                        });
-
+                        submitPaymentElement(form, form_wrapper, !!is_subscription);
                         return false;
                     }
 
                     paramObj.push({name: "action", value: "ppcart_create_payment_intent"});
                     var intentFingerprint = buildPaymentIntentFingerprint(form);
+
+                    // The submit owns the intent from here; a preload that fires later would create a second order.
+                    clearTimeout(getCheckoutIntentState(form_wrapper).preloadTimer);
 
                     var refreshExistingPaymentIntentAmount = function(intent, callback) {
                         if (!$('input[name=order_id]', form).length || intent.amount) {
@@ -1787,7 +1946,7 @@
                             return false;
                         } else {
                             if ('undefined' !== typeof response.redirect) {
-                                window.location.href = response.redirect;
+                                window.ppcartNavigate(response.redirect);
                             } else {
                                 var intent = storePaymentIntentState(form_wrapper, response, intentFingerprint);
                                 submitPaymentIntent(intent);
@@ -2096,7 +2255,7 @@
 
                                             response.paymentMethodId = paymentMethodId;
                                             if ('undefined' !== typeof response.redirect) {
-                                                window.location.href = response.redirect;
+                                                window.ppcartNavigate(response.redirect);
                                             } else {
                                                 clientSecret = response.clientSecret;
                                                 intent_id = response.intent_id;
@@ -2601,7 +2760,9 @@
             $('#express-pay-element', '#'+form_wrapper).css('pointer-events', '');
         }
 
-        // Payment Element helpers: create an intent (PaymentIntent one-time / SetupIntent subscription) and confirm inline.
+        // Payment Element helpers. The element mounts in Stripe's deferred-intent mode: the page only
+        // asks the server for the amount, and the PaymentIntent (one-time) or SetupIntent (subscription)
+        // is created when the buyer clicks Pay. A visit that ends without a click leaves nothing in Stripe.
         function getPaymentElementAppearance() {
             return {
                 theme: 'stripe',
@@ -2617,136 +2778,38 @@
             return window.location.href;
         }
 
-        function schedulePaymentElementRemount(form) {
-            form = form.charAt(0) === '#' ? form : '#' + form;
-            var formId = form.replace('#', '');
-            var state = getCheckoutIntentState(formId);
-
-            // Never remount while a submit-captured confirm is in flight.
-            if (state.confirmInFlight) {
-                return;
-            }
-
-            clearTimeout(state.peRemountTimer);
-            state.peRemountTimer = setTimeout(function() {
-                mountPaymentElement(form);
-            }, 300);
+        // The reCAPTCHA token changes on every click; it is not part of the checkout.
+        function buildPaymentElementFingerprint(form) {
+            return buildPaymentIntentFingerprint(form, ['g-recaptcha-response']);
         }
 
-        function schedulePaymentElementAmountSync(form) {
+        function hasMountedPaymentElement(formId) {
+            return !!paymentElements[formId] && !!paymentElement[formId] &&
+                $('#' + formId + ' #card-element').find('iframe').length > 0;
+        }
+
+        function schedulePaymentElementRefresh(form) {
             form = form.charAt(0) === '#' ? form : '#' + form;
-            var formId = form.replace('#', '');
-            var state = getCheckoutIntentState(formId);
+            var state = getCheckoutIntentState(form);
 
             // The submit path reconciles the amount itself before confirming.
             if (state.confirmInFlight) {
                 return;
             }
 
-            if (!state.peIntent || !paymentElements[formId]) {
-                schedulePaymentElementRemount(form);
-                return;
-            }
-
-            // SetupIntent has no amount — refresh the fingerprint so popup-reopen doesn't remount.
-            if (state.peIntent.is_setup_intent === '1') {
-                state.peFingerprint = buildPaymentIntentFingerprint(form);
-                return;
-            }
-
-            clearTimeout(state.peAmountSyncTimer);
-            state.peAmountSyncTimer = setTimeout(function() {
-                syncPaymentElementAmount(form);
+            clearTimeout(state.peRefreshTimer);
+            state.peRefreshTimer = setTimeout(function() {
+                mountPaymentElement(form);
             }, 300);
         }
 
-        function syncPaymentElementAmount(form) {
+        // Mount the element, or update the amount of the mounted one. Creates nothing in Stripe.
+        function mountPaymentElement(form) {
             form = form.charAt(0) === '#' ? form : '#' + form;
             var formId = form.replace('#', '');
             var state = getCheckoutIntentState(formId);
 
-            if (state.confirmInFlight || !state.peIntent || !paymentElements[formId]) {
-                return;
-            }
-
-            // Don't stack concurrent updates; re-run once after the in-flight one.
-            if (state.peAmountSyncInFlight) {
-                state.peAmountSyncPending = true;
-                return;
-            }
-            state.peAmountSyncInFlight = true;
-
-            var elements = paymentElements[formId];
-            var intent = state.peIntent;
-            var fingerprint = buildPaymentIntentFingerprint(form);
-
-            var updateParams = $('#ppcart-payment-form', form).serializeArray();
-            updateParams.push(
-                { name: "action", value: "ppcart_update_payment_intent_amt" },
-                { name: "intent_id", value: intent.intent_id }
-            );
-
-            $.post(ppcart.ajax, updateParams, function(amt) {
-                var updatedAmount = $.trim(String(amt));
-
-                if (updatedAmount !== '' && !isNaN(updatedAmount)) {
-                    amount = updatedAmount;
-                    intent.amount = updatedAmount;
-
-                    // Refresh the fingerprint so a later reuse check doesn't remount.
-                    state.peFingerprint = fingerprint;
-
-                    if (elements && typeof elements.fetchUpdates === 'function') {
-                        elements.fetchUpdates();
-                    }
-                }
-            }).always(function() {
-                state.peAmountSyncInFlight = false;
-
-                if (state.peAmountSyncPending) {
-                    state.peAmountSyncPending = false;
-                    syncPaymentElementAmount(form);
-                }
-            });
-        }
-
-        // The mount request runs the reCAPTCHA v3 check server-side, so fetch a
-        // fresh token first. grecaptcha loads async: wait for it (up to ~10s).
-        function mountPaymentElement(form, attempt) {
-            form = form.charAt(0) === '#' ? form : '#' + form;
-            var $token = $('.ppcart-grtoken', form);
-
-            if ($token.length === 0) {
-                mountPaymentElementNow(form);
-                return;
-            }
-
-            if (typeof grecaptcha === 'undefined' || typeof grecaptcha.ready !== 'function') {
-                attempt = attempt || 0;
-                if (attempt < 40) {
-                    setTimeout(function() { mountPaymentElement(form, attempt + 1); }, 250);
-                } else {
-                    mountPaymentElementNow(form);
-                }
-                return;
-            }
-
-            grecaptcha.ready(function() {
-                grecaptcha.execute($token.attr('data-sitekey'), { action: 'submit' }).then(function(token) {
-                    $token.val(token);
-                    mountPaymentElementNow(form);
-                }, function() {
-                    mountPaymentElementNow(form);
-                });
-            });
-        }
-
-        function mountPaymentElementNow(form) {
-            form = form.charAt(0) === '#' ? form : '#' + form;
-            var formId = form.replace('#', '');
-            var state = getCheckoutIntentState(formId);
-
-            // Don't remount under an in-flight confirm; it would swap the element/secret.
+            // Don't touch the element under an in-flight confirm.
             if (state.confirmInFlight) {
                 return;
             }
@@ -2761,49 +2824,229 @@
             }
 
             var mountSelector = '#' + formId + ' #card-element';
-            var isSubscription = !!isSubscriptionCheckout(form);
+            var mode = isSubscriptionCheckout(form) ? 'setup' : 'payment';
+            var fingerprint = buildPaymentElementFingerprint(form);
 
-            // Reuse the mounted element when nothing relevant changed (e.g. popup reopen).
-            var peFingerprint = buildPaymentIntentFingerprint(form);
-            if (state.peIntent && state.peFingerprint === peFingerprint &&
-                paymentElement[formId] && $(mountSelector).find('iframe').length > 0) {
+            // Nothing relevant changed (e.g. popup reopen), or the same request is already on its way.
+            if (state.peFingerprint === fingerprint && state.peDeferred && state.peDeferred.mode === mode && hasMountedPaymentElement(formId)) {
+                return;
+            }
+            if (state.pePendingFingerprint === fingerprint) {
                 return;
             }
 
             var paramObj = $('#ppcart-payment-form', form).serializeArray();
-            paramObj.push({ name: "action", value: isSubscription ? "ppcart_create_setup_intent" : "ppcart_create_payment_intent" });
-            // Flag initial mount so the intent is created before required fields; ppcart_validate runs on submit.
-            paramObj.push({ name: "ppcart_pe_mount", value: "1" });
+            paramObj.push(
+                { name: "action", value: "ppcart_create_payment_intent" },
+                // Ask only for the amount and currency to mount with.
+                { name: "ppcart_pe_deferred", value: "1" }
+            );
 
-            // Track this mount so a stale in-flight request does not overwrite a newer one.
+            // Track this request so a stale response does not overwrite a newer one.
             var mountToken = (state.peMountToken || 0) + 1;
             state.peMountToken = mountToken;
+            state.pePendingFingerprint = fingerprint;
 
             $.post(ppcart.ajax, paramObj, function(res) {
                 var response = ppcart_parse_json_response(res);
 
-                if (state.peMountToken !== mountToken) {
+                if (state.peMountToken !== mountToken || state.confirmInFlight) {
                     return;
                 }
 
-                var $mount = $(mountSelector);
-                $mount.siblings('.ppcart-checkout-rate-limit-message').remove();
-                if (response && response.code === 'ppcart_checkout_rate_limited') {
-                    $('<div class="ppcart-checkout-rate-limit-message" role="alert"></div>')
-                        .text(response.error).insertAfter($mount);
-                    return;
-                }
-                if (!response || 'undefined' !== typeof response.error || 'undefined' === typeof response.clientSecret) {
+                if (!response || 'undefined' !== typeof response.error || response.deferred !== '1') {
                     return;
                 }
 
-                // Persist the intent bound to the mounted element for later confirmation.
-                state.peFingerprint = peFingerprint;
+                var amountCents = parseInt(response.amount_cents, 10);
+                var currency = String(response.currency || '').toLowerCase();
+
+                if (!currency) {
+                    return;
+                }
+
+                state.peFingerprint = fingerprint;
+
+                // A free total has nothing to charge; the submit handler saves that order without Stripe.
+                if (mode === 'payment' && !(amountCents > 0)) {
+                    return;
+                }
+
+                var deferred = state.peDeferred;
+
+                // Same kind of checkout: keep the card details the buyer typed and update only the amount.
+                if (deferred && deferred.mode === mode && deferred.currency === currency && hasMountedPaymentElement(formId)) {
+                    if (mode === 'payment' && deferred.amountCents !== amountCents) {
+                        paymentElements[formId].update({ amount: amountCents });
+                        deferred.amountCents = amountCents;
+                    }
+                    return;
+                }
+
+                if (paymentElement[formId]) {
+                    try { paymentElement[formId].unmount(); } catch (e) {}
+                }
+
+                var options = {
+                    mode: mode,
+                    currency: currency,
+                    // Reuse-capable methods only; the server puts the same list on the intent.
+                    paymentMethodTypes: ['card', 'link'],
+                    appearance: getPaymentElementAppearance()
+                };
+
+                if (mode === 'payment') {
+                    options.amount = amountCents;
+                    // Off-session upsells charge this payment method later.
+                    options.setupFutureUsage = 'off_session';
+                }
+
+                paymentElements[formId] = stripe.elements(options);
+                state.peDeferred = {
+                    mode: mode,
+                    amountCents: amountCents,
+                    currency: currency
+                };
+
+                // Name/email come from the checkout form; hide them here but keep other fields 'auto' for Link.
+                paymentElement[formId] = paymentElements[formId].create('payment', {
+                    fields: {
+                        billingDetails: {
+                            name: 'never',
+                            email: 'never'
+                        }
+                    }
+                });
+
+                // Tag the container so PE-specific CSS can neutralize fixed Card Element heights.
+                $(mountSelector).addClass('ppcart-payment-element');
+
+                paymentElement[formId].mount(mountSelector);
+
+                // A new element starts empty.
+                stripeCardComplete[formId] = false;
+                updateSubmitButtonState(form);
+
+                paymentElement[formId].on('change', function(event) {
+                    stripeCardComplete[formId] = !!event.complete;
+                    updateSubmitButtonState(form);
+                });
+            }).always(function() {
+                if (state.peMountToken === mountToken) {
+                    state.pePendingFingerprint = '';
+                }
+            });
+        }
+
+        function paymentElementBillingDetails() {
+            var name = $('#first_name').val() + ' ' + $('#last_name').val();
+            var email = $('#email').val();
+            var details = {};
+            if ($.trim(name)) {
+                details.name = $.trim(name);
+            }
+            if (email) {
+                details.email = email;
+            }
+            return details;
+        }
+
+        function failPaymentElementSubmit(wrap_id, error) {
+            getCheckoutIntentState(wrap_id).confirmInFlight = false;
+            displayError(error, wrap_id);
+        }
+
+        // The buyer clicked Pay: validate the element, create the intent, then confirm.
+        function submitPaymentElement(form, wrap_id, isSubscription) {
+            var state = getCheckoutIntentState(wrap_id);
+            var elements = paymentElements[wrap_id];
+            var deferred = state.peDeferred;
+            var mode = isSubscription ? 'setup' : 'payment';
+
+            if (!elements || !deferred || deferred.mode !== mode || !hasMountedPaymentElement(wrap_id)) {
+                // The element is not ready for this checkout yet; (re)mount and ask to retry.
+                var $payBtn = $('#ppcart_card_button', form);
+                mountPaymentElement(form);
+                $payBtn.removeClass('running').removeAttr("disabled");
+                $payBtn.find('span.text').text(originalText);
+                updateSubmitButtonState(form);
+                showCheckoutErrorSummary(form, ppcart_translate_frontend.payment_not_ready);
+                return;
+            }
+
+            // Hold the element steady while the confirm is in flight.
+            state.confirmInFlight = true;
+
+            // Stripe requires submit() before the intent is created. It validates the element.
+            elements.submit().then(function(result) {
+                if (result.error) {
+                    failPaymentElementSubmit(wrap_id, result);
+                    return;
+                }
+
+                createPaymentElementIntent(form, wrap_id, mode, function(intent) {
+                    alignPaymentElementAmount(elements, deferred, intent, wrap_id, function() {
+                        confirmPaymentElement(intent, wrap_id, elements);
+                    });
+                });
+            }, function() {
+                failPaymentElementSubmit(wrap_id, ppcart_translate_frontend.try_again);
+            });
+        }
+
+        // Create the PaymentIntent (one-time) or SetupIntent (subscription) for this click.
+        function createPaymentElementIntent(form, wrap_id, mode, done) {
+            var state = getCheckoutIntentState(wrap_id);
+            var fingerprint = buildPaymentElementFingerprint(form);
+            var existing = state.peIntent;
+
+            // A retry of the same checkout (e.g. after a declined card) reuses its intent.
+            if (existing && existing.clientSecret && existing.mode === mode && state.peIntentFingerprint === fingerprint) {
+                done(existing);
+                return;
+            }
+
+            var paramObj = $('#ppcart-payment-form', form).serializeArray();
+            if (mode === 'setup') {
+                paramObj.push({ name: "action", value: "ppcart_create_setup_intent" });
+            } else {
+                paramObj.push(
+                    { name: "action", value: "ppcart_create_payment_intent" },
+                    { name: "ppcart_pe_confirm", value: "1" }
+                );
+            }
+
+            $.post(ppcart.ajax, paramObj, function(res) {
+                var response = ppcart_parse_json_response(res);
+
+                if (!response || 'undefined' !== typeof response.error) {
+                    if (response && 'undefined' !== typeof response.fields) {
+                        $.each(response.fields, function(i, item) {
+                            invalidate_field($('[name="' + item['field'] + '"]', form), item['message']);
+                        });
+                    }
+                    failPaymentElementSubmit(wrap_id, (response && response.error) || ppcart_translate_frontend.try_again);
+                    return;
+                }
+
+                if ('undefined' !== typeof response.redirect) {
+                    window.ppcartNavigate(response.redirect);
+                    return;
+                }
+
+                if (!response.clientSecret) {
+                    failPaymentElementSubmit(wrap_id, ppcart_translate_frontend.try_again);
+                    return;
+                }
+
+                state.peIntentFingerprint = fingerprint;
                 state.peIntent = {
+                    'mode': mode,
                     'clientSecret': response.clientSecret,
                     'intent_id': response.intent_id,
                     'checkout_ref': response.checkout_ref,
                     'amount': response.amount,
+                    'amountCents': parseInt(response.amount_cents, 10),
                     'prod_id': response.prod_id,
                     'ppcart_temp_order_id': response.ppcart_temp_order_id,
                     'ppcart_temp_order_token': response.ppcart_temp_order_token,
@@ -2822,48 +3065,50 @@
                 formAction = response.formAction;
                 directConfirmation = response.directConfirmation;
 
-                if (paymentElement[formId]) {
-                    try { paymentElement[formId].unmount(); } catch (e) {}
-                }
-
-                paymentElements[formId] = stripe.elements({
-                    clientSecret: response.clientSecret,
-                    appearance: getPaymentElementAppearance()
-                });
-
-                // Name/email come from the checkout form; hide them here but keep other fields 'auto' for Link.
-                paymentElement[formId] = paymentElements[formId].create('payment', {
-                    fields: {
-                        billingDetails: {
-                            name: 'never',
-                            email: 'never'
-                        }
-                    }
-                });
-
-                // Tag the container so PE-specific CSS can neutralize fixed Card Element heights.
-                $(mountSelector).addClass('ppcart-payment-element');
-
-                paymentElement[formId].mount(mountSelector);
-
-                paymentElement[formId].on('change', function(event) {
-                    stripeCardComplete[formId] = !!event.complete;
-                    updateSubmitButtonState(form);
-                });
+                done(state.peIntent);
+            }).fail(function() {
+                failPaymentElementSubmit(wrap_id, ppcart_translate_frontend.try_again);
             });
         }
 
-        function paymentElementBillingDetails() {
-            var name = $('#first_name').val() + ' ' + $('#last_name').val();
-            var email = $('#email').val();
-            var details = {};
-            if ($.trim(name)) {
-                details.name = $.trim(name);
+        // The server amount is the charge. If the total changed since the last refresh,
+        // give the element the same amount and validate it again before confirming.
+        function alignPaymentElementAmount(elements, deferred, intent, wrap_id, done) {
+            if (intent.mode !== 'payment' || !(intent.amountCents > 0) || intent.amountCents === deferred.amountCents) {
+                done();
+                return;
             }
-            if (email) {
-                details.email = email;
+
+            // Stripe finishes an update with a promise or an "update-end" event, depending on its version.
+            var resubmitted = false;
+            var resubmit = function() {
+                if (resubmitted) {
+                    return;
+                }
+                resubmitted = true;
+
+                elements.submit().then(function(result) {
+                    if (result.error) {
+                        failPaymentElementSubmit(wrap_id, result);
+                        return;
+                    }
+                    done();
+                }, function() {
+                    failPaymentElementSubmit(wrap_id, ppcart_translate_frontend.try_again);
+                });
+            };
+
+            if (typeof elements.on === 'function') {
+                elements.on('update-end', resubmit);
             }
-            return details;
+
+            var updating = elements.update({ amount: intent.amountCents });
+            deferred.amountCents = intent.amountCents;
+
+            if (updating && typeof updating.then === 'function') {
+                updating.then(resubmit, resubmit);
+            }
+            setTimeout(resubmit, 3000);
         }
 
         function confirmPaymentElement(intent, wrap_id, elements) {
@@ -2872,8 +3117,7 @@
             elements = elements || paymentElements[wrap_id];
 
             if (!elements || !intent || !intent.clientSecret) {
-                state.confirmInFlight = false;
-                displayError(ppcart_translate_frontend.missing_required, wrap_id);
+                failPaymentElementSubmit(wrap_id, ppcart_translate_frontend.missing_required);
                 return;
             }
 
@@ -2884,11 +3128,10 @@
                 }
             };
 
-            var isSetupIntent = intent.is_setup_intent === '1' || !!isSubscriptionCheckout('#' + wrap_id);
-
-            if (isSetupIntent) {
+            if (intent.mode === 'setup' || intent.is_setup_intent === '1') {
                 stripe.confirmSetup({
                     elements: elements,
+                    clientSecret: intent.clientSecret,
                     confirmParams: confirmParams,
                     redirect: 'if_required'
                 }).then(function(result) {
@@ -2910,6 +3153,7 @@
 
             stripe.confirmPayment({
                 elements: elements,
+                clientSecret: intent.clientSecret,
                 confirmParams: confirmParams,
                 redirect: 'if_required'
             }).then(function(result) {
@@ -3165,7 +3409,7 @@
             paramObj.push(
                 { name: "ppcart_page_id", value: ppcart.page_id },
                 { name: "action", value: "ppcart_paypal_request" },
-                { name: "cancel_url", value: window.location.href }
+                { name: "cancel_url", value: window.ppcartReturnUrl() }
             );
 
             //var is_subscription = $('input[name="ppcart_product_option"]:checked').data('installments');
@@ -3175,7 +3419,7 @@
                     alert(response.error);
                     $('#ppcart_card_button', form).removeClass('running').removeAttr("disabled");
                 } else {
-                    window.location.href = response.url;
+                    window.ppcartNavigate(response.url);
                 }
             });
         });

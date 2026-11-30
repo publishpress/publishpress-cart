@@ -1,0 +1,31 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "publishpress-cart/cart",
+  "title": "PP Cart Shopping Cart",
+  "category": "publishpress-cart",
+  "icon": "cart",
+  "description": "Display the shopping cart and order summary.",
+  "textdomain": "publishpress-cart",
+  "render": "file:./render.php",
+  "editorScript": "ppcart-cart-editor",
+  "style": "ppcart-shopping-cart",
+  "attributes": {
+    "styleSettings": {
+      "type": "object",
+      "default": {}
+    },
+    "showContinueShopping": {
+      "type": "boolean",
+      "default": true
+    },
+    "continueShoppingText": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "align": ["wide", "full"],
+    "html": false
+  }
+}

@@ -14,7 +14,7 @@ $order_obj = new PPCart_Subscription($post->ID);
 $subscription = (object) $order_obj->get_data();
 
 $product_id = $subscription->product_id;
-$subscription_gateway_id = ! empty($subscription->subscription_id) ? $subscription->subscription_id : ($subscription->stripe_subscription_id ?? '');
+$subscription_gateway_id = $order_obj->get_stripe_subscription_id();
 $is_stripe_subscription = 'stripe' === $subscription->pay_method && '' !== $subscription_gateway_id;
 $has_subscription_thumbnail = ! empty($product_id) && has_post_thumbnail((int) $product_id);
 $installments = $subscription->sub_installments;
@@ -113,10 +113,24 @@ if ($installments == '-1') {
                             <?php endif; ?>
                         <?php else :
                             $cancel_text = __('Canceled', 'publishpress-cart');
+                            $cancel_ends_on = '';
                             if ($subscription->cancel_date && $subscription->status != 'canceled') :
                                 $cancel_text = __('Cancellation Pending', 'publishpress-cart');
+                                if (is_numeric($subscription->cancel_at) && $subscription->cancel_at > 0) :
+                                    $cancel_ends_on = get_date_from_gmt(gmdate('Y-m-d H:i:s', (int) $subscription->cancel_at), 'M j, Y');
+                                elseif (! empty($subscription->end_date)) :
+                                    $cancel_ends_on = $subscription->end_date;
+                                endif;
                             endif; ?>
                             <button type="button" class="button" disabled><?php echo esc_html($cancel_text); ?></button>
+                            <?php if ($cancel_ends_on) : ?>
+                                <span class="ppcart-subscription-cancel-ends-on">
+                                    <?php
+                                    /* translators: %s: date the subscription ends. */
+                                    echo esc_html(sprintf(__('Ends on %s', 'publishpress-cart'), $cancel_ends_on));
+                                    ?>
+                                </span>
+                            <?php endif; ?>
                         <?php endif; ?>
                         <?php if ($is_stripe_subscription) : ?>
                             <button
@@ -227,20 +241,19 @@ $initial_order = true;
 
 // The Loop
 if ($the_query->have_posts()) {
-    while ($the_query->have_posts()) {
-        $the_query->the_post();
-        $related_order = new PPCart_Order(get_the_ID()); ?>
+    foreach ($the_query->posts as $loop_post) {
+        $related_order = new PPCart_Order($loop_post->ID); ?>
                     <tr>
                         <td>
-                            <a href="<?php echo esc_url(get_edit_post_link(get_the_ID())); ?>" class="ppcart-order-item-name">#<?php echo esc_html(get_the_ID()); ?></a>
+                            <a href="<?php echo esc_url(get_edit_post_link($loop_post->ID)); ?>" class="ppcart-order-item-name">#<?php echo esc_html($loop_post->ID); ?></a>
                         </td>
                         <td><?php echo esc_html($initial_order ? __('Initial Order', 'publishpress-cart') : __('Renewal Order', 'publishpress-cart')); ?> </td>
-                        <td><?php echo esc_html(get_the_date('F d, Y h:i a', get_the_ID())); ?></td>
+                        <td><?php echo esc_html(get_the_date('F d, Y h:i a', $loop_post->ID)); ?></td>
                         <td class="name"><?php echo esc_html($related_order->get_status()); ?></td>
                         <td class="sub_cost">
                             <div class="view">
                                 <span class="ppcart-Price-amount amount">
-                                    <?php ppcart_formatted_price(ppcart_get_post_meta(get_the_ID(), 'amount', true)); ?>
+                                    <?php ppcart_formatted_price(ppcart_get_post_meta($loop_post->ID, 'amount', true)); ?>
                                 </span>
                             </div>
                         </td>
@@ -249,8 +262,6 @@ if ($the_query->have_posts()) {
         $initial_order = false;
     }
 }
-/* Restore original Post Data */
-wp_reset_postdata();
 
 if (isset($subscription->ob_parent) || isset($subscription->us_parent) || isset($subscription->ds_parent)) {
     if (isset($subscription->ob_parent)) {

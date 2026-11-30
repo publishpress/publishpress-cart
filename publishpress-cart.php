@@ -16,7 +16,7 @@
  * Plugin Name:       PublishPress Cart - eCommerce for Digital Products
  * Plugin URI:        https://publishpress.com/cart/
  * Description:       Create order pages and simplified sales flow creation that helps you sell digital products, programs, and services.
- * Version:           1.3.0
+ * Version:           1.3.1
  * Requires PHP:      8.2
  * Author:            PublishPress
  * Author URI:        https://publishpress.com/
@@ -133,7 +133,7 @@ require_once plugin_dir_path(__FILE__) . 'includes/helpers/ppcart-meta.php';
 ppcart_maybe_register_studiocart_constants($ppcart_loaded_companion_packages);
 
 if (! defined('PPCART_VERSION')) {
-    define('PPCART_VERSION', '1.3.0');
+    define('PPCART_VERSION', '1.3.1');
 }
 if (! defined('PPCART_BASE_DIR')) {
     define('PPCART_BASE_DIR', plugin_dir_path(__FILE__));
@@ -217,6 +217,13 @@ if (is_admin()) {
     require_once __DIR__ . '/admin/class-ppcart-welcome.php';
     add_action('admin_init', ['PPCart_Welcome', 'maybe_redirect']);
     add_action('admin_menu', ['PPCart_Welcome', 'register_page'], 20);
+
+    require_once __DIR__ . '/admin/class-ppcart-admin-stripe-import.php';
+    add_action('wp_ajax_' . PPCart_Admin_Stripe_Import::AJAX_ACTION, ['PPCart_Admin_Stripe_Import', 'ajax_import']);
+    add_action('wp_ajax_' . PPCart_Admin_Stripe_Import::CHARGE_AJAX_ACTION, ['PPCart_Admin_Stripe_Import', 'ajax_import_charge']);
+
+    require_once __DIR__ . '/admin/class-ppcart-admin-stripe-fees.php';
+    add_action('wp_ajax_' . PPCart_Admin_Stripe_Fees::AJAX_ACTION, ['PPCart_Admin_Stripe_Fees', 'ajax_fetch']);
 }
 
 register_activation_hook(PPCART_BASE_FILE, 'ppcart_activate');
@@ -314,6 +321,8 @@ PPCart_Secrets::init();
 require_once plugin_dir_path(__FILE__) . 'includes/class-ppcart-order-refunds.php';
 require_once plugin_dir_path(__FILE__) . 'includes/logging/class-ppcart-stripe-webhook-logger.php';
 require_once plugin_dir_path(__FILE__) . 'includes/class-ppcart-stripe-sync.php';
+require_once plugin_dir_path(__FILE__) . 'includes/stripe/class-ppcart-stripe-fees.php';
+PPCart_Stripe_Fees::register();
 require_once plugin_dir_path(__FILE__) . 'includes/email/ppcart-email-template-functions.php';
 /**
  * Include helper functions

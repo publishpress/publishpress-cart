@@ -23,7 +23,9 @@ function ppcart_price_in_cents($amount, $currency = false)
     if (!in_array($currency, $zero_decimal_currency)) {
         $amount *= 100;
     }
-    return intval($amount);
+
+    // Round, do not truncate: 19.99 * 100 is 1998.9999999999998 in float math.
+    return (int) round($amount);
 }
 
 function ppcart_currency()

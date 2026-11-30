@@ -1,10 +1,13 @@
 <?php
 
-if (! defined('ABSPATH')) {
-    exit;
-}
+defined('ABSPATH') || exit;
 
 $tab_meta = [
+    'shop_cart' => [
+        'icon' => 'shop',
+        'group' => 'shop',
+        'description' => __('Turn the shopping cart on, choose its pages and set up the cart checkout form.', 'publishpress-cart'),
+    ],
     'general'         => [
         'icon'        => 'shop',
         'group'       => 'shop',
@@ -74,6 +77,11 @@ $tab_meta = [
         'icon'        => 'sliders',
         'group'       => 'advanced',
         'description' => __('Configure store options that do not belong in the main setup tabs.', 'publishpress-cart'),
+    ],
+    'shortcodes'      => [
+        'icon'        => 'layers',
+        'group'       => 'advanced',
+        'description' => __('Copy a shortcode into a Shortcode block or a page builder. Replace example IDs with your own.', 'publishpress-cart'),
     ],
     'white_label'     => [
         'icon'        => 'brand',
@@ -241,6 +249,7 @@ $integration_meta = [
         'logo_label'  => 'MP',
         'logo_file'   => 'integration-logos/mailpoet.svg',
         'learn_more'  => 'https://www.mailpoet.com/',
+        'required_class' => '\MailPoet\API\API',
     ],
     'encharge'       => [
         'title'       => __('Encharge', 'publishpress-cart'),

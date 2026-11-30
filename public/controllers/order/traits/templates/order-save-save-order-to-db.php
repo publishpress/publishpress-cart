@@ -38,6 +38,14 @@ if (! ppcart_verify_nonce($nonce, $nonce_action)) {
 if ($ppcart_order_post) {
     $order_info = (array) ppcart_setup_order($ppcart_order_post);
 
+    if (ppcart_order_is_shopping_cart($order_info)) {
+        $ppcart_cart_order = new PPCart_Order($ppcart_order_post);
+        wp_send_json([
+            'order_id'   => $ppcart_order_post,
+            'formAction' => (new PPCart_Shopping_Cart_Settings())->confirmation($ppcart_cart_order)['url'],
+        ]);
+    }
+
     $order_info = apply_filters('ppcart_before_order_save', $order_info, $subscription, $this);
 
     $order_post_id = apply_filters('ppcart_order_save_override', null, $order_info, $subscription, $this->get_stripe_save_helper());
@@ -203,6 +211,12 @@ if ($ppcart_product->upsell_path && ! empty($ppcart_product->form_action)) {
 if (isset($ppcart_product->redirect_url) && !$ppcart_product->upsell_path) {
     $redirect = esc_url_raw(ppcart_personalize($ppcart_product->redirect_url, $order_info, 'urlencode'));
     $data['redirect'] = $redirect;
+
+    // The browser goes straight to the redirect URL, so the checkout completion request that
+    // normally logs the buyer in never runs. Log in here instead; the same safety checks apply.
+    if ($order_post_id) {
+        ppcart_maybe_auto_login_order_buyer($order_post_id, $ppcart_product);
+    }
 }
 
 wp_send_json($data);

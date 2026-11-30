@@ -540,8 +540,8 @@ jQuery(document).ready(function($){
         $(this).val('');
     });
 
-    // Copy to clipboard plan id. A real button, so keyboard users can reach it and it has a name.
-    $(document).on('click', '.ridoption_id .input-group .ppcart-plan-id-copy-icon', function(e) {
+    // Copy a shortcode example or plan ID from its adjacent input.
+    $(document).on('click', '.ridoption_id .input-group .ppcart-plan-id-copy-icon, [data-pp-copy-shortcode]', function(e) {
         e.preventDefault();
 
         var $button = $(this);
@@ -620,7 +620,7 @@ jQuery(document).ready(function($){
         $(this).val(val);
     });
 
-    $('.default_field_disabled, .file_hide').each(function(){
+    $('.default_field_disabled').each(function(){
         if($(this).is(':checked')) {
             $(this).closest('.ppcart-repeater').addClass('disabled');
         } else {
@@ -628,7 +628,7 @@ jQuery(document).ready(function($){
         }
     });
 
-    $('.default_field_disabled, .file_hide').change(function(){
+    $('.default_field_disabled').change(function(){
         if($(this).is(':checked')) {
             $(this).closest('.ppcart-repeater').addClass('disabled');
         } else {
@@ -1626,7 +1626,8 @@ jQuery(document).ready(function($){
 			'subscription_id': stripe_subscriber_id,
 			'nonce': wp_nonce,
 			'id': ordertId,
-			'payment_method': payment_method
+			'payment_method': payment_method,
+			'admin_cancel': 1
 		};
 
 		if (payment_method === 'stripe') {
@@ -1719,7 +1720,11 @@ jQuery(document).ready(function($){
         var ajax_url = ppcart_reg_vars.ajax_url;
         var wp_nonce = ppcart_reg_vars.nonce;
         var order_id = _this.data('id');
-        var anchor_text = _this.text();
+        var anchor_text = _this.html();
+
+        if (_this.hasClass('disabled')) {
+            return;
+        }
 
         if (!ajax_url || !wp_nonce) {
             alert((window.ppcart_admin_i18n && window.ppcart_admin_i18n.sync_config_error) || ppcart_translate_backend.try_again);
@@ -1732,7 +1737,7 @@ jQuery(document).ready(function($){
             return;
         }
 
-        if (confirm(ppcart_reg_vars.confirm_sync_stripe || ppcart_translate_backend.confirm_sync_stripe || (window.ppcart_admin_i18n && window.ppcart_admin_i18n.sync_confirm) || ppcart_translate_backend.try_again)) {
+        if (confirm((window.ppcart_admin_i18n && window.ppcart_admin_i18n.sync_order_confirm) || ppcart_reg_vars.confirm_sync_stripe || ppcart_translate_backend.confirm_sync_stripe || (window.ppcart_admin_i18n && window.ppcart_admin_i18n.sync_confirm) || ppcart_translate_backend.try_again)) {
             _this.html("<strong>" + (ppcart_reg_vars.wait || ppcart_translate_backend.wait || (window.ppcart_admin_i18n && window.ppcart_admin_i18n.sync_wait) || '') + "</strong>");
             _this.addClass('disabled');
 
@@ -1742,7 +1747,7 @@ jQuery(document).ready(function($){
                 'order_id': order_id
             }, function(response) {
                 if (response.success) {
-                    alert(response.data.message || ppcart_translate_backend.sub_sync_success || (window.ppcart_admin_i18n && window.ppcart_admin_i18n.sync_success) || ppcart_translate_backend.try_again);
+                    alert(response.data.message || (window.ppcart_admin_i18n && window.ppcart_admin_i18n.sync_order_success) || ppcart_translate_backend.try_again);
                     location.reload();
                 } else {
                     _this.html(anchor_text);
