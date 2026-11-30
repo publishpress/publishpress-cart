@@ -34,6 +34,11 @@ class StripeOrderStatusProofHarness
     {
         return $this->stripe_payment_proves_order($order, $intent_id);
     }
+
+    public function state($order, $intent_id)
+    {
+        return $this->stripe_payment_state_for_order($order, $intent_id);
+    }
 }
 
 /**
@@ -178,6 +183,20 @@ class StripeOrderStatusProofTest extends Unit
         $this->orders[30] = 'pi_attacker';
 
         $this->assertFalse($this->proves($this->order(30), 'pi_attacker'));
+    }
+
+    public function test_a_payment_that_stripe_still_processes_is_pending_and_not_paid(): void
+    {
+        $harness = new StripeOrderStatusProofHarness();
+
+        $this->assertSame('', $harness->state($this->order(10), 'pi_victim'));
+
+        $this->intents['pi_victim']['status'] = 'processing';
+
+        $this->assertSame('pending', $harness->state($this->order(10), 'pi_victim'));
+        $this->assertFalse($this->proves($this->order(10), 'pi_victim'));
+        $this->assertSame('', $harness->state($this->order(10, [ 'amount' => '490.00' ]), 'pi_victim'));
+        $this->assertSame('', $harness->state($this->order(20), 'pi_victim'));
     }
 
     public function test_a_non_stripe_order_is_never_proven(): void

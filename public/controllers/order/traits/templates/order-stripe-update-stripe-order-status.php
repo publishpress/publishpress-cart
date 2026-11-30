@@ -72,12 +72,15 @@ if ('' === $intent_id && isset($payment_intent['id']) && is_string($payment_inte
 
 $cart_order = new PPCart_Order($response_order_id);
 
-if (! $this->stripe_payment_proves_order($cart_order, $intent_id)) {
+$payment_state = $this->stripe_payment_state_for_order($cart_order, $intent_id);
+
+if ('' === $payment_state) {
     wp_send_json_error([ 'error' => __('Invalid Request', 'publishpress-cart') ]);
 }
 
-// Do integrations once Stripe confirms the charge. A settled or refunded order keeps its status.
-if (! in_array($cart_order->status, [ 'paid', 'completed', 'refunded' ], true)) {
+// Do integrations once Stripe confirms the charge. A settled or refunded order keeps its status,
+// and a payment that Stripe still processes stays unpaid until its webhook arrives.
+if ('paid' === $payment_state && ! in_array($cart_order->status, [ 'paid', 'completed', 'refunded' ], true)) {
     $cart_order->status = 'paid';
     $cart_order->payment_status = 'succeeded';
     ppcart_store_stripe_owned_record($cart_order);

@@ -53,6 +53,20 @@ trait PPCart_Public_Order_Stripe_Trait
      */
     private function stripe_payment_proves_order($cart_order, $intent_id)
     {
+        return 'paid' === $this->stripe_payment_state_for_order($cart_order, $intent_id);
+    }
+
+    /**
+     * What Stripe says about the caller's payment for this order.
+     *
+     * @param PPCart_Order $cart_order Order named by the request.
+     * @param string       $intent_id  PaymentIntent ID posted by the browser.
+     * @return string 'paid' when the payment succeeded for the order's amount; 'pending' when
+     *                the order's own payment is confirmed but not settled yet (a bank debit,
+     *                or a charge that waits for capture); '' when the request proves nothing.
+     */
+    private function stripe_payment_state_for_order($cart_order, $intent_id)
+    {
         global $ppcart_stripe, $ppcart_currency;
 
         $stored_payment_id = is_string($cart_order->transaction_id) ? $cart_order->transaction_id : '';
@@ -65,17 +79,17 @@ trait PPCart_Public_Order_Stripe_Trait
             || '' === $stored_payment_id
             || empty($ppcart_stripe['sk'])
         ) {
-            return false;
+            return '';
         }
 
         try {
             $intent = ppcart_stripe_client($ppcart_stripe['sk'])->paymentIntents->retrieve($intent_id);
         } catch (Exception $e) {
-            return false;
+            return '';
         }
 
         if (! is_object($intent) || ! isset($intent->id) || $intent->id !== $intent_id) {
-            return false;
+            return '';
         }
 
         $charge_id   = isset($intent->latest_charge) ? $intent->latest_charge : '';
@@ -83,7 +97,7 @@ trait PPCart_Public_Order_Stripe_Trait
         $payment_ids = array_values(array_filter([ $intent_id, is_string($charge_id) ? $charge_id : '' ]));
 
         if (! in_array($stored_payment_id, $payment_ids, true)) {
-            return false;
+            return '';
         }
 
         // One payment settles one order.
@@ -103,15 +117,24 @@ trait PPCart_Public_Order_Stripe_Trait
             ],
         ]);
         if (! empty($other_orders)) {
-            return false;
+            return '';
         }
 
         $currency = is_string($cart_order->currency) && '' !== $cart_order->currency ? $cart_order->currency : (string) $ppcart_currency;
 
-        return isset($intent->status, $intent->amount, $intent->currency)
-            && 'succeeded' === $intent->status
-            && strtolower((string) $intent->currency) === strtolower($currency)
-            && (int) $intent->amount === ppcart_price_in_cents($cart_order->amount, $currency);
+        if (
+            ! isset($intent->status, $intent->amount, $intent->currency)
+            || strtolower((string) $intent->currency) !== strtolower($currency)
+            || (int) $intent->amount !== ppcart_price_in_cents($cart_order->amount, $currency)
+        ) {
+            return '';
+        }
+
+        if ('succeeded' === $intent->status) {
+            return 'paid';
+        }
+
+        return in_array($intent->status, [ 'processing', 'requires_capture' ], true) ? 'pending' : '';
     }
 
     private function sanitize_order_status_response()
