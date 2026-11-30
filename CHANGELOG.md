@@ -1,5 +1,47 @@
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project adheres to [Semantic Versioning](https://semver.org/).
 
+[1.3.1] - 30 Nov, 2026
+
+- Added : Let admins import existing Stripe subscriptions and one-time payments into Cart, including payments for an existing subscription, #1173, #1311, #1337
+- Added : Show Stripe fees and the net amount in orders and reports, #1339
+- Added : Embed a Pro checkout on another website, #1281
+- Added : Offer buyers a sign-in or password reset link when their email already has an account, #1289
+- Added : List available shortcodes in Cart settings, #1139
+- Added : Show pending cancellations in the Subscriptions list and add a Partially Refunded view to Orders, #1250, #1220
+- Added : Sync individual orders and selected orders with Stripe, #1219
+- Update : Give Cart blocks the "PP Cart" prefix and clarify where to insert the Account Tab block, #1349, #1247
+- Update : Show which integrations are active and hide empty integration tabs, #1101, #1098
+- Update : Improve coupon settings and clarify how to configure global and product coupons, #1096, #1100
+- Update : Use the same Files tab introduction in Free and Pro and remove the option to hide individual downloads from customer accounts and order emails, #1252, #1253
+- Update : Improve the layout of the Subscriptions list and its row actions, #1226
+- Update : Simplify checkout settings by hiding shipping options, explaining post-checkout offers, and improving the submit icon controls, #1209, #1211, #1212
+- Update : Update the WordPress.org readme and link to the full changelog, #1269, #1234
+- Fixed : Charge the correct amount when converting prices to the smallest currency unit, #1369
+- Fixed : Create a Stripe payment only when the buyer clicks Pay, avoiding incomplete payments from checkout visits, #1367
+- Fixed : Preserve cancellation dates, payment methods, and Stripe IDs when syncing migrated subscriptions, #1352
+- Fixed : Correct Stripe payment methods and refunds for migrated orders, and make product tag counts link to the correct products, #1340
+- Fixed : Keep the Customer Portal enabled for stores that use Connect with Stripe, #1334
+- Fixed : Import successful Stripe renewal retries and retry renewals whose previous import failed, #1332
+- Fixed : Prevent duplicate orders when syncing zero-amount Stripe invoices, #1316
+- Fixed : Sync older StudioCart subscriptions by their Stripe IDs and process their Stripe events with Compatibility Mode disabled, #1255, #1277
+- Fixed : Keep the customer on renewal orders when the subscription's first order is missing, #1254
+- Fixed : Show subscriptions scheduled to cancel in Stripe as pending cancellation and clear their next payment date, #1218, #1248
+- Fixed : Cancel Stripe subscriptions using their original test or live mode, #1221
+- Fixed : Check the Stripe webhook only on the Cart settings page, #1229
+- Fixed : Verify checkout payments when WordPress transients are unavailable, #1294
+- Fixed : Sign buyers in after free checkout when the confirmation redirects to another page, #1295
+- Fixed : Refresh the checkout total when the buyer changes the payment plan or quantity, #1232, #1266, #1214
+- Fixed : Honor the field-label and submit-button icon settings on checkout forms, #1213, #1215
+- Fixed : Display and apply offers during checkout, and validate required fields for post-checkout offers, #1210, #1217, #1270
+- Fixed : Style address dropdowns correctly in two-step checkout forms and the PP Cart Checkout block, #1262
+- Fixed : Display coupon fields only where enabled, and let shoppers apply coupons in the PP Cart Checkout block, #1261, #1263
+- Fixed : Make available payment plans selectable in the PP Cart Checkout block editor, #1264
+- Fixed : Make the Downloads tab work in the PP Cart account blocks, #1246
+- Fixed : Keep product and order confirmation links working when the site's language changes, #1259
+- Fixed : Keep the Orders list working when orders include an order bump, #1241
+- Fixed : Keep Cart option lists from changing the post displayed by other plugins' edit screens, #1341
+- Fixed : Limit the Cart dashboard widget to users who can view Cart reports, #1318
+
 [1.3.0] - 19 Nov, 2026
 
 - Added : Offer an optional PayPal popup checkout for one-time payments and subscriptions, so buyers can reach the confirmation page without leaving your site, #1161, #1168
