@@ -6,9 +6,11 @@ if (! defined('ABSPATH')) {
 
 
 // Handle the PayPal response.
-// The raw payload must survive untouched: ppcart_verifyTransaction() echoes every
-// submitted key back to PayPal as the cmd=_notify-validate body, and PayPal rejects an
+// The raw payload must survive untouched: ppcart_verifyTransaction() echoes the
+// request body back to PayPal as the cmd=_notify-validate body, and PayPal rejects an
 // altered copy. Only the consumed copy below is narrowed and read by field.
+// phpcs:ignore WordPressVIPMinimum.Performance.FetchingRemoteData.FileGetContentsRemoteFile -- Reads raw local request body from php://input.
+$raw_request_body = (string) file_get_contents('php://input');
 $raw_request_data = (isset($_POST) && is_array($_POST)) ? wp_unslash($_POST) : []; // phpcs:ignore WordPress.Security.NonceVerification.Missing -- PayPal IPN endpoint verifies the raw payload with PayPal below.
 $request_data = [];
 
@@ -90,7 +92,14 @@ $paypal_ipn_dedupe_key = ppcart_paypal_ipn_get_dedupe_key($request_data);
 $paypal_ipn_verified = false;
 
 if ($paypal_ipn_dedupe_key || !empty($request_data['subscr_id']) || !empty($request_data['txn_id'])) {
-    $paypal_ipn_verified = ppcart_verifyTransaction($raw_request_data);
+    $paypal_ipn_verified = ppcart_verifyTransaction($raw_request_data, $raw_request_body);
+
+    if (! $paypal_ipn_verified) {
+        global $ppcart_debug_logger;
+        if (is_object($ppcart_debug_logger)) {
+            $ppcart_debug_logger->log_debug('PayPal IPN verification failed: ' . wp_json_encode($request_data));
+        }
+    }
 
     if ($paypal_ipn_dedupe_key && get_transient($paypal_ipn_dedupe_key)) {
         http_response_code(200);
@@ -407,20 +416,33 @@ function ppcart_paypal_ipn_mark_processed($dedupe_key)
 }
 
 
-function ppcart_verifyTransaction($data)
+/**
+ * Ask PayPal whether an IPN message is genuine.
+ *
+ * @param array  $data     The IPN fields, already unslashed.
+ * @param string $raw_body The raw request body. When present, it is posted back unchanged.
+ * @return bool
+ */
+function ppcart_verifyTransaction($data, $raw_body = '')
 {
 
     $enableSandbox = get_option('_ppcart_paypal_enable_sandbox');
     $paypalUrl = ($enableSandbox != 'disable') ? 'https://www.sandbox.paypal.com/cgi-bin/webscr' : 'https://www.paypal.com/cgi-bin/webscr';
 
     $req = 'cmd=_notify-validate';
-    foreach ($data as $key => $value) {
-        // PayPal IPN verification must post the message back exactly as received, encoded as
-        // application/x-www-form-urlencoded (spaces as "+"), as PayPal's IPN sample code does.
-        // rawurlencode() would change the bytes PayPal compares and turn VERIFIED into INVALID.
-        $value = urlencode(stripslashes($value)); // phpcs:ignore WordPress.PHP.DiscouragedPHPFunctions.urlencode_urlencode -- Legacy form encoding required by the PayPal IPN protocol.
-        $value = preg_replace('/(.*[^%^0^D])(%0A)(.*)/i', '${1}%0D%0A${3}', $value); // IPN fix
-        $req .= "&$key=$value";
+    if ('' !== $raw_body) {
+        // PayPal compares the posted-back body byte for byte. Sending the original body
+        // keeps values with backslashes or line breaks intact.
+        $req .= '&' . $raw_body;
+    } else {
+        foreach ($data as $key => $value) {
+            // PayPal IPN verification must post the message back exactly as received, encoded as
+            // application/x-www-form-urlencoded (spaces as "+"), as PayPal's IPN sample code does.
+            // rawurlencode() would change the bytes PayPal compares and turn VERIFIED into INVALID.
+            // $data is already unslashed, so a second stripslashes() would drop real backslashes.
+            $value = urlencode((string) $value); // phpcs:ignore WordPress.PHP.DiscouragedPHPFunctions.urlencode_urlencode -- Legacy form encoding required by the PayPal IPN protocol.
+            $req .= '&' . urlencode((string) $key) . '=' . $value; // phpcs:ignore WordPress.PHP.DiscouragedPHPFunctions.urlencode_urlencode -- Legacy form encoding required by the PayPal IPN protocol.
+        }
     }
 
     $response = ppcart_safe_remote_post(
