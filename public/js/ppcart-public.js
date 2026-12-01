@@ -2649,9 +2649,17 @@
             if (paymentConfirmationNeedsCustomerAction(paymentConfirmation, subscription, isRetry)) {
                 storeSubscriptionPaymentRetry(checkoutFingerprint, subscription, paymentConfirmation.status);
 
+                // confirmPayment accepts any saved payment method type. The
+                // Payment Element can save a Link method, which
+                // confirmCardPayment rejects, leaving the invoice open.
                 return stripe
-                    .confirmCardPayment(paymentConfirmation.clientSecret, {
-                        payment_method: paymentMethodId,
+                    .confirmPayment({
+                        clientSecret: paymentConfirmation.clientSecret,
+                        confirmParams: {
+                            payment_method: paymentMethodId,
+                            return_url: paymentElementReturnUrl(),
+                        },
+                        redirect: 'if_required',
                     })
                     .then((result) => {
                         if (result.error) {
