@@ -100,6 +100,9 @@ jobs:
           npm ci --ignore-scripts
           npx playwright install --with-deps chromium
 
+      - name: Verify CI plugin asset serving
+        run: bash tests/ci-plugin-assets.sh
+
       - name: Configure gateway credentials
         if: inputs.needs-gateway-credentials
         id: gateway-credentials

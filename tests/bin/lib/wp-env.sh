@@ -1012,6 +1012,60 @@ regression_docker_exec() {
 	docker exec "$REGRESSION_WP_CONTAINER" "$@"
 }
 
+regression_is_managed_ci_site() {
+	[ "${GITHUB_ACTIONS:-}" = "true" ] &&
+		[ "${REGRESSION_WP_RUNTIME:-host}" = "host" ] &&
+		[ "$(regression_resolve_wp_path)" = "$(regression_plugin_root)/.ci-wordpress" ]
+}
+
+# WP-CLI's router deliberately refuses assets that resolve outside its docroot.
+# Only sync into the disposable CI site, never an existing local or Docker site.
+regression_copy_ci_plugin() {
+	local source="$1" destination="$2" root wp_path plugins_dir
+	root="$(regression_plugin_root)"
+	wp_path="$(regression_resolve_wp_path)"
+	plugins_dir="$wp_path/wp-content/plugins"
+	if ! regression_is_managed_ci_site ||
+		[ "$(cd "$plugins_dir" && pwd -P)" != "$root/.ci-wordpress/wp-content/plugins" ] ||
+		[ "$destination" != "$plugins_dir/$(basename "$destination")" ]; then
+		echo "Refusing to sync plugins outside the managed CI site." >&2
+		return 1
+	fi
+	if [ -L "$destination" ]; then
+		rm -f "$destination"
+	fi
+	mkdir -p "$destination"
+	rsync -a --delete --safe-links \
+		--exclude=/.ci-wordpress/ \
+		--exclude=/dev-workspace-cache/ \
+		--exclude=/.ci-wp-server.* \
+		--exclude=/playwright-report/ \
+		--exclude=/test-results/ \
+		-f "merge $root/.rsync-filters-pre-build" \
+		"$source/" "$destination/"
+	echo "Copied $source into $destination for the CI server"
+}
+
+# Fail setup on unavailable or misrouted assets instead of timing out in browsers.
+regression_verify_cart_assets() {
+	regression_is_managed_ci_site || return 0
+	local root base_url downloaded asset
+	root="$(regression_plugin_root)"
+	base_url="$(regression_wp eval 'echo PPCART_BASE_URL;')"
+	downloaded="$(mktemp)"
+	for asset in admin/js/ppcart-admin.js admin/css/ppcart-admin.css \
+		public/js/ppcart-public.js public/css/ppcart-public.css; do
+		if ! curl -fsS --connect-timeout 5 --max-time 20 "${base_url%/}/$asset" -o "$downloaded" ||
+			! cmp -s "$root/$asset" "$downloaded"; then
+			echo "Cart asset unavailable or does not match the checkout: $asset" >&2
+			rm -f "$downloaded"
+			return 1
+		fi
+	done
+	rm -f "$downloaded"
+	echo "Verified Cart admin and checkout assets over HTTP"
+}
+
 regression_link_fixtures_plugin() {
 	local root fixtures_dir plugins_dir link_path plugin_fixture target slug legacy_file
 	root="$(regression_plugin_root)"
@@ -1044,6 +1098,10 @@ regression_link_fixtures_plugin() {
 	link_path="$plugins_dir/ppcart-fixtures"
 	legacy_file="$plugins_dir/ppcart-fixtures.php"
 	plugin_fixture="$plugins_dir/$slug/tests/ppcart-fixtures/ppcart-fixtures.php"
+	if regression_is_managed_ci_site; then
+		regression_copy_ci_plugin "$fixtures_dir" "$link_path"
+		return 0
+	fi
 
 	if [ -e "$legacy_file" ] || [ -L "$legacy_file" ]; then
 		rm -f "$legacy_file"
@@ -1073,6 +1131,10 @@ regression_link_cart_plugin() {
 
 	plugins_dir="$(regression_plugins_dir)"
 	link_path="$plugins_dir/$slug"
+	if regression_is_managed_ci_site; then
+		regression_copy_ci_plugin "$root" "$link_path"
+		return 0
+	fi
 
 	if [ -e "$link_path" ] && [ ! -L "$link_path" ]; then
 		if [ -d "$link_path" ] && [ -z "$(find "$link_path" -mindepth 1 -maxdepth 1 -print -quit 2>/dev/null)" ]; then

@@ -1,5 +1,12 @@
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+- Fixed: Serve Cart and fixture assets inside the disposable CI web root and verify asset responses before admin and checkout browser tests.
+- Added: Publish one locales archive from the plugin release and register the text domain, repository, and installed version with Hub (#594).
+- Fixed: Use the released shared language workflow and translation library 1.0.6 or newer, and register the Hub translation notice only on Cart admin screens without replacing other plugins' registrations.
+- Fixed: Validate cached Hub catalogs against the installed version, enable scoped Hub notices and support retrying language-pack publication, #594.
+
 [1.3.1] - 30 Nov, 2026
 
 - Added : Let admins import existing Stripe subscriptions and one-time payments into Cart, including payments for an existing subscription, #1173, #1311, #1337
