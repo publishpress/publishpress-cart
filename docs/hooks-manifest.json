@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-11-14",
+    "generated_at": "2026-12-02",
     "source": "static PHP token audit of publishpress-cart",
     "policy": {
         "default_new_hook_prefix": "ppcart_",
@@ -86,6 +86,16 @@
             "notes": "Review before documenting as public API."
         },
         {
+            "name": "add_option_{$option}",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "internal",
+            "status": "dynamic",
+            "file": "admin/settings/class-ppcart-admin-paypal-webhook.php",
+            "recommended_hook": "add_option_{$option}",
+            "notes": "Review before documenting as public API."
+        },
+        {
             "name": "added_option",
             "type": "action",
             "operation": "add_action",
@@ -93,6 +103,16 @@
             "status": "unclassified",
             "file": "includes/mcp/class-ppcart-mcp-choice-cache.php",
             "recommended_hook": "added_option",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "added_post_meta",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/stripe/class-ppcart-stripe-fees.php",
+            "recommended_hook": "added_post_meta",
             "notes": "Review before documenting as public API."
         },
         {
@@ -211,6 +231,16 @@
             "operation": "add_action",
             "classification": "internal",
             "status": "unclassified",
+            "file": "includes/bootstrap/class-ppcart-admin-hook-registrar.php",
+            "recommended_hook": "admin_footer",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "admin_footer",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "internal",
+            "status": "unclassified",
             "file": "includes/functions.php",
             "recommended_hook": "admin_footer",
             "notes": "Review before documenting as public API."
@@ -291,6 +321,16 @@
             "operation": "add_action",
             "classification": "external",
             "status": "wordpress_core",
+            "file": "includes/bootstrap/class-ppcart-admin-hook-registrar.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
+            "name": "admin_init",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
             "file": "includes/bootstrap/templates/admin-hook-registrar-register.php",
             "recommended_hook": null,
             "notes": "WordPress core hook."
@@ -341,7 +381,37 @@
             "operation": "add_action",
             "classification": "external",
             "status": "wordpress_core",
+            "file": "includes/logging/class-ppcart-stripe-webhook-logger.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
+            "name": "admin_init",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
+            "file": "includes/logging/templates/ppcart-debug-logger---construct.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
+            "name": "admin_init",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
             "file": "includes/secrets/traits/trait-ppcart-secrets-config.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
+            "name": "admin_init",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
+            "file": "public/paypal/class-ppcart-paypal-onpage.php",
             "recommended_hook": null,
             "notes": "WordPress core hook."
         },
@@ -456,6 +526,16 @@
             "notes": "WordPress core hook."
         },
         {
+            "name": "admin_post_ppcart_shopping_cart_create_pages",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/bootstrap/class-ppcart-admin-hook-registrar.php",
+            "recommended_hook": "admin_post_ppcart_shopping_cart_create_pages",
+            "notes": "Review before documenting as public API."
+        },
+        {
             "name": "admin_post_ppcart_stripe_webhook_manual_setup",
             "type": "action",
             "operation": "add_action",
@@ -483,6 +563,16 @@
             "status": "unclassified",
             "file": "public/controllers/class-ppcart-public-account-controller.php",
             "recommended_hook": "authenticate",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "block_categories_all",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/integrations/gutenberg/lib/class-ppcart-gutenberg-bootstrap.php",
+            "recommended_hook": "block_categories_all",
             "notes": "Review before documenting as public API."
         },
         {
@@ -781,26 +871,6 @@
             "operation": "add_action",
             "classification": "external",
             "status": "wordpress_core",
-            "file": "includes/logging/class-ppcart-stripe-webhook-logger.php",
-            "recommended_hook": null,
-            "notes": "WordPress core hook."
-        },
-        {
-            "name": "init",
-            "type": "action",
-            "operation": "add_action",
-            "classification": "external",
-            "status": "wordpress_core",
-            "file": "includes/logging/templates/ppcart-debug-logger---construct.php",
-            "recommended_hook": null,
-            "notes": "WordPress core hook."
-        },
-        {
-            "name": "init",
-            "type": "action",
-            "operation": "add_action",
-            "classification": "external",
-            "status": "wordpress_core",
             "file": "includes/schedule-event.php",
             "recommended_hook": null,
             "notes": "WordPress core hook."
@@ -846,6 +916,26 @@
             "notes": "WordPress core hook."
         },
         {
+            "name": "lang_dir_for_domain",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/class-ppcart-language-pack-loader.php",
+            "recommended_hook": "lang_dir_for_domain",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "load-edit.php",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
+            "file": "admin/class-ppcart-admin-filters.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
             "name": "load-edit.php",
             "type": "action",
             "operation": "add_action",
@@ -874,6 +964,26 @@
             "file": "admin/class-ppcart-welcome.php",
             "recommended_hook": null,
             "notes": "WordPress core hook."
+        },
+        {
+            "name": "load_script_translation_file",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/class-ppcart-language-pack-loader.php",
+            "recommended_hook": "load_script_translation_file",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "load_translation_file",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/class-ppcart-language-pack-loader.php",
+            "recommended_hook": "load_translation_file",
+            "notes": "Review before documenting as public API."
         },
         {
             "name": "login_form_bottom",
@@ -1152,6 +1262,16 @@
             "classification": "internal",
             "status": "unclassified",
             "file": "includes/class-ppcart-post-status-sync.php",
+            "recommended_hook": "posts_where",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "posts_where",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/shopping-cart/functions-shopping-cart.php",
             "recommended_hook": "posts_where",
             "notes": "Review before documenting as public API."
         },
@@ -1771,7 +1891,7 @@
             "operation": "apply_filters",
             "classification": "public",
             "status": "canonical",
-            "file": "public/paypal/traits/templates/paypal-requests-ppcart-paypal-request.php",
+            "file": "public/paypal/traits/trait-ppcart-paypal-requests.php",
             "recommended_hook": "ppcart_after_order_load_from_post",
             "notes": "Canonical hook prefix."
         },
@@ -1793,16 +1913,6 @@
             "status": "canonical",
             "file": "public/templates/functions/payment-address.php",
             "recommended_hook": "ppcart_after_payment_info",
-            "notes": "Canonical hook prefix."
-        },
-        {
-            "name": "ppcart_after_product_list",
-            "type": "action",
-            "operation": "do_action",
-            "classification": "public",
-            "status": "canonical",
-            "file": "public/templates/archive/item-wrapper-end.php",
-            "recommended_hook": "ppcart_after_product_list",
             "notes": "Canonical hook prefix."
         },
         {
@@ -1883,6 +1993,16 @@
             "status": "canonical",
             "file": "includes/functions/users-and-notifications.php",
             "recommended_hook": "ppcart_after_user_is_created",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_after_validate_meta",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/shopping-cart/loader.php",
+            "recommended_hook": "ppcart_after_validate_meta",
             "notes": "Canonical hook prefix."
         },
         {
@@ -2021,7 +2141,7 @@
             "operation": "do_action",
             "classification": "public",
             "status": "canonical",
-            "file": "public/paypal/traits/templates/paypal-requests-ppcart-paypal-request.php",
+            "file": "public/paypal/traits/trait-ppcart-paypal-requests.php",
             "recommended_hook": "ppcart_before_create_main_order",
             "notes": "Canonical hook prefix."
         },
@@ -2116,16 +2236,6 @@
             "notes": "Canonical hook prefix."
         },
         {
-            "name": "ppcart_before_product_list",
-            "type": "action",
-            "operation": "do_action",
-            "classification": "public",
-            "status": "canonical",
-            "file": "public/templates/archive/item-wrapper-start.php",
-            "recommended_hook": "ppcart_before_product_list",
-            "notes": "Canonical hook prefix."
-        },
-        {
             "name": "ppcart_before_show_download",
             "type": "action",
             "operation": "do_action",
@@ -2143,6 +2253,16 @@
             "status": "canonical",
             "file": "admin/metaboxes/traits/templates/product-metabox-save-validate-meta.php",
             "recommended_hook": "ppcart_before_validate_meta",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_bulk_sync_order_limit",
+            "type": "filter",
+            "operation": "apply_filters",
+            "classification": "public",
+            "status": "canonical",
+            "file": "admin/controllers/templates/order-list-bulk-action-handler.php",
+            "recommended_hook": "ppcart_bulk_sync_order_limit",
             "notes": "Canonical hook prefix."
         },
         {
@@ -2251,8 +2371,18 @@
             "operation": "apply_filters",
             "classification": "public",
             "status": "canonical",
-            "file": "models/order/traits/templates/order-checkout-input-load-from-post.php",
+            "file": "models/order/traits/trait-ppcart-order-checkout-input.php",
             "recommended_hook": "ppcart_charge_amount",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_checkout_account_field_keys",
+            "type": "filter",
+            "operation": "apply_filters",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/functions/existing-account-checkout.php",
+            "recommended_hook": "ppcart_checkout_account_field_keys",
             "notes": "Canonical hook prefix."
         },
         {
@@ -2481,6 +2611,16 @@
             "operation": "apply_filters",
             "classification": "public",
             "status": "canonical",
+            "file": "includes/integrations/gutenberg/lib/checkout-renderer/trait-ppcart-checkout-renderer-request.php",
+            "recommended_hook": "ppcart_checkout_form_pay_options",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_checkout_form_pay_options",
+            "type": "filter",
+            "operation": "apply_filters",
+            "classification": "public",
+            "status": "canonical",
             "file": "public/templates/functions/checkout-core.php",
             "recommended_hook": "ppcart_checkout_form_pay_options",
             "notes": "Canonical hook prefix."
@@ -2571,6 +2711,16 @@
             "operation": "apply_filters",
             "classification": "public",
             "status": "canonical",
+            "file": "public/templates/checkout-shortcode.php",
+            "recommended_hook": "ppcart_checkout_hide_labels",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_checkout_hide_labels",
+            "type": "filter",
+            "operation": "apply_filters",
+            "classification": "public",
+            "status": "canonical",
             "file": "public/templates/checkout1.php",
             "recommended_hook": "ppcart_checkout_hide_labels",
             "notes": "Canonical hook prefix."
@@ -2643,6 +2793,16 @@
             "status": "canonical",
             "file": "public/templates/functions/summary-and-scripts.php",
             "recommended_hook": "ppcart_checkout_page_terms_text",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_checkout_password_strength",
+            "type": "filter",
+            "operation": "apply_filters",
+            "classification": "public",
+            "status": "canonical",
+            "file": "public/templates/functions/plan-coupon-fields.php",
+            "recommended_hook": "ppcart_checkout_password_strength",
             "notes": "Canonical hook prefix."
         },
         {
@@ -2851,6 +3011,16 @@
             "operation": "apply_filters",
             "classification": "public",
             "status": "canonical",
+            "file": "includes/functions/existing-account-checkout.php",
+            "recommended_hook": "ppcart_create_user_integrations",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_create_user_integrations",
+            "type": "filter",
+            "operation": "apply_filters",
+            "classification": "public",
+            "status": "canonical",
             "file": "includes/mcp/class-ppcart-mcp-integrations.php",
             "recommended_hook": "ppcart_create_user_integrations",
             "notes": "Canonical hook prefix."
@@ -2911,7 +3081,7 @@
             "operation": "apply_filters",
             "classification": "public",
             "status": "canonical",
-            "file": "models/order/traits/templates/order-lookups-get-current-user-orders.php",
+            "file": "includes/functions/purchase-limits-and-stock.php",
             "recommended_hook": "ppcart_current_user_orders_meta_query_args",
             "notes": "Canonical hook prefix."
         },
@@ -3238,10 +3408,30 @@
         {
             "name": "ppcart_enqueue_frontend_assets",
             "type": "action",
+            "operation": "add_action",
+            "classification": "public",
+            "status": "canonical",
+            "file": "public/paypal/class-ppcart-paypal-onpage.php",
+            "recommended_hook": "ppcart_enqueue_frontend_assets",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_enqueue_frontend_assets",
+            "type": "action",
             "operation": "do_action",
             "classification": "public",
             "status": "canonical",
             "file": "includes/integrations/layout/class-ppcart-layout-embeds.php",
+            "recommended_hook": "ppcart_enqueue_frontend_assets",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_enqueue_frontend_assets",
+            "type": "action",
+            "operation": "do_action",
+            "classification": "public",
+            "status": "canonical",
+            "file": "public/controllers/class-ppcart-public-cart-checkout-controller.php",
             "recommended_hook": "ppcart_enqueue_frontend_assets",
             "notes": "Canonical hook prefix."
         },
@@ -3293,6 +3483,16 @@
             "status": "canonical",
             "file": "public/controllers/templates/enqueue-tracking-scripts.php",
             "recommended_hook": "ppcart_enqueue_scripts_upsell_downsell",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_existing_account_rate_limit",
+            "type": "filter",
+            "operation": "apply_filters",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/functions/existing-account-checkout.php",
+            "recommended_hook": "ppcart_existing_account_rate_limit",
             "notes": "Canonical hook prefix."
         },
         {
@@ -3541,7 +3741,7 @@
             "operation": "apply_filters",
             "classification": "public",
             "status": "canonical",
-            "file": "public/paypal/traits/templates/paypal-requests-ppcart-paypal-request.php",
+            "file": "public/paypal/traits/trait-ppcart-paypal-requests.php",
             "recommended_hook": "ppcart_host_purchase_url",
             "notes": "Canonical hook prefix."
         },
@@ -4358,6 +4558,16 @@
         {
             "name": "ppcart_order_after_primary_integration_action",
             "type": "action",
+            "operation": "add_action",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/shopping-cart/loader.php",
+            "recommended_hook": "ppcart_order_after_primary_integration_action",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_order_after_primary_integration_action",
+            "type": "action",
             "operation": "do_action",
             "classification": "public",
             "status": "canonical",
@@ -4651,7 +4861,7 @@
             "operation": "do_action",
             "classification": "public",
             "status": "canonical",
-            "file": "models/order/traits/templates/order-checkout-input-load-from-post.php",
+            "file": "models/order/traits/trait-ppcart-order-checkout-input.php",
             "recommended_hook": "ppcart_order_pre_calculate_tax",
             "notes": "Canonical hook prefix."
         },
@@ -5021,6 +5231,16 @@
             "operation": "apply_filters",
             "classification": "public",
             "status": "canonical",
+            "file": "public/class-ppcart-paypal.php",
+            "recommended_hook": "ppcart_paypal_checkout_url",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_paypal_checkout_url",
+            "type": "filter",
+            "operation": "apply_filters",
+            "classification": "public",
+            "status": "canonical",
             "file": "public/paypal/traits/templates/paypal-requests-ppcart-paypal-request.php",
             "recommended_hook": "ppcart_paypal_checkout_url",
             "notes": "Canonical hook prefix."
@@ -5251,16 +5471,6 @@
             "operation": "apply_filters",
             "classification": "public",
             "status": "canonical",
-            "file": "admin/reports/templates/admin-reports-page.php",
-            "recommended_hook": "ppcart_plugin_title",
-            "notes": "Canonical hook prefix."
-        },
-        {
-            "name": "ppcart_plugin_title",
-            "type": "filter",
-            "operation": "apply_filters",
-            "classification": "public",
-            "status": "canonical",
             "file": "admin/settings/traits/trait-ppcart-admin-settings-screen.php",
             "recommended_hook": "ppcart_plugin_title",
             "notes": "Canonical hook prefix."
@@ -5321,7 +5531,27 @@
             "operation": "apply_filters",
             "classification": "public",
             "status": "canonical",
+            "file": "includes/integrations/gutenberg/lib/class-ppcart-gutenberg-bootstrap.php",
+            "recommended_hook": "ppcart_plugin_title",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_plugin_title",
+            "type": "filter",
+            "operation": "apply_filters",
+            "classification": "public",
+            "status": "canonical",
             "file": "includes/schedule-event.php",
+            "recommended_hook": "ppcart_plugin_title",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_plugin_title",
+            "type": "filter",
+            "operation": "apply_filters",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/scheduled-reports/report-email-template.php",
             "recommended_hook": "ppcart_plugin_title",
             "notes": "Canonical hook prefix."
         },
@@ -5543,16 +5773,6 @@
             "status": "canonical",
             "file": "includes/functions/product-and-order-setup.php",
             "recommended_hook": "ppcart_product",
-            "notes": "Canonical hook prefix."
-        },
-        {
-            "name": "ppcart_product_archive_args",
-            "type": "filter",
-            "operation": "apply_filters",
-            "classification": "public",
-            "status": "canonical",
-            "file": "public/controllers/page/traits/trait-ppcart-public-page-shortcodes.php",
-            "recommended_hook": "ppcart_product_archive_args",
             "notes": "Canonical hook prefix."
         },
         {
@@ -6268,11 +6488,31 @@
         {
             "name": "ppcart_settings_admin_notices",
             "type": "action",
+            "operation": "add_action",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/bootstrap/class-ppcart-admin-hook-registrar.php",
+            "recommended_hook": "ppcart_settings_admin_notices",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_settings_admin_notices",
+            "type": "action",
             "operation": "do_action",
             "classification": "public",
             "status": "canonical",
             "file": "admin/partials/ppcart-admin-page-settings.php",
             "recommended_hook": "ppcart_settings_admin_notices",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_settings_shortcode_examples",
+            "type": "filter",
+            "operation": "apply_filters",
+            "classification": "public",
+            "status": "canonical",
+            "file": "admin/partials/settings-page/tabs/shortcodes.php",
+            "recommended_hook": "ppcart_settings_shortcode_examples",
             "notes": "Canonical hook prefix."
         },
         {
@@ -6323,6 +6563,106 @@
             "status": "canonical",
             "file": "includes/functions/product-and-order-setup.php",
             "recommended_hook": "ppcart_setup_product_upsell_path",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_shop_query_args",
+            "type": "filter",
+            "operation": "apply_filters",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/shopping-cart/class-ppcart-shop.php",
+            "recommended_hook": "ppcart_shop_query_args",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_shopping_cart_after_totals",
+            "type": "action",
+            "operation": "do_action",
+            "classification": "public",
+            "status": "canonical",
+            "file": "public/templates/shopping-cart/summary.php",
+            "recommended_hook": "ppcart_shopping_cart_after_totals",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_shopping_cart_checkout_fields",
+            "type": "filter",
+            "operation": "apply_filters",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/shopping-cart/class-ppcart-shopping-cart-settings.php",
+            "recommended_hook": "ppcart_shopping_cart_checkout_fields",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_shopping_cart_cleanup",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/shopping-cart/loader.php",
+            "recommended_hook": "ppcart_shopping_cart_cleanup",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_shopping_cart_item_max_quantity",
+            "type": "filter",
+            "operation": "apply_filters",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/shopping-cart/class-ppcart-shopping-cart-catalog.php",
+            "recommended_hook": "ppcart_shopping_cart_item_max_quantity",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_shopping_cart_max_items",
+            "type": "filter",
+            "operation": "apply_filters",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/shopping-cart/class-ppcart-shopping-cart.php",
+            "recommended_hook": "ppcart_shopping_cart_max_items",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_shopping_cart_order_loaded",
+            "type": "filter",
+            "operation": "apply_filters",
+            "classification": "public",
+            "status": "canonical",
+            "file": "models/order/traits/trait-ppcart-order-shopping-cart.php",
+            "recommended_hook": "ppcart_shopping_cart_order_loaded",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_shopping_cart_plan_is_eligible",
+            "type": "filter",
+            "operation": "apply_filters",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/shopping-cart/class-ppcart-shopping-cart-catalog.php",
+            "recommended_hook": "ppcart_shopping_cart_plan_is_eligible",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_shopping_cart_product_is_eligible",
+            "type": "filter",
+            "operation": "apply_filters",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/shopping-cart/class-ppcart-shopping-cart-catalog.php",
+            "recommended_hook": "ppcart_shopping_cart_product_is_eligible",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_shopping_cart_totals",
+            "type": "filter",
+            "operation": "apply_filters",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/shopping-cart/class-ppcart-shopping-cart-priced.php",
+            "recommended_hook": "ppcart_shopping_cart_totals",
             "notes": "Canonical hook prefix."
         },
         {
@@ -6948,11 +7288,61 @@
         {
             "name": "ppcart_trigger_order_integrations",
             "type": "filter",
+            "operation": "add_filter",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/stripe-sync/traits/templates/stripe-sync-import-import-charge.php",
+            "recommended_hook": "ppcart_trigger_order_integrations",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_trigger_order_integrations",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/stripe-sync/traits/templates/stripe-sync-import-import-one-time-charge.php",
+            "recommended_hook": "ppcart_trigger_order_integrations",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_trigger_order_integrations",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/stripe-sync/traits/templates/stripe-sync-import-import-subscription.php",
+            "recommended_hook": "ppcart_trigger_order_integrations",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_trigger_order_integrations",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/stripe-sync/traits/trait-ppcart-stripe-sync-reconciliation.php",
+            "recommended_hook": "ppcart_trigger_order_integrations",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_trigger_order_integrations",
+            "type": "filter",
             "operation": "apply_filters",
             "classification": "public",
             "status": "canonical",
             "file": "models/order/traits/templates/order-persistence-store.php",
             "recommended_hook": "ppcart_trigger_order_integrations",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_trigger_subscription_integrations",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/stripe-sync/traits/templates/stripe-sync-import-import-subscription.php",
+            "recommended_hook": "ppcart_trigger_subscription_integrations",
             "notes": "Canonical hook prefix."
         },
         {
@@ -7053,6 +7443,16 @@
             "status": "canonical",
             "file": "public/templates/my-account/subscription-detail.php",
             "recommended_hook": "ppcart_valid_sub_statuses_for_update",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_validate_custom_fields",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/functions/existing-account-checkout.php",
+            "recommended_hook": "ppcart_validate_custom_fields",
             "notes": "Canonical hook prefix."
         },
         {
@@ -7331,6 +7731,16 @@
             "operation": "add_action",
             "classification": "external",
             "status": "wordpress_core",
+            "file": "includes/bootstrap/class-ppcart-public-hook-registrar.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
+            "name": "pre_get_posts",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
             "file": "includes/bootstrap/templates/admin-hook-registrar-register.php",
             "recommended_hook": null,
             "notes": "WordPress core hook."
@@ -7376,6 +7786,16 @@
             "notes": "Review before documenting as public API."
         },
         {
+            "name": "pre_update_option_{$option}",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "internal",
+            "status": "dynamic",
+            "file": "admin/settings/class-ppcart-admin-shopping-cart-pages.php",
+            "recommended_hook": "pre_update_option_{$option}",
+            "notes": "Review before documenting as public API."
+        },
+        {
             "name": "publishpress-cart_wp_reviews_allow_display_notice",
             "type": "filter",
             "operation": "add_filter",
@@ -7383,6 +7803,16 @@
             "status": "unclassified",
             "file": "includes/class-ppcart-reviews.php",
             "recommended_hook": "publishpress-cart_wp_reviews_allow_display_notice",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "publishpress_bundled_translations_hub_notice_enabled",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/helpers/ppcart-language-pack-notice.php",
+            "recommended_hook": "publishpress_bundled_translations_hub_notice_enabled",
             "notes": "Review before documenting as public API."
         },
         {
@@ -7451,8 +7881,48 @@
             "operation": "add_action",
             "classification": "internal",
             "status": "unclassified",
+            "file": "includes/bootstrap/class-ppcart-public-hook-registrar.php",
+            "recommended_hook": "rest_api_init",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "rest_api_init",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "internal",
+            "status": "unclassified",
             "file": "includes/integrations/gutenberg/lib/class-ppcart-gutenberg-bootstrap.php",
             "recommended_hook": "rest_api_init",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "rest_api_init",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/shopping-cart/loader.php",
+            "recommended_hook": "rest_api_init",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "rest_authentication_errors",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/shopping-cart/loader.php",
+            "recommended_hook": "rest_authentication_errors",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "rest_post_dispatch",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/shopping-cart/loader.php",
+            "recommended_hook": "rest_post_dispatch",
             "notes": "Review before documenting as public API."
         },
         {
@@ -7546,6 +8016,16 @@
             "notes": "Review before documenting as public API."
         },
         {
+            "name": "script_loader_tag",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/bootstrap/class-ppcart-public-hook-registrar.php",
+            "recommended_hook": "script_loader_tag",
+            "notes": "Review before documenting as public API."
+        },
+        {
             "name": "show_user_profile",
             "type": "action",
             "operation": "add_action",
@@ -7553,6 +8033,16 @@
             "status": "unclassified",
             "file": "includes/bootstrap/templates/admin-hook-registrar-register.php",
             "recommended_hook": "show_user_profile",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "shutdown",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "admin/settings/class-ppcart-admin-paypal-webhook.php",
+            "recommended_hook": "shutdown",
             "notes": "Review before documenting as public API."
         },
         {
@@ -7656,6 +8146,16 @@
             "notes": "Review before documenting as public API."
         },
         {
+            "name": "transition_post_status",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/stripe/class-ppcart-stripe-fees.php",
+            "recommended_hook": "transition_post_status",
+            "notes": "Review before documenting as public API."
+        },
+        {
             "name": "update_option__ppcart_activecampaign_secret_key",
             "type": "action",
             "operation": "add_action",
@@ -7746,6 +8246,16 @@
             "notes": "Review before documenting as public API."
         },
         {
+            "name": "update_option_{$option}",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "internal",
+            "status": "dynamic",
+            "file": "admin/settings/class-ppcart-admin-paypal-webhook.php",
+            "recommended_hook": "update_option_{$option}",
+            "notes": "Review before documenting as public API."
+        },
+        {
             "name": "updated_option",
             "type": "action",
             "operation": "add_action",
@@ -7753,6 +8263,16 @@
             "status": "unclassified",
             "file": "includes/mcp/class-ppcart-mcp-choice-cache.php",
             "recommended_hook": "updated_option",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "updated_post_meta",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/stripe/class-ppcart-stripe-fees.php",
+            "recommended_hook": "updated_post_meta",
             "notes": "Review before documenting as public API."
         },
         {
@@ -7806,6 +8326,16 @@
             "notes": "Review before documenting as public API."
         },
         {
+            "name": "views_edit-{$typenow}",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "internal",
+            "status": "dynamic",
+            "file": "admin/class-ppcart-admin-filters.php",
+            "recommended_hook": "views_edit-{$typenow}",
+            "notes": "Review before documenting as public API."
+        },
+        {
             "name": "wp",
             "type": "action",
             "operation": "add_action",
@@ -7856,6 +8386,26 @@
             "notes": "Review before documenting as public API."
         },
         {
+            "name": "wp_ajax_nopriv_ppcart_check_email",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
+            "file": "includes/functions/existing-account-checkout.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
+            "name": "wp_ajax_nopriv_ppcart_checkout_login",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
+            "file": "includes/functions/existing-account-checkout.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
             "name": "wp_ajax_nopriv_ppcart_create_checkout_session",
             "type": "action",
             "operation": "add_action",
@@ -7892,6 +8442,26 @@
             "classification": "external",
             "status": "wordpress_core",
             "file": "includes/bootstrap/class-ppcart-public-hook-registrar.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
+            "name": "wp_ajax_nopriv_ppcart_paypal_onpage_approve",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
+            "file": "public/paypal/class-ppcart-paypal-onpage.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
+            "name": "wp_ajax_nopriv_ppcart_paypal_onpage_create",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
+            "file": "public/paypal/class-ppcart-paypal-onpage.php",
             "recommended_hook": null,
             "notes": "WordPress core hook."
         },
@@ -7962,6 +8532,26 @@
             "classification": "external",
             "status": "wordpress_core",
             "file": "includes/bootstrap/templates/admin-hook-registrar-register.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
+            "name": "wp_ajax_ppcart_check_email",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
+            "file": "includes/functions/existing-account-checkout.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
+            "name": "wp_ajax_ppcart_checkout_login",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
+            "file": "includes/functions/existing-account-checkout.php",
             "recommended_hook": null,
             "notes": "WordPress core hook."
         },
@@ -8082,6 +8672,26 @@
             "classification": "external",
             "status": "wordpress_core",
             "file": "includes/functions/payment-actions-and-refunds.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
+            "name": "wp_ajax_ppcart_paypal_onpage_approve",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
+            "file": "public/paypal/class-ppcart-paypal-onpage.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
+            "name": "wp_ajax_ppcart_paypal_onpage_create",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
+            "file": "public/paypal/class-ppcart-paypal-onpage.php",
             "recommended_hook": null,
             "notes": "WordPress core hook."
         },
@@ -8306,6 +8916,36 @@
             "notes": "WordPress core hook."
         },
         {
+            "name": "wp_ajax_{PPCart_Admin_Stripe_Fees}{::}{AJAX_ACTION}",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
+            "file": "publishpress-cart.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
+            "name": "wp_ajax_{PPCart_Admin_Stripe_Import}{::}{AJAX_ACTION}",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
+            "file": "publishpress-cart.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
+            "name": "wp_ajax_{PPCart_Admin_Stripe_Import}{::}{CHARGE_AJAX_ACTION}",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
+            "file": "publishpress-cart.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
             "name": "wp_dashboard_setup",
             "type": "action",
             "operation": "add_action",
@@ -8332,6 +8972,26 @@
             "classification": "external",
             "status": "wordpress_core",
             "file": "includes/functions.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
+            "name": "wp_enqueue_scripts",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
+            "file": "public/paypal/class-ppcart-paypal-onpage.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
+            "name": "wp_footer",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
+            "file": "includes/bootstrap/class-ppcart-public-hook-registrar.php",
             "recommended_hook": null,
             "notes": "WordPress core hook."
         },
@@ -8414,6 +9074,16 @@
             "file": "includes/mcp/class-ppcart-mcp-sync-guard.php",
             "recommended_hook": "wp_insert_post_data",
             "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "wp_login",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
+            "file": "includes/shopping-cart/loader.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
         },
         {
             "name": "wp_logout",
@@ -8526,12 +9196,42 @@
             "notes": "Review before documenting as public API."
         },
         {
+            "name": "{PPCart_Stripe_Checkout_Customer}{::}{REF_CLEANUP_HOOK}",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "internal",
+            "status": "dynamic",
+            "file": "includes/bootstrap/class-ppcart-dependency-loader.php",
+            "recommended_hook": "{PPCart_Stripe_Checkout_Customer}{::}{REF_CLEANUP_HOOK}",
+            "notes": "Review before documenting as public API."
+        },
+        {
             "name": "{self}{::}{CRON_HOOK}",
             "type": "action",
             "operation": "add_action",
             "classification": "internal",
             "status": "dynamic",
             "file": "includes/class-ppcart-stripe-sync.php",
+            "recommended_hook": "{self}{::}{CRON_HOOK}",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "{self}{::}{CRON_HOOK}",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "internal",
+            "status": "dynamic",
+            "file": "includes/stripe/class-ppcart-stripe-fees.php",
+            "recommended_hook": "{self}{::}{CRON_HOOK}",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "{self}{::}{CRON_HOOK}",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "internal",
+            "status": "dynamic",
+            "file": "public/paypal/class-ppcart-paypal-onpage.php",
             "recommended_hook": "{self}{::}{CRON_HOOK}",
             "notes": "Review before documenting as public API."
         }
@@ -8545,6 +9245,14 @@
         }
     ],
     "dynamic_patterns": [
+        {
+            "pattern": "add_option_{$option}",
+            "operation": "add_action",
+            "file": "admin/settings/class-ppcart-admin-paypal-webhook.php",
+            "classification": "internal",
+            "status": "dynamic",
+            "recommended_pattern": "add_option_{$option}"
+        },
         {
             "pattern": "bulk_actions-edit-{$ppcart_order_type}",
             "operation": "add_filter",
@@ -8882,6 +9590,14 @@
             "recommended_pattern": "ppcartsection-title-{$tax_key}"
         },
         {
+            "pattern": "pre_update_option_{$option}",
+            "operation": "add_filter",
+            "file": "admin/settings/class-ppcart-admin-shopping-cart-pages.php",
+            "classification": "internal",
+            "status": "dynamic",
+            "recommended_pattern": "pre_update_option_{$option}"
+        },
+        {
             "pattern": "save_post_{$post}{->}{post_type}",
             "operation": "add_action",
             "file": "includes/files/traits/templates/files-admin-update-order-downloads.php",
@@ -8914,12 +9630,52 @@
             "recommended_pattern": "save_post_{$ppcart_subscription_type}"
         },
         {
+            "pattern": "update_option_{$option}",
+            "operation": "add_action",
+            "file": "admin/settings/class-ppcart-admin-paypal-webhook.php",
+            "classification": "internal",
+            "status": "dynamic",
+            "recommended_pattern": "update_option_{$option}"
+        },
+        {
             "pattern": "views_edit-{$ppcart_order_type}",
             "operation": "add_filter",
             "file": "includes/bootstrap/templates/admin-hook-registrar-register.php",
             "classification": "internal",
             "status": "dynamic",
             "recommended_pattern": "views_edit-{$ppcart_order_type}"
+        },
+        {
+            "pattern": "views_edit-{$typenow}",
+            "operation": "add_filter",
+            "file": "admin/class-ppcart-admin-filters.php",
+            "classification": "internal",
+            "status": "dynamic",
+            "recommended_pattern": "views_edit-{$typenow}"
+        },
+        {
+            "pattern": "wp_ajax_{PPCart_Admin_Stripe_Fees}{::}{AJAX_ACTION}",
+            "operation": "add_action",
+            "file": "publishpress-cart.php",
+            "classification": "external",
+            "status": "wordpress_core",
+            "recommended_pattern": null
+        },
+        {
+            "pattern": "wp_ajax_{PPCart_Admin_Stripe_Import}{::}{AJAX_ACTION}",
+            "operation": "add_action",
+            "file": "publishpress-cart.php",
+            "classification": "external",
+            "status": "wordpress_core",
+            "recommended_pattern": null
+        },
+        {
+            "pattern": "wp_ajax_{PPCart_Admin_Stripe_Import}{::}{CHARGE_AJAX_ACTION}",
+            "operation": "add_action",
+            "file": "publishpress-cart.php",
+            "classification": "external",
+            "status": "wordpress_core",
+            "recommended_pattern": null
         },
         {
             "pattern": "{$action}",
@@ -8954,9 +9710,17 @@
             "recommended_pattern": "{$operation}_post_metadata"
         },
         {
+            "pattern": "{PPCart_Stripe_Checkout_Customer}{::}{REF_CLEANUP_HOOK}",
+            "operation": "add_action",
+            "file": "includes/bootstrap/class-ppcart-dependency-loader.php",
+            "classification": "internal",
+            "status": "dynamic",
+            "recommended_pattern": "{PPCart_Stripe_Checkout_Customer}{::}{REF_CLEANUP_HOOK}"
+        },
+        {
             "pattern": "{self}{::}{CRON_HOOK}",
             "operation": "add_action",
-            "file": "includes/class-ppcart-stripe-sync.php",
+            "file": "public/paypal/class-ppcart-paypal-onpage.php",
             "classification": "internal",
             "status": "dynamic",
             "recommended_pattern": "{self}{::}{CRON_HOOK}"

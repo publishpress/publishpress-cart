@@ -12,6 +12,20 @@ namespace {
             return \Tests\Support\WordPressStubContext::invoke('add_query_arg', func_get_args());
         }
     }
+
+    if (! function_exists('home_url')) {
+        function home_url()
+        {
+            return 'https://store.test';
+        }
+    }
+
+    if (! function_exists('site_url')) {
+        function site_url()
+        {
+            return 'https://store.test';
+        }
+    }
 }
 
 namespace unit\OrderAccess {
@@ -137,10 +151,45 @@ class OrderAccessTest extends Unit
     {
         $this->meta[12]['_ppcart_invoice_token'] = 'secret-token';
 
-        $url = PPCart_Order::confirmation_url('https://example.test/thanks/', 12);
+        $url = PPCart_Order::confirmation_url('https://store.test/thanks/', 12);
 
         $this->assertStringContainsString('ppcart-order=12', $url);
         $this->assertStringContainsString('token=secret-token', $url);
+    }
+
+    public function test_UT_233_confirmation_url_keeps_token_for_relative_url(): void
+    {
+        $this->meta[12]['_ppcart_invoice_token'] = 'secret-token';
+
+        $this->assertStringContainsString('token=secret-token', PPCart_Order::confirmation_url('/thanks/', 12));
+    }
+
+    /**
+     * @dataProvider otherWebsiteUrls
+     */
+    public function test_UT_233_confirmation_url_gives_no_token_to_another_website(string $base): void
+    {
+        $this->meta[12]['_ppcart_invoice_token'] = 'secret-token';
+
+        $url = PPCart_Order::confirmation_url($base, 12);
+
+        $this->assertStringContainsString('ppcart-order=12', $url);
+        $this->assertStringNotContainsString('secret-token', $url);
+    }
+
+    /**
+     * @return array<string, array{0: string}>
+     */
+    public function otherWebsiteUrls(): array
+    {
+        return [
+            'other host'        => [ 'https://thanks.example/welcome/' ],
+            'lookalike host'    => [ 'https://store.test.evil.example/' ],
+            'scheme-relative'   => [ '//thanks.example/welcome/' ],
+            'backslash form'    => [ '\\\\thanks.example/welcome/' ],
+            'userinfo trick'    => [ 'https://store.test@thanks.example/' ],
+            'other scheme'      => [ 'javascript:alert(1)' ],
+        ];
     }
 
 

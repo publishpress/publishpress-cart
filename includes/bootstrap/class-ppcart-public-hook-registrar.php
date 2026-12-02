@@ -20,6 +20,14 @@ class PPCart_Public_Hook_Registrar
     {
         global $ppcart_public;
 
+        $shopping_cart = new PPCart_Public_Shopping_Cart_Controller();
+        $this->loader->add_action('template_redirect', $shopping_cart, 'template_redirect', 1);
+        $this->loader->add_action('wp_footer', $shopping_cart, 'footer');
+        $this->loader->add_filter('script_loader_tag', $shopping_cart, 'script_tag', 10, 2);
+        $cart_checkout = new PPCart_Public_Cart_Checkout_Controller();
+        $this->loader->add_action('rest_api_init', $cart_checkout, 'register_routes');
+        $this->loader->add_action('template_redirect', $cart_checkout, 'template_redirect', 1);
+
         $plugin_public = $ppcart_public;
         $plugin_public_assets = new PPCart_Public_Asset_Controller($this->cart->get_plugin_name(), $this->cart->get_version(), $this->cart->get_prefix());
         $plugin_public_subscriptions = PPCart_Public_Subscription_Checkout_Controller::instance();
@@ -33,11 +41,14 @@ class PPCart_Public_Hook_Registrar
         $this->loader->add_filter('wp', $plugin_public_page, 'email_preview_template');
         $this->loader->add_filter('admin_init', $plugin_public_page, 'email_preview_template');
         $this->loader->add_filter('query_vars', $plugin_public_page, 'query_vars');
+        $this->loader->add_action('pre_get_posts', $plugin_public_page, 'include_products_in_taxonomy_archives');
 
         $this->loader->add_action('template_redirect', $plugin_public_page, 'hosted_checkout_return', 5);
         $this->loader->add_action('template_redirect', $plugin_public_page, 'redirect');
         $this->loader->add_filter('ppcart_checkout_complete', $plugin_public_order, 'conditional_order_confirmations', 10, 3);
 
+        // Block themes can render checkout before wp_enqueue_scripts runs.
+        $this->loader->add_action('init', $plugin_public_assets, 'register_checkout_script');
         $this->loader->add_action('wp_enqueue_scripts', $plugin_public_assets, 'enqueue_styles', 10);
         $this->loader->add_action('wp_enqueue_scripts', $plugin_public_assets, 'enqueue_scripts');
         $this->loader->add_action('init', $plugin_public_checkout, 'process_payment', 9999);

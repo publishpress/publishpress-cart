@@ -29,6 +29,9 @@ class LanguagePackNoticeTest extends Unit
 
     public function testNoticePreservesOtherPluginsScreensAndOnlyRegistersItsOwnDomain(): void
     {
+        $this->assertTrue(ppcart_language_pack_notice_enabled(false, 'publishpress-cart'));
+        $this->assertFalse(ppcart_language_pack_notice_enabled(false, 'another-domain'));
+        $this->assertTrue(ppcart_language_pack_notice_enabled(true, 'another-domain'));
         WordPressStubContext::setState('screen', (object) ['id' => 'ppcart_page_ppcart-settings', 'base' => 'ppcart_page_ppcart-settings']);
         $this->assertSame(['other-plugin', 'ppcart_page_ppcart-settings'], ppcart_language_pack_notice_screens(['other-plugin'], 'publishpress-cart'));
         $this->assertSame(['other-plugin'], ppcart_language_pack_notice_screens(['other-plugin'], 'another-domain'));

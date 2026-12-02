@@ -4,6 +4,93 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 
 - Added: Publish one locales archive from the plugin release and register the text domain, repository, and installed version with Hub (#594).
 - Fixed: Use the released shared language workflow and translation library 1.0.6 or newer, and register the Hub translation notice only on Cart admin screens without replacing other plugins' registrations.
+- Fixed: Validate cached Hub catalogs against the installed version, enable scoped Hub notices and support retrying language-pack publication, #594.
+
+[1.3.1] - 30 Nov, 2026
+
+- Added : Let admins import existing Stripe subscriptions and one-time payments into Cart, including payments for an existing subscription, #1173, #1311, #1337
+- Added : Show Stripe fees and the net amount in orders and reports, #1339
+- Added : Embed a Pro checkout on another website, #1281
+- Added : Offer buyers a sign-in or password reset link when their email already has an account, #1289
+- Added : List available shortcodes in Cart settings, #1139
+- Added : Show pending cancellations in the Subscriptions list and add a Partially Refunded view to Orders, #1250, #1220
+- Added : Sync individual orders and selected orders with Stripe, #1219
+- Update : Give Cart blocks the "PP Cart" prefix and clarify where to insert the Account Tab block, #1349, #1247
+- Update : Show which integrations are active and hide empty integration tabs, #1101, #1098
+- Update : Improve coupon settings and clarify how to configure global and product coupons, #1096, #1100
+- Update : Use the same Files tab introduction in Free and Pro and remove the option to hide individual downloads from customer accounts and order emails, #1252, #1253
+- Update : Improve the layout of the Subscriptions list and its row actions, #1226
+- Update : Simplify checkout settings by hiding shipping options, explaining post-checkout offers, and improving the submit icon controls, #1209, #1211, #1212
+- Update : Update the WordPress.org readme and link to the full changelog, #1269, #1234
+- Fixed : Charge the correct amount when converting prices to the smallest currency unit, #1369
+- Fixed : Create a Stripe payment only when the buyer clicks Pay, avoiding incomplete payments from checkout visits, #1367
+- Fixed : Preserve cancellation dates, payment methods, and Stripe IDs when syncing migrated subscriptions, #1352
+- Fixed : Correct Stripe payment methods and refunds for migrated orders, and make product tag counts link to the correct products, #1340
+- Fixed : Keep the Customer Portal enabled for stores that use Connect with Stripe, #1334
+- Fixed : Import successful Stripe renewal retries and retry renewals whose previous import failed, #1332
+- Fixed : Prevent duplicate orders when syncing zero-amount Stripe invoices, #1316
+- Fixed : Sync older StudioCart subscriptions by their Stripe IDs and process their Stripe events with Compatibility Mode disabled, #1255, #1277
+- Fixed : Keep the customer on renewal orders when the subscription's first order is missing, #1254
+- Fixed : Show subscriptions scheduled to cancel in Stripe as pending cancellation and clear their next payment date, #1218, #1248
+- Fixed : Cancel Stripe subscriptions using their original test or live mode, #1221
+- Fixed : Check the Stripe webhook only on the Cart settings page, #1229
+- Fixed : Verify checkout payments when WordPress transients are unavailable, #1294
+- Fixed : Sign buyers in after free checkout when the confirmation redirects to another page, #1295
+- Fixed : Refresh the checkout total when the buyer changes the payment plan or quantity, #1232, #1266, #1214
+- Fixed : Honor the field-label and submit-button icon settings on checkout forms, #1213, #1215
+- Fixed : Display and apply offers during checkout, and validate required fields for post-checkout offers, #1210, #1217, #1270
+- Fixed : Style address dropdowns correctly in two-step checkout forms and the PP Cart Checkout block, #1262
+- Fixed : Display coupon fields only where enabled, and let shoppers apply coupons in the PP Cart Checkout block, #1261, #1263
+- Fixed : Make available payment plans selectable in the PP Cart Checkout block editor, #1264
+- Fixed : Make the Downloads tab work in the PP Cart account blocks, #1246
+- Fixed : Keep product and order confirmation links working when the site's language changes, #1259
+- Fixed : Keep the Orders list working when orders include an order bump, #1241
+- Fixed : Keep Cart option lists from changing the post displayed by other plugins' edit screens, #1341
+- Fixed : Limit the Cart dashboard widget to users who can view Cart reports, #1318
+
+[1.3.0] - 19 Nov, 2026
+
+- Added : Offer an optional PayPal popup checkout for one-time payments and subscriptions, so buyers can reach the confirmation page without leaving your site, #1161, #1168
+- Update : Require PHP 8.2 or later, #1141
+- Update : Use clearer names for purchase types in integration settings, #1179
+- Update : Use the same Cart menu order in Free and Pro, #1181
+- Update : Make Cart admin lists more consistent, #1180
+- Update : Use yearly billing by default when creating a subscription plan, #1166
+- Update : Explain how to use payment plan slugs in checkout links, #1153
+- Update : Show all dates by default in Reports and Customer Activity, #1151, #1109
+- Update : Remove the duplicate heading from the Reports screen, #1150
+- Added : Show a checkmark when a checkout password meets the requirements, #1163
+- Fixed : Include Cart products in WordPress category and tag archives, #1105
+- Fixed : Wrap long payment plan names in order details, #1106
+- Fixed : Show applied coupons on order confirmation receipts, #1111
+- Fixed : Prevent a Collections warning when saving an order, #1149
+- Fixed : Allow global coupons to discount the full order amount in Pro, #1099
+- Fixed : Complete fully discounted checkouts as free orders without charging Stripe, #1077, #1080
+- Fixed : Apply coupons to Stripe subscriptions that use flexible billing, #1154, #1155
+- Fixed : Import all Stripe subscription invoices when syncing and recover missing renewal orders automatically, #1170, #1171, #626, #1172
+- Fixed : Import renewals when a known Stripe subscription still references a previous site URL, #1175
+- Fixed : Use the payment time and site timezone for Stripe-synced orders, #1157, #1160
+- Fixed : Import refunded Stripe payments as refunded orders and run refund integrations when renewal repair detects a refund, #1192, #1193, #1194, #1195
+- Fixed : Let connected Stripe accounts update the webhook signing secret, #1093
+- Fixed : Display the Stripe payment form in the site's language, #1086, #1089
+- Fixed : Load the Stripe payment form when Google reCAPTCHA is enabled, #1045, #1048
+- Fixed : Let administrators copy the REST API key from Cart settings, #1188
+- Fixed : Restore the View Log and Clear Log buttons in Cart settings, #644
+- Fixed : Recheck a renewed Pro license even when the key stays the same, #1114
+- Fixed : Prevent a fatal error when saving an order for a product connected to MemberPress, #1113
+- Fixed : Let signed-in users check out when the product asks for a username, #1112
+- Fixed : Sign buyers in automatically when checkout creates their account, #1084
+- Fixed : Restore missing translations and make Pro messages and more checkout and admin prompts translatable, #1088, #1091, #1094, #1128
+- Fixed : Display currency symbols correctly in checkout subscription text, #1087, #1090
+- Fixed : Keep the checkout total inside the Amount Due box, #1079, #1082
+- Fixed : Make the Show password checkbox reveal the password at checkout, #1078, #1081
+- Fixed : Group payment options, identify required fields and controls, and announce field errors to screen readers at checkout, #1131, #1127, #1120
+- Fixed : Improve checkout contrast and make keyboard focus visible on checkboxes and radio buttons, #1124, #1122
+- Fixed : Improve admin contrast and control sizes, and keep keyboard focus visible above the settings save bar, #1129, #1119
+- Fixed : Make Reports search suggestions keyboard-accessible and provide a table for the revenue chart, #1130, #1126
+- Fixed : Let keyboard users dismiss help tooltips and reorder repeatable fields, #1125, #1123
+- Fixed : Announce the selected customer account tab, shortcode copy results, and email notification settings to screen readers, #1121, #1118, #1117
+- Fixed : Set the document language and title for emails, PDFs, and standalone pages, #1132
 
 [1.2.0] - 11 Nov, 2026
 

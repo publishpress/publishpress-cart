@@ -497,6 +497,16 @@
 
     function bindIntegrations() {
         var $integrationCards = $page.find('[data-pp-integration-card]');
+
+        var categories = $integrationCards.map(function () {
+            return $(this).attr('data-pp-integration-category');
+        }).get();
+
+        $page.find('[data-pp-integration-filter]').each(function () {
+            var category = $(this).attr('data-pp-integration-filter');
+            this.hidden = category !== 'all' && categories.indexOf(category) === -1;
+        });
+
         if (!$integrationCards.length) {
             return;
         }
@@ -597,17 +607,94 @@
         return $form.find(':input').not('[name="_wp_http_referer"]').serialize();
     }
 
+    /**
+     * Announce a save status message to assistive technology (WCAG 4.1.3).
+     */
+    function announceSaveStatus(message) {
+        if (!message) {
+            return;
+        }
+        if (window.wp && window.wp.a11y && typeof window.wp.a11y.speak === 'function') {
+            window.wp.a11y.speak(message, 'polite');
+            return;
+        }
+        var $status = $page ? $page.find('[data-pp-save-status]') : $();
+        if (!$status.length) {
+            return;
+        }
+        $status.text('');
+        window.setTimeout(function () {
+            $status.text(message);
+        }, 100);
+    }
+
+    /**
+     * Scroll the focused element up if the sticky save bar covers it (WCAG 2.4.11).
+     * scroll-padding-bottom in CSS handles most cases; this covers browsers that
+     * ignore it for focus and the moment the bar slides in over a focused field.
+     */
+    function keepFocusClearOfSavebar(element) {
+        if (!$savebar || !$savebar.length || !$savebar.hasClass('is-visible')) {
+            return;
+        }
+        if (!element || element === document.body || !element.getBoundingClientRect
+            || $savebar[0].contains(element)
+            || $(element).closest('[role="dialog"], .ppcart-settings__modal').length) {
+            return;
+        }
+        var barTop = $savebar[0].getBoundingClientRect().top;
+        var rect = element.getBoundingClientRect();
+        var gap = 16;
+        if (rect.height && rect.bottom > barTop - gap && rect.top < barTop) {
+            window.scrollBy(0, rect.bottom - barTop + gap);
+        }
+    }
+
     function setSavebarVisible(visible) {
         if (!$savebar || !$savebar.length) {
             return;
         }
+        var wasVisible = $savebar.hasClass('is-visible');
         $savebar.toggleClass('is-visible', !!visible);
+        if (visible && !wasVisible) {
+            var message = (window.ppcartSettingsI18n && window.ppcartSettingsI18n.unsavedChanges) || 'You have unsaved changes';
+            announceSaveStatus(message);
+            // Wait for the slide-in transition before checking what it covers.
+            window.setTimeout(function () {
+                keepFocusClearOfSavebar(document.activeElement);
+            }, 300);
+        }
     }
 
     function setSavingState(isSaving) {
         $page.toggleClass('is-saving', !!isSaving);
         $form.attr('aria-busy', isSaving ? 'true' : 'false');
         $page.find('.ppcart-settings__save-button').attr('aria-disabled', isSaving ? 'true' : 'false');
+        if (isSaving) {
+            announceSaveStatus((window.ppcartSettingsI18n && window.ppcartSettingsI18n.savingChanges) || 'Saving changes…');
+        }
+    }
+
+    /**
+     * After options.php redirects back, announce the result notices
+     * ("Settings saved." or validation errors) that settings_errors() printed.
+     */
+    function announceSaveResult() {
+        var messages = [];
+        $page.find('.ppcart-settings__notice-stack .settings-error').each(function () {
+            var $notice = $(this).clone();
+            $notice.find('.notice-dismiss, .screen-reader-text').remove();
+            var text = $.trim($notice.text().replace(/\s+/g, ' '));
+            if (text) {
+                messages.push(text);
+            }
+        });
+        if (messages.length) {
+            // Let wp.a11y create its live regions before speaking.
+            window.setTimeout(function () {
+                announceSaveStatus(messages.join(' '));
+            }, 500);
+        }
     }
 
     function bindSaveBar() {
@@ -689,6 +776,12 @@
 
         $savebar.find('[data-pp-save]').on('click', submitForm);
         $page.on('click', '.ppcart-settings__integration-panel [data-pp-save]', submitForm);
+
+        $page.on('focusin', function (event) {
+            keepFocusClearOfSavebar(event.target);
+        });
+
+        announceSaveResult();
     }
 
     /* -------------------------------------------------------------------------
@@ -1441,6 +1534,279 @@
     }
 
     /* -------------------------------------------------------------------------
+     * Maintenance — import subscriptions from Stripe
+     * ---------------------------------------------------------------------*/
+    function bindMaintenanceStripeImport() {
+        var $box = $page.find('[data-ppcart-stripe-import]');
+        if (!$box.length) {
+            return;
+        }
+
+        var $ids = $box.find('[data-ppcart-stripe-import-ids]');
+        var $product = $box.find('[data-ppcart-stripe-import-product]');
+        var $button = $box.find('[data-ppcart-stripe-import-run]');
+        var $result = $box.find('[data-ppcart-stripe-import-result]');
+
+        function showMessage(message) {
+            $result.removeAttr('hidden').empty().append($('<p>').text(message));
+        }
+
+        function showResults(results) {
+            var $list = $('<ul class="ppcart-stripe-import__list">');
+            $.each(results, function (index, row) {
+                var $item = $('<li>').addClass(row.success ? 'is-success' : 'is-error');
+                $item.append($('<code>').text(row.id), ' ');
+                if (row.success && row.url) {
+                    $item.append($('<a>').attr('href', row.url).text(row.label), ' ');
+                }
+                $item.append(document.createTextNode(row.message || ''));
+                $list.append($item);
+            });
+            $result.removeAttr('hidden').empty().append($list);
+        }
+
+        $button.on('click', function (event) {
+            event.preventDefault();
+            if ($button.prop('disabled')) {
+                return;
+            }
+
+            var ids = $.trim($ids.val() || '');
+            if (!ids) {
+                showMessage($button.attr('data-empty-text'));
+                $ids.trigger('focus');
+                return;
+            }
+
+            $button.prop('disabled', true).attr('aria-busy', 'true');
+            showMessage($button.attr('data-running-text'));
+
+            $.post(
+                window.ajaxurl || '/wp-admin/admin-ajax.php',
+                {
+                    action: 'ppcart_import_stripe_subscriptions',
+                    nonce: $button.attr('data-nonce'),
+                    ids: ids,
+                    product_id: $product.val() || 0
+                }
+            ).done(function (response) {
+                if (response && response.success && response.data && response.data.results) {
+                    showResults(response.data.results);
+                    return;
+                }
+                showMessage(response && response.data && response.data.message
+                    ? response.data.message
+                    : $button.attr('data-failed-text'));
+            }).fail(function () {
+                showMessage($button.attr('data-failed-text'));
+            }).always(function () {
+                $button.prop('disabled', false).removeAttr('aria-busy');
+            });
+        });
+    }
+
+    /* -------------------------------------------------------------------------
+     * Maintenance — fetch Stripe fees for existing orders, one batch at a time
+     * ---------------------------------------------------------------------*/
+    function bindMaintenanceStripeFees() {
+        var $box = $page.find('[data-ppcart-stripe-fees]');
+        if (!$box.length) {
+            return;
+        }
+
+        var $button = $box.find('[data-ppcart-stripe-fees-run]');
+        var $result = $box.find('[data-ppcart-stripe-fees-result]');
+        var done = 0;
+        var errors = [];
+
+        function format(text) {
+            return String(text || '').replace('%1$s', done).replace('%2$s', errors.length);
+        }
+
+        function show(text) {
+            var $list = $('<ul class="ppcart-stripe-import__list">');
+            $.each(errors, function (index, row) {
+                var $item = $('<li class="is-error">');
+                if (row.url) {
+                    $item.append($('<a>').attr('href', row.url).text(row.label), ' ');
+                }
+                $item.append(document.createTextNode(row.message || ''));
+                $list.append($item);
+            });
+            $result.removeAttr('hidden').empty().append($('<p>').text(text), errors.length ? $list : null);
+        }
+
+        function runBatch() {
+            $.post(
+                window.ajaxurl || '/wp-admin/admin-ajax.php',
+                {
+                    action: 'ppcart_fetch_stripe_fees',
+                    nonce: $button.attr('data-nonce'),
+                    failed: errors.length
+                }
+            ).done(function (response) {
+                var data = (response && response.data) || {};
+                if (!response || !response.success) {
+                    show(data.message || $button.attr('data-failed-text'));
+                    $button.prop('disabled', false).removeAttr('aria-busy');
+                    return;
+                }
+                done += parseInt(data.done, 10) || 0;
+                errors = errors.concat(data.errors || []);
+                if (data.finished) {
+                    show(format($button.attr('data-done-text')));
+                    $button.removeAttr('aria-busy');
+                    return;
+                }
+                show(format($button.attr('data-running-text')));
+                runBatch();
+            }).fail(function () {
+                show($button.attr('data-failed-text'));
+                $button.prop('disabled', false).removeAttr('aria-busy');
+            });
+        }
+
+        $button.on('click', function (event) {
+            event.preventDefault();
+            if ($button.prop('disabled')) {
+                return;
+            }
+            done = 0;
+            errors = [];
+            $button.prop('disabled', true).attr('aria-busy', 'true');
+            show(format($button.attr('data-running-text')));
+            runBatch();
+        });
+    }
+
+    /* -------------------------------------------------------------------------
+     * Maintenance — import one Stripe payment as a subscription order
+     * ---------------------------------------------------------------------*/
+    function bindMaintenanceStripeChargeImport() {
+        var $box = $page.find('[data-ppcart-stripe-charge-import]');
+        if (!$box.length) {
+            return;
+        }
+
+        var $paymentId = $box.find('[data-ppcart-stripe-charge-import-id]');
+        var $mode = $box.find('[data-ppcart-stripe-charge-import-mode]');
+        var $subscription = $box.find('[data-ppcart-stripe-charge-import-subscription]');
+        var $product = $box.find('[data-ppcart-stripe-charge-import-product]');
+        var $button = $box.find('[data-ppcart-stripe-charge-import-run]');
+        var $result = $box.find('[data-ppcart-stripe-charge-import-result]');
+
+        function mode() {
+            return $mode.filter(':checked').val() || 'subscription';
+        }
+
+        // Show only the field for the chosen kind of order.
+        function syncMode() {
+            var current = mode();
+            $box.find('[data-ppcart-stripe-charge-import-target]').each(function () {
+                this.hidden = $(this).attr('data-ppcart-stripe-charge-import-target') !== current;
+            });
+        }
+
+        $mode.on('change', syncMode);
+        syncMode();
+
+        function show(success, message, url, label) {
+            var $p = $('<p>').addClass(success ? 'is-success' : 'is-error');
+            if (url) {
+                $p.append($('<a>').attr('href', url).text(label), ' ');
+            }
+            $p.append(document.createTextNode(message || ''));
+            $result.removeAttr('hidden').empty().append($p);
+        }
+
+        $button.on('click', function (event) {
+            event.preventDefault();
+            if ($button.prop('disabled')) {
+                return;
+            }
+
+            var paymentId = $.trim($paymentId.val() || '');
+            var subscriptionId = '';
+            var productId = '';
+            if (!paymentId) {
+                show(false, $button.attr('data-empty-text'));
+                $paymentId.trigger('focus');
+                return;
+            }
+            if ('product' === mode()) {
+                productId = $product.val() && $product.val() !== '0' ? $product.val() : '';
+                if (!productId) {
+                    show(false, $button.attr('data-no-product-text'));
+                    $product.trigger('focus');
+                    return;
+                }
+            } else {
+                // Accept a Cart subscription number as merchants write it: "#4762" or " 4762 ".
+                subscriptionId = String($subscription.val() || '').replace(/\s+/g, '').replace(/^#+/, '');
+                if (!/^[0-9]+$/.test(subscriptionId) || !parseInt(subscriptionId, 10)) {
+                    show(false, $button.attr('data-invalid-subscription-text'));
+                    $subscription.trigger('focus');
+                    return;
+                }
+            }
+
+            $button.prop('disabled', true).attr('aria-busy', 'true');
+            show(true, $button.attr('data-running-text'));
+
+            $.post(
+                window.ajaxurl || '/wp-admin/admin-ajax.php',
+                {
+                    action: 'ppcart_import_stripe_charge',
+                    nonce: $button.attr('data-nonce'),
+                    payment_id: paymentId,
+                    subscription_id: subscriptionId,
+                    product_id: productId
+                }
+            ).done(function (response) {
+                var data = (response && response.data) || {};
+                if (response && response.success) {
+                    show(true, data.message, data.url, data.label);
+                    $paymentId.val('');
+                    return;
+                }
+                show(false, data.message || $button.attr('data-failed-text'), data.url, data.label);
+            }).fail(function () {
+                show(false, $button.attr('data-failed-text'));
+            }).always(function () {
+                $button.prop('disabled', false).removeAttr('aria-busy');
+            });
+        });
+    }
+
+    /* -------------------------------------------------------------------------
+     * Row labels for selectize controls. The Settings API row label points at
+     * the original <select>, which selectize hides; name the visible
+     * "{id}-selectized" input by that label instead (WCAG 1.3.1, 4.1.2).
+     * ---------------------------------------------------------------------*/
+    function labelSelectizedControls() {
+        if (!$page || !$page.length) {
+            return;
+        }
+        $page.find('.form-table th label[for]').each(function () {
+            var $label = $(this);
+            var controlId = $label.attr('for');
+            if (!controlId) {
+                return;
+            }
+            var input = document.getElementById(controlId + '-selectized');
+            if (!input) {
+                return;
+            }
+            var labelId = $label.attr('id');
+            if (!labelId) {
+                labelId = controlId + '-row-label';
+                $label.attr('id', labelId);
+            }
+            input.setAttribute('aria-labelledby', labelId);
+        });
+    }
+
+    /* -------------------------------------------------------------------------
      * Init
      * ---------------------------------------------------------------------*/
     function init() {
@@ -1474,6 +1840,12 @@
         bindEmailTemplateModals();
         bindPaymentMethods();
         bindMaintenanceSecrets();
+        bindMaintenanceStripeImport();
+        bindMaintenanceStripeFees();
+        bindMaintenanceStripeChargeImport();
+        labelSelectizedControls();
+        // Selectize may still be building its inputs; label again once loaded.
+        $(window).on('load', labelSelectizedControls);
 
         var initialTab = pendingTabRequest || getInitialTabId();
         pendingTabRequest = null;

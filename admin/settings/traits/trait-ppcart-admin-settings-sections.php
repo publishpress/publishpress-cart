@@ -12,6 +12,9 @@ trait PPCart_Admin_Settings_Sections_Trait
     public function register_sections()
     {
         include __DIR__ . '/templates/settings-sections-register.php';
+        foreach ((new PPCart_Shopping_Cart_Settings())->definitions() as $section => $fields) {
+            add_settings_section($this->plugin_name . '-' . $section, reset($fields)['section_title'], [$this, 'section_settings'], $this->plugin_name . '-shop_cart');
+        }
     }
 
     /**
@@ -105,6 +108,27 @@ trait PPCart_Admin_Settings_Sections_Trait
             $this->plugin_name . '-maintenance-secrets',
             // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- Legacy public hook cannot gain a separator without breaking integrations.
             apply_filters('ppcartsection-title-maintenance-secrets', esc_html__('Security', 'publishpress-cart')),
+            [ $this, 'section_settings' ],
+            $this->plugin_name . '-maintenance'
+        );
+
+        add_settings_section(
+            $this->plugin_name . '-maintenance-stripe-import',
+            esc_html__('Import Stripe subscriptions', 'publishpress-cart'),
+            [ $this, 'section_settings' ],
+            $this->plugin_name . '-maintenance'
+        );
+
+        add_settings_section(
+            $this->plugin_name . '-maintenance-stripe-payment-import',
+            esc_html__('Import a Stripe payment', 'publishpress-cart'),
+            [ $this, 'section_settings' ],
+            $this->plugin_name . '-maintenance'
+        );
+
+        add_settings_section(
+            $this->plugin_name . '-maintenance-stripe-fees',
+            esc_html__('Stripe fees', 'publishpress-cart'),
             [ $this, 'section_settings' ],
             $this->plugin_name . '-maintenance'
         );

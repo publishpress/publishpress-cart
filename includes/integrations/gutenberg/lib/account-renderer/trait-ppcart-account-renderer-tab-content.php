@@ -132,7 +132,7 @@ trait PPCart_Account_Renderer_Tab_Content
                 $preview_file = dirname(__DIR__, 2) . '/blocks/account-downloads/preview.php';
                 $output       = file_exists($preview_file) ? require $preview_file : '';
             } else {
-                $output = $this->render_downloads_content();
+                $output = $this->wrap_downloads_output($this->render_downloads_content(), $attributes);
             }
         } else {
             return render_block($inner_block);
@@ -488,10 +488,11 @@ trait PPCart_Account_Renderer_Tab_Content
         $content = ppcart_kses_frontend_html($content);
 
         return sprintf(
-            $this->is_rendering_layout ? '<div id="%1$s" class="tabcontent%2$s">%3$s</div>' : '<div class="ppcart-my-account ppcart-account-list"><div id="%1$s" class="tabcontent%2$s">%3$s</div></div>',
+            $this->is_rendering_layout ? '<div id="%1$s" class="tabcontent%2$s" role="tabpanel" aria-labelledby="%4$s">%3$s</div>' : '<div class="ppcart-my-account ppcart-account-list"><div id="%1$s" class="tabcontent%2$s" role="tabpanel" aria-labelledby="%4$s">%3$s</div></div>',
             esc_attr($tab_id),
             esc_attr($active),
-            $content
+            $content,
+            esc_attr('ppcart-account-tablink-' . $tab_id)
         );
     }
 

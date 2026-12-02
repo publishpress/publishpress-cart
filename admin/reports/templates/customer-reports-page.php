@@ -20,33 +20,45 @@ if (! in_array($report_type, ['order', 'subscription'], true)) {
 
 // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only report filtering via admin query parameters.
 $customer = sanitize_email(wp_unslash($_REQUEST['customerid']));
-$today    = wp_date('Y-m-d');
-$default_from = wp_date('Y-m-d', strtotime('-1 month', strtotime($today)));
-
 // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only report filtering via admin query parameters.
-$date = isset($_REQUEST['date']) ? sanitize_text_field(wp_unslash($_REQUEST['date'])) : $default_from . ' to ' . $today;
-$date_parts = array_map('trim', explode(' to ', $date));
-$from_value = ! empty($date_parts[0]) ? $date_parts[0] : $default_from;
-$to_value   = ! empty($date_parts[1]) ? $date_parts[1] : $from_value;
-$from_ts    = strtotime($from_value);
-$to_ts      = strtotime($to_value);
-
-if (false === $from_ts || false === $to_ts) {
-    $from_value = $default_from;
-    $to_value   = $today;
+$date = isset($_REQUEST['date']) ? sanitize_text_field(wp_unslash($_REQUEST['date'])) : '';
+$date_label = __('All time', 'publishpress-cart');
+$date_query = [];
+if ('' !== $date) {
+    $today    = wp_date('Y-m-d');
+    $default_from = wp_date('Y-m-d', strtotime('-1 month', strtotime($today)));
+    $date_parts = array_map('trim', explode(' to ', $date));
+    $from_value = ! empty($date_parts[0]) ? $date_parts[0] : $default_from;
+    $to_value   = ! empty($date_parts[1]) ? $date_parts[1] : $from_value;
     $from_ts    = strtotime($from_value);
     $to_ts      = strtotime($to_value);
-    $date       = $from_value . ' to ' . $to_value;
-}
 
-$fromdate = $from_value . ' 00:00:00';
-$todate   = $to_value . ' 23:59:59';
-$date_label = sprintf(
-    /* translators: 1: start date, 2: end date. */
-    _x('%1$s - %2$s', 'date range', 'publishpress-cart'),
-    date_i18n('M j, Y', $from_ts),
-    date_i18n('M j, Y', $to_ts)
-);
+    if (false === $from_ts || false === $to_ts) {
+        $from_value = $default_from;
+        $to_value   = $today;
+        $from_ts    = strtotime($from_value);
+        $to_ts      = strtotime($to_value);
+        $date       = $from_value . ' to ' . $to_value;
+    }
+
+    $fromdate = $from_value . ' 00:00:00';
+    $todate   = $to_value . ' 23:59:59';
+    $date_label = sprintf(
+        /* translators: 1: start date, 2: end date. */
+        _x('%1$s - %2$s', 'date range', 'publishpress-cart'),
+        date_i18n('M j, Y', $from_ts),
+        date_i18n('M j, Y', $to_ts)
+    );
+
+    $date_query = [
+        [
+            'column'    => 'post_date',
+            'after'     => $fromdate,
+            'before'    => $todate,
+            'inclusive' => true,
+        ],
+    ];
+}
 
 $orders_url = add_query_arg(
     [
@@ -106,14 +118,6 @@ if (isset($_REQUEST['customername'])) {
     $customer_name = trim((string) $customer_user->first_name . ' ' . (string) $customer_user->last_name);
 }
 
-$date_query = [
-    [
-        'column'    => 'post_date',
-        'after'     => $fromdate,
-        'before'    => $todate,
-        'inclusive' => true,
-    ],
-];
 $customer_meta_query = [
     [
         'key' => ppcart_meta_key('email'),
@@ -148,9 +152,8 @@ $lifetime_order_results = new WP_Query(
 );
 
 if ($lifetime_order_results->have_posts()) {
-    while ($lifetime_order_results->have_posts()) {
-        $lifetime_order_results->the_post();
-        $lifetime_order_id = get_the_ID();
+    foreach ($lifetime_order_results->posts as $loop_post) {
+        $lifetime_order_id = $loop_post->ID;
         $order_status = PPCart_Status_Labels::edit_select_value(PPCart_Status_Labels::logical_from_post($lifetime_order_id));
 
         if ('' === $first_order_date) {
@@ -166,6 +169,9 @@ if ($lifetime_order_results->have_posts()) {
         $product_id = absint(ppcart_get_post_meta($lifetime_order_id, 'product_id', true));
         if ($product_id) {
             $product_ids[$product_id] = true;
+        }
+        foreach (array_keys(ppcart_shopping_cart_order_revenue(new PPCart_Order($lifetime_order_id))) as $cart_product_id) {
+            $product_ids[$cart_product_id] = true;
         }
 
         if ('paid' !== $order_status) {
@@ -188,7 +194,6 @@ if ($lifetime_order_results->have_posts()) {
         $lifetime_value += max(0, $total_amount);
     }
 }
-wp_reset_postdata();
 
 if ($latest_order_id) {
     $latest_order = new PPCart_Order($latest_order_id);
@@ -213,10 +218,10 @@ $order_results = new WP_Query(
     ]
 );
 
+$stripe_fee_order_ids = [];
 if ($order_results->have_posts()) {
-    while ($order_results->have_posts()) {
-        $order_results->the_post();
-        $order_post_id = get_the_ID();
+    foreach ($order_results->posts as $loop_post) {
+        $order_post_id = $loop_post->ID;
         $cart_order = new PPCart_Order($order_post_id);
         $order_data = (object) $cart_order->get_data();
         $order_status = PPCart_Status_Labels::edit_select_value(PPCart_Status_Labels::logical_from_post($order_post_id));
@@ -226,6 +231,9 @@ if ($order_results->have_posts()) {
         }
 
         $order_count++;
+        if (in_array($order_status, [ 'paid', 'refunded' ], true)) {
+            $stripe_fee_order_ids[] = $order_post_id;
+        }
         $product_id = isset($order_data->product_id) ? absint($order_data->product_id) : 0;
 
         $gross_amount = (float) $order_data->amount;
@@ -265,7 +273,7 @@ if ($order_results->have_posts()) {
             'id'               => $order_post_id,
             'date'             => get_the_time('M j, Y', $order_post_id),
             'edit_url'         => ppcart_get_edit_post_url($order_post_id),
-            'product_title'    => $product_id ? get_the_title($product_id) : __('Order', 'publishpress-cart'),
+            'product_title'    => $product_id ? get_the_title($product_id) : (ppcart_order_is_shopping_cart($order_data) ? (string) $order_data->product_name : __('Order', 'publishpress-cart')),
             'type_label'       => $order_type_label,
             'type_class'       => $order_type_class,
             'status'           => $order_status,
@@ -290,7 +298,6 @@ if ($order_results->have_posts()) {
         }
     }
 }
-wp_reset_postdata();
 
 $subscription_rows = [];
 $subscription_items = [];
@@ -316,9 +323,8 @@ $subscription_results = new WP_Query(
 );
 
 if ($subscription_results->have_posts()) {
-    while ($subscription_results->have_posts()) {
-        $subscription_results->the_post();
-        $subscription_post_id = get_the_ID();
+    foreach ($subscription_results->posts as $loop_post) {
+        $subscription_post_id = $loop_post->ID;
         $subscription_status = PPCart_Status_Labels::edit_select_value(PPCart_Status_Labels::logical_from_post($subscription_post_id));
 
         if ('pending' === $subscription_status) {
@@ -333,7 +339,6 @@ if ($subscription_results->have_posts()) {
         ];
     }
 }
-wp_reset_postdata();
 
 $subscription_order_totals = ppcart_get_report_subscription_order_totals($subscription_ids);
 
@@ -389,6 +394,9 @@ if ('' === trim($customer_name)) {
 }
 
 $net_amount = max(0, $gross_paid_amount - $refunded_amount);
+$stripe_fees = PPCart_Stripe_Fees::summarize($stripe_fee_order_ids);
+$show_stripe_fees = $stripe_fees['fee'] > 0 || $stripe_fees['platform_fee'] > 0 || $stripe_fees['missing'] > 0;
+$net_after_fees = $net_amount - $stripe_fees['fee'] - $stripe_fees['platform_fee'];
 $average_order_amount = $paid_order_count > 0 ? $net_amount / $paid_order_count : 0;
 usort(
     $next_payment_dates,

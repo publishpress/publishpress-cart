@@ -342,6 +342,12 @@ function ppcart_do_payment_confirmation($prod_id)
         $show_confirm = false;
         $orderID      = false;
     }
+    $ppcart_cart_order = $show_confirm ? new PPCart_Order($orderID) : null;
+    if ($ppcart_cart_order && ppcart_order_is_shopping_cart($ppcart_cart_order)) {
+        // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- The template escapes its output.
+        echo ppcart_shopping_cart_confirmation($ppcart_cart_order);
+        return;
+    }
     ?>
 
     <section class="ppcart pay-confirm">
@@ -350,7 +356,7 @@ function ppcart_do_payment_confirmation($prod_id)
                 <div class="ppcart-section products">
                     <?php if ($show_confirm) : ?>
                         <div>
-                            <img src="<?php echo esc_url(PPCART_BASE_URL . 'public/images/checkmark.png'); ?>" style="display: inline-block;width: 80px;margin-left: 12px;">
+                            <img src="<?php echo esc_url(PPCART_BASE_URL . 'public/images/checkmark.png'); ?>" alt="" style="display: inline-block;width: 80px;margin-left: 12px;">
                             <?php
                                 ppcart_do_confirmation_message();
                         ppcart_template('shortcodes/receipt', '', ppcart_get_item_list($orderID));

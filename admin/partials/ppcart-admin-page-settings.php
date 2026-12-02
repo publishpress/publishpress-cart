@@ -13,9 +13,7 @@
  * @subpackage PublishPress_Cart/admin/partials
  */
 
-if (! defined('ABSPATH')) {
-    exit;
-}
+defined('ABSPATH') || exit;
 
 $plugin_name       = $this->plugin_name;
 $plugin_title_raw  = apply_filters('ppcart_plugin_title', $this->plugin_title);
@@ -101,6 +99,16 @@ try {
 
     // Surface "Settings saved." after redirect from options.php and any other
     // notices registered via add_settings_error().
+    if (current_user_can('manage_options')) {
+        // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- This flag only displays a notice after a redirect.
+        if (isset($_GET['ppcart_debug_log_cleared'])) {
+            add_settings_error('ppcart_debug_log', 'ppcart_debug_log_cleared', __('Debug log cleared.', 'publishpress-cart'), 'success');
+        }
+        // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- This flag only displays a notice after a redirect.
+        if (isset($_GET['ppcart_stripe_webhook_log_cleared'])) {
+            add_settings_error('ppcart_debug_log', 'ppcart_stripe_webhook_log_cleared', __('Stripe webhook log cleared.', 'publishpress-cart'), 'success');
+        }
+    }
     settings_errors();
 
     // Render captured global admin notices and plugin notices inside the settings shell.
@@ -138,6 +146,7 @@ $default_setting_tabs = [
     'pages'           => __('Pages', 'publishpress-cart'),
     'branding'        => __('Branding', 'publishpress-cart'),
     'payment_methods' => __('Payment Methods', 'publishpress-cart'),
+    'shop_cart'       => __('Shop & Cart', 'publishpress-cart'),
     'invoice'         => __('Invoices', 'publishpress-cart'),
     'downloads'       => __('Downloads', 'publishpress-cart'),
     'emails'          => __('Email', 'publishpress-cart'),
@@ -146,6 +155,7 @@ $default_setting_tabs = [
     'debug'           => __('Debug', 'publishpress-cart'),
     'maintenance'     => __('Maintenance', 'publishpress-cart'),
     'advanced'        => __('Advanced', 'publishpress-cart'),
+    'shortcodes'      => __('Shortcodes', 'publishpress-cart'),
 ];
 
 $setting_tabs = apply_filters(

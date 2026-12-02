@@ -82,6 +82,8 @@ $this->loader->add_action('admin_menu', $plugin_extensions_page, 'setup_plugin_o
 require_once PPCART_BASE_DIR . 'admin/class-ppcart-pro-menu-previews.php';
 $this->loader->add_action('admin_menu', new PPCart_Pro_Menu_Previews(), 'register_pages', 20);
 
+$this->loader->add_action('admin_menu', $plugin_settings, 'order_cart_submenu', PHP_INT_MAX);
+
 
 // Register Importer
 $this->loader->add_action('admin_init', $plugin_admin, 'register_importers');
@@ -153,6 +155,7 @@ $this->loader->add_action('load-edit.php', $plugin_admin_order_list, 'load_edit_
 $this->loader->add_action('init', $plugin_admin_order_list, 'order_custom_status', 1);
 foreach ($ppcart_order_types as $ppcart_order_type) {
     $this->loader->add_filter('views_edit-' . $ppcart_order_type, $plugin_admin_order_list, 'order_remove_statuses');
+    $this->loader->add_filter('views_edit-' . $ppcart_order_type, $plugin_admin_order_list, 'order_partially_refunded_view');
 }
 
 // MODIFY ORDER details post title

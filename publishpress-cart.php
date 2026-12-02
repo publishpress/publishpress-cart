@@ -16,7 +16,8 @@
  * Plugin Name:       PublishPress Cart - eCommerce for Digital Products
  * Plugin URI:        https://publishpress.com/cart/
  * Description:       Create order pages and simplified sales flow creation that helps you sell digital products, programs, and services.
- * Version:           1.2.0
+ * Version:           1.3.1
+ * Requires PHP:      8.2
  * Author:            PublishPress
  * Author URI:        https://publishpress.com/
  * License:           GPL-2.0-or-later
@@ -51,7 +52,7 @@ if (is_admin()) {
     });
 }
 
-const PPCART_MINIMUM_PHP_VERSION = '7.4';
+const PPCART_MINIMUM_PHP_VERSION = '8.2';
 const PPCART_MINIMUM_WP_VERSION = '6.7';
 
 global $wp_version;
@@ -130,7 +131,7 @@ require_once plugin_dir_path(__FILE__) . 'includes/helpers/ppcart-meta.php';
 ppcart_maybe_register_studiocart_constants($ppcart_loaded_companion_packages);
 
 if (! defined('PPCART_VERSION')) {
-    define('PPCART_VERSION', '1.2.0');
+    define('PPCART_VERSION', '1.3.1');
 }
 if (! defined('PPCART_BASE_DIR')) {
     define('PPCART_BASE_DIR', plugin_dir_path(__FILE__));
@@ -212,8 +213,15 @@ if (! function_exists('ppcart_upgrade')) {
 
 if (is_admin()) {
     require_once __DIR__ . '/admin/class-ppcart-welcome.php';
-    add_action('admin_init', [PPCart_Welcome::class, 'maybe_redirect']);
-    add_action('admin_menu', [PPCart_Welcome::class, 'register_page'], 20);
+    add_action('admin_init', ['PPCart_Welcome', 'maybe_redirect']);
+    add_action('admin_menu', ['PPCart_Welcome', 'register_page'], 20);
+
+    require_once __DIR__ . '/admin/class-ppcart-admin-stripe-import.php';
+    add_action('wp_ajax_' . PPCart_Admin_Stripe_Import::AJAX_ACTION, ['PPCart_Admin_Stripe_Import', 'ajax_import']);
+    add_action('wp_ajax_' . PPCart_Admin_Stripe_Import::CHARGE_AJAX_ACTION, ['PPCart_Admin_Stripe_Import', 'ajax_import_charge']);
+
+    require_once __DIR__ . '/admin/class-ppcart-admin-stripe-fees.php';
+    add_action('wp_ajax_' . PPCart_Admin_Stripe_Fees::AJAX_ACTION, ['PPCart_Admin_Stripe_Fees', 'ajax_fetch']);
 }
 
 register_activation_hook(PPCART_BASE_FILE, 'ppcart_activate');
@@ -260,22 +268,18 @@ if (
     require_once PPCART_PRO_LIB_VENDOR_DIR . $ppcart_bundled_translations_path;
 }
 
-add_filter(
-    'publishpress_hub_language_pack_domains',
-    static function ($packs) {
-        if (! is_array($packs)) {
-            $packs = [];
-        }
+function ppcart_register_language_packs($packs)
+{
+    $packs = is_array($packs) ? $packs : [];
+    $packs['publishpress-cart'] = [
+        'domain' => 'publishpress-cart',
+        'repository' => 'publishpress-cart',
+        'version' => PPCART_VERSION,
+    ];
+    return $packs;
+}
 
-        $packs[] = [
-            'domain' => 'publishpress-cart',
-            'repository' => 'publishpress-cart',
-            'version' => PPCART_VERSION,
-        ];
-
-        return $packs;
-    }
-);
+add_filter('publishpress_hub_language_pack_domains', 'ppcart_register_language_packs');
 
 /**
  * Directory where Hub unpacks the current language pack.
@@ -300,23 +304,24 @@ function ppcart_language_pack_directory()
 }
 
 require_once __DIR__ . '/includes/helpers/ppcart-language-pack-notice.php';
+require_once __DIR__ . '/includes/class-ppcart-language-pack-loader.php';
 
-add_action('plugins_loaded', function () {
+function ppcart_init_language_packs()
+{
     if (class_exists('PublishPress\BundledTranslations\BundledTranslations')) {
-        $ppcart_languages_dir = ppcart_language_pack_directory();
-        if ($ppcart_languages_dir === '') {
-            $ppcart_languages_dir = PPCART_BASE_DIR . 'languages';
-        }
-
         $ppcart_bundled_translations = new PublishPress\BundledTranslations\BundledTranslations(
             'publishpress-cart',
-            $ppcart_languages_dir,
+            PPCART_BASE_DIR . 'languages',
             PPCART_BASE_FILE
         );
 
         $ppcart_bundled_translations->init();
     }
-}, 10);
+    $loader = new PPCart_Language_Pack_Loader('publishpress-cart', 'PPCART_VERSION');
+    $loader->register();
+}
+
+add_action('plugins_loaded', 'ppcart_init_language_packs', 10);
 
 // Load shared feature support helpers used by both Free and Pro.
 require_once plugin_dir_path(__FILE__) . 'includes/class-ppcart-feature-support.php';
@@ -357,6 +362,8 @@ PPCart_Secrets::init();
 require_once plugin_dir_path(__FILE__) . 'includes/class-ppcart-order-refunds.php';
 require_once plugin_dir_path(__FILE__) . 'includes/logging/class-ppcart-stripe-webhook-logger.php';
 require_once plugin_dir_path(__FILE__) . 'includes/class-ppcart-stripe-sync.php';
+require_once plugin_dir_path(__FILE__) . 'includes/stripe/class-ppcart-stripe-fees.php';
+PPCart_Stripe_Fees::register();
 require_once plugin_dir_path(__FILE__) . 'includes/email/ppcart-email-template-functions.php';
 /**
  * Include helper functions

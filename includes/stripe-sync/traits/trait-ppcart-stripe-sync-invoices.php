@@ -30,9 +30,10 @@ trait PPCart_Stripe_Sync_Invoices_Trait
      * @param object|null           $event      Source webhook event.
      * @param string                $currency              Currency fallback.
      * @param string                $payment_intent_status Latest PaymentIntent status for a failed invoice event.
+     * @param object|null           $stripe                Stripe client, used to read refunds on the invoice charge.
      * @return PPCart_Order|false
      */
-    public static function sync_invoice_resource($invoice, $sub = null, $event_type = '', $event = null, $currency = 'USD', $payment_intent_status = '')
+    public static function sync_invoice_resource($invoice, $sub = null, $event_type = '', $event = null, $currency = 'USD', $payment_intent_status = '', $stripe = null)
     {
         $__ppcart_template_result = include __DIR__ . '/templates/stripe-sync-invoices-sync-invoice-resource.php';
         return 1 === $__ppcart_template_result ? null : $__ppcart_template_result;
@@ -101,6 +102,23 @@ trait PPCart_Stripe_Sync_Invoices_Trait
     private static function invoice_payment_ids($invoice)
     {
         $__ppcart_template_result = include __DIR__ . '/templates/stripe-sync-invoices-invoice-payment-ids.php';
+        return 1 === $__ppcart_template_result ? null : $__ppcart_template_result;
+    }
+
+    /**
+     * Find a paid order of a subscription that has no charge ID and matches
+     * an invoice's amount and payment date.
+     *
+     * @param PPCart_Subscription $sub      Local subscription.
+     * @param int                 $amount   Invoice amount paid, in Stripe's smallest unit.
+     * @param string              $currency Invoice currency.
+     * @param int                 $paid_at  Invoice payment time (Unix).
+     * @param string              $invoice_id Stripe invoice ID. Orders linked to another invoice are skipped.
+     * @return int Order ID, or 0.
+     */
+    private static function find_unlinked_order_for_invoice($sub, $amount, $currency, $paid_at, $invoice_id = '')
+    {
+        $__ppcart_template_result = include __DIR__ . '/templates/stripe-sync-invoices-find-unlinked-order-for-invoice.php';
         return 1 === $__ppcart_template_result ? null : $__ppcart_template_result;
     }
 }

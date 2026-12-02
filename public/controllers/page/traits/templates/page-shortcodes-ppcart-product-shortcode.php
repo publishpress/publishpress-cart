@@ -27,9 +27,13 @@ if (false !== $ppcart_order_get && null !== $ppcart_order_get) {
         return '';
     }
 
-    $closed_msg = ppcart_get_post_meta($atts['id'], 'confirmation_message', true);
+    // The merchant's message can hold purchase-only content, so only a visitor who may view this order sees it.
+    $closed_msg = '';
+    if (PPCart_Order::visitor_can_view($ppcart_order_get)) {
+        $closed_msg = ppcart_get_post_meta($atts['id'], 'confirmation_message', true);
+    }
     $closed_msg = (!$closed_msg) ? __("Thank you. We've received your order.", "publishpress-cart") : $closed_msg;
-    $msg = '<p>' . wp_kses_post(nl2br(wp_specialchars_decode($closed_msg, 'ENT_QUOTES'))) . '</p>';
+    $msg = '<p class="ppcart-order-confirmation-message">' . wp_kses_post(nl2br(wp_specialchars_decode($closed_msg, 'ENT_QUOTES'))) . '</p>';
     return $msg . do_shortcode('[ppcart_receipt]');
 }
 

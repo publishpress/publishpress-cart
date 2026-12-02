@@ -201,7 +201,9 @@ function ppcart_frontend_allowed_html()
         'aria-expanded'   => true,
         'aria-hidden'     => true,
         'aria-label'      => true,
+        'aria-labelledby' => true,
         'aria-live'       => true,
+        'aria-required'   => true,
         'aria-selected'   => true,
         'class'           => true,
         'data-active-tab' => true,
@@ -213,6 +215,8 @@ function ppcart_frontend_allowed_html()
         'data-installments' => true,
         'data-interval'   => true,
         'data-item-id'    => true,
+        'data-ppcart-account-check' => true,
+        'data-ppcart-account-field' => true,
         'data-ppcart-qty-price' => true,
         'data-prefix'     => true,
         'data-price'      => true,
@@ -278,6 +282,7 @@ function ppcart_frontend_allowed_html()
     ]);
 
     $allowed['select'] = array_merge($global_attributes, [
+        'autocomplete' => true,
         'disabled' => true,
         'multiple' => true,
         'name'     => true,
@@ -853,6 +858,7 @@ require_once __DIR__ . '/functions/orders-products-and-formatting.php';
 require_once __DIR__ . '/functions/integrations-and-stock.php';
 require_once __DIR__ . '/functions/users-and-notifications.php';
 require_once __DIR__ . '/functions/auto-login.php';
+require_once __DIR__ . '/functions/existing-account-checkout.php';
 require_once __DIR__ . '/functions/currencies.php';
 require_once __DIR__ . '/functions/prices-and-marketing.php';
 require_once __DIR__ . '/functions/product-and-order-setup.php';
@@ -860,6 +866,7 @@ require_once __DIR__ . '/functions/plans-and-subscriptions.php';
 require_once __DIR__ . '/functions/order-items-and-details.php';
 require_once __DIR__ . '/functions/checkout-completion.php';
 require_once __DIR__ . '/functions/merge-tags-and-dates.php';
+require_once __DIR__ . '/functions/purchase-limits-and-stock.php';
 require_once __DIR__ . '/functions/payment-and-locale-lists.php';
 require_once __DIR__ . '/helpers/ppcart-stripe-client.php';
 require_once __DIR__ . '/helpers/ppcart-stripe-checkout-rate-limit.php';
