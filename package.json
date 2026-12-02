@@ -9,7 +9,7 @@
     "test": "tests"
   },
   "dependencies": {
-    "@wordpress/scripts": "^35.0.0",
+    "@wordpress/scripts": "^37.2.0",
     "clone-deep": "^4.0.1",
     "commander": "^14.0.3",
     "cross-spawn": "^7.0.6",
