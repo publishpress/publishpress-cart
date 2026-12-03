@@ -115,11 +115,12 @@ if ($ppcart_order_post) {
     } else {
         // The Stripe customer comes from the server-side checkout binding for this intent, never from POST.
         $ppcart_checkout_ref = ppcart_filter_input(INPUT_POST, 'ppcart_checkout_ref', FILTER_SANITIZE_FULL_SPECIAL_CHARS);
-        $_POST['customerId'] = PPCart_Stripe_Checkout_Customer::customer_id_for_order(
+        $checkout_binding = PPCart_Stripe_Checkout_Customer::read_ref(
             is_string($ppcart_checkout_ref) ? sanitize_text_field($ppcart_checkout_ref) : '',
-            $intent_id,
             $ppcart_stripe['mode'] ?? ''
         );
+        $has_bound_intent = $checkout_binding && '' !== $intent_id && $checkout_binding['intent_id'] === $intent_id;
+        $_POST['customerId'] = $has_bound_intent ? $checkout_binding['customer_id'] : '';
 
         // setup order info
         $cart_order = new PPCart_Order();
@@ -134,10 +135,15 @@ if ($ppcart_order_post) {
         }
     }
 
-    // stripe only fields
-    if ($cart_order->pay_method == 'stripe' && $cart_order->amount && isset($ppcart_stripe['mode'])) {
+    // A pre-created order already has its server-assigned transaction.
+    if (! $ppcart_temp_order_id && 'stripe' === $cart_order->pay_method && $cart_order->amount) {
+        if (! $has_bound_intent) {
+            wp_send_json_error(['error' => __('This Stripe payment could not be matched to the checkout.', 'publishpress-cart')]);
+        }
+
         $cart_order->gateway_mode = $ppcart_stripe['mode'];
-        $cart_order->transaction_id = $intent_id;
+        $cart_order->transaction_id = $checkout_binding['intent_id'];
+        $cart_order->status = 'pending-payment';
     }
 
     // Free order

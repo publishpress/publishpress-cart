@@ -311,6 +311,7 @@ final class PPCart_Regression_Stripe_Http_Client {
 				'currency' => isset( $params['currency'] ) ? (string) $params['currency'] : 'usd',
 				'customer' => isset( $params['customer'] ) ? (string) $params['customer'] : null,
 				'status'   => 'requires_confirmation',
+				'transfer_data' => $params['transfer_data'] ?? null,
 			)
 		);
 
@@ -359,6 +360,7 @@ final class PPCart_Regression_Stripe_Http_Client {
 		}
 
 		$intent['status'] = 'succeeded';
+		$intent['amount_received'] = $intent['amount'];
 
 		return $this->put_object( 'pi', $id, $intent );
 	}
@@ -551,6 +553,8 @@ final class PPCart_Regression_Stripe_Http_Client {
 			'object'        => 'payment_intent',
 			'client_secret' => $id . '_secret_mock',
 			'status'        => 'requires_confirmation',
+			'livemode'      => false,
+			'amount_received' => 0,
 			'amount'        => isset( $params['amount'] ) ? (int) $params['amount'] : 0,
 			'currency'      => isset( $params['currency'] ) ? (string) $params['currency'] : 'usd',
 		);
