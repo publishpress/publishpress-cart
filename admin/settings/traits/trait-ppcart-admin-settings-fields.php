@@ -1,8 +1,6 @@
 <?php
 
-if (! defined('ABSPATH')) {
-    die('You are not allowed to call this page directly.');
-}
+defined('ABSPATH') || exit;
 
 require_once __DIR__ . '/trait-ppcart-admin-settings-text-fields.php';
 
@@ -36,7 +34,7 @@ trait PPCart_Admin_Settings_Fields_Trait
      */
     public function get_field_sanitizer(array $field)
     {
-        if ('shop_cart' === ($field['tab'] ?? '')) {
+        if ('shop_cart' === ($field['tab'] ?? '') || ! empty($field['settings']['page_select'])) {
             return static fn ($value) => (new PPCart_Shopping_Cart_Settings())->sanitize_field($field, $value);
         }
         $sanitize_callbacks = [

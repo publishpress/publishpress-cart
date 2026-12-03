@@ -6,7 +6,7 @@ $tab_meta = [
     'shop_cart' => [
         'icon' => 'shop',
         'group' => 'shop',
-        'description' => __('Turn the shopping cart on, choose its pages and set up the cart checkout form.', 'publishpress-cart'),
+        'description' => __('Turn the shopping cart on and configure checkout and post-payment behavior.', 'publishpress-cart'),
     ],
     'general'         => [
         'icon'        => 'shop',
@@ -16,7 +16,7 @@ $tab_meta = [
     'pages'           => [
         'icon'        => 'pages',
         'group'       => 'shop',
-        'description' => __('Choose the customer account page and policy links.', 'publishpress-cart'),
+        'description' => __('Create or select your store pages and set your policy links. Click Save changes to assign a selected page.', 'publishpress-cart'),
     ],
     'branding'        => [
         'icon'        => 'brand',

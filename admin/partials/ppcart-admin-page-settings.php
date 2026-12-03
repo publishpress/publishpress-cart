@@ -205,13 +205,14 @@ $tab_page_map = apply_filters(
 
 $general_split_sections = [
     'general'    => [ $plugin_name . '-currency' ],
-    'pages'      => [ $plugin_name . '-pages' ],
+    'pages'      => [ $plugin_name . '-shop-cart-pages', $plugin_name . '-pages' ],
     'branding'   => [ $plugin_name . '-company' ],
     'downloads'  => [ $plugin_name . '-downloads' ],
     'debug'      => [ $plugin_name . '-debug' ],
 ];
 
 $general_known_section_ids = [
+    $plugin_name . '-shop-cart-pages',
     $plugin_name . '-currency',
     $plugin_name . '-pages',
     $plugin_name . '-company',
@@ -220,7 +221,7 @@ $general_known_section_ids = [
 ];
 
 $general_plain_section_ids = array_merge(
-    $general_known_section_ids,
+    array_diff($general_known_section_ids, [$plugin_name . '-shop-cart-pages']),
     [ $plugin_name . '-settings' ]
 );
 

@@ -67,17 +67,6 @@ $options = [
                 'description'   => esc_html__('The number of decimal points shown in prices.', 'publishpress-cart'),
             ],
         ],
-        'my-account' => [
-            'type'          => 'select',
-            'label'         => esc_html__('My Account Page', 'publishpress-cart'),
-            'subsection'    => 'pages',
-            'settings'      => [
-                'id'            => '_ppcart_myaccount_page_id',
-                'value'         => '',
-                'selections'    => PPCart_Admin_Settings::get_pages(),
-                'page_select'   => true,
-            ],
-        ],
         'my-account-hide-free' => [
             'type'          => 'checkbox',
             'label'         => esc_html__('Hide free orders in My Account', 'publishpress-cart'),
