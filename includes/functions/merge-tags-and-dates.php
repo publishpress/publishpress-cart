@@ -1,8 +1,6 @@
 <?php
 
-if (! defined('ABSPATH')) {
-    exit;
-}
+defined('ABSPATH') || exit;
 
 
 function ppcart_merge_tag_list()
@@ -377,7 +375,10 @@ function ppcart_get_user_subscriptions($user_id, $status = 'any', $type = null, 
 
     $postnum = (current_user_can('administrator')) ? 15 : -1;
     $plan_id = intval($plan_id);
-    $user_info = get_userdata($user_id);
+    $user_id = absint($user_id);
+    if (! $user_id) {
+        return false;
+    }
 
     $args = [
         'posts_per_page'      => $postnum,
@@ -387,15 +388,8 @@ function ppcart_get_user_subscriptions($user_id, $status = 'any', $type = null, 
     ];
 
     $args['meta_query'][] = [
-        'relation' => 'OR',
-        [
-            'key' => ppcart_meta_key('user_account'),
-            'value' => $user_id,
-        ],
-        [
-            'key' => ppcart_meta_key('email'),
-            'value' => $user_info->user_email,
-        ],
+        'key'   => ppcart_meta_key('user_account'),
+        'value' => $user_id,
     ];
 
     if ($type == 'installment') {
@@ -432,7 +426,10 @@ function ppcart_get_user_orders($user_id, $status = ['paid', 'completed', 'refun
 {
 
     $postnum = (current_user_can('administrator')) ? 15 : -1;
-    $user_info = get_userdata($user_id);
+    $user_id = absint($user_id);
+    if (! $user_id) {
+        return false;
+    }
 
     $status_query = ['key' => ppcart_meta_key('status'),'value' => $status,'compare' => 'IN'];
     if ($status == 'any') {
@@ -465,15 +462,8 @@ function ppcart_get_user_orders($user_id, $status = ['paid', 'completed', 'refun
     ];
 
     $args['meta_query'][] = [
-        'relation' => 'OR',
-        [
-            'key' => ppcart_meta_key('user_account'),
-            'value' => $user_id,
-        ],
-        [
-            'key' => ppcart_meta_key('email'),
-            'value' => $user_info->user_email,
-        ],
+        'key'   => ppcart_meta_key('user_account'),
+        'value' => $user_id,
     ];
 
     if ($hide_free) {
