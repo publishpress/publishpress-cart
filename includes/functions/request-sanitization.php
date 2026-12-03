@@ -1,8 +1,6 @@
 <?php
 
-if (! defined('ABSPATH')) {
-    exit;
-}
+defined('ABSPATH') || exit;
 
 /**
  * Per-field request sanitization.
@@ -487,6 +485,7 @@ function ppcart_parse_stripe_status_response($source, $unslash = true)
             'ppcart_temp_order_id'    => 'int',
             'prod_id'                 => 'int',
             'ppcart_temp_order_token' => 'text',
+            'ppcart_access'           => 'text',
             'intent_id'               => 'text',
             'customer_id'             => 'text',
             'clientSecret'            => 'text',

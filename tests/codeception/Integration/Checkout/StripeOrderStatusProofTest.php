@@ -9,8 +9,7 @@ use PublishPress\Stripe\ApiRequestor;
 use PublishPress\Stripe\HttpClient\ClientInterface;
 
 /**
- * The public Stripe order-status handler settles an order, and returns its receipt
- * token, only for the PaymentIntent that Stripe reports as that order's payment.
+ * The Stripe order-status handler requires order access and independent payment verification.
  */
 class StripeOrderStatusProofTest extends WPTestCase
 {
@@ -94,20 +93,26 @@ class StripeOrderStatusProofTest extends WPTestCase
         }
     }
 
-    public function test_the_buyers_own_paid_intent_marks_the_order_paid_and_returns_the_receipt_token(): void
+    public function test_checkout_status_requires_order_access_even_for_a_paid_order(): void
     {
         $orderId = $this->createOrder('pi_victimpaid');
+        $error = ['success' => false, 'data' => ['error' => 'Invalid Request']];
 
-        $response = $this->updateOrderStatus($orderId, 'pi_victimpaid');
+        $this->assertSame($error, $this->updateOrderStatus($orderId, 'pi_victimpaid'));
+        $this->assertEmpty(ppcart_get_post_meta($orderId, \PPCart_Order::INVOICE_TOKEN_META_KEY, true));
+
+        $access = \PPCart_Order::ensure_invoice_access_token($orderId);
+        $response = $this->updateOrderStatus($orderId, 'pi_victimpaid', $access);
 
         $this->assertSame('paid', (new \PPCart_Order($orderId))->status);
         $this->assertSame($orderId, (int) $response['order_id']);
-        $this->assertNotEmpty($response['ppcart_access']);
-        $this->assertSame(\PPCart_Order::ensure_invoice_access_token($orderId), $response['ppcart_access']);
+        $this->assertArrayNotHasKey('ppcart_access', $response);
 
-        // A retry of the finalized checkout still needs the intent.
-        $this->assertSame($response['ppcart_access'], $this->updateOrderStatus($orderId, 'pi_victimpaid')['ppcart_access']);
-        $this->assertSame([ 'success' => false, 'data' => [ 'error' => 'Invalid Request' ] ], $this->updateOrderStatus($orderId, 'pi_attackerpaid'));
+        $retry = $this->updateOrderStatus($orderId, 'pi_victimpaid', $access, true);
+        $this->assertSame($orderId, (int) $retry['order_id']);
+        $this->assertArrayNotHasKey('ppcart_access', $retry);
+        $this->assertSame($error, $this->updateOrderStatus($orderId, 'pi_victimpaid'));
+        $this->assertSame($error, $this->updateOrderStatus($orderId, 'pi_attackerpaid', $access));
     }
 
     private function createOrder(string $intentId): int
@@ -133,7 +138,7 @@ class StripeOrderStatusProofTest extends WPTestCase
      *
      * @return mixed Decoded JSON response.
      */
-    private function updateOrderStatus(int $orderId, string $intentId)
+    private function updateOrderStatus(int $orderId, string $intentId, string $access = '', bool $nested = false)
     {
         wp_set_current_user(0);
 
@@ -143,6 +148,11 @@ class StripeOrderStatusProofTest extends WPTestCase
             'paymentIntent' => [ 'id' => $intentId, 'status' => 'succeeded' ],
             'intent_id'     => $intentId,
         ];
+        if ($nested) {
+            $post['response']['ppcart_access'] = $access;
+        } else {
+            $post['token'] = $access;
+        }
         $_POST    = $post;
         $_REQUEST = $post;
 

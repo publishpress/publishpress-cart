@@ -1,8 +1,6 @@
 <?php
 
-if (! defined('ABSPATH')) {
-    exit;
-}
+defined('ABSPATH') || exit;
 
 trait PPCart_Public_Order_Stripe_Trait
 {
@@ -27,17 +25,6 @@ trait PPCart_Public_Order_Stripe_Trait
         ppcart_delete_post_meta($order_id, 'preloaded_intent');
         ppcart_delete_post_meta($order_id, 'preloaded_intent_created');
         ppcart_delete_post_meta($order_id, 'preloaded_intent_cleanup_attempts');
-    }
-
-    private function is_finalized_temp_order_response($temp_order_id, $response_order_id)
-    {
-        if (! $temp_order_id || $temp_order_id !== $response_order_id) {
-            return false;
-        }
-
-        $existing_order = new PPCart_Order($temp_order_id);
-
-        return $existing_order->id && in_array($existing_order->status, [ 'paid', 'completed' ], true);
     }
 
     /**
@@ -106,6 +93,7 @@ trait PPCart_Public_Order_Stripe_Trait
             'post_status'    => 'any',
             'posts_per_page' => 1,
             'fields'         => 'ids',
+            // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.PostNotIn_post__not_in -- Exclude this order when checking for another order with the same transaction.
             'post__not_in'   => [ (int) $cart_order->id ],
             // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_query -- Querying by transaction meta key.
             'meta_query'     => [
@@ -160,6 +148,7 @@ trait PPCart_Public_Order_Stripe_Trait
 
         $text_fields = [
             'ppcart_temp_order_token',
+            'ppcart_access',
             'intent_id',
             'customer_id',
             'clientSecret',
