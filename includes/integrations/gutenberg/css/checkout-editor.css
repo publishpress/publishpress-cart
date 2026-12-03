@@ -369,3 +369,25 @@
 	justify-content: center;
 	width: 100%;
 }
+
+.ppcart-checkout-product-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 0;
+}
+
+.ppcart-checkout-product-row > .components-base-control {
+    flex: 0 1 auto;
+    min-width: 0;
+}
+
+.ppcart-checkout-product-row > .components-base-control,
+.ppcart-checkout-product-row .components-base-control__field {
+    margin-bottom: 0;
+}
+
+.ppcart-checkout-product-row__link {
+    flex: 0 0 auto;
+    max-width: 45%;
+}

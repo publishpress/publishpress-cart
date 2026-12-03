@@ -940,6 +940,9 @@ function Edit( props ) {
 		() => products.find( ( product ) => String( product.id ) === String( previewProductId ) ),
 		[ products, previewProductId ]
 	);
+	const settingsUrl = isCartSource
+		? config.cartSettingsUrl
+		: selectedProductId && selectedProduct?.editUrl;
 	const effectiveTemplate =
 		attributes.template || selectedProduct?.defaultTemplate || 'normal';
 	const sectionAvailability = useMemo( () => {
@@ -1040,9 +1043,12 @@ function Edit( props ) {
 							{ __( 'Products could not be loaded.', 'publishpress-cart' ) }
 						</Notice>
 					) }
-					<PanelRow>
+					<label className="components-base-control__label" htmlFor={ `ppcart-checkout-product-${ props.clientId }` }>
+						{ __( 'Product', 'publishpress-cart' ) }
+					</label>
+					<div className="ppcart-checkout-product-row">
 						<SelectControl
-							label={ __( 'Product', 'publishpress-cart' ) }
+							id={ `ppcart-checkout-product-${ props.clientId }` }
 							value={ attributes.pid || '' }
 							options={ getProductOptions( products, isLoadingProducts ) }
 							onChange={ ( value ) =>
@@ -1052,14 +1058,21 @@ function Edit( props ) {
 										: { pid: value, plan: '' }
 								)
 							}
-							help={
-								isCartSource
-									? __( 'This form pays for the shopping cart. Shop & Cart settings control its fields.', 'publishpress-cart' )
-									: undefined
-							}
 							__nextHasNoMarginBottom
 						/>
-					</PanelRow>
+						{ settingsUrl && (
+							<a className="ppcart-checkout-product-row__link" href={ settingsUrl } target="_blank" rel="noopener noreferrer">
+								{ isCartSource
+									? __( 'Cart settings', 'publishpress-cart' )
+									: __( 'Edit product', 'publishpress-cart' ) }
+							</a>
+						) }
+					</div>
+					{ isCartSource && (
+						<p className="components-base-control__help">
+							{ __( 'This form pays for the shopping cart. Shop & Cart settings control its fields.', 'publishpress-cart' ) }
+						</p>
+					) }
 					{ ! isCartSource && planOptions.length > 1 && (
 						<PanelRow>
 							<SelectControl
