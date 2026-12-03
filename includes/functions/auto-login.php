@@ -1,15 +1,12 @@
 <?php
 
-if (! defined('ABSPATH')) {
-    exit;
-}
+defined('ABSPATH') || exit;
 
 /**
  * Auto-login after purchase.
  *
  * A buyer is logged in only when all of these hold:
- * - auto-login was requested at checkout (form flag `ppcart-auto-login`,
- *   stored on the order as `auto_login`, or the product `autologin` setting);
+ * - the merchant enabled auto-login for the product on the order;
  * - the account was created by this order (`auto_login_user` order meta),
  *   so buying with someone else's email never logs into their account;
  * - the account has no privileged role;
@@ -29,14 +26,15 @@ if (! function_exists('ppcart_request_wants_auto_login')) {
     function ppcart_request_wants_auto_login()
     {
         // phpcs:ignore WordPress.Security.NonceVerification.Missing -- Read-only flag; callers verify the checkout request.
-        return isset($_POST['ppcart-auto-login']) && '' !== (string) $_POST['ppcart-auto-login'] && '0' !== (string) $_POST['ppcart-auto-login'];
+        $flag = isset($_POST['ppcart-auto-login']) ? sanitize_text_field(wp_unslash($_POST['ppcart-auto-login'])) : '';
+
+        return '' !== $flag && '0' !== $flag;
     }
 }
 
 if (! function_exists('ppcart_remember_auto_login_request')) {
     /**
-     * Store the checkout auto-login flag on the order, for flows that finish
-     * on a later request (PayPal return, upsell steps).
+     * Store the checkout preference for integrations that read the order flag.
      *
      * @param int $order_id Order post ID.
      * @return void
@@ -44,7 +42,7 @@ if (! function_exists('ppcart_remember_auto_login_request')) {
     function ppcart_remember_auto_login_request($order_id)
     {
         $order_id = absint($order_id);
-        if ($order_id && ppcart_request_wants_auto_login()) {
+        if ($order_id && ppcart_request_wants_auto_login() && ppcart_order_wants_auto_login($order_id)) {
             ppcart_update_post_meta($order_id, 'auto_login', 1);
         }
     }
@@ -52,10 +50,10 @@ if (! function_exists('ppcart_remember_auto_login_request')) {
 
 if (! function_exists('ppcart_order_wants_auto_login')) {
     /**
-     * Whether auto-login was requested for this order.
+     * Whether the merchant enabled auto-login for the product on this order.
      *
      * @param int         $order_id Order post ID.
-     * @param object|null $product  Product set up with ppcart_setup_product(), if loaded.
+     * @param object|null $product  Retained for compatibility with existing callers.
      * @return bool
      */
     function ppcart_order_wants_auto_login($order_id, $product = null)
@@ -65,17 +63,23 @@ if (! function_exists('ppcart_order_wants_auto_login')) {
             return false;
         }
 
-        if (ppcart_request_wants_auto_login() || ppcart_get_post_meta($order_id, 'auto_login', true)) {
-            return true;
-        }
-
-        if (is_object($product) && ! empty($product->autologin)) {
-            return true;
-        }
-
         $product_id = absint(ppcart_get_post_meta($order_id, 'product_id', true));
+        if (! $product_id) {
+            return false;
+        }
 
-        return $product_id && (bool) ppcart_get_post_meta($product_id, 'autologin', true);
+        if (ppcart_get_post_meta($product_id, 'autologin', true)) {
+            return true;
+        }
+
+        $fields = ppcart_get_post_meta($product_id, 'custom_fields', true);
+        foreach ((array) $fields as $field) {
+            if ('password' === ($field['field_type'] ?? '') && ! empty($field['field_autologin'])) {
+                return true;
+            }
+        }
+
+        return false;
     }
 }
 
