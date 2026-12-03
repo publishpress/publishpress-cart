@@ -1,8 +1,6 @@
 <?php
 
-if (! defined('ABSPATH')) {
-    die;
-}
+defined('ABSPATH') || exit;
 
 /**
      * Returns the URL the Pro upsell links point to.
@@ -202,7 +200,7 @@ function ppcart_pro_locked_tabs()
     return (array) apply_filters(
         'ppcart_pro_locked_tabs',
         [
-            'tax'         => 'blur',
+            'tax'         => 'fields',
             'white_label' => 'fields',
             'affiliate'   => 'fields',
         ]
@@ -326,7 +324,17 @@ function ppcart_pro_locked_fields($context)
     ];
 
     $context = is_string($context) ? $context : '';
-    $list    = $fields[ $context ] ?? [];
+    if ('tax' === $context) {
+        $tax_fields = require PPCART_BASE_DIR . 'admin/settings/traits/options/tax-fields.php';
+        $fields['tax'] = array_map(
+            static fn (array $field): array => [
+                'label' => $field['label'],
+                'type'  => 'checkbox' === $field['type'] ? 'toggle' : $field['type'],
+            ],
+            $tax_fields['tax-setting']
+        );
+    }
+    $list = $fields[$context] ?? [];
 
     /**
      * Filters the locked Pro fields for a tab.
