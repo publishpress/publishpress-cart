@@ -1,8 +1,6 @@
 <?php
 
-if (! defined('ABSPATH')) {
-    exit;
-}
+defined('ABSPATH') || exit;
 
 class PPCart_Gutenberg_Assets
 {
@@ -116,7 +114,7 @@ class PPCart_Gutenberg_Assets
             self::CHECKOUT_EDITOR_STYLE_HANDLE,
             plugins_url('css/checkout-editor.css', $this->base_file),
             [ self::CHECKOUT_STYLE_HANDLE, self::CHECKOUT_PUBLIC_STYLE_HANDLE, self::SELECTIZE_STYLE_HANDLE, 'ppcart-shopping-cart' ],
-            PPCART_VERSION
+            $asset['version'] ?? PPCART_VERSION
         );
 
         if (function_exists('wp_set_script_translations')) {
@@ -194,6 +192,9 @@ class PPCart_Gutenberg_Assets
                 'restBase'         => '/publishpress-cart/v1',
                 'productPostTypes' => $this->checkout_renderer->get_product_post_types(),
                 'isPro'            => ppcart_is_pro() ? '1' : '0',
+                'cartSettingsUrl'  => current_user_can('manage_options')
+                    ? esc_url_raw(admin_url('admin.php?page=' . PPCart_Admin_Screens::PAGE_SETTINGS . '#shop_cart'))
+                    : '',
             ]
         );
     }

@@ -1,8 +1,6 @@
 <?php
 
-if (! defined('ABSPATH')) {
-    exit;
-}
+defined('ABSPATH') || exit;
 
 trait PPCart_Checkout_Renderer_Request
 {
@@ -62,6 +60,7 @@ trait PPCart_Checkout_Renderer_Request
                 'plans'               => $plans,
                 'sectionAvailability' => $this->get_product_section_availability($product->ID, $checkout_product, $plans),
                 'defaultTemplate'     => $this->get_product_default_template($product->ID),
+                'editUrl'             => get_edit_post_link($product->ID, 'raw') ?: '',
             ];
         }
 
