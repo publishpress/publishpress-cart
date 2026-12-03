@@ -57,6 +57,7 @@ trait PPCart_Public_Order_Stripe_Trait
         global $ppcart_stripe, $ppcart_currency;
 
         $stored_payment_id = is_string($cart_order->transaction_id) ? $cart_order->transaction_id : '';
+        $mode = ppcart_normalize_stripe_mode($ppcart_stripe['mode'] ?? '');
 
         if (
             ! $cart_order->id
@@ -64,6 +65,7 @@ trait PPCart_Public_Order_Stripe_Trait
             || ! is_string($intent_id)
             || 1 !== preg_match('/^pi_[A-Za-z0-9]+$/', $intent_id)
             || '' === $stored_payment_id
+            || (! empty($cart_order->gateway_mode) && $mode !== $cart_order->gateway_mode)
             || empty($ppcart_stripe['sk'])
         ) {
             return '';
@@ -75,7 +77,20 @@ trait PPCart_Public_Order_Stripe_Trait
             return '';
         }
 
-        if (! is_object($intent) || ! isset($intent->id) || $intent->id !== $intent_id) {
+        if (
+            ! is_object($intent)
+            || ! isset($intent->id, $intent->livemode)
+            || $intent->id !== $intent_id
+            || $intent->livemode !== ('live' === $mode)
+        ) {
+            return '';
+        }
+
+        $connect = ppcart_get_stripe_connect_config();
+        $destination = $connect['enabled'] && ! $connect['is_oauth_access_token_key']
+            ? $connect['destination']
+            : '';
+        if ($destination !== ($intent->transfer_data->destination ?? '')) {
             return '';
         }
 
@@ -110,16 +125,17 @@ trait PPCart_Public_Order_Stripe_Trait
 
         $currency = is_string($cart_order->currency) && '' !== $cart_order->currency ? $cart_order->currency : (string) $ppcart_currency;
 
+        $expected_amount = ppcart_price_in_cents($cart_order->amount, $currency);
         if (
             ! isset($intent->status, $intent->amount, $intent->currency)
             || strtolower((string) $intent->currency) !== strtolower($currency)
-            || (int) $intent->amount !== ppcart_price_in_cents($cart_order->amount, $currency)
+            || (int) $intent->amount !== $expected_amount
         ) {
             return '';
         }
 
         if ('succeeded' === $intent->status) {
-            return 'paid';
+            return isset($intent->amount_received) && (int) $intent->amount_received === $expected_amount ? 'paid' : '';
         }
 
         return in_array($intent->status, [ 'processing', 'requires_capture' ], true) ? 'pending' : '';

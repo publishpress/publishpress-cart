@@ -22,6 +22,7 @@ if (! function_exists('ppcart_get_zero_decimal_currencies')) {
 if (! function_exists('ppcart_price_in_cents')) {
     require_once PPCART_PLUGIN_ROOT . 'includes/functions/prices-and-marketing.php';
 }
+require_once PPCART_PLUGIN_ROOT . 'includes/class-ppcart-feature-support.php';
 require_once PPCART_PLUGIN_ROOT . 'public/controllers/order/traits/trait-ppcart-public-order-stripe.php';
 
 class StripeOrderStatusProofHarness
@@ -110,7 +111,13 @@ class StripeOrderStatusProofTest extends Unit
                     return [ '{"error":{"message":"No such payment_intent"}}', 404, [] ];
                 }
 
-                return [ json_encode([ 'id' => $id, 'object' => 'payment_intent' ] + $this->intents[ $id ]), 200, [] ];
+                $intent = $this->intents[$id];
+                $intent += [
+                    'livemode' => false,
+                    'amount_received' => 'succeeded' === $intent['status'] ? $intent['amount'] : 0,
+                ];
+
+                return [json_encode(['id' => $id, 'object' => 'payment_intent'] + $intent), 200, []];
             }
         });
     }
@@ -167,6 +174,19 @@ class StripeOrderStatusProofTest extends Unit
 
         $this->assertFalse($this->proves($this->order(10, [ 'amount' => '490.00' ]), 'pi_victim'));
         $this->assertFalse($this->proves($this->order(10, [ 'currency' => 'EUR' ]), 'pi_victim'));
+    }
+
+    public function test_a_succeeded_intent_must_match_received_amount_and_mode(): void
+    {
+        $this->intents['pi_victim']['status'] = 'succeeded';
+        $this->intents['pi_victim']['amount_received'] = 2500;
+
+        $this->assertFalse($this->proves($this->order(10), 'pi_victim'));
+
+        $this->intents['pi_victim']['amount_received'] = 4900;
+        $this->intents['pi_victim']['livemode'] = true;
+
+        $this->assertFalse($this->proves($this->order(10), 'pi_victim'));
     }
 
     public function test_an_order_the_charge_webhook_settled_first_is_still_proven_by_its_intent(): void

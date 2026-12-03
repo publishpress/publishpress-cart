@@ -44,6 +44,12 @@ class StripeOrderStatusProofTest extends WPTestCase
                     'pi_victimunpaid' => 'requires_payment_method',
                     'pi_victimpaid'   => 'succeeded',
                     'pi_attackerpaid' => 'succeeded',
+                    'pi_partial'      => 'succeeded',
+                    'pi_wrongmode'    => 'succeeded',
+                    'pi_wrongamount'  => 'succeeded',
+                    'pi_wrongcurrency' => 'succeeded',
+                    'pi_wrongmerchant' => 'succeeded',
+                    'pi_processing'   => 'processing',
                 ];
                 $id = basename((string) parse_url($absUrl, PHP_URL_PATH));
 
@@ -56,8 +62,11 @@ class StripeOrderStatusProofTest extends WPTestCase
                         'id'       => $id,
                         'object'   => 'payment_intent',
                         'status'   => $intents[ $id ],
-                        'amount'   => 4900,
-                        'currency' => 'usd',
+                        'amount'   => 'pi_wrongamount' === $id ? 5000 : 4900,
+                        'amount_received' => 'pi_partial' === $id ? 2500 : 4900,
+                        'currency' => 'pi_wrongcurrency' === $id ? 'eur' : 'usd',
+                        'livemode' => 'pi_wrongmode' === $id,
+                        'transfer_data' => 'pi_wrongmerchant' === $id ? ['destination' => 'acct_other'] : null,
                     ]),
                     200,
                     [],
@@ -115,6 +124,24 @@ class StripeOrderStatusProofTest extends WPTestCase
         $this->assertSame($error, $this->updateOrderStatus($orderId, 'pi_attackerpaid', $access));
     }
 
+    public function test_authorized_checkout_waits_for_matching_settled_funds(): void
+    {
+        foreach (['pi_victimunpaid', 'pi_partial', 'pi_wrongmode', 'pi_wrongamount', 'pi_wrongcurrency', 'pi_wrongmerchant'] as $intentId) {
+            // Reuse the unpaid order created by setUp so the test isolates each payment check.
+            $orderId = 'pi_victimunpaid' === $intentId ? $this->victimOrderId : $this->createOrder($intentId);
+            $access = \PPCart_Order::ensure_invoice_access_token($orderId);
+            $response = $this->updateOrderStatus($orderId, $intentId, $access);
+
+            $this->assertFalse($response['success'], $intentId);
+            $this->assertSame('pending-payment', (new \PPCart_Order($orderId))->status, $intentId);
+        }
+
+        $orderId = $this->createOrder('pi_processing');
+        $access = \PPCart_Order::ensure_invoice_access_token($orderId);
+        $this->assertSame($orderId, (int) $this->updateOrderStatus($orderId, 'pi_processing', $access)['order_id']);
+        $this->assertSame('pending-payment', (new \PPCart_Order($orderId))->status);
+    }
+
     private function createOrder(string $intentId): int
     {
         $orderId = (int) wp_insert_post(
@@ -125,6 +152,7 @@ class StripeOrderStatusProofTest extends WPTestCase
             ]
         );
         ppcart_update_post_meta($orderId, 'pay_method', 'stripe');
+        ppcart_update_post_meta($orderId, 'gateway_mode', 'test');
         ppcart_update_post_meta($orderId, 'status', 'pending-payment');
         ppcart_update_post_meta($orderId, 'transaction_id', $intentId);
         ppcart_update_post_meta($orderId, 'amount', '49.00');
