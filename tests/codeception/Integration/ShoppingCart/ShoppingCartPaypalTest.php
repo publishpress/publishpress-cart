@@ -186,6 +186,45 @@ class ShoppingCartPaypalTest extends ShoppingCartTestCase
         $this->assertPaidOnce($checkout['order_id']);
     }
 
+    public function test_rest_webhook_requires_the_registered_signature_before_dispatch(): void
+    {
+        $checkout = $this->checkout();
+        $order_id = $checkout['paypal']['orderId'];
+        $this->remote[$order_id] = $this->paidResource($this->remote[$order_id]);
+
+        $webhook_id = 'WH-CART-FIXTURE';
+        $cert_url = 'https://api.sandbox.paypal.com/v1/notifications/certs/CERT-CART-FIXTURE';
+        $key = openssl_pkey_new(['private_key_type' => OPENSSL_KEYTYPE_RSA, 'private_key_bits' => 2048]);
+        $this->assertNotFalse($key);
+        update_option('_ppcart_paypal_sandbox_webhook_id', $webhook_id);
+        set_transient('ppcart_pp_wh_certs_sandbox', [$cert_url => openssl_pkey_get_details($key)['key']], DAY_IN_SECONDS);
+
+        $body = wp_json_encode([
+            'id' => 'WH-CART-PAYMENT-FIXTURE',
+            'event_type' => 'PAYMENT.CAPTURE.COMPLETED',
+            'resource' => ['supplementary_data' => ['related_ids' => ['order_id' => $order_id]]],
+        ]);
+        $time = gmdate('Y-m-d\TH:i:s\Z');
+        $signature = '';
+        $message = implode('|', ['TRANSMISSION-FIXTURE', $time, $webhook_id, sprintf('%u', crc32($body))]);
+        $this->assertTrue(openssl_sign($message, $signature, $key, OPENSSL_ALGO_SHA256));
+
+        $headers = [
+            'HTTP_PAYPAL_AUTH_ALGO' => 'SHA256withRSA',
+            'HTTP_PAYPAL_CERT_URL' => $cert_url,
+            'HTTP_PAYPAL_TRANSMISSION_ID' => 'TRANSMISSION-FIXTURE',
+            'HTTP_PAYPAL_TRANSMISSION_SIG' => base64_encode($signature),
+            'HTTP_PAYPAL_TRANSMISSION_TIME' => $time,
+        ];
+
+        $this->assertSame(401, \PPCart_Paypal_Webhook::receive($body, []));
+        $this->assertSame(401, \PPCart_Paypal_Webhook::receive($body . ' ', $headers));
+        $this->assertSame('pending-payment', (new \PPCart_Order($checkout['order_id']))->status);
+        $this->assertSame(200, \PPCart_Paypal_Webhook::receive($body, $headers));
+        $this->assertSame(200, \PPCart_Paypal_Webhook::receive($body, $headers));
+        $this->assertPaidOnce($checkout['order_id']);
+    }
+
     /** @test-id IT-457 */
     public function test_IT_457_webhook_reconcile_and_refund_sync_handle_a_cart_order_without_product_meta(): void
     {

@@ -1,16 +1,12 @@
 <?php
 
-if (! defined('ABSPATH')) {
-    exit;
-}
+defined('ABSPATH') || exit;
 
 /**
  * Routes PayPal REST webhook events to the sync classes.
  *
- * The event body is never trusted for state. It only names a resource; the
- * sync reads that resource from PayPal. Unknown ids get 200 and no work, and
- * one id is handled at most once per 30 seconds, which bounds what a forged
- * request can make the site do.
+ * Public notifications are verified before resource reconciliation.
+ * The sync reads authoritative payment state from PayPal.
  *
  * @package PPCart
  * @subpackage PPCart/public
@@ -18,6 +14,58 @@ if (! defined('ABSPATH')) {
 class PPCart_Paypal_Webhook
 {
     private const THROTTLE_SECONDS = 30;
+
+    public const MAX_BODY_BYTES = 65536;
+
+    public static function receive(string $body, array $headers): int
+    {
+        if (strlen($body) > self::MAX_BODY_BYTES) {
+            return 413;
+        }
+
+        $event = json_decode($body, true, 32);
+        if (! is_array($event) || ! is_string($event['event_type'] ?? null)) {
+            return 400;
+        }
+
+        $resource = $event['resource'] ?? [];
+        if (! is_array($resource) || null === self::target($event['event_type'], $resource)) {
+            return 200;
+        }
+
+        $event_id = $event['id'] ?? '';
+        if (! is_string($event_id) || 1 !== preg_match('/\A[A-Za-z0-9-]{1,128}\z/', $event_id)) {
+            return 400;
+        }
+
+        $mode = PPCart_Paypal_Rest_Client::current_mode();
+        $status = PPCart_Paypal_Webhook_Verifier::verify($body, $headers, $mode);
+        if (200 !== $status) {
+            return $status;
+        }
+
+        $event_key = 'ppcart_pp_wh_event_' . md5($mode . ':' . $event_id);
+        if (get_transient($event_key)) {
+            return 200;
+        }
+
+        // Count admitted events across all resource IDs in this mode.
+        $rate_key = 'ppcart_pp_wh_rate_' . $mode;
+        $minute = intdiv(time(), MINUTE_IN_SECONDS);
+        $rate = (array) get_transient($rate_key);
+        $count = ($rate['minute'] ?? null) === $minute ? (int) $rate['count'] : 0;
+        if ($count >= 120) {
+            return 503;
+        }
+        set_transient($rate_key, ['minute' => $minute, 'count' => $count + 1], MINUTE_IN_SECONDS);
+
+        $status = self::handle($event);
+        if (200 === $status) {
+            set_transient($event_key, 1, 4 * DAY_IN_SECONDS);
+        }
+
+        return $status;
+    }
 
     /**
      * @param array $event Decoded webhook event.
