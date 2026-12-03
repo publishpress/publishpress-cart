@@ -1,8 +1,6 @@
 <?php
 
-if (! defined('ABSPATH')) {
-    exit;
-}
+defined('ABSPATH') || exit;
 
 $options = [
     'settings' => [
@@ -77,6 +75,7 @@ $options = [
                 'id'            => '_ppcart_myaccount_page_id',
                 'value'         => '',
                 'selections'    => PPCart_Admin_Settings::get_pages(),
+                'page_select'   => true,
             ],
         ],
         'my-account-hide-free' => [

@@ -157,6 +157,20 @@ jQuery(document).on('change','.price',function(){
     }
 });
 jQuery(document).ready(function($){
+    $('.ppcart-settings-page-picker select').on('change', function () {
+        const picker = this.closest('.ppcart-settings-page-picker');
+        const link = picker.querySelector('.ppcart-settings-page-picker__view');
+
+        link.hidden = !/^[1-9]\d*$/.test(this.value);
+        if (link.hidden) {
+            link.removeAttribute('href');
+            return;
+        }
+
+        const url = new URL(picker.dataset.pageUrlBase);
+        url.searchParams.set('page_id', this.value);
+        link.href = url.href;
+    });
     function initPaymentMethodSubtabs() {
         var i18n = window.ppcart_admin_i18n || {};
         var paymentMethodLabels = {
