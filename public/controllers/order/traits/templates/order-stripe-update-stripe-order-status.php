@@ -1,8 +1,6 @@
 <?php
 
-if (! defined('ABSPATH')) {
-    exit;
-}
+defined('ABSPATH') || exit;
 
 
 $nonce = isset($_POST['ppcart-nonce']) && is_string($_POST['ppcart-nonce']) // phpcs:ignore WordPress.Security.NonceVerification.Missing -- Reading the nonce field for immediate verification.
@@ -31,46 +29,43 @@ $temp_token     = isset($post_data['ppcart_temp_order_token']) && is_string($pos
 $response = $this->sanitize_order_status_response();
 
 $response_order_id = isset($response['order_id']) ? absint($response['order_id']) : 0;
-if ($response_order_id && ppcart_order_is_shopping_cart(new PPCart_Order($response_order_id))) {
-    wp_send_json_error([ 'error' => __('Invalid Request', 'publishpress-cart') ]);
-}
-if ($response_order_id) {
-    $stored_temp_token = ppcart_get_post_meta($response_order_id, 'temp_order_token', true);
-    $response_has_temp_order = is_string($stored_temp_token) && '' !== $stored_temp_token;
-    $has_valid_response_token = $response_has_temp_order && $temp_order_id && $temp_order_id === $response_order_id && '' !== $temp_token && hash_equals($stored_temp_token, $temp_token);
-
-    if ($response_has_temp_order && ! $has_valid_response_token) {
-        wp_send_json_error([ 'error' => __('Invalid Request', 'publishpress-cart') ]);
-    }
-}
+$checkout_access = $response['ppcart_access'] ?? '';
+unset($response['ppcart_access']);
 
 if ($temp_order_id && $temp_order_id !== $response_order_id) {
-    wp_send_json_error([ 'error' => __('Invalid Request', 'publishpress-cart') ]);
+    wp_send_json_error(['error' => __('Invalid Request', 'publishpress-cart')]);
 }
 
 if (! $response_order_id) {
     wp_send_json($response);
 }
 
-// A finalized checkout has no temp token left; an open one must present it.
-if ($temp_order_id && ! $this->is_finalized_temp_order_response($temp_order_id, $response_order_id)) {
-    $stored_temp_token = ppcart_get_post_meta($temp_order_id, 'temp_order_token', true);
+$stored_temp_token = ppcart_get_post_meta($response_order_id, 'temp_order_token', true);
+$has_temp_order_access = $temp_order_id === $response_order_id
+    && is_string($stored_temp_token)
+    && '' !== $stored_temp_token
+    && hash_equals($stored_temp_token, $temp_token);
 
-    if (! is_string($stored_temp_token) || '' === $stored_temp_token || '' === $temp_token || ! hash_equals($stored_temp_token, $temp_token)) {
-        wp_send_json_error([ 'error' => __('Invalid Request', 'publishpress-cart') ]);
-    }
+$cart_order = new PPCart_Order($response_order_id);
+if (
+    ! $cart_order->id
+    || ppcart_order_is_shopping_cart($cart_order)
+    || (
+        ! $has_temp_order_access
+        && ! PPCart_Order::visitor_can_view($response_order_id)
+        && ! PPCart_Order::token_matches($response_order_id, $checkout_access)
+    )
+) {
+    wp_send_json_error(['error' => __('Invalid Request', 'publishpress-cart')]);
 }
 
-// The order is the caller's, and paid, only when Stripe says the PaymentIntent the
-// browser confirmed is this order's payment. Nothing below trusts paymentIntent[status].
+// Order access and payment verification are separate checks.
 $intent_id = isset($_POST['intent_id']) && is_string($_POST['intent_id']) // phpcs:ignore WordPress.Security.NonceVerification.Missing -- Nonce is verified at the top of this handler.
     ? sanitize_text_field(wp_unslash($_POST['intent_id'])) // phpcs:ignore WordPress.Security.NonceVerification.Missing -- Nonce is verified at the top of this handler.
     : '';
 if ('' === $intent_id && isset($payment_intent['id']) && is_string($payment_intent['id'])) {
     $intent_id = $payment_intent['id'];
 }
-
-$cart_order = new PPCart_Order($response_order_id);
 
 $payment_state = $this->stripe_payment_state_for_order($cart_order, $intent_id);
 
@@ -86,7 +81,5 @@ if ('paid' === $payment_state && ! in_array($cart_order->status, [ 'paid', 'comp
     ppcart_store_stripe_owned_record($cart_order);
 }
 $this->clear_temp_order_meta($response_order_id);
-
-$response['ppcart_access'] = PPCart_Order::ensure_invoice_access_token($response_order_id);
 
 wp_send_json($response);

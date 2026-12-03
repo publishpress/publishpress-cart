@@ -3206,6 +3206,7 @@
                     'paymentIntent': paymentIntent,
                     'action': 'ppcart_update_stripe_order_status',
                     'response': response,
+                    'token': response.ppcart_access || intent.ppcart_access || '',
                     'intent_id': intent.intent_id,
                     'ppcart-nonce': $('input[name=ppcart-nonce]').val()
                 };
@@ -3220,13 +3221,19 @@
                 }
                 $.post(ppcart.ajax, data, function(res) {
                     var response = ppcart_parse_json_response(res);
+                    if (response.error) {
+                        alert(response.error);
+                        $('#ppcart_card_button', '#' + wrap_id).find('span.text').text(originalText);
+                        $('#ppcart_card_button', '#' + wrap_id).removeClass('running').removeAttr('disabled');
+                        return;
+                    }
                     var form = document.getElementById(wrap_id);
                     form = form.getElementsByTagName('form')[0];
                     if ('undefined' !== typeof response.formAction) {
                         form.setAttribute('action', response.formAction);
                     }
                     var orderId = response.order_id || response.ppcart_order_id || response.ppcart_temp_order_id;
-                    ppcartAppendCheckoutCompletionFields(form, orderId, response.ppcart_access || intent.ppcart_access);
+                    ppcartAppendCheckoutCompletionFields(form, orderId, data.token);
                     var hiddenInput2 = document.createElement('input');
                     hiddenInput2.setAttribute('type', 'hidden');
                     hiddenInput2.setAttribute('name', 'intent_id');
@@ -3331,6 +3338,7 @@
                                 'paymentIntent': result.paymentIntent,
                                 'action': 'ppcart_update_stripe_order_status',
                                 'response': response,
+                                'token': response.ppcart_access || intent.ppcart_access || '',
                                 'intent_id': intent.intent_id,
                                 'ppcart-nonce': $('input[name=ppcart-nonce]').val(),
                             };
@@ -3344,19 +3352,26 @@
                                 data['ppcart-auto-login'] = 1;
                             }
                             $.post(ppcart.ajax, data, function(res) {
-                                //if (!isNaN(order_id)) {
-                                // Insert the token ID into the form so it gets submitted to the server
-                                if(isExpresspayment){
+                                var response = ppcart_parse_json_response(res);
+                                if (response.error) {
+                                    if (isExpresspayment) {
+                                        ev.complete('fail');
+                                    }
+                                    alert(response.error);
+                                    $('#ppcart_card_button', '#' + wrap_id).find('span.text').text(originalText);
+                                    $('#ppcart_card_button', '#' + wrap_id).removeClass('running').removeAttr('disabled');
+                                    return;
+                                }
+                                if (isExpresspayment) {
                                     ev.complete('success');
                                 }
-                                var response = ppcart_parse_json_response(res);
                                 var form = document.getElementById(wrap_id);
                                 form = form.getElementsByTagName('form')[0];
                                 if ('undefined' !== typeof response.formAction) {
                                     form.setAttribute('action', response.formAction);
                                 }
                                 var orderId = response.order_id || response.ppcart_order_id || response.ppcart_temp_order_id;
-                                ppcartAppendCheckoutCompletionFields(form, orderId, response.ppcart_access || intent.ppcart_access);
+                                ppcartAppendCheckoutCompletionFields(form, orderId, data.token);
                                 var hiddenInput2 = document.createElement('input');
                                 hiddenInput2.setAttribute('type', 'hidden');
                                 hiddenInput2.setAttribute('name', 'intent_id');

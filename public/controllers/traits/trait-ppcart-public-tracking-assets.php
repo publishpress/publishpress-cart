@@ -1,8 +1,6 @@
 <?php
 
-if (! defined('ABSPATH')) {
-    exit;
-}
+defined('ABSPATH') || exit;
 
 trait PPCart_Public_Tracking_Assets_Trait
 {
@@ -12,11 +10,13 @@ trait PPCart_Public_Tracking_Assets_Trait
             return;
         }
 
+        $script_version = filemtime(PPCART_BASE_DIR . 'public/js/ppcart-public.js');
+
         wp_register_script(
             'ppcart',
             PPCART_BASE_URL . 'public/js/ppcart-public.js',
             [ 'jquery' ],
-            $this->version,
+            $script_version ? (string) $script_version : $this->version,
             true
         );
     }
