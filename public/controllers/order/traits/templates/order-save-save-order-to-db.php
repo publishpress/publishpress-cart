@@ -1,8 +1,6 @@
 <?php
 
-if (! defined('ABSPATH')) {
-    exit;
-}
+defined('ABSPATH') || exit;
 
 
 global $ppcart_stripe, $ppcart_product, $ppcart_debug_logger;
@@ -69,6 +67,10 @@ if ($ppcart_order_post) {
     $intent_id    = isset($post_data['intent_id']) && is_string($post_data['intent_id']) ? sanitize_text_field($post_data['intent_id']) : '';
     $ppcart_temp_order_token = ppcart_filter_input(INPUT_POST, 'ppcart_temp_order_token', FILTER_SANITIZE_FULL_SPECIAL_CHARS);
     $ppcart_temp_order_token = is_string($ppcart_temp_order_token) ? sanitize_text_field($ppcart_temp_order_token) : '';
+
+    if (! $ppcart_temp_order_id && ! ppcart_checkout_product_is_accessible($ppcart_product_id)) {
+        wp_send_json_error(['error' => __('This product is unavailable for checkout.', 'publishpress-cart')]);
+    }
 
     $ppcart_debug_logger->log_event(
         'checkout.order.submitted',

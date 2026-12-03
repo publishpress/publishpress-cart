@@ -1,8 +1,6 @@
 <?php
 
-if (! defined('ABSPATH')) {
-    exit;
-}
+defined('ABSPATH') || exit;
 
 
 global $ppcart_stripe, $ppcart_currency, $ppcart_product, $ppcart_debug_logger;
@@ -42,6 +40,10 @@ if (! $this->is_connect_destination_configured()) {
     wp_send_json_error(['error' => $this->get_connect_configuration_error_message()]);
 }
 
+if (! ppcart_checkout_product_is_accessible($ppcart_product_id)) {
+    wp_send_json_error(['error' => __('This product is unavailable for checkout.', 'publishpress-cart')]);
+}
+
 // setup product info
 $ppcart_product = ppcart_setup_product($ppcart_product_id);
 
@@ -56,6 +58,11 @@ $posted_values = ppcart_parse_checkout_request(null, $ppcart_product);
 // No Stripe customer, PaymentIntent or order exists until the buyer clicks Pay,
 // so a visitor who leaves the page leaves nothing behind in Stripe.
 if ($pe_deferred) {
+    $option_id = sanitize_text_field($posted_values['ppcart_product_option'] ?? '');
+    if (! ppcart_plan($option_id)) {
+        wp_send_json_error(['error' => __('This payment plan is unavailable for checkout.', 'publishpress-cart')]);
+    }
+
     $ppcart_order = new PPCart_Order();
     $ppcart_order->load_from_post();
     $ppcart_order = apply_filters('ppcart_after_order_load_from_post', $ppcart_order);
