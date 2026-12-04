@@ -343,7 +343,7 @@ function ppcart_do_2step_checkout_form_open($post_id)
     $step_one_subheading = ppcart_checkout_text_setting('twoStepTabOneSubheading', $ppcart_product->twostep_subhead_1);
     $step_two_subheading = ppcart_checkout_text_setting('twoStepTabTwoSubheading', $ppcart_product->twostep_subhead_2);
     ?>
-    <div id="ppcart-payment-form-<?php echo esc_attr($ppcart_product->ID . '-' . $ppcart_uid); ?>" class="ppcart-form-wrap">
+    <div id="ppcart-payment-form-<?php echo esc_attr($ppcart_product->ID . '-' . $ppcart_uid); ?>" class="ppcart-form-wrap" data-stripe-experience="<?php echo esc_attr(ppcart_get_product_stripe_checkout_experience((int) $ppcart_product->ID)); ?>">
         <nav class="ppcart-embed-checkout-form-nav ppcart-border-none" aria-label="<?php esc_attr_e('Checkout steps', 'publishpress-cart'); ?>">
             <ul class="ppcart-checkout-form-steps">
                 <li class="steps step-one ppcart-current">
