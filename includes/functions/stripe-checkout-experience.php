@@ -41,11 +41,6 @@ function ppcart_product_stripe_express_payment(int $product_id): bool
 add_filter('ppcart_show_orderbump', 'ppcart_stripe_checkout_show_order_bumps', 999, 2);
 add_filter('ppcart_show_orderbumps', 'ppcart_stripe_checkout_show_order_bumps', 999, 2);
 
-/**
- * @param mixed $show Whether to show order bumps.
- * @param int $product_id Product post ID.
- * @return mixed
- */
 function ppcart_stripe_checkout_show_order_bumps($show, $product_id)
 {
     return 'hosted' === ppcart_get_product_stripe_checkout_experience((int) $product_id) ? false : $show;
@@ -53,12 +48,6 @@ function ppcart_stripe_checkout_show_order_bumps($show, $product_id)
 
 add_filter('ppcart_checkout_block_sections', 'ppcart_stripe_checkout_block_sections', 20, 3);
 
-/**
- * @param array $sections Checkout block section availability.
- * @param int $product_id Product post ID.
- * @param object|null $product Checkout product.
- * @return array
- */
 function ppcart_stripe_checkout_block_sections($sections, $product_id, $product = null)
 {
     if ('hosted' === ppcart_get_product_stripe_checkout_experience((int) $product_id)) {
@@ -68,9 +57,6 @@ function ppcart_stripe_checkout_block_sections($sections, $product_id, $product 
     return $sections;
 }
 
-/**
- * @return string Limitations of Stripe-hosted checkout.
- */
 function ppcart_stripe_hosted_checkout_warning(): string
 {
     return __('Offers during checkout and one-click upsells/downsells are not available in this mode. Coupons continue to work.', 'publishpress-cart');
