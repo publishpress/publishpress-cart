@@ -4,6 +4,12 @@ if (! defined('ABSPATH')) {
     exit;
 }
 
+global $ppcart_stripe;
+
+if (! is_array($ppcart_stripe) || '1' != get_option('_ppcart_stripe_enable')) {
+    return [];
+}
+
 return [
     [
         'class' => 'widefat',

@@ -16,6 +16,10 @@ $default_product_setting_tabs = [
     'integrations'   => __('Integrations', 'publishpress-cart'),
 ];
 
+if (empty($this->payments)) {
+    unset($default_product_setting_tabs['payments']);
+}
+
 $product_setting_tabs = apply_filters('ppcart_product_setting_tabs', $default_product_setting_tabs);
 if (! is_array($product_setting_tabs) || [] === $product_setting_tabs) {
     $product_setting_tabs = $default_product_setting_tabs;
