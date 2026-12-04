@@ -32,29 +32,7 @@ if ($origin && $origin !== get_site_url()) {
 $payment_intent_id = self::get_stripe_resource_id_from(self::get($session, 'payment_intent', ''));
 $subscription_id   = self::get_stripe_resource_id_from(self::get($session, 'subscription', ''));
 
-$payload  = get_transient('ppcart_hosted_session_' . sanitize_key($session_id));
-$order_id = 0;
-
-if (is_array($payload) && ! empty($payload['order_id'])) {
-    $order_id = absint($payload['order_id']);
-}
-
-if (! $order_id) {
-    $order_id = absint(self::metadata($session, 'ppcart_order_id', 0));
-}
-
-$cart_order = false;
-if ($order_id) {
-    $cart_order = new PPCart_Order($order_id);
-    if (! $cart_order->id) {
-        $cart_order = false;
-    }
-}
-
-// Fallback: match by payment intent id when the payload is gone.
-if (! $cart_order && $payment_intent_id) {
-    $cart_order = PPCart_Order::get_by_trans_id($payment_intent_id);
-}
+$cart_order = self::find_checkout_session_order($session);
 
 if (! $cart_order || ! $cart_order->id) {
     self::record_webhook_log(
@@ -76,6 +54,20 @@ if ('paid' === $cart_order->payment_status && 'paid' === $cart_order->status) {
         $event,
         'ignored',
         'Checkout session already reconciled for this order.',
+        [
+            'session_id' => $session_id,
+            'order_id'   => (int) $cart_order->id,
+        ]
+    );
+    return $cart_order;
+}
+
+// A delayed method (Multibanco, SEPA Debit, Boleto) completes the session before the money arrives.
+if ('unpaid' === self::get($session, 'payment_status', '')) {
+    self::record_webhook_log(
+        $event,
+        'ignored',
+        'Checkout session is complete but not paid yet; the order stays pending.',
         [
             'session_id' => $session_id,
             'order_id'   => (int) $cart_order->id,

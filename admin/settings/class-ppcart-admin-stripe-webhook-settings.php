@@ -190,6 +190,9 @@ class PPCart_Admin_Stripe_Webhook_Settings
             // Finalizes hosted-checkout orders; charge.succeeded cannot match them
             // because the pending order has no transaction id yet.
             'checkout.session.completed',
+            // A delayed payment method settles or fails after the session completes.
+            'checkout.session.async_payment_succeeded',
+            'checkout.session.async_payment_failed',
             'invoice.payment_failed',
             'invoice.payment_succeeded',
             'invoice.marked_uncollectible',
