@@ -40,7 +40,7 @@ trait PPCart_Product_Metaboxes_Sales_Fields_Trait
 
     private function get_sales_payment_fields($post_id)
     {
-        $payments = [];
+        $payments = include __DIR__ . '/../field-groups/sales-payment-fields.php';
         return apply_filters('ppcart_product_payments_fields', $payments, $post_id);
     }
 

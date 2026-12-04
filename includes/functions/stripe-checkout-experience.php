@@ -67,3 +67,11 @@ function ppcart_stripe_checkout_block_sections($sections, $product_id, $product 
 
     return $sections;
 }
+
+/**
+ * @return string Limitations of Stripe-hosted checkout.
+ */
+function ppcart_stripe_hosted_checkout_warning(): string
+{
+    return __('Offers during checkout and one-click upsells/downsells are not available in this mode. Coupons continue to work.', 'publishpress-cart');
+}

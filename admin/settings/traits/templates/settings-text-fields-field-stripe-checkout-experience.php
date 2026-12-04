@@ -24,7 +24,7 @@ $options = [
     'hosted'  => [
         'label'       => esc_html__('Stripe-hosted page', 'publishpress-cart'),
         'description' => esc_html__('Redirects customers to a Stripe-hosted payment page. Most payment methods available (Klarna, Cash App Pay, and more via your Stripe dashboard).', 'publishpress-cart'),
-        'warning'     => esc_html__('Offers during checkout and one-click upsells/downsells are not available in this mode. Coupons continue to work.', 'publishpress-cart'),
+        'warning'     => ppcart_stripe_hosted_checkout_warning(),
     ],
 ];
 

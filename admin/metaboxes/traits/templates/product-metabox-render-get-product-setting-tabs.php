@@ -9,6 +9,7 @@ $default_product_setting_tabs = [
     'general'        => __('General', 'publishpress-cart'),
     'pricing'        => __('Pricing', 'publishpress-cart'),
     'access'         => __('Availability', 'publishpress-cart'),
+    'payments'       => __('Payments', 'publishpress-cart'),
     'fields'         => __('Checkout form', 'publishpress-cart'),
     'confirmation'   => __('Confirmation', 'publishpress-cart'),
     'notifications'  => __('Emails', 'publishpress-cart'),
