@@ -11,6 +11,8 @@ body.ppcart-welcome-screen {
 .ppcart-welcome-screen #wpadminbar,
 .ppcart-welcome-screen #wpfooter,
 .ppcart-welcome-screen #screen-meta-links,
+.ppcart-welcome-screen #ppcart-pp-admin-footer,
+.ppcart-welcome-screen #wpcontent > .pp-version-notice-bold-purple,
 .ppcart-welcome-screen #wpbody-content > .notice,
 .ppcart-welcome-screen #wpbody-content > .updated,
 .ppcart-welcome-screen #wpbody-content > .error {
@@ -30,7 +32,7 @@ body.ppcart-welcome-screen {
     padding-top: 0;
 }
 
-.ppcart-welcome-screen #wpbody-content {
+body.ppcart-welcome-screen.ppcart-admin-page #wpbody-content {
     padding-bottom: 0;
 }
 
