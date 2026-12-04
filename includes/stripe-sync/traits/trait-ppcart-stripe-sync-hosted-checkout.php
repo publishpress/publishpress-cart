@@ -21,6 +21,47 @@ trait PPCart_Stripe_Sync_Hosted_Checkout_Trait
     }
 
     /**
+     * Mark the pending order as failed when a delayed payment method does not pay. Idempotent.
+     *
+     * @param object|array $session Stripe Checkout Session resource.
+     * @param object|null  $event   Source webhook event.
+     * @return PPCart_Order|false
+     */
+    public static function sync_checkout_session_async_payment_failed($session, $event = null)
+    {
+        $__ppcart_template_result = include __DIR__ . '/templates/stripe-sync-hosted-checkout-sync-checkout-session-async-payment-failed.php';
+        return 1 === $__ppcart_template_result ? null : $__ppcart_template_result;
+    }
+
+    /**
+     * Find the local order that a Checkout Session was created for.
+     *
+     * @param object|array $session Stripe Checkout Session resource.
+     * @return PPCart_Order|false
+     */
+    private static function find_checkout_session_order($session)
+    {
+        $payload  = get_transient('ppcart_hosted_session_' . sanitize_key((string) self::get($session, 'id', '')));
+        $order_id = (is_array($payload) && ! empty($payload['order_id'])) ? absint($payload['order_id']) : 0;
+
+        if (! $order_id) {
+            $order_id = absint(self::metadata($session, 'ppcart_order_id', 0));
+        }
+
+        if ($order_id) {
+            $cart_order = new PPCart_Order($order_id);
+            if ($cart_order->id) {
+                return $cart_order;
+            }
+        }
+
+        // Fallback: match by payment intent id when the payload is gone.
+        $payment_intent_id = self::get_stripe_resource_id_from(self::get($session, 'payment_intent', ''));
+
+        return $payment_intent_id ? PPCart_Order::get_by_trans_id($payment_intent_id) : false;
+    }
+
+    /**
      * Create (or update) the local subscription record behind a completed hosted
      * Checkout Session and link it to its first order. Idempotent.
      *
