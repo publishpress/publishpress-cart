@@ -205,7 +205,7 @@ foreach ($metas as $meta) {
     } elseif ('html' !== $field_type) {
         $posted_value = isset($_POST[$name]) && is_scalar($_POST[$name]) ? wp_unslash($_POST[$name]) : null;
         $new_value = $this->sanitize_local_field($field_type, $posted_value);
-        if ('_ppcart_stripe_experience' === $name && (! is_string($new_value) || ! isset(ppcart_stripe_checkout_experience_labels()[$new_value]))) {
+        if ('_ppcart_stripe_experience' === $name && (! is_string($posted_value) || ! isset(ppcart_stripe_checkout_experience_labels()[$posted_value]))) {
             $new_value = '';
         }
         if (null === $new_value || '' === $new_value) {
