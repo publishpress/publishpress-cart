@@ -24,13 +24,6 @@ final class PPCart_Welcome_Steps
                 'save' => [PPCart_Welcome_Pages::class, 'save'],
                 'primary' => PPCart_Welcome_Pages::missing() ? __('Create pages', 'publishpress-cart') : __('Continue', 'publishpress-cart'),
             ],
-            'plugins' => [
-                'label' => __('Plugins', 'publishpress-cart'),
-                'visible' => $branded,
-                'template' => 'plugins.php',
-                'art' => false,
-                'primary' => __('Continue', 'publishpress-cart'),
-            ],
             'finish' => [
                 'label' => __('Finish', 'publishpress-cart'),
                 'visible' => true,

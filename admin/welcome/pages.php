@@ -24,4 +24,3 @@ defined('ABSPATH') || exit;
         </li>
     <?php endforeach; ?>
 </ul>
-<p class="ppcart-welcome__help"><?php esc_html_e('An order confirmation page is also created if you do not have one.', 'publishpress-cart'); ?></p>

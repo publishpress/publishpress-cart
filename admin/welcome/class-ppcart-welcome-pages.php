@@ -11,6 +11,7 @@ final class PPCart_Welcome_Pages
             'cart' => ['dashicons-cart', __('Customers review what they selected.', 'publishpress-cart')],
             'checkout' => ['dashicons-money-alt', __('Customers enter their details and pay.', 'publishpress-cart')],
             'account' => ['dashicons-admin-users', __('Customers find their orders and downloads.', 'publishpress-cart')],
+            'confirmation' => ['dashicons-yes-alt', __('Customers see this page after they pay.', 'publishpress-cart')],
         ];
         $rows = [];
         foreach ((new PPCart_Shopping_Cart_Settings())->page_options() as $option => $page) {

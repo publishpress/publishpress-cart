@@ -310,40 +310,6 @@
     list-style: none;
 }
 
-.ppcart-welcome__rows--grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
-}
-
-.ppcart-welcome__row img.ppcart-welcome__icon {
-    border-radius: 6px;
-    background: none;
-}
-
-.ppcart-welcome__row .ppcart-welcome__ghost {
-    min-height: 34px;
-    padding: 5px 12px;
-}
-
-.ppcart-welcome__row .ppcart-welcome__ghost .dashicons {
-    width: 16px;
-    height: 16px;
-    font-size: 16px;
-}
-
-.ppcart-welcome__row .ppcart-welcome__ghost:disabled {
-    opacity: .6;
-    cursor: default;
-}
-
-.ppcart-welcome__row .ppcart-welcome__plugin-status:empty {
-    display: none;
-}
-
-.ppcart-welcome__row .ppcart-welcome__plugin-status--error {
-    color: #b32d2e;
-}
-
 .ppcart-welcome__rows--links {
     margin-top: 26px;
     padding-top: 18px;
@@ -425,10 +391,6 @@ a.ppcart-welcome__row:hover {
 }
 
 @media (max-width: 900px) {
-    .ppcart-welcome__rows--grid {
-        grid-template-columns: minmax(0, 1fr);
-    }
-
     .ppcart-welcome__hero--art {
         grid-template-columns: minmax(0, 1fr);
     }
@@ -494,7 +456,6 @@ a.ppcart-welcome__row:hover {
     }
 
     .ppcart-welcome__row > a,
-    .ppcart-welcome__row > button,
     .ppcart-welcome__row > .dashicons-arrow-right-alt2 {
         grid-column: 2;
         justify-self: start;

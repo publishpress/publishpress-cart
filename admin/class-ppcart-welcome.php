@@ -58,7 +58,6 @@ class PPCart_Welcome
     public static function enqueue_styles()
     {
         wp_enqueue_style('ppcart-welcome', plugins_url('css/ppcart-welcome.css', __FILE__), ['dashicons'], PPCART_VERSION);
-        PPCart_Welcome_Plugins::enqueue();
     }
 
     public static function dashboard_url(): string
