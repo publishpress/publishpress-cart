@@ -59,6 +59,7 @@ class PPCart_Welcome
     {
         add_filter('admin_body_class', [self::class, 'body_class']);
         wp_enqueue_style('ppcart-welcome', plugins_url('css/ppcart-welcome.css', __FILE__), ['dashicons'], PPCART_VERSION);
+        PPCart_Welcome_Plugins::enqueue();
     }
 
     public static function body_class(string $classes): string
@@ -78,7 +79,7 @@ class PPCart_Welcome
 
     public static function save(): void
     {
-        if ('POST' !== filter_input(INPUT_SERVER, 'REQUEST_METHOD', FILTER_SANITIZE_FULL_SPECIAL_CHARS)) {
+        if ('POST' !== sanitize_text_field(wp_unslash($_SERVER['REQUEST_METHOD'] ?? ''))) {
             wp_die(esc_html__('Use the setup form to save this step.', 'publishpress-cart'), '', ['response' => 405]);
         }
         if (! ppcart_user_can('manager_option')) {
@@ -90,7 +91,7 @@ class PPCart_Welcome
         if (! isset($steps[$current]['save'])) {
             wp_die(esc_html__('This setup step cannot be saved.', 'publishpress-cart'), '', ['response' => 400]);
         }
-        $input = ['store_name' => sanitize_text_field(filter_input(INPUT_POST, 'store_name') ?: '')];
+        $input = ['store_name' => sanitize_text_field((string) filter_input(INPUT_POST, 'store_name'))];
         $result = call_user_func($steps[$current]['save'], $input);
         $ids = array_keys($steps);
         $position = array_search($current, $ids, true);

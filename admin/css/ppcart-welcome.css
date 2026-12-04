@@ -45,7 +45,7 @@ body.ppcart-welcome-screen {
     justify-content: center;
     min-height: 100vh;
     margin: 0;
-    padding: 36px 20px;
+    padding: 24px 20px;
 }
 
 .ppcart-welcome *,
@@ -326,6 +326,40 @@ body.ppcart-welcome-screen {
     background: #fcf0f1;
     color: #8a2424;
     overflow-wrap: anywhere;
+}
+
+.ppcart-welcome__plugin-heading {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.ppcart-welcome__plugin-heading input[type="checkbox"] {
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.ppcart-welcome__plugin-state {
+    flex-shrink: 0;
+    font-size: 12px;
+}
+
+.ppcart-welcome .ppcart-welcome__plugin-status {
+    color: #543caa;
+    overflow-wrap: anywhere;
+}
+
+.ppcart-welcome .ppcart-welcome__plugin-status--error {
+    color: #b32d2e;
+}
+
+.ppcart-welcome__install {
+    margin-top: 14px;
+}
+
+.ppcart-welcome button:disabled {
+    opacity: 0.55;
+    cursor: default;
 }
 
 @media (max-width: 600px) {

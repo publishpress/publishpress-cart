@@ -2,7 +2,10 @@
 
 defined('ABSPATH') || exit;
 
-$name = get_option('_ppcart_company_name', '') ?: get_bloginfo('name');
+$name = (string) get_option('_ppcart_company_name', '');
+if ('' === $name) {
+    $name = get_bloginfo('name');
+}
 $plugin_title = apply_filters('ppcart_plugin_title', __('PublishPress Cart', 'publishpress-cart'));
 ?>
 <h1 id="ppcart-welcome-title"><?php printf(esc_html__('Welcome to %s', 'publishpress-cart'), esc_html($plugin_title)); ?></h1>

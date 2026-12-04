@@ -2,6 +2,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 
 ## [Unreleased]
 
+- Added: Guide new store owners through naming their store, creating pages, migration, and optional PublishPress plugins in the welcome setup wizard, #1370.
 - Fixed: Serve Cart and fixture assets inside the disposable CI web root and verify asset responses before admin and checkout browser tests.
 - Added: Publish one locales archive from the plugin release and register the text domain, repository, and installed version with Hub (#594).
 - Fixed: Use the released shared language workflow and translation library 1.0.6 or newer, and register the Hub translation notice only on Cart admin screens without replacing other plugins' registrations.
