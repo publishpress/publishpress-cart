@@ -33,7 +33,7 @@ $ppcart_debug_logger->log_event(
     ]
 );
 
-if (empty($ppcart_stripe['is_hosted_checkout'])) {
+if ('hosted' !== ppcart_get_product_stripe_checkout_experience($ppcart_product_id)) {
     wp_send_json_error([ 'error' => __('Hosted Checkout is not enabled.', 'publishpress-cart') ]);
 }
 
@@ -44,6 +44,8 @@ if (! $this->is_connect_destination_configured()) {
 
 // setup product info
 $ppcart_product = ppcart_setup_product($ppcart_product_id);
+
+unset($_POST['ppcart-orderbump']);
 
 // Read only the checkout fields declared for this product; the nonce is verified above.
 $posted_values = ppcart_parse_checkout_request(null, $ppcart_product);
@@ -81,9 +83,6 @@ if (isset($posted_values['country'], $posted_values['address1'], $posted_values[
 
 $customer = $this->get_or_create_stripe_customer($stripe, $customer_args, $email);
 $_POST['customerId'] = $customer->id;
-
-// Neutralize bump data before load_from_post(); hosted mode doesn't support bumps.
-unset($_POST['ppcart-orderbump']);
 
 // setup order info
 $ppcart_order = new PPCart_Order();

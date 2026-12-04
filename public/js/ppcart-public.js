@@ -315,17 +315,30 @@
             return isNaN(amount) ? 0 : amount;
         }
 
+        function stripeExperience(form) {
+            var wrapper = typeof form === 'string'
+                ? $(form.charAt(0) === '#' ? form : '#' + form)
+                : $(form);
+            var experience = wrapper.closest('.ppcart-form-wrap').attr('data-stripe-experience');
+
+            if (experience === 'element' || experience === 'classic' || experience === 'hosted') {
+                return experience;
+            }
+
+            return ppcart.is_hosted_checkout ? 'hosted' : (ppcart.is_payment_element ? 'element' : 'classic');
+        }
+
         function isPreloadEligible(form, formId) {
             var method = $('[name="pay-method"]:checked', form).val();
             var amount = getCheckoutAmount(form);
 
             // Hosted Checkout redirects to Stripe; no local PaymentIntent to preload.
-            if (ppcart.is_hosted_checkout) {
+            if (stripeExperience(form) === 'hosted') {
                 return false;
             }
 
             // Payment Element mounts its own intent; the card preload path is unused here.
-            if (ppcart.is_payment_element) {
+            if (stripeExperience(form) === 'element') {
                 return false;
             }
 
@@ -547,7 +560,7 @@
             updateSubmitButtonState(form);
             schedulePaymentIntentPreload(form);
             // Payment Element: a stripe method needs a mounted element; mount it if switched to stripe.
-            if (ppcart.is_payment_element && $('[name="pay-method"]:checked', form).val() === 'stripe') {
+            if (stripeExperience(form) === 'element' && $('[name="pay-method"]:checked', form).val() === 'stripe') {
                 schedulePaymentElementRefresh(form);
             }
         });
@@ -575,7 +588,7 @@
             // Refresh the order summary and total for the newly selected plan.
             update_form(form);
             // Plan switch can change intent type/amount; refresh the element.
-            if (ppcart.is_payment_element) {
+            if (stripeExperience(form) === 'element') {
                 schedulePaymentElementRefresh(form);
             }
         });
@@ -770,7 +783,7 @@
                     clearPreparedPaymentIntent(wrap_id);
                     schedulePaymentIntentPreload('#'+wrap_id);
                     // Every total change (coupon, order bump, quantity, plan) ends here; keep the Payment Element amount in step.
-                    if (ppcart.is_payment_element) {
+                    if (stripeExperience(wrap_id) === 'element') {
                         schedulePaymentElementRefresh('#'+wrap_id);
                     }
 					return resp.success;
@@ -832,7 +845,7 @@
 
             update_form(form);
 
-            if (ppcart.is_payment_element) {
+            if (stripeExperience(form) === 'element') {
                 // A bump can change the amount or turn the checkout into a subscription.
                 schedulePaymentElementRefresh(form);
             }
@@ -858,7 +871,7 @@
 
                 update_form(form);
 
-                if (ppcart.is_payment_element) {
+                if (stripeExperience(form) === 'element') {
                     schedulePaymentElementRefresh(form);
                 }
             }, 'change' === e.type ? 0 : 400);
@@ -1609,7 +1622,7 @@
             var $btn = $('#ppcart_card_button', form);
                 $form = $('#ppcart-payment-form', form);
 
-            if ($('.ppcart-stripe #card-element', form).length > 0 && ppcart.is_payment_element) {
+            if ($('.ppcart-stripe #card-element', form).length > 0 && stripeExperience(form) === 'element') {
 
                 // Mount a Payment Element in deferred-intent mode; the intent is created when the buyer clicks Pay.
                 mountPaymentElement(form);
@@ -1831,7 +1844,7 @@
                     }
 
                     // Hosted Checkout: create a Stripe Checkout Session and redirect.
-                    if (ppcart.is_hosted_checkout) {
+                    if (stripeExperience(form) === 'hosted') {
                         var hostedParams = $('#ppcart-payment-form', form).serializeArray();
                         hostedParams.push({ name: "action", value: "ppcart_create_checkout_session" });
 
@@ -1857,7 +1870,7 @@
                     }
 
                     // Payment Element: create the intent now, then confirm inline.
-                    if (ppcart.is_payment_element) {
+                    if (stripeExperience(form) === 'element') {
                         submitPaymentElement(form, form_wrapper, !!is_subscription);
                         return false;
                     }

@@ -10,6 +10,10 @@ $ppcart_product_id = ppcart_filter_input(INPUT_POST, 'ppcart_product_id', FILTER
 $preload_intent = ppcart_filter_input(INPUT_POST, 'ppcart_preload_intent', FILTER_VALIDATE_INT);
 $ppcart_product_id = (false !== $ppcart_product_id && null !== $ppcart_product_id) ? absint($ppcart_product_id) : 0;
 $preload_intent = (false !== $preload_intent && null !== $preload_intent) ? absint($preload_intent) : 0;
+$stripe_experience = ppcart_get_product_stripe_checkout_experience($ppcart_product_id);
+if ('hosted' === $stripe_experience) {
+    wp_send_json_error(['error' => __('Payment preparation is unavailable for this checkout.', 'publishpress-cart')]);
+}
 
 // Payment Element requests. The element mounts in Stripe's deferred-intent mode:
 // - ppcart_pe_deferred: the page asks only for the amount to mount with. Nothing is created in Stripe.
@@ -20,8 +24,8 @@ $pe_flag = static function ($name) {
 
     return false !== $value && null !== $value && absint($value) > 0;
 };
-$is_payment_element = ! empty($ppcart_stripe['is_payment_element']);
-$pe_deferred        = $pe_flag('ppcart_pe_deferred');
+$is_payment_element = 'element' === $stripe_experience;
+$pe_deferred        = $is_payment_element && $pe_flag('ppcart_pe_deferred');
 $pe_confirm         = $is_payment_element && ! $pe_deferred && $pe_flag('ppcart_pe_confirm');
 $pe_mount           = $is_payment_element && ! $pe_deferred && ! $pe_confirm && $pe_flag('ppcart_pe_mount');
 
@@ -198,7 +202,7 @@ if ($create_intent) {
     }
 
     // Reuse-capable methods only — off-session upsells depend on setup_future_usage.
-    if (! empty($ppcart_stripe['is_payment_element'])) {
+    if ($is_payment_element) {
         $payment_intent_args['payment_method_types'] = ['card', 'link'];
     }
 

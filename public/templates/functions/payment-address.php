@@ -128,7 +128,7 @@ function ppcart_express_payment_method($post_id)
 
     global $ppcart_stripe;
 
-    if ($ppcart_stripe && isset($ppcart_stripe['is_express_payment']) &&  $ppcart_stripe['is_express_payment'] == 1) : ?>
+    if ($ppcart_stripe && ppcart_product_stripe_express_payment((int) $post_id)) : ?>
         <div class="ppcart-stripe-express">
             <div id="express-pay-element" class="express-pay-element">
             <!-- A Stripe Google pay Element will be inserted here. -->
@@ -227,7 +227,7 @@ function ppcart_do_payment_details_content($post_id, $hide_labels)
     do_action('ppcart_before_payment_info', $post_id);
 
     // Hosted Checkout collects card details on Stripe's page; hide the inline card field.
-    if ($ppcart_stripe && empty($ppcart_stripe['is_hosted_checkout'])) : ?>
+    if ($ppcart_stripe && 'hosted' !== ppcart_get_product_stripe_checkout_experience((int) $post_id)) : ?>
     <div class="ppcart-row ppcart-stripe">
       <div class="ppcart-form-group ppcart-col-sm-12">
         <?php if ($hide_labels != 'hide') : ?>

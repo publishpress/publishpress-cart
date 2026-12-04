@@ -861,6 +861,7 @@ require_once __DIR__ . '/functions/auto-login.php';
 require_once __DIR__ . '/functions/existing-account-checkout.php';
 require_once __DIR__ . '/functions/currencies.php';
 require_once __DIR__ . '/functions/prices-and-marketing.php';
+require_once __DIR__ . '/functions/stripe-checkout-experience.php';
 require_once __DIR__ . '/functions/product-and-order-setup.php';
 require_once __DIR__ . '/functions/plans-and-subscriptions.php';
 require_once __DIR__ . '/functions/order-items-and-details.php';
