@@ -130,11 +130,10 @@ $ppcart['product_singular_selector'] = function_exists('ppcart_product_singular_
     ? ppcart_product_singular_body_selector()
     : '.single-ppcart_product';
 
-$stripe_experience = ppcart_get_product_stripe_checkout_experience(is_object($ppcart_product) ? (int) $ppcart_product->ID : 0);
-if ('hosted' === $stripe_experience) {
+if (! empty($ppcart_stripe['is_hosted_checkout'])) {
     $ppcart['is_hosted_checkout'] = 1;
 }
-if ('element' === $stripe_experience) {
+if (! empty($ppcart_stripe['is_payment_element'])) {
     $ppcart['is_payment_element'] = 1;
 }
 
