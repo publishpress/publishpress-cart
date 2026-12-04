@@ -1278,6 +1278,11 @@
         return value === 'disable' ? 'disable' : 'enable';
     }
 
+    function getPayPalExperienceValue($paypalPanel) {
+        var value = String($paypalPanel.find('[data-pp-paypal-experience-row] select').val() || 'redirect');
+        return value === 'onpage' ? 'onpage' : 'redirect';
+    }
+
     function applyPayPalMode(value) {
         value = value || getPayPalModeValue();
         value = value === 'disable' ? 'disable' : 'enable';
@@ -1300,10 +1305,28 @@
             .addClass('is-active')
             .attr('aria-pressed', 'true');
 
+        var experience = getPayPalExperienceValue($paypalPanel);
+
         $paypalPanel.find('[data-pp-paypal-mode-field]').each(function () {
             var $field = $(this);
-            var isVisible = $field.attr('data-pp-paypal-mode-field') === mode;
+            var fieldExperience = $field.attr('data-pp-paypal-experience-field');
+            var isVisible = $field.attr('data-pp-paypal-mode-field') === mode
+                && (!fieldExperience || fieldExperience === experience);
             $field.attr('hidden', isVisible ? null : 'hidden');
+        });
+
+        var $experienceRow = $paypalPanel.find('[data-pp-paypal-experience-row]');
+        $experienceRow.find('[data-pp-paypal-experience-text]').each(function () {
+            var $text = $(this);
+            $text.attr('hidden', $text.attr('data-pp-paypal-experience-text') === experience ? null : 'hidden');
+        });
+        // A help line with no visible text must not leave an empty gap.
+        $experienceRow.find('p.description').each(function () {
+            var $line = $(this);
+            var $texts = $line.children('[data-pp-paypal-experience-text]');
+            if ($texts.length) {
+                $line.attr('hidden', $texts.filter(':not([hidden])').length ? null : 'hidden');
+            }
         });
 
         setPaymentEnabledLabel('paypal', value === 'disable' ? 'Live mode' : 'Sandbox');
@@ -1451,6 +1474,10 @@
         $page.on('change', 'input[name="ppcart_checkout_experience"]', function () {
             applyStripeCheckoutExperience(this.value);
             $page.trigger('ppcartSettingsChanged');
+        });
+
+        $page.on('change', '[data-pp-paypal-experience-row] select', function () {
+            applyPayPalMode();
         });
 
         $page.on('click', '[data-pp-stripe-mode-option]', function (event) {

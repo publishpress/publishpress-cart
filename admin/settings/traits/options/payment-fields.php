@@ -14,6 +14,14 @@ $ppcart_render_stripe_connect_html = ! $local_only
     && ! wp_doing_cron()
     && PPCart_Admin_Screens::PAGE_SETTINGS === $ppcart_settings_page;
 
+$paypal_webhook_note = class_exists('PPCart_Admin_Paypal_Webhook') ? PPCart_Admin_Paypal_Webhook::status_note() : '';
+if ('' !== $paypal_webhook_note) {
+    $paypal_webhook_note = '<span data-pp-paypal-experience-text="onpage">' . $paypal_webhook_note . '</span>';
+}
+
+$paypal_api_description = esc_html__('Create the Client ID and Secret in the PayPal Developer Dashboard, under your app. Cart uses them for on-page checkout, refunds and subscription changes.', 'publishpress-cart');
+$paypal_pdt_description = esc_html__('Optional. With this token, the confirmation page verifies the payment at once. Without it, PayPal confirms the payment in the background. Find the token in PayPal under Account Settings, Website payments, Website preferences.', 'publishpress-cart');
+
 $payment_fields = [
     'cashondelivery' => [
         'cashondelivery-gateway' => [
@@ -187,8 +195,13 @@ $payment_fields = [
                     'redirect' => __('Redirect to PayPal', 'publishpress-cart'),
                     'onpage'   => __('On this page (PayPal popup)', 'publishpress-cart'),
                 ],
-                'description'   => esc_html__('On-page checkout needs the PayPal Email, Client ID and Secret of the selected mode. Without the Client ID and Secret the checkout redirects to PayPal.', 'publishpress-cart'),
-                'note'          => class_exists('PPCart_Admin_Paypal_Webhook') ? PPCart_Admin_Paypal_Webhook::status_note() : '',
+                // One help line for each choice. The settings script shows the line of the selected choice.
+                'description'   => sprintf(
+                    '<span data-pp-paypal-experience-text="redirect">%1$s</span><span data-pp-paypal-experience-text="onpage">%2$s</span>',
+                    esc_html__('The buyer pays on PayPal, then comes back to your site.', 'publishpress-cart'),
+                    esc_html__('The buyer pays in a PayPal popup and stays on your site.', 'publishpress-cart')
+                ),
+                'note'          => $paypal_webhook_note,
             ],
             'tab' => 'payment',
         ],
@@ -208,7 +221,7 @@ $payment_fields = [
             'settings'      => [
                 'id'            => '_ppcart_paypal_client_id',
                 'value'         => '',
-                'description'   => '',
+                'description'   => $paypal_api_description,
             ],
             'tab' => 'payment',
         ],
@@ -228,7 +241,7 @@ $payment_fields = [
             'settings'      => [
                 'id'            => '_ppcart_paypal_pdt_token',
                 'value'         => '',
-                'description'   => '',
+                'description'   => $paypal_pdt_description,
             ],
             'tab' => 'payment',
         ],
@@ -248,7 +261,7 @@ $payment_fields = [
             'settings'      => [
                 'id'            => '_ppcart_paypal_sandbox_client_id',
                 'value'         => '',
-                'description'   => '',
+                'description'   => $paypal_api_description,
             ],
             'tab' => 'payment',
         ],
@@ -268,7 +281,7 @@ $payment_fields = [
             'settings'      => [
                 'id'            => '_ppcart_paypal_sandbox_pdt_token',
                 'value'         => '',
-                'description'   => '',
+                'description'   => $paypal_pdt_description,
             ],
             'tab' => 'payment',
         ],
