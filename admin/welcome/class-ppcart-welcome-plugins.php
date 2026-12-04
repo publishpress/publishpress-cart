@@ -6,7 +6,7 @@ final class PPCart_Welcome_Plugins
 {
     private const HUB_BASENAME = 'publishpress-hub/publishpress-hub.php';
 
-    public const HUB_URL = 'https://github.com/publishpress/publishpress-hub/releases/latest';
+    public const HUB_URL = 'https://publishpress.com/hub';
 
     public static function hub_state(): string
     {
