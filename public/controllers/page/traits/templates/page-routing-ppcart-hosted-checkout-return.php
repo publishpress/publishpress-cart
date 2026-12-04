@@ -113,6 +113,8 @@ if (class_exists('PPCart_Stripe_Sync')) {
             }
         }
 
+        $awaiting_payment = 'complete' === ($session_obj->status ?? '') && 'unpaid' === ($session_obj->payment_status ?? '');
+
         try {
             if ('complete' === ($session_obj->status ?? '') || 'paid' === ($session_obj->payment_status ?? '')) {
                 $result = PPCart_Stripe_Sync::sync_checkout_session_completed($session_obj, $stripe, null);
@@ -168,6 +170,24 @@ if ($order_id) {
         // URL, which the classic checkout also honors via window.location.
         // phpcs:ignore WordPress.Security.SafeRedirect.wp_redirect_wp_redirect -- Destination comes from product settings, not from the request.
         wp_redirect(esc_url_raw($confirmation));
+        exit;
+    }
+
+    // A delayed method (Multibanco, SEPA Debit, Boleto) pays later; a retry cannot confirm it now.
+    if (! empty($awaiting_payment)) {
+        $log_return(
+            'checkout.hosted_return.awaiting_payment',
+            'Hosted checkout return: session complete but not paid yet; the order stays pending.',
+            [ 'order_id' => $order_id, 'session_id' => $ppcart_session ],
+            1
+        );
+
+        nocache_headers();
+        echo '<!DOCTYPE html><html ' . get_language_attributes() . '><head><meta charset="utf-8">'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_language_attributes() returns escaped attributes.
+        echo '<title>' . esc_html__('Waiting for your payment', 'publishpress-cart') . '</title></head><body>';
+        echo '<p>' . esc_html__('We received your order. It is waiting for your payment. Follow the payment instructions you received, and we will email you when the payment is confirmed.', 'publishpress-cart') . '</p>';
+        echo '<p><a href="' . esc_url($clean_url) . '">' . esc_html__('Continue', 'publishpress-cart') . '</a></p>';
+        echo '</body></html>';
         exit;
     }
 
