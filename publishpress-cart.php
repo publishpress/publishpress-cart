@@ -215,6 +215,7 @@ if (is_admin()) {
     require_once __DIR__ . '/admin/class-ppcart-welcome.php';
     add_action('admin_init', ['PPCart_Welcome', 'maybe_redirect']);
     add_action('admin_menu', ['PPCart_Welcome', 'register_page'], 20);
+    add_action('admin_post_ppcart_welcome_save', ['PPCart_Welcome', 'save']);
 
     require_once __DIR__ . '/admin/class-ppcart-admin-stripe-import.php';
     add_action('wp_ajax_' . PPCart_Admin_Stripe_Import::AJAX_ACTION, ['PPCart_Admin_Stripe_Import', 'ajax_import']);
