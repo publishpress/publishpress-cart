@@ -114,6 +114,11 @@ function ppcart_setup_product($id)
     $arr['upsell'] = false; // backwards compatibility
     $arr['upsell_path'] = false;
     $arr = apply_filters('ppcart_setup_product_upsell_path', $arr, $id);
+    if ('hosted' === ppcart_get_product_stripe_checkout_experience((int) $id)) {
+        $arr['upsell'] = false;
+        $arr['upsell_path'] = false;
+        $arr['form_action'] = $arr['thanks_url'];
+    }
 
     if ($arr['confirmation'] == 'redirect') {
         $arr['redirect_url'] = $arr['redirect'];
