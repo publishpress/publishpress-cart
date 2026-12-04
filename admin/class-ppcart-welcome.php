@@ -91,7 +91,7 @@ class PPCart_Welcome
         if (! isset($steps[$current]['save'])) {
             wp_die(esc_html__('This setup step cannot be saved.', 'publishpress-cart'), '', ['response' => 400]);
         }
-        $input = ['store_name' => sanitize_text_field((string) filter_input(INPUT_POST, 'store_name'))];
+        $input = ['store_name' => sanitize_text_field(wp_unslash($_POST['store_name'] ?? ''))];
         $result = call_user_func($steps[$current]['save'], $input);
         $ids = array_keys($steps);
         $position = array_search($current, $ids, true);
