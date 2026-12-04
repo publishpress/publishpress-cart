@@ -6,47 +6,36 @@ final class PPCart_Welcome_Steps
 {
     public static function visible(): array
     {
+        $branded = (bool) apply_filters('ppcart_show_admin_branding', true);
         $steps = [
             'store' => [
-                'label' => __('Store', 'publishpress-cart'),
+                'label' => __('Store name', 'publishpress-cart'),
                 'visible' => true,
-                'render' => static function () {
-                    require __DIR__ . '/store.php';
-                },
+                'template' => 'store.php',
+                'art' => $branded,
                 'save' => [self::class, 'save_store'],
                 'primary' => __('Save and continue', 'publishpress-cart'),
             ],
             'pages' => [
                 'label' => __('Pages', 'publishpress-cart'),
                 'visible' => true,
-                'render' => static function () {
-                    require __DIR__ . '/pages.php';
-                },
+                'template' => 'pages.php',
+                'art' => false,
                 'save' => [PPCart_Welcome_Pages::class, 'save'],
                 'primary' => PPCart_Welcome_Pages::missing() ? __('Create pages', 'publishpress-cart') : __('Continue', 'publishpress-cart'),
             ],
-            'migration' => [
-                'label' => __('Migration', 'publishpress-cart'),
-                'visible' => PPCart_Welcome_Migration::visible(),
-                'render' => static function () {
-                    require __DIR__ . '/migration.php';
-                },
-                'primary' => __('Continue', 'publishpress-cart'),
-            ],
-            'plugins' => [
-                'label' => __('Plugins', 'publishpress-cart'),
-                'visible' => (bool) apply_filters('ppcart_show_admin_branding', true),
-                'render' => static function () {
-                    require __DIR__ . '/plugins.php';
-                },
+            'hub' => [
+                'label' => __('Hub', 'publishpress-cart'),
+                'visible' => $branded,
+                'template' => 'hub.php',
+                'art' => false,
                 'primary' => __('Continue', 'publishpress-cart'),
             ],
             'finish' => [
                 'label' => __('Finish', 'publishpress-cart'),
                 'visible' => true,
-                'render' => static function () {
-                    require __DIR__ . '/finish.php';
-                },
+                'template' => 'finish.php',
+                'art' => $branded,
                 'primary' => '',
             ],
         ];

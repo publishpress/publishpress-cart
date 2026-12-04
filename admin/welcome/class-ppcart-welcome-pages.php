@@ -6,23 +6,24 @@ final class PPCart_Welcome_Pages
 {
     public static function rows(): array
     {
-        $purposes = [
-            'shop' => __('Let customers browse your products.', 'publishpress-cart'),
-            'cart' => __('Let customers review their selections.', 'publishpress-cart'),
-            'checkout' => __('Collect customer details and payment.', 'publishpress-cart'),
-            'account' => __('Give customers access to orders and downloads.', 'publishpress-cart'),
+        $roles = [
+            'shop' => ['dashicons-store', __('Customers browse your products.', 'publishpress-cart')],
+            'cart' => ['dashicons-cart', __('Customers review what they selected.', 'publishpress-cart')],
+            'checkout' => ['dashicons-money-alt', __('Customers enter their details and pay.', 'publishpress-cart')],
+            'account' => ['dashicons-admin-users', __('Customers find their orders and downloads.', 'publishpress-cart')],
         ];
         $rows = [];
         foreach ((new PPCart_Shopping_Cart_Settings())->page_options() as $option => $page) {
-            if (! isset($purposes[$page['role']])) {
+            if (! isset($roles[$page['role']])) {
                 continue;
             }
+            [$icon, $purpose] = $roles[$page['role']];
             $id = absint(get_option($option, 0));
             $usable = $id && 'page' === get_post_type($id) && 'publish' === get_post_status($id);
             $rows[] = [
                 'label' => $page['title'],
-                'purpose' => $purposes[$page['role']],
-                'title' => $usable ? get_the_title($id) : '',
+                'icon' => $icon,
+                'purpose' => $purpose,
                 'url' => $usable ? get_permalink($id) : '',
                 'ready' => (bool) $usable,
             ];
