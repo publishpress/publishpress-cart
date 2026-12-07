@@ -181,15 +181,23 @@ function ppcart_create_user($order_id, $customerEmail, $first_name, $last_name, 
             ppcart_update_post_meta($sub_id, 'user_account', $user_id);
         }
 
-        // Update user role
-        if (is_countable($change_roles) && is_countable($u->roles)) {
+        // Changing an existing account's role requires that the buyer is
+        // authenticated as that account. A checkout email is not proof of
+        // ownership.
+        $can_change_roles = is_user_logged_in() && get_current_user_id() === (int) $user_id;
+        if ($can_change_roles && is_countable($change_roles) && is_countable($u->roles)) {
+            $matched_role = false;
             foreach ($u->roles as $role) {
-                if (in_array($role, $change_roles)) {
-                    $u->set_role($user_role);
+                if (in_array($role, $change_roles, true)) {
+                    $u->remove_role($role);
+                    $matched_role = true;
                 }
             }
-            /* translators: 1: user ID, 2: role name. */
-            ppcart_log_entry($order_id, sprintf(__('Role for User ID: %1$s updated to %2$s', 'publishpress-cart'), $user_id, $user_role));
+            if ($matched_role) {
+                $u->add_role($user_role);
+                /* translators: 1: user ID, 2: role name. */
+                ppcart_log_entry($order_id, sprintf(__('Role for User ID: %1$s updated to %2$s', 'publishpress-cart'), $user_id, $user_role));
+            }
         }
     } else {
         $creds = ppcart_generate_login_creds($customerEmail);
