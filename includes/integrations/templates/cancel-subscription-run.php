@@ -12,13 +12,14 @@ if (is_array($past_product_ids) && in_array($int['ppcart_sub_prod_id'] . ':' . $
 
 ppcart_log_entry($order['id'], sprintf('Subscription cancel integration called by product ID: %s', $ppcart_product_id));
 
-$args = [];
-if ($order['user_account']) {
-    $args[] = 'user_id=' . $order['user_account'];
+// Cancellation is destructive. A guest checkout must not identify a
+// subscription by matching its billing email to another account.
+if (empty($order['user_account'])) {
+    ppcart_log_entry($order['id'], 'Subscription cancellation refused because order ownership is unverified.');
+    return;
 }
-if ($order['email']) {
-    $args[] = 'email=' . $order['email'];
-}
+
+$args = ['user_id=' . (int) $order['user_account']];
 
 $shortcode = sprintf('[ppcart_customer_has_subscription product_id=%s plan_id=%s %s]', $int['ppcart_sub_prod_id'], $int['ppcart_sub_plan_id'], implode(' ', $args));
 
