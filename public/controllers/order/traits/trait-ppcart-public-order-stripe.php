@@ -86,6 +86,15 @@ trait PPCart_Public_Order_Stripe_Trait
             return '';
         }
 
+        $intent_product_id = (int) ($intent->metadata->ppcart_product_id ?? 0);
+        $intent_plan_id = (string) ($intent->metadata->ppcart_plan_id ?? '');
+        if (
+            (! empty($cart_order->product_id) && (int) $cart_order->product_id !== $intent_product_id)
+            || ('' !== $intent_plan_id && $intent_plan_id !== (string) ($cart_order->option_id ?? ''))
+        ) {
+            return '';
+        }
+
         $connect = ppcart_get_stripe_connect_config();
         $destination = $connect['enabled'] && ! $connect['is_oauth_access_token_key']
             ? $connect['destination']

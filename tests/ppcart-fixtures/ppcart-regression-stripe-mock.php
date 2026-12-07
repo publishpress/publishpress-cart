@@ -312,6 +312,7 @@ final class PPCart_Regression_Stripe_Http_Client {
 				'customer' => isset( $params['customer'] ) ? (string) $params['customer'] : null,
 				'status'   => 'requires_confirmation',
 				'transfer_data' => $params['transfer_data'] ?? null,
+				'metadata' => $params['metadata'] ?? [],
 			)
 		);
 

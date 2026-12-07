@@ -1890,7 +1890,10 @@
                         var updateParams = $('#ppcart-payment-form', form).serializeArray();
                         updateParams.push(
                             { name: "action", value: "ppcart_update_payment_intent_amt" },
-                            { name: "intent_id", value: intent.intent_id }
+                            { name: "intent_id", value: intent.intent_id },
+                            { name: "ppcart_checkout_ref", value: intent.checkout_ref || '' },
+                            { name: "ppcart_temp_order_id", value: intent.ppcart_temp_order_id || '' },
+                            { name: "ppcart_temp_order_token", value: intent.ppcart_temp_order_token || '' }
                         );
 
                         $.post(ppcart.ajax, updateParams, function(amt) {
@@ -1903,16 +1906,14 @@
                                 return;
                             }
 
-                            if (updatedAmount) {
-                                alert(updatedAmount);
-                                $btn.removeClass('running').removeAttr("disabled");
-                                $btn.find('span.text').text(originalText);
-                                return;
-                            }
-
-                            callback();
+                            var response = ppcart_parse_json_response(amt);
+                            alert(response.error || ppcart_translate_frontend.unexpected_error);
+                            $btn.removeClass('running').removeAttr('disabled');
+                            $btn.find('span.text').text(originalText);
                         }).fail(function() {
-                            callback();
+                            alert(ppcart_translate_frontend.unexpected_error);
+                            $btn.removeClass('running').removeAttr('disabled');
+                            $btn.find('span.text').text(originalText);
                         });
                     };
 
@@ -2343,12 +2344,28 @@
                                                 if (!amount) {
                                                     paramObj['action'] = 'ppcart_update_payment_intent_amt';
                                                     paramObj['intent_id'] = intent.intent_id;
+                                                    paramObj['ppcart_checkout_ref'] = intent.checkout_ref || '';
+                                                    paramObj['ppcart_temp_order_id'] = intent.ppcart_temp_order_id || '';
+                                                    paramObj['ppcart_temp_order_token'] = intent.ppcart_temp_order_token || '';
+                                                    var failAmountUpdate = function(message) {
+                                                        ev.complete('fail');
+                                                        $('#ppcart_card_button', form_wrapper).removeClass('running').removeAttr('disabled');
+                                                        alert(message || ppcart_translate_frontend.unexpected_error);
+                                                    };
                                                     $.post(ppcart.ajax, paramObj, function(amt) {
-                                                        if (!isNaN(amt)) {
-                                                            amount = amt;
-                                                            intent.amount = amt;
+                                                        var updatedAmount = $.trim(String(amt));
+                                                        if (!updatedAmount || isNaN(updatedAmount)) {
+                                                            failAmountUpdate(ppcart_parse_json_response(amt).error);
+                                                            return;
                                                         }
+
+                                                        amount = updatedAmount;
+                                                        intent.amount = updatedAmount;
+                                                        confirmCardPayment(intent, form, true, ev);
+                                                    }).fail(function() {
+                                                        failAmountUpdate();
                                                     });
+                                                    return;
                                                 }
                                                 // create new order in db then send to stripe
                                                 confirmCardPayment(intent, form, true, ev);
