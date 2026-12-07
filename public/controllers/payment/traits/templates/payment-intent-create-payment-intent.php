@@ -193,6 +193,7 @@ if ($create_intent) {
         'setup_future_usage' => 'off_session',
         'metadata' => [
             'ppcart_product_id' => $ppcart_product_id,
+            'ppcart_plan_id' => (string) $ppcart_order->option_id,
             'origin' => get_site_url(),
         ],
     ];

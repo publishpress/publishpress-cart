@@ -219,6 +219,22 @@ class StripeOrderStatusProofTest extends Unit
         $this->assertSame('', $harness->state($this->order(20), 'pi_victim'));
     }
 
+    public function test_payment_must_match_the_checkout_product_and_plan(): void
+    {
+        $this->intents['pi_attacker']['metadata'] = [
+            'ppcart_product_id' => '19',
+            'ppcart_plan_id' => 'standard',
+        ];
+        $order = $this->order(20, ['product_id' => 19, 'option_id' => 'standard']);
+
+        $this->assertTrue($this->proves($order, 'pi_attacker'));
+        $order->option_id = 'premium';
+        $this->assertFalse($this->proves($order, 'pi_attacker'));
+        $order->option_id = 'standard';
+        $order->product_id = 20;
+        $this->assertFalse($this->proves($order, 'pi_attacker'));
+    }
+
     public function test_a_non_stripe_order_is_never_proven(): void
     {
         $this->assertFalse($this->proves($this->order(20, [ 'pay_method' => 'paypal' ]), 'pi_attacker'));
