@@ -96,7 +96,7 @@ if ($order->plan->type == 'recurring') {
                 'interval' => $order->plan->interval,
                 'interval_count' => $order->plan->frequency,
             ],
-            'product' => ppcart_get_post_meta($order->product_id, 'stripe_prod_id', true),
+            'product' => ppcart_get_stripe_product_id($order->product_id),
             'metadata' => ['ppcart_option_id' => $order->plan->option_id],
         ]);
         $item_args = array_merge(['price' => $price->id], $tax_rates);
@@ -123,7 +123,7 @@ if (is_array($order->order_bumps)) {
                         'interval' => $bump['plan']->interval,
                         'interval_count' => $bump['plan']->frequency,
                     ],
-                    'product' => ppcart_get_post_meta($bump['id'], 'stripe_prod_id', true),
+                    'product' => ppcart_get_stripe_product_id($bump['id']),
                     'metadata' => ['ppcart_option_id' => $bump['plan']->option_id],
                 ]);
                 $item_args = array_merge(['price' => $price->id], $tax_rates);

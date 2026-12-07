@@ -4,6 +4,8 @@ if (! defined('ABSPATH')) {
     exit;
 }
 
+require_once __DIR__ . '/stripe-object-ids.php';
+
 
 function ppcart_next_bill_time($sub, $date = null)
 {
@@ -62,10 +64,15 @@ function ppcart_plan($option_id, $sale = '', $product_id = '', $array = false)
         return false;
     }
 
+    $plan_product_id = $product_id ? $product_id : ($ppcart_product->ID ?? 0);
+
     foreach ($plans as $val) {
         $val['stripe_plan_id'] ??= '';
         $val['sale_stripe_plan_id'] ??= '';
-        if ($option_id == $val['option_id'] ||  $option_id == $val['stripe_plan_id'] ||  $option_id == $val['sale_stripe_plan_id']) {
+        if (
+            $option_id == $val['option_id'] || $option_id == $val['stripe_plan_id'] || $option_id == $val['sale_stripe_plan_id']
+            || (isset($val['option_id']) && '' !== (string) $option_id && in_array((string) $option_id, ppcart_get_stripe_price_ids_for_plan($plan_product_id, $val['option_id']), true))
+        ) {
             $option = $val;
             break;
         }
@@ -93,7 +100,7 @@ function ppcart_plan($option_id, $sale = '', $product_id = '', $array = false)
 
     $plan['option_id']  = $option['option_id'];
     $plan['name']       = $option[$sale . 'option_name'] ?? '';
-    $plan['stripe_id']  = $option[$sale . 'stripe_plan_id'];
+    $plan['stripe_id']  = ppcart_get_stripe_price_id($plan_product_id, $option, '' !== $sale);
     $plan['price']      = ($option['product_type'] == 'free') ? 'free' : ($option[$sale . 'price'] ?? '');
     $plan['initial_payment'] = (float) $plan['price'];
     $plan['cancel_immediately'] = $option['cancel_immediately'] ?? '';

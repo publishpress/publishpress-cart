@@ -184,6 +184,7 @@ class PPCart_Product_Duplicator
             '_wp_trash_meta_status',
             '_wp_trash_meta_time',
             function_exists('ppcart_meta_key') ? ppcart_meta_key('stripe_prod_id') : '_ppcart_stripe_prod_id',
+            function_exists('ppcart_meta_key') ? ppcart_meta_key('stripe_object_ids') : '_ppcart_stripe_object_ids',
         ];
 
         if (function_exists('apply_filters')) {

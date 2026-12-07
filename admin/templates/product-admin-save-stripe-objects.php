@@ -34,6 +34,7 @@ foreach ($objects[ $pay_options_key ] as $key => $option) {
         'plan_id' => $option['stripe_plan_id'] ?? '',
         'frequency' => $option['frequency'] ?? '',
         'field_name' => 'stripe_plan_id',
+        'is_sale' => false,
     ];
 
     $sale_price = false;
@@ -48,6 +49,7 @@ foreach ($objects[ $pay_options_key ] as $key => $option) {
             'plan_id' => $option['sale_stripe_plan_id'] ?? '',
             'frequency' => $option['sale_frequency'] ?? '',
             'field_name' => 'sale_stripe_plan_id',
+            'is_sale' => true,
         ];
     }
 
@@ -55,7 +57,7 @@ foreach ($objects[ $pay_options_key ] as $key => $option) {
 
     foreach ($plans as $plan) {
         if ($plan) {
-            $_stripe_id = $plan['plan_id'];
+            $_stripe_id = ppcart_get_stripe_price_id($post_id, $option, $plan['is_sale']);
             $option['product_type'] ??= '';
 
             // Create Stripe Plan
@@ -77,9 +79,11 @@ foreach ($objects[ $pay_options_key ] as $key => $option) {
                         $plan_id = $this->create_plan($plan, $post_id, $stripe_product);
                         if ($plan_id) {
                             $objects[ $pay_options_key ][$key][$plan['field_name']] = $plan_id;
+                            ppcart_set_stripe_price_id($post_id, $option['option_id'], $plan['is_sale'], $plan_id);
                         }
                     } else {
                         $objects[ $pay_options_key ][$key][$plan['field_name']] = $_stripe_id;
+                        ppcart_set_stripe_price_id($post_id, $option['option_id'], $plan['is_sale'], $_stripe_id);
                         if (ppcart_stripe_metadata_is_empty($canonical_product_id)) {
                             try {
                                 $stripe->prices->update(
@@ -97,6 +101,7 @@ foreach ($objects[ $pay_options_key ] as $key => $option) {
                     $plan_id = $this->create_plan($plan, $post_id, $stripe_product->id);
                     if ($plan_id) {
                         $objects[ $pay_options_key ][$key][$plan['field_name']] = $plan_id;
+                        ppcart_set_stripe_price_id($post_id, $option['option_id'], $plan['is_sale'], $plan_id);
                     }
                 }
             } else {

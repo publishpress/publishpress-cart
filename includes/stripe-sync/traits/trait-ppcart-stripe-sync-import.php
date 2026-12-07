@@ -201,6 +201,10 @@ trait PPCart_Stripe_Sync_Import_Trait
                         return (int) $candidate_id;
                     }
                 }
+
+                if (isset($plan['option_id']) && in_array($price_id, ppcart_get_stripe_price_ids_for_plan($candidate_id, $plan['option_id']), true)) {
+                    return (int) $candidate_id;
+                }
             }
         }
 

@@ -136,7 +136,7 @@ class PPCart_Product_Admin
               'description' => ppcart_get_public_product_name($post_id),
               'metadata'    => ['ppcart_product_id' => $post_id, 'origin' => get_site_url()],
             ]);
-            ppcart_update_post_meta($post_id, 'stripe_prod_id', $product->id);
+            ppcart_set_stripe_product_id($post_id, $product->id);
             return $product;
         } catch (Exception $e) {
             if ($this->throw_errors) {
