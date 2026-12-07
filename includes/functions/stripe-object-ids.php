@@ -27,9 +27,10 @@ if (! defined('ABSPATH')) {
  *
  * The older fields (`_ppcart_stripe_prod_id` and each plan's `stripe_plan_id` /
  * `sale_stripe_plan_id`) still hold the IDs from the last save, for code that
- * reads them directly. They are used for a mode only when the map has nothing
- * for that mode and the value doesn't belong to the other mode, which is the
- * case for products saved before the map existed.
+ * reads them directly. They are a fallback only for products saved before the
+ * map existed: the old product ID when the map has no product for the mode and
+ * the value isn't the other mode's, and an old price ID when neither mode has
+ * that price in the map.
  */
 
 /**
@@ -202,16 +203,19 @@ function ppcart_get_stripe_price_id($post_id, $option, $is_sale = false, $mode =
 
     if (! empty($map[ $mode ]['prices'][ $key ])) {
         $saved_terms = $map[ $mode ]['terms'][ $key ] ?? '';
-        if ('' !== $saved_terms && ppcart_stripe_price_terms($option, $is_sale) !== $saved_terms) {
-            // The plan changed after this price was saved in this mode.
+        if ('' === $saved_terms || ppcart_stripe_price_terms($option, $is_sale) !== $saved_terms) {
+            // Unknown terms, or the plan changed after this price was saved in this mode.
             return '';
         }
 
         return $map[ $mode ]['prices'][ $key ];
     }
 
+    // The old field is only for products saved before the map existed. Once
+    // either mode has a price in the map, the old field may hold a stale ID
+    // (for example, rewritten by another plugin), so it isn't used.
     $other = $map[ ppcart_stripe_object_other_mode($mode) ]['prices'][ $key ] ?? '';
-    if ('' === $legacy || $legacy === $other) {
+    if ('' === $legacy || '' !== $other) {
         return '';
     }
 

@@ -137,16 +137,17 @@ class StripeObjectIdsTest extends Unit
      */
     public function test_UT_393_price_ids_are_kept_per_mode(): void
     {
-        ppcart_set_stripe_price_id(10, 'monthly', false, 'price_test');
-        ppcart_set_stripe_price_id(10, 'monthly', true, 'price_test_sale');
-        $this->useMode('live');
-        ppcart_set_stripe_price_id(10, 'monthly', false, 'price_live');
-
         $plan = $this->recurringPlan('price_live');
+        $sale = ['sale_price' => '8', 'sale_interval' => 'month', 'sale_frequency' => '1'] + $plan;
+        ppcart_set_stripe_price_id(10, 'monthly', false, 'price_test', '', ppcart_stripe_price_terms($plan));
+        ppcart_set_stripe_price_id(10, 'monthly', true, 'price_test_sale', '', ppcart_stripe_price_terms($sale, true));
+        $this->useMode('live');
+        ppcart_set_stripe_price_id(10, 'monthly', false, 'price_live', '', ppcart_stripe_price_terms($plan));
+
         $this->assertSame('price_live', ppcart_get_stripe_price_id(10, $plan));
         $this->useMode('test');
         $this->assertSame('price_test', ppcart_get_stripe_price_id(10, $plan));
-        $this->assertSame('price_test_sale', ppcart_get_stripe_price_id(10, $plan, true));
+        $this->assertSame('price_test_sale', ppcart_get_stripe_price_id(10, $sale, true));
         $this->assertSame(
             ['price_test', 'price_test_sale', 'price_live'],
             ppcart_get_stripe_price_ids_for_plan(10, 'monthly')
@@ -161,9 +162,15 @@ class StripeObjectIdsTest extends Unit
         $this->assertSame('price_legacy', ppcart_get_stripe_price_id(10, $this->recurringPlan('price_legacy')));
 
         $this->useMode('live');
-        ppcart_set_stripe_price_id(10, 'monthly', false, 'price_live');
+        ppcart_set_stripe_price_id(10, 'monthly', false, 'price_live', '', ppcart_stripe_price_terms($this->recurringPlan()));
         $this->useMode('test');
         $this->assertSame('', ppcart_get_stripe_price_id(10, $this->recurringPlan('price_live')));
+        // Once the map has a price, a different old value is stale, not a fallback.
+        $this->assertSame('', ppcart_get_stripe_price_id(10, $this->recurringPlan('price_stale')));
+
+        // A price with no recorded terms is never used.
+        ppcart_set_stripe_price_id(10, 'monthly', false, 'price_no_terms');
+        $this->assertSame('', ppcart_get_stripe_price_id(10, $this->recurringPlan('price_no_terms')));
     }
 
     /**
@@ -236,9 +243,9 @@ class StripeObjectIdsTest extends Unit
     {
         $plan = $this->recurringPlan('price_live');
         $this->meta[10]['_ppcart_pay_options'] = [$plan];
-        ppcart_set_stripe_price_id(10, 'monthly', false, 'price_test');
+        ppcart_set_stripe_price_id(10, 'monthly', false, 'price_test', '', ppcart_stripe_price_terms($plan));
         $this->useMode('live');
-        ppcart_set_stripe_price_id(10, 'monthly', false, 'price_live');
+        ppcart_set_stripe_price_id(10, 'monthly', false, 'price_live', '', ppcart_stripe_price_terms($plan));
 
         $this->useMode('test');
         $this->assertSame('price_test', ppcart_plan('monthly', '', 10)->stripe_id);
