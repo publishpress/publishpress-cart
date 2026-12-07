@@ -67,6 +67,17 @@ $interval = (string) ($recurring ? self::get($recurring, 'interval', 'month') : 
 $frequency = absint($recurring ? self::get($recurring, 'interval_count', 1) : self::get($price, 'interval_count', 1));
 $mapped = self::map_subscription($stripe_sub);
 $user = $email ? get_user_by('email', $email) : false;
+$verified_user_id = 0;
+if ($user && $customer_id && class_exists('PPCart_Stripe_Checkout_Customer')) {
+    $stored_customer_id = get_user_meta(
+        (int) $user->ID,
+        PPCart_Stripe_Checkout_Customer::user_meta_key($import_mode),
+        true
+    );
+    if ((string) $stored_customer_id === $customer_id) {
+        $verified_user_id = (int) $user->ID;
+    }
+}
 
 $sub = new PPCart_Subscription();
 $sub->subscription_id = $stripe_subscription_id;
@@ -96,7 +107,7 @@ $sub->first_name = $name_parts[0];
 $sub->firstname = $name_parts[0];
 $sub->last_name = $name_parts[1] ?? '';
 $sub->lastname = $name_parts[1] ?? '';
-$sub->user_account = $user ? (int) $user->ID : 0;
+$sub->user_account = $verified_user_id;
 
 $no_integrations = '__return_false';
 add_filter('ppcart_trigger_subscription_integrations', $no_integrations, 99);
