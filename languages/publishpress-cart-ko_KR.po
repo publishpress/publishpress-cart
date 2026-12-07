@@ -2,7 +2,8 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.1\n"
+"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products "
+"1.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -10,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-10-14T16:18:02+00:00\n"
-"PO-Revision-Date: 2026-11-30 09:46+0000\n"
+"PO-Revision-Date: 2026-12-07 09:39+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: publishpress-cart\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
@@ -34,9 +35,9 @@ msgid ""
 msgstr "디지털 제품, 프로그램 및 서비스를 판매하는 데 도움이 되는 주문 페이지 및 간소화된 판매 흐름 생성을 만듭니다."
 
 #: publishpress-cart.php:21
-#: admin/class-ppcart-welcome.php:81
 #: admin/partials/settings-page/tabs/topbar.php:9
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:115
+#: admin/welcome/shell.php:20
 #. Author of the plugin
 msgid "PublishPress"
 msgstr "PublishPress"
@@ -56,7 +57,7 @@ msgstr[0] "취소 대기 중 <span class=\"count\">(%s)</span>"
 
 #: admin/class-ppcart-admin-reports.php:89
 #: admin/class-ppcart-admin-reports.php:90
-#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/ppcart-admin-page-settings.php:155
 #: admin/reports/templates/admin-reports-page.php:43
 msgid "Reports"
 msgstr "보고서"
@@ -85,13 +86,13 @@ msgstr "지식 기반 보기"
 #. translators: 1: number of orders done, 2: number of orders that failed.
 #, php-format
 msgid "Fetching fees: %1$s done, %2$s failed."
-msgstr "수수료 가져오는 중: 완료 %1$s건, 실패 %2$s건."
+msgstr "수수료 가져오는 중: 완료 %1$s건, 실패 %2$s건"
 
 #: admin/class-ppcart-admin-stripe-fees.php:30
 #. translators: 1: number of orders done, 2: number of orders that failed.
 #, php-format
 msgid "Finished: %1$s done, %2$s failed."
-msgstr "완료: 완료 %1$s건, 실패 %2$s건."
+msgstr "완료: 완료 %1$s건, 실패 %2$s건"
 
 #: admin/class-ppcart-admin-stripe-fees.php:32
 msgid ""
@@ -99,8 +100,8 @@ msgid ""
 "have them yet. New orders get their fees automatically. Nothing changes in "
 "Stripe."
 msgstr ""
-"아직 수수료 데이터가 없는 Stripe 주문의 Stripe 처리 수수료와 순액을 가져옵니다. 새 주문의 수수료는 자동으로 가져옵니다. "
-"Stripe에는 변경 사항이 없습니다."
+"아직 수수료 정보가 없는 Stripe 주문의 Stripe 처리 수수료와 순액을 가져옵니다. 새 주문의 수수료는 자동으로 가져옵니다. "
+"Stripe에는 아무런 변경도 발생하지 않습니다."
 
 #: admin/class-ppcart-admin-stripe-fees.php:36
 msgid "Fetch fees"
@@ -120,7 +121,7 @@ msgstr "Stripe 수수료 가져오기"
 #, php-format
 msgid "%s Stripe order has no fee data."
 msgid_plural "%s Stripe orders have no fee data."
-msgstr[0] "수수료 데이터가 없는 Stripe 주문 %s건"
+msgstr[0] "수수료 데이터가 없는 Stripe 주문이 %s개 있습니다."
 
 #: admin/class-ppcart-admin-stripe-fees.php:81
 msgid "You are not allowed to fetch Stripe fees."
@@ -132,8 +133,8 @@ msgid ""
 "Cart subscription, and its paid invoices become orders. Nothing changes in "
 "Stripe, and integrations don't run."
 msgstr ""
-"Cart에 없는 Stripe 구독을 추가합니다. 각 구독은 Cart 구독이 되고, 결제된 인보이스는 주문이 됩니다. Stripe에는 "
-"변경 사항이 없으며 통합 기능도 실행되지 않습니다."
+"Cart에 없는 Stripe 구독을 추가합니다. 각 구독은 Cart 구독이 되며, 결제된 청구서는 주문으로 등록됩니다. Stripe에는 "
+"아무런 변경도 발생하지 않으며 통합 기능도 실행되지 않습니다."
 
 #: admin/class-ppcart-admin-stripe-import.php:37
 msgid "Stripe subscription IDs"
@@ -167,7 +168,7 @@ msgstr "Stripe 가격에서 찾기"
 
 #: admin/class-ppcart-admin-stripe-import.php:57
 msgid "Choose a product when no Cart product sells the subscription's Stripe price."
-msgstr "Cart 제품 중 해당 구독의 Stripe 가격으로 판매되는 제품이 없을 때 선택할 제품을 지정하세요."
+msgstr "Stripe 가격으로 구독을 판매하는 Cart 상품이 없는 경우 상품을 선택하세요."
 
 #: admin/class-ppcart-admin-stripe-import.php:61
 #: admin/class-ppcart-admin-stripe-import.php:72
@@ -181,7 +182,7 @@ msgstr "Stripe 구독 ID를 하나 이상 입력하세요."
 
 #: admin/class-ppcart-admin-stripe-import.php:69
 msgid "Importing. This can take a minute for subscriptions with many payments."
-msgstr "가져오는 중입니다. 결제 내역이 많은 구독은 가져오는 데 1분 정도 걸릴 수 있습니다."
+msgstr "가져오는 중입니다. 결제 내역이 많은 구독은 1분 정도 걸릴 수 있습니다."
 
 #: admin/class-ppcart-admin-stripe-import.php:70
 msgid "The import failed. Try again with fewer subscriptions."
@@ -192,8 +193,8 @@ msgid ""
 "Add a Stripe payment that has no invoice, such as a charge made in the "
 "Stripe Dashboard. Nothing changes in Stripe, and integrations don't run."
 msgstr ""
-"Stripe 대시보드에서 청구한 결제처럼 인보이스가 없는 Stripe 결제를 추가합니다. Stripe에서는 아무것도 변경되지 않으며 "
-"연동도 실행되지 않습니다."
+"Stripe 대시보드에서 청구서 없이 생성된 결제와 같은 Stripe 결제를 추가합니다. Stripe에는 아무런 변경도 발생하지 않으며 "
+"통합 기능도 실행되지 않습니다."
 
 #: admin/class-ppcart-admin-stripe-import.php:95
 msgid "Stripe payment ID"
@@ -202,15 +203,15 @@ msgstr "Stripe 결제 ID"
 #: admin/class-ppcart-admin-stripe-import.php:101
 #: admin/class-ppcart-admin-stripe-import.php:104
 msgid "Add it as"
-msgstr "다음 항목으로 추가"
+msgstr "다음으로 추가"
 
 #: admin/class-ppcart-admin-stripe-import.php:107
 msgid "An order of a Cart subscription"
-msgstr "Cart 구독 주문"
+msgstr "Cart 구독의 주문"
 
 #: admin/class-ppcart-admin-stripe-import.php:111
 msgid "A one-time order of a product"
-msgstr "제품의 일회성 주문"
+msgstr "상품의 일회성 주문"
 
 #: admin/class-ppcart-admin-stripe-import.php:117
 msgid "Subscription number"
@@ -222,7 +223,7 @@ msgstr "결제는 해당 구독의 Stripe 고객에 속해야 합니다."
 
 #: admin/class-ppcart-admin-stripe-import.php:127
 msgid "Choose a product"
-msgstr "제품 선택"
+msgstr "상품 선택"
 
 #: admin/class-ppcart-admin-stripe-import.php:135
 #: admin/class-ppcart-admin-stripe-import.php:148
@@ -236,12 +237,12 @@ msgstr "Stripe 결제 ID를 입력하세요."
 
 #: admin/class-ppcart-admin-stripe-import.php:143
 msgid "Choose a product."
-msgstr "제품을 선택하세요."
+msgstr "상품을 선택하세요."
 
 #: admin/class-ppcart-admin-stripe-import.php:144
 #: admin/class-ppcart-admin-stripe-import.php:198
 msgid "Enter the Cart subscription number, for example 1234."
-msgstr "Cart 구독 번호를 입력하세요. 예: 1234."
+msgstr "Cart 구독 번호를 입력하세요(예: 1234)."
 
 #: admin/class-ppcart-admin-stripe-import.php:145
 msgid "Importing the payment."
@@ -274,7 +275,7 @@ msgstr "구독을 가져올 권한이 없습니다."
 #, php-format
 msgid "Imported with %d order."
 msgid_plural "Imported with %d orders."
-msgstr[0] "주문 %d건을 가져왔습니다."
+msgstr[0] "주문 %d건과 함께 가져왔습니다."
 
 #: admin/class-ppcart-contacts-page.php:80
 #: admin/class-ppcart-contacts-page.php:81
@@ -324,9 +325,9 @@ msgstr "날짜"
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:207
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:48
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:216
-#: admin/partials/ppcart-admin-page-settings.php:152
+#: admin/partials/ppcart-admin-page-settings.php:153
 #: admin/partials/settings-page/sections/email-notifications.php:10
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:53
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
 #: public/partials/csv-export.php:22
 #: public/partials/csv-export.php:141
 #: public/templates/functions/plan-coupon-fields.php:584
@@ -501,66 +502,21 @@ msgstr "상태"
 msgid "Active"
 msgstr "활성"
 
-#: admin/class-ppcart-welcome.php:45
-#: admin/class-ppcart-welcome.php:91
+#: admin/class-ppcart-welcome.php:47
 msgid "Welcome to Cart"
 msgstr "장바구니에 오신 것을 환영합니다"
 
-#: admin/class-ppcart-welcome.php:72
-#: admin/reports/templates/admin-reports-page.php:121
-#: includes/templates/post-types-create-custom-post-type.php:12
-msgid "Products"
-msgstr "제품"
+#: admin/class-ppcart-welcome.php:76
+msgid "Use the setup form to save this step."
+msgstr "이 단계를 저장하려면 설정 양식을 사용하세요."
 
-#: admin/class-ppcart-welcome.php:72
-msgid "Add a digital product and set its price."
-msgstr "디지털 제품을 추가하고 가격을 설정하세요."
+#: admin/class-ppcart-welcome.php:79
+msgid "You cannot manage store setup."
+msgstr "스토어 설정을 관리할 수 없습니다."
 
-#: admin/class-ppcart-welcome.php:73
-msgid "Payments"
-msgstr "결제"
-
-#: admin/class-ppcart-welcome.php:73
-msgid "Choose how customers pay at checkout."
-msgstr "체크아웃 시 고객이 결제하는 방법을 선택하세요."
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Getting started guide"
-msgstr "시작 가이드"
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Learn how to publish and share a checkout page."
-msgstr "체크아웃 페이지를 게시하고 공유하는 방법을 알아보세요."
-
-#: admin/class-ppcart-welcome.php:83
-#: admin/partials/ppcart-admin-page-settings.php:24
-#: admin/partials/settings-page/tabs/shortcodes.php:37
-#: admin/settings/traits/options/shop-cart-fields.php:18
-#: public/templates/shopping-cart/mini-cart.php:17
-msgid "Cart"
-msgstr "장바구니"
-
-#: admin/class-ppcart-welcome.php:86
-msgid "Get support"
-msgstr "지원 받기"
-
-#: admin/class-ppcart-welcome.php:92
-msgid "Start selling from your WordPress site"
-msgstr "WordPress 사이트에서 판매를 시작하세요"
-
-#: admin/class-ppcart-welcome.php:93
-msgid ""
-"Create a product, set its price, and share its checkout page with your "
-"customers."
-msgstr "제품을 생성하고 가격을 설정한 후 고객과 체크아웃 페이지를 공유하세요."
-
-#: admin/class-ppcart-welcome.php:95
-msgid "Create your first product"
-msgstr "첫 번째 제품 만들기"
-
-#: admin/class-ppcart-welcome.php:110
-msgid "Set up your store"
-msgstr "상점 설정"
+#: admin/class-ppcart-welcome.php:85
+msgid "This setup step cannot be saved."
+msgstr "이 설정 단계는 저장할 수 없습니다."
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:49
 msgid "Studiocart custom tracking scripts are not available in PublishPress Cart."
@@ -734,27 +690,27 @@ msgstr "각 실행은 제한된 수의 구독을 동기화합니다. 나머지�
 #, php-format
 msgid "%s order synced from Stripe."
 msgid_plural "%s orders synced from Stripe."
-msgstr[0] "%s개의 주문을 Stripe에서 동기화했습니다."
+msgstr[0] "Stripe에서 주문 %s개를 동기화했습니다."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:366
 #. translators: %s: number of orders that failed to sync.
 #, php-format
 msgid "%s failed; see its order log for the reason."
 msgid_plural "%s failed; see their order logs for the reason."
-msgstr[0] "%s건이 실패했습니다. 이유는 해당 주문 로그를 확인하세요."
+msgstr[0] "%s개 동기화에 실패했습니다. 이유는 해당 주문 로그를 확인하세요."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:379
 #. translators: %s: number of orders skipped.
 #, php-format
 msgid "%s skipped because it has no Stripe payment to sync from."
 msgid_plural "%s skipped because they have no Stripe payment to sync from."
-msgstr[0] "Stripe에서 동기화할 결제 내역이 없어 %s건을 건너뛰었습니다."
+msgstr[0] "동기화할 Stripe 결제가 없어 %s개를 건너뛰었습니다."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:389
 msgid ""
 "Each run syncs a limited number of orders. Select the rest and run it again "
 "to continue."
-msgstr "한 번 실행할 때마다 동기화되는 주문 수에는 제한이 있습니다. 나머지 주문을 선택하고 다시 실행하여 계속하세요."
+msgstr "한 번 실행할 때 동기화되는 주문 수에는 제한이 있습니다. 나머지를 선택한 후 다시 실행하여 계속하세요."
 
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:44
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:51
@@ -918,8 +874,8 @@ msgstr "환불된 품목 재고 보충"
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:168
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:169
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:87
-#: admin/partials/settings-page/sections/payment-method.php:268
-#: admin/partials/settings-page/tabs/panels.php:457
+#: admin/partials/settings-page/sections/payment-method.php:276
+#: admin/partials/settings-page/tabs/panels.php:458
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:74
 #: public/templates/my-account/subscription-detail.php:56
 #: public/templates/my-account/tabs/user-profile.php:92
@@ -1115,7 +1071,7 @@ msgstr "청구 주소"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:225
 #: admin/reports/templates/customer-report/page.php:258
 #: admin/traits/trait-ppcart-admin-profile.php:28
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:56
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:55
 #: public/partials/csv-export.php:142
 #: public/templates/my-account/tabs/user-profile.php:32
 #: public/templates/my-account/tabs/user-profile.php:33
@@ -1143,7 +1099,7 @@ msgstr "부가세 번호"
 #: admin/controllers/order/templates/product-info-metabox.php:246
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:196
 #: admin/traits/trait-ppcart-admin-profile.php:22
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/templates/functions/payment-address.php:311
 #: public/templates/my-account/order-detail.php:35
 #: public/templates/my-account/tabs/user-profile.php:38
@@ -1164,7 +1120,7 @@ msgstr "주소 2"
 #: admin/partials/ppcart-admin-page-settings-tax.php:25
 #: admin/traits/templates/admin-assets-tax-rate-templates.php:39
 #: admin/traits/trait-ppcart-admin-profile.php:24
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:145
 #: public/templates/my-account/tabs/user-profile.php:48
 #: public/templates/my-account/tabs/user-profile.php:49
@@ -1174,7 +1130,7 @@ msgstr "도시"
 #: admin/controllers/order/templates/product-info-metabox.php:258
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:208
 #: admin/traits/trait-ppcart-admin-profile.php:25
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:146
 #: public/templates/my-account/tabs/user-profile.php:53
 #: public/templates/my-account/tabs/user-profile.php:54
@@ -1195,7 +1151,7 @@ msgstr "우편번호"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:129
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:297
 #: admin/traits/trait-ppcart-admin-profile.php:27
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:148
 #: public/templates/functions/payment-address.php:300
 #: public/templates/my-account/tabs/user-profile.php:63
@@ -1232,7 +1188,7 @@ msgid "Order status"
 msgstr "주문 상태"
 
 #: admin/controllers/order/templates/product-info-metabox.php:297
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 #: public/templates/shopping-cart/summary.php:58
 msgid "Checkout"
 msgstr "결제"
@@ -1311,7 +1267,10 @@ msgstr "주문 메모"
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:103
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-render.php:26
 #: admin/partials/ppcart-admin-page-settings.php:37
-#: admin/traits/trait-ppcart-admin-profile.php:32, fuzzy
+#: admin/traits/trait-ppcart-admin-profile.php:32
+#: admin/welcome/shell.php:14
+#: admin/welcome/shell.php:55, fuzzy
+#. translators: %s: plugin name.
 msgid "PublishPress Cart"
 msgstr "PublishPress Cart"
 
@@ -1321,7 +1280,7 @@ msgstr "이 제품의 체크아웃이 종료되면, 이 페이지의 방문자�
 
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:126
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:164
-#: admin/settings/traits/options/core-settings.php:187
+#: admin/settings/traits/options/core-settings.php:175
 msgid "None"
 msgstr "없음"
 
@@ -1383,7 +1342,7 @@ msgstr "취소 대기 중"
 #. translators: %s: date the subscription ends.
 #, php-format
 msgid "Ends on %s"
-msgstr "%s에 종료"
+msgstr "종료일: %s"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:141
 msgid ""
@@ -1906,7 +1865,7 @@ msgid "Message"
 msgstr "메시지"
 
 #: admin/metaboxes/field-groups/message-fields.php:31
-#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:31
+#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:35
 #: public/templates/functions/checkout-core.php:389
 msgid "Thank you. We've received your order."
 msgstr "감사합니다. 주문을 받았습니다."
@@ -1985,12 +1944,12 @@ msgstr "알림 라벨"
 
 #: admin/metaboxes/field-groups/message-fields.php:158
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:30
-#: admin/settings/traits/options/core-settings.php:278
-#: admin/settings/traits/options/core-settings.php:336
-#: admin/settings/traits/options/core-settings.php:394
-#: admin/settings/traits/options/payment-fields.php:21
-#: admin/settings/traits/options/payment-fields.php:33
-#: admin/settings/traits/options/payment-fields.php:145
+#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:324
+#: admin/settings/traits/options/core-settings.php:382
+#: admin/settings/traits/options/payment-fields.php:29
+#: admin/settings/traits/options/payment-fields.php:41
+#: admin/settings/traits/options/payment-fields.php:153
 msgid "Enable"
 msgstr "사용"
 
@@ -2039,13 +1998,13 @@ msgid "Bcc"
 msgstr "숨은 참조"
 
 #: admin/metaboxes/field-groups/message-fields.php:266
-#: admin/settings/traits/options/core-settings.php:288
-#: admin/settings/traits/options/core-settings.php:346
-#: admin/settings/traits/options/core-settings.php:414
-#: admin/settings/traits/options/core-settings.php:457
-#: admin/settings/traits/options/core-settings.php:500
-#: admin/settings/traits/options/core-settings.php:543
-#: admin/settings/traits/options/core-settings.php:586
+#: admin/settings/traits/options/core-settings.php:276
+#: admin/settings/traits/options/core-settings.php:334
+#: admin/settings/traits/options/core-settings.php:402
+#: admin/settings/traits/options/core-settings.php:445
+#: admin/settings/traits/options/core-settings.php:488
+#: admin/settings/traits/options/core-settings.php:531
+#: admin/settings/traits/options/core-settings.php:574
 msgid "Subject"
 msgstr "제목"
 
@@ -2154,7 +2113,7 @@ msgstr "기본 설정 사용"
 #: admin/partials/ppcart-admin-field-repeater.php:156
 #: admin/partials/settings-page/render-helpers.php:7
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:137
 msgid "Disabled"
 msgstr "비활성화됨"
@@ -2241,6 +2200,18 @@ msgstr "세일 중 정가를 취소선으로 표시합니다."
 msgid "Show original price"
 msgstr "원래 가격 보기"
 
+#: admin/metaboxes/field-groups/sales-payment-fields.php:17
+msgid "Stripe checkout experience"
+msgstr "Stripe 호스팅 결제 환경"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:20
+msgid "Use store default"
+msgstr "스토어 기본값 사용"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:21
+msgid "Stripe-hosted page:"
+msgstr "Stripe 호스팅 페이지:"
+
 #: admin/metaboxes/field-groups/sales-plan-fields.php:10
 msgid "Hide the plan list at checkout."
 msgstr "결제 시 요금제 목록을 숨깁니다."
@@ -2303,7 +2274,7 @@ msgid "Sale billing"
 msgstr "판매 청구"
 
 #: admin/metaboxes/field-groups/sales-plan-fields.php:71
-#: admin/partials/ppcart-admin-page-settings.php:157
+#: admin/partials/ppcart-admin-page-settings.php:158
 #: admin/partials/settings-page/metadata.php:116
 msgid "Advanced"
 msgstr "고급"
@@ -2846,7 +2817,7 @@ msgstr "판매 성장"
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:9
 #: admin/partials/ppcart-admin-page-settings.php:145
 #: admin/partials/settings-page/tabs/topbar.php:12
-#: admin/settings/traits/options/shop-cart-fields.php:9
+#: admin/settings/traits/options/shop-cart-fields.php:7
 msgid "General"
 msgstr "일반"
 
@@ -2859,23 +2830,27 @@ msgid "Availability"
 msgstr "가용성"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:12
+msgid "Payments"
+msgstr "결제"
+
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
 #: admin/partials/settings-page/tabs/shortcodes.php:9
-#: admin/settings/traits/options/shop-cart-fields.php:30
+#: admin/settings/traits/options/shop-cart-fields.php:31
 msgid "Checkout form"
 msgstr "체크아웃 양식"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Confirmation"
 msgstr "확인"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
 msgid "Emails"
 msgstr "이메일"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
-#: admin/partials/ppcart-admin-page-settings.php:153
-#: admin/partials/settings-page/tabs/panels.php:71
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:16
+#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/settings-page/tabs/panels.php:72
 msgid "Integrations"
 msgstr "통합"
 
@@ -2956,35 +2931,35 @@ msgstr "체크아웃이 닫힐 때"
 msgid "Before it opens, after it ends, or when stock runs out."
 msgstr "열기 전에, 종료 후 또는 재고가 소진될 때."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:60
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:65
 msgid "Form fields"
 msgstr "양식 필드"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:64
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:69
 msgid "Button and checkboxes"
 msgstr "버튼 및 체크박스"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:80
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:85
 msgid "Opt-in checkbox"
 msgstr "옵트인 체크박스"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:81
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:86
 msgid "Ask for consent before customers join a mailing list."
 msgstr "고객이 메일링 리스트에 가입하기 전에 동의를 요청하세요."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:87
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
 msgid "Default emails"
 msgstr "기본 이메일"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:88
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
 msgid "Turn an email off to skip it for this product only."
 msgstr "이 제품에 대해서만 이메일을 비활성화하여 건너뜁니다."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:97
 msgid "Custom notifications"
 msgstr "사용자 정의 알림"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:98
 msgid "Send more emails when someone buys this product."
 msgstr "누군가 이 제품을 구매할 때 더 많은 이메일을 보냅니다."
 
@@ -3052,7 +3027,7 @@ msgstr "선택"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:107
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:156
-#: admin/settings/traits/options/core-settings.php:253
+#: admin/settings/traits/options/core-settings.php:241
 msgid "-- Select --"
 msgstr "-- 선택 --"
 
@@ -3148,8 +3123,8 @@ msgid "Checkbox label"
 msgstr "체크박스 레이블"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:143
-#: admin/settings/traits/options/core-settings.php:309
-#: admin/settings/traits/options/core-settings.php:367
+#: admin/settings/traits/options/core-settings.php:297
+#: admin/settings/traits/options/core-settings.php:355
 msgid "Headline"
 msgstr "헤드라인"
 
@@ -3191,11 +3166,11 @@ msgstr "페이지 제목 숨기기"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:45
 msgid "Show in Shop Page"
-msgstr "쇼핑 페이지에 표시"
+msgstr "상점 페이지에 표시"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:46
 msgid "List this product on the Shop page."
-msgstr "이 상품을 쇼핑 페이지에 표시합니다."
+msgstr "이 상품을 상점 페이지에 표시합니다."
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:58
 msgid "Header background color"
@@ -3299,10 +3274,10 @@ msgstr "저장되지 않은 변경 사항"
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:88
 #: admin/partials/settings-page/sections/email-notifications.php:121
 #: admin/partials/settings-page/sections/email-notifications.php:122
-#: admin/partials/settings-page/sections/payment-method.php:269
+#: admin/partials/settings-page/sections/payment-method.php:277
 #: admin/partials/settings-page/tabs/form-actions.php:7
 #: admin/partials/settings-page/tabs/form-actions.php:8
-#: admin/partials/settings-page/tabs/panels.php:458
+#: admin/partials/settings-page/tabs/panels.php:459
 #: admin/partials/settings-page/tabs/savebar.php:12
 msgid "Save changes"
 msgstr "변경 사항 저장"
@@ -3413,6 +3388,14 @@ msgstr "CSV 내보내기"
 msgid "Loading&hellip;"
 msgstr "로드 중&hellip;"
 
+#: admin/partials/ppcart-admin-page-settings.php:24
+#: admin/partials/settings-page/tabs/shortcodes.php:37
+#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/welcome/shell.php:14
+#: public/templates/shopping-cart/mini-cart.php:17
+msgid "Cart"
+msgstr "장바구니"
+
 #: admin/partials/ppcart-admin-page-settings.php:42
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:176
 #. translators: %s: plugin title.
@@ -3441,7 +3424,7 @@ msgid "Stripe webhook log cleared."
 msgstr "Stripe 웹후크 로그가 지워졌습니다."
 
 #: admin/partials/ppcart-admin-page-settings.php:146
-#: admin/settings/traits/options/shop-cart-fields.php:15
+#: admin/welcome/class-ppcart-welcome-steps.php:20
 msgid "Pages"
 msgstr "페이지"
 
@@ -3454,30 +3437,34 @@ msgid "Payment Methods"
 msgstr "결제 방법"
 
 #: admin/partials/ppcart-admin-page-settings.php:149
-msgid "Shop & Cart"
-msgstr "쇼핑 및 장바구니"
+msgid "Taxes"
+msgstr "세금"
 
 #: admin/partials/ppcart-admin-page-settings.php:150
+msgid "Shop & Cart"
+msgstr "상점 및 장바구니"
+
+#: admin/partials/ppcart-admin-page-settings.php:151
 msgid "Invoices"
 msgstr "청구서"
 
-#: admin/partials/ppcart-admin-page-settings.php:151
+#: admin/partials/ppcart-admin-page-settings.php:152
 msgid "Downloads"
 msgstr "다운로드"
 
-#: admin/partials/ppcart-admin-page-settings.php:155
+#: admin/partials/ppcart-admin-page-settings.php:156
 msgid "Debug"
 msgstr "디버그"
 
-#: admin/partials/ppcart-admin-page-settings.php:156
+#: admin/partials/ppcart-admin-page-settings.php:157
 msgid "Maintenance"
 msgstr "유지보수"
 
-#: admin/partials/ppcart-admin-page-settings.php:158
+#: admin/partials/ppcart-admin-page-settings.php:159
 msgid "Shortcodes"
 msgstr "shortcode"
 
-#: admin/partials/ppcart-admin-page-settings.php:173
+#: admin/partials/ppcart-admin-page-settings.php:174
 msgid "White Label"
 msgstr "화이트 라벨"
 
@@ -3490,18 +3477,18 @@ msgid "Move down"
 msgstr "아래로 이동"
 
 #: admin/partials/settings-page/metadata.php:9
-msgid ""
-"Turn the shopping cart on, choose its pages and set up the cart checkout "
-"form."
-msgstr "쇼핑 카트를 활성화하고, 카트 페이지를 선택한 다음 카트 결제 양식을 설정하세요."
+msgid "Turn the shopping cart on and configure checkout and post-payment behavior."
+msgstr "장바구니를 활성화하고 결제 및 결제 후 동작을 설정합니다."
 
 #: admin/partials/settings-page/metadata.php:14
 msgid "Currency and pricing defaults for your store."
 msgstr "귀하의 상점에 대한 통화 및 가격 기본값입니다."
 
 #: admin/partials/settings-page/metadata.php:19
-msgid "Choose the customer account page and policy links."
-msgstr "고객 계정 페이지 및 정책 링크를 선택하십시오."
+msgid ""
+"Create or select your store pages and set your policy links. Click Save "
+"changes to assign a selected page."
+msgstr "스토어 페이지를 만들거나 선택하고 정책 링크를 설정하세요. 선택한 페이지를 지정하려면 변경 사항 저장을 클릭하세요."
 
 #: admin/partials/settings-page/metadata.php:24
 msgid "Set the company details and logo used across customer documents."
@@ -3943,7 +3930,7 @@ msgid "Membership"
 msgstr "회원권"
 
 #: admin/partials/settings-page/metadata.php:490
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:110
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:116
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:30
 msgid "Security"
 msgstr "보안"
@@ -3954,7 +3941,7 @@ msgstr "빌더"
 
 #: admin/partials/settings-page/metadata.php:496
 #: admin/reports/templates/admin-reports-page.php:371
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:34
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:40
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:56
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:176
 #: public/templates/functions/payment-address.php:74
@@ -3977,7 +3964,7 @@ msgid "Manage"
 msgstr "관리"
 
 #: admin/partials/settings-page/metadata.php:503
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:35
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:41
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:57, fuzzy
 msgid "Stripe"
 msgstr "Stripe"
@@ -3992,7 +3979,7 @@ msgid "Accept credit cards and other payments securely via Stripe."
 msgstr "스트라이프를 통해 신용 카드 및 기타 결제를 안전하게 수락합니다."
 
 #: admin/partials/settings-page/metadata.php:511
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:36
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:42
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:58
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:173
 #: public/paypal/traits/trait-ppcart-paypal-settings.php:48
@@ -4060,7 +4047,7 @@ msgstr "이 자동 이메일 알림을 구성하세요."
 
 #: admin/partials/settings-page/render-helpers.php:8
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:136
 msgid "Enabled"
 msgstr "활성화됨"
@@ -4125,17 +4112,17 @@ msgid "Close payment method settings"
 msgstr "결제 방법 설정 닫기"
 
 #: admin/partials/settings-page/sections/payment-method.php:194
-#: admin/settings/traits/options/payment-fields.php:54
+#: admin/settings/traits/options/payment-fields.php:62
 msgid "Test"
 msgstr "테스트"
 
 #: admin/partials/settings-page/sections/payment-method.php:201
 #: admin/partials/settings-page/sections/payment-method.php:230
-#: admin/settings/traits/options/payment-fields.php:55
+#: admin/settings/traits/options/payment-fields.php:63
 msgid "Live"
 msgstr "실시간"
 
-#: admin/partials/settings-page/sections/payment-method.php:274
+#: admin/partials/settings-page/sections/payment-method.php:282
 #. translators: %s is the payment method name.
 #, php-format
 msgid "Save %s"
@@ -4149,103 +4136,103 @@ msgstr "필요한 통합을 찾을 수 없습니다?"
 msgid "Request an integration."
 msgstr "통합 요청."
 
-#: admin/partials/settings-page/tabs/panels.php:51
+#: admin/partials/settings-page/tabs/panels.php:52
 msgid "Payment methods"
 msgstr "결제 방법"
 
-#: admin/partials/settings-page/tabs/panels.php:60
 #: admin/partials/settings-page/tabs/panels.php:61
+#: admin/partials/settings-page/tabs/panels.php:62
 msgid "Search integrations"
 msgstr "통합 검색"
 
-#: admin/partials/settings-page/tabs/panels.php:63
+#: admin/partials/settings-page/tabs/panels.php:64
 msgid "Integration categories"
 msgstr "통합 카테고리"
 
-#: admin/partials/settings-page/tabs/panels.php:172
+#: admin/partials/settings-page/tabs/panels.php:173
 msgid "Log file:"
 msgstr "로그 파일:"
 
-#: admin/partials/settings-page/tabs/panels.php:176
-#: admin/partials/settings-page/tabs/panels.php:190
+#: admin/partials/settings-page/tabs/panels.php:177
+#: admin/partials/settings-page/tabs/panels.php:191
 msgid "Size:"
 msgstr "크기:"
 
-#: admin/partials/settings-page/tabs/panels.php:180
-#: admin/partials/settings-page/tabs/panels.php:194
+#: admin/partials/settings-page/tabs/panels.php:181
+#: admin/partials/settings-page/tabs/panels.php:195
 msgid "Last written:"
 msgstr "마지막 작성:"
 
-#: admin/partials/settings-page/tabs/panels.php:186
+#: admin/partials/settings-page/tabs/panels.php:187
 msgid "Stripe webhook file:"
 msgstr "Stripe 웹훅 파일:"
 
-#: admin/partials/settings-page/tabs/panels.php:202
+#: admin/partials/settings-page/tabs/panels.php:203
 msgid "Debug log"
 msgstr "디버그 로그"
 
-#: admin/partials/settings-page/tabs/panels.php:204
-#: admin/partials/settings-page/tabs/panels.php:225
+#: admin/partials/settings-page/tabs/panels.php:205
+#: admin/partials/settings-page/tabs/panels.php:226
 msgid "View log"
 msgstr "로그 보기"
 
-#: admin/partials/settings-page/tabs/panels.php:205
-#: admin/partials/settings-page/tabs/panels.php:226
+#: admin/partials/settings-page/tabs/panels.php:206
+#: admin/partials/settings-page/tabs/panels.php:227
 msgid "Download"
 msgstr "다운로드"
 
-#: admin/partials/settings-page/tabs/panels.php:206
-#: admin/partials/settings-page/tabs/panels.php:227
+#: admin/partials/settings-page/tabs/panels.php:207
+#: admin/partials/settings-page/tabs/panels.php:228
 msgid "Clear log"
 msgstr "로그 지우기"
 
-#: admin/partials/settings-page/tabs/panels.php:212
+#: admin/partials/settings-page/tabs/panels.php:213
 msgid "Showing the latest log entries."
 msgstr "최신 로그 항목을 표시하고 있습니다."
 
-#: admin/partials/settings-page/tabs/panels.php:217
+#: admin/partials/settings-page/tabs/panels.php:218
 msgid "No debug log entries yet."
 msgstr "디버그 로그 항목이 없습니다."
 
-#: admin/partials/settings-page/tabs/panels.php:223
+#: admin/partials/settings-page/tabs/panels.php:224
 msgid "Stripe webhook log"
 msgstr "Stripe 웹훅 로그"
 
-#: admin/partials/settings-page/tabs/panels.php:234
+#: admin/partials/settings-page/tabs/panels.php:235
 msgid "No Stripe webhook log entries yet."
 msgstr "Stripe 웹훅 로그 항목이 없습니다."
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Configured"
-msgstr "구성됨"
+msgstr "설정됨"
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Not configured"
-msgstr "구성되지 않음"
+msgstr "설정되지 않음"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin active"
 msgstr "플러그인 활성화됨"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin inactive"
 msgstr "플러그인 비활성화됨"
 
-#: admin/partials/settings-page/tabs/panels.php:397
+#: admin/partials/settings-page/tabs/panels.php:398
 msgid "Configure"
 msgstr "구성"
 
-#: admin/partials/settings-page/tabs/panels.php:422
+#: admin/partials/settings-page/tabs/panels.php:423
 msgid "Close integration settings"
 msgstr "통합 설정 닫기"
 
-#: admin/partials/settings-page/tabs/panels.php:443
+#: admin/partials/settings-page/tabs/panels.php:444
 #. translators: %s is the integration name.
 #, php-format
 msgid "Learn more about %s"
 msgstr "%s에 대해 자세히 알아보기"
 
-#: admin/partials/settings-page/tabs/panels.php:451
+#: admin/partials/settings-page/tabs/panels.php:452
 msgid "Configuration"
 msgstr "구성"
 
@@ -4260,7 +4247,7 @@ msgstr "버리기"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:11
 msgid "Embed checkout for a product. Replace 123 with the product ID."
-msgstr "상품 결제 양식을 삽입합니다. 123을 상품 ID로 바꾸세요."
+msgstr "상품 결제를 삽입합니다. 123을 상품 ID로 바꾸세요."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:16
 msgid "Product form"
@@ -4268,44 +4255,44 @@ msgstr "상품 양식"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:18
 msgid "Display a product checkout using its configured template."
-msgstr "구성된 템플릿을 사용하여 상품 결제 양식을 표시합니다."
+msgstr "설정된 템플릿을 사용하여 상품 결제를 표시합니다."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:23
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop"
-msgstr "쇼핑몰"
+msgstr "상점"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:25
 msgid ""
 "Put this on the Shop page. It lists the products that have Show in Shop "
 "Page turned on."
-msgstr "쇼핑 페이지에 추가하세요. ‘쇼핑 페이지에 표시’가 켜진 상품을 나열합니다."
+msgstr "상점 페이지에 추가하세요. ‘상점 페이지에 표시’가 켜진 상품을 나열합니다."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:30
 msgid "Mini cart"
-msgstr "미니 카트"
+msgstr "미니 장바구니"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:32
 msgid ""
 "Put this in the site header. It shows a cart icon with the item count and "
 "opens the cart drawer."
-msgstr "사이트 헤더에 추가하세요. 상품 수가 표시된 카트 아이콘을 보여 주고 카트 서랍을 엽니다."
+msgstr "사이트 헤더에 추가하세요. 상품 수가 표시된 장바구니 아이콘이 나타나며, 클릭하면 장바구니 패널이 열립니다."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:39
 msgid ""
 "Put this on the Cart page. It shows the items in the cart and the order "
 "summary."
-msgstr "카트 페이지에 추가하세요. 카트에 담긴 상품과 주문 요약을 표시합니다."
+msgstr "장바구니 페이지에 추가하세요. 장바구니에 담긴 상품과 주문 요약이 표시됩니다."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:44
 msgid "Cart checkout"
-msgstr "카트 결제"
+msgstr "장바구니 결제"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:46
 msgid ""
 "Put this on the Checkout page. It shows the checkout form that pays for the "
 "whole cart."
-msgstr "결제 페이지에 추가하세요. 카트 전체를 결제하는 양식을 표시합니다."
+msgstr "결제 페이지에 추가하세요. 장바구니 전체를 결제하는 결제 양식이 표시됩니다."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:53
 msgid "Display the receipt for the current order on the confirmation page."
@@ -4333,7 +4320,7 @@ msgstr "계정 탐색"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:74
 msgid "Display tab navigation and its account sections."
-msgstr "탭 탐색 및 계정 섹션을 표시합니다."
+msgstr "탭 탐색 메뉴와 계정 섹션을 표시합니다."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:79
 msgid "Account tab"
@@ -4425,7 +4412,7 @@ msgstr "주문 다운로드"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:151
 msgid "Display downloads for an order. Replace 123 with the order ID."
-msgstr "주문의 다운로드를 표시합니다. 123을 주문 ID로 바꾸세요."
+msgstr "주문의 다운로드 항목을 표시합니다. 123을 주문 ID로 바꾸세요."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:156
 msgid "Checkout and receipts"
@@ -4485,6 +4472,11 @@ msgstr "모든 상품"
 #: admin/reports/templates/admin-reports-page.php:118
 msgid "Filters by the order or subscription's primary product"
 msgstr "주문 또는 구독의 기본 제품으로 필터링"
+
+#: admin/reports/templates/admin-reports-page.php:121
+#: includes/templates/post-types-create-custom-post-type.php:12
+msgid "Products"
+msgstr "제품"
 
 #: admin/reports/templates/admin-reports-page.php:124
 #: admin/reports/templates/customer-report/page.php:83
@@ -4555,7 +4547,7 @@ msgstr "수수료 차감 후 순수익"
 
 #: admin/reports/templates/admin-reports-page.php:428
 msgid "Net revenue minus all Stripe fees"
-msgstr "모든 Stripe 수수료를 뺀 순수익"
+msgstr "모든 Stripe 수수료를 차감한 순수익"
 
 #: admin/reports/templates/admin-reports-page.php:432
 msgid "Customer Lifetime Value"
@@ -4615,7 +4607,7 @@ msgid ""
 msgid_plural ""
 "%s Stripe orders in this period have no fee data yet, so the fee totals are "
 "incomplete."
-msgstr[0] "이 기간의 Stripe 주문 %s건은 아직 수수료 데이터가 없어 수수료 합계가 정확하지 않습니다."
+msgstr[0] "이 기간의 Stripe 주문 %s건에는 아직 수수료 데이터가 없어 수수료 합계가 불완전합니다."
 
 #: admin/reports/templates/admin-reports-page.php:499
 msgid "Revenue Trend"
@@ -5007,26 +4999,26 @@ msgstr "PayPal에 연결할 수 없습니다."
 msgid "HTTP %d"
 msgstr "HTTP %d"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:16
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:15
 msgid "Use the Create missing pages button to create pages."
 msgstr "누락된 페이지 만들기 버튼을 사용하여 페이지를 만드세요."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:19
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:18
 msgid "You cannot create shop pages."
 msgstr "상점 페이지를 만들 수 없습니다."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:23
-msgid "Shop, Cart and Checkout pages are ready."
-msgstr "상점, 장바구니 및 결제 페이지가 준비되었습니다."
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:22
+msgid "Shop, Cart, Checkout, My Account, and Confirmation pages are ready."
+msgstr "상점, 장바구니, 결제, 내 계정 및 확인 페이지를 사용할 수 있습니다."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:44
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:43
 #. translators: %s: page title.
 #, php-format
-msgid "The page \"%s\" was empty, so its Shop & Cart block was added."
-msgstr "페이지 \"%s\"가 비어 있어 Shop & Cart 블록을 추가했습니다."
+msgid "The page \"%s\" was empty, so its Cart content was added."
+msgstr "페이지 \"%s\"가 비어 있어 장바구니 콘텐츠가 추가되었습니다."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:53
-#: admin/settings/traits/options/shop-cart-fields.php:20
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:52
+#: admin/settings/traits/options/shop-cart-fields.php:21
 msgid "Create missing pages"
 msgstr "누락된 페이지 만들기"
 
@@ -5189,253 +5181,249 @@ msgstr ""
 "이 연결된 계정 토큰은 webhook을 자동으로 관리할 수 없습니다. 활성 모드에 대해 Stripe 대시보드에서 webhook을 "
 "수동으로 생성하세요."
 
-#: admin/settings/traits/options/core-settings.php:11
+#: admin/settings/traits/options/core-settings.php:9
 msgid "Currency"
 msgstr "통화"
 
-#: admin/settings/traits/options/core-settings.php:21
+#: admin/settings/traits/options/core-settings.php:19
 msgid "Default Country"
 msgstr "기본 국가"
 
-#: admin/settings/traits/options/core-settings.php:31
+#: admin/settings/traits/options/core-settings.php:29
 msgid "Currency Position"
 msgstr "통화 위치"
 
-#: admin/settings/traits/options/core-settings.php:41
+#: admin/settings/traits/options/core-settings.php:39
 msgid "Thousand Separator"
 msgstr "천 단위 구분 기호"
 
-#: admin/settings/traits/options/core-settings.php:52
+#: admin/settings/traits/options/core-settings.php:50
 msgid "Decimal Separator"
 msgstr "소수점 구분 기호"
 
-#: admin/settings/traits/options/core-settings.php:63
+#: admin/settings/traits/options/core-settings.php:61
 msgid "Number of Decimals"
 msgstr "소수 자릿수"
 
-#: admin/settings/traits/options/core-settings.php:69
+#: admin/settings/traits/options/core-settings.php:67
 msgid "The number of decimal points shown in prices."
 msgstr "가격에 표시되는 소수점의 수입니다."
 
-#: admin/settings/traits/options/core-settings.php:74
-msgid "My Account Page"
-msgstr "내 계정 페이지"
-
-#: admin/settings/traits/options/core-settings.php:84
+#: admin/settings/traits/options/core-settings.php:72
 msgid "Hide free orders in My Account"
 msgstr "내 계정에서 무료 주문 숨기기"
 
-#: admin/settings/traits/options/core-settings.php:89
+#: admin/settings/traits/options/core-settings.php:77
 msgid "Turn on to hide free orders from the \"Orders\" tab in My Account"
 msgstr "내 계정의 \"주문\" 탭에서 무료 주문을 숨기려면 활성화하세요."
 
-#: admin/settings/traits/options/core-settings.php:94
+#: admin/settings/traits/options/core-settings.php:82
 msgid "When the buyer's email already has an account"
 msgstr "구매자의 이메일 주소에 이미 계정이 있는 경우"
 
-#: admin/settings/traits/options/core-settings.php:100
+#: admin/settings/traits/options/core-settings.php:88
 msgid "Do nothing"
 msgstr "아무 작업도 하지 않음"
 
-#: admin/settings/traits/options/core-settings.php:101
+#: admin/settings/traits/options/core-settings.php:89
 msgid "Ask the buyer to log in or reset their password"
 msgstr "구매자에게 로그인하거나 비밀번호를 재설정하도록 요청"
 
-#: admin/settings/traits/options/core-settings.php:103
+#: admin/settings/traits/options/core-settings.php:91
 msgid ""
 "Applies to products that create or update a user account. The checkout then "
 "tells visitors whether an email is registered on this site."
 msgstr "사용자 계정을 만들거나 업데이트하는 제품에 적용됩니다. 그러면 결제 과정에서 방문자에게 이 사이트에 등록된 이메일인지 알려줍니다."
 
-#: admin/settings/traits/options/core-settings.php:108
+#: admin/settings/traits/options/core-settings.php:96
 msgid "Terms and Conditions URL"
 msgstr "약관 URL"
 
-#: admin/settings/traits/options/core-settings.php:118
+#: admin/settings/traits/options/core-settings.php:106
 msgid "Privacy Policy URL"
 msgstr "개인정보 처리방침 URL"
 
-#: admin/settings/traits/options/core-settings.php:128
+#: admin/settings/traits/options/core-settings.php:116
 #: public/templates/functions/plan-coupon-fields.php:590
 msgid "Company Name"
 msgstr "회사 이름"
 
-#: admin/settings/traits/options/core-settings.php:138
+#: admin/settings/traits/options/core-settings.php:126
 msgid "Company Address"
 msgstr "회사 주소"
 
-#: admin/settings/traits/options/core-settings.php:148
+#: admin/settings/traits/options/core-settings.php:136
 msgid "Logo Image"
 msgstr "로고 이미지"
 
-#: admin/settings/traits/options/core-settings.php:155
+#: admin/settings/traits/options/core-settings.php:143
 msgid "Remove Image"
 msgstr "이미지 제거"
 
-#: admin/settings/traits/options/core-settings.php:156
+#: admin/settings/traits/options/core-settings.php:144
 msgid "Set Image"
 msgstr "이미지 설정"
 
-#: admin/settings/traits/options/core-settings.php:161
+#: admin/settings/traits/options/core-settings.php:149
 msgid "Enable product duplicate action"
 msgstr "제품 중복 작업 활성화"
 
-#: admin/settings/traits/options/core-settings.php:165
+#: admin/settings/traits/options/core-settings.php:153
 msgid "Show the Duplicate row action for products in wp-admin."
 msgstr "wp-admin에서 제품에 대한 중복 행 작업을 표시합니다."
 
-#: admin/settings/traits/options/core-settings.php:172
+#: admin/settings/traits/options/core-settings.php:160
 msgid "Email reports and confirmations to"
 msgstr "보고서 및 확인 이메일 보내기"
 
-#: admin/settings/traits/options/core-settings.php:175, fuzzy
+#: admin/settings/traits/options/core-settings.php:163, fuzzy
 msgid "admin@example.com, another@example.com"
 msgstr "admin@example.com, another@example.com"
 
-#: admin/settings/traits/options/core-settings.php:176
+#: admin/settings/traits/options/core-settings.php:164
 msgid "Recipients for sales reports and order confirmations. Comma-separated."
 msgstr "판매 보고서 및 주문 확인 수신자. 쉼표로 구분됩니다."
 
-#: admin/settings/traits/options/core-settings.php:183
+#: admin/settings/traits/options/core-settings.php:171
 msgid "Email Report Schedule"
 msgstr "이메일 보고서 일정"
 
-#: admin/settings/traits/options/core-settings.php:188
+#: admin/settings/traits/options/core-settings.php:176
 #: includes/schedule-event.php:46
 msgid "Daily"
 msgstr "일일"
 
-#: admin/settings/traits/options/core-settings.php:189
+#: admin/settings/traits/options/core-settings.php:177
 #: includes/schedule-event.php:47
 msgid "Weekly"
 msgstr "주간"
 
-#: admin/settings/traits/options/core-settings.php:190
+#: admin/settings/traits/options/core-settings.php:178
 msgid "Semi monthly"
 msgstr "반월"
 
-#: admin/settings/traits/options/core-settings.php:192
+#: admin/settings/traits/options/core-settings.php:180
 msgid "How often summary reports should be emailed."
 msgstr "요약 보고서를 얼마나 자주 이메일로 보내야 하는지."
 
-#: admin/settings/traits/options/core-settings.php:200
+#: admin/settings/traits/options/core-settings.php:188
 msgid "\"From\" Name"
 msgstr "\"보낸 사람\" 이름"
 
-#: admin/settings/traits/options/core-settings.php:210
+#: admin/settings/traits/options/core-settings.php:198
 msgid "\"From\" Email"
 msgstr "\"보낸 사람\" 이메일"
 
-#: admin/settings/traits/options/core-settings.php:220
+#: admin/settings/traits/options/core-settings.php:208
 msgid "Reply-To Email"
 msgstr "회신 이메일"
 
-#: admin/settings/traits/options/core-settings.php:225
+#: admin/settings/traits/options/core-settings.php:213
 msgid ""
 "Optional reply address used by transactional emails and inherited by "
 "product notifications."
 msgstr "거래 이메일에 의해 사용되며 제품 알림에 의해 상속되는 선택적 회신 주소입니다."
 
-#: admin/settings/traits/options/core-settings.php:231
+#: admin/settings/traits/options/core-settings.php:219
 msgid "Footer text"
 msgstr "푸터 텍스트"
 
-#: admin/settings/traits/options/core-settings.php:243
+#: admin/settings/traits/options/core-settings.php:231
 msgid "Test email"
 msgstr "테스트 이메일"
 
-#: admin/settings/traits/options/core-settings.php:254
+#: admin/settings/traits/options/core-settings.php:242
 msgid "Order Received"
 msgstr "주문 접수"
 
-#: admin/settings/traits/options/core-settings.php:255
+#: admin/settings/traits/options/core-settings.php:243
 msgid "New User Welcome"
 msgstr "신규 사용자 환영"
 
-#: admin/settings/traits/options/core-settings.php:256
+#: admin/settings/traits/options/core-settings.php:244
 msgid "Purchase Confirmation"
 msgstr "구매 확인"
 
-#: admin/settings/traits/options/core-settings.php:257
+#: admin/settings/traits/options/core-settings.php:245
 msgid "Order Refunded"
 msgstr "주문 환불됨"
 
-#: admin/settings/traits/options/core-settings.php:258
+#: admin/settings/traits/options/core-settings.php:246
 msgid "Trial Ending Reminder"
 msgstr "체험 종료 알림"
 
-#: admin/settings/traits/options/core-settings.php:259
+#: admin/settings/traits/options/core-settings.php:247
 msgid "Upcoming Renewal Reminder"
 msgstr "다가오는 갱신 알림"
 
-#: admin/settings/traits/options/core-settings.php:260
+#: admin/settings/traits/options/core-settings.php:248
 msgid "Subscription Renewal Confirmation"
 msgstr "구독 갱신 확인"
 
-#: admin/settings/traits/options/core-settings.php:261
+#: admin/settings/traits/options/core-settings.php:249
 msgid "Failed Renewal Payment"
 msgstr "갱신 결제 실패"
 
-#: admin/settings/traits/options/core-settings.php:262
+#: admin/settings/traits/options/core-settings.php:250
 msgid "Subscription Canceled Confirmation"
 msgstr "구독 취소 확인"
 
-#: admin/settings/traits/options/core-settings.php:263
+#: admin/settings/traits/options/core-settings.php:251
 msgid "Subscription Paused Confirmation"
 msgstr "구독 일시 정지 확인"
 
-#: admin/settings/traits/options/core-settings.php:265
+#: admin/settings/traits/options/core-settings.php:253
 msgid "Preview Email"
 msgstr "이메일 미리보기"
 
-#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:254
 msgid "Send Test"
 msgstr "테스트 전송"
 
-#: admin/settings/traits/options/core-settings.php:268
+#: admin/settings/traits/options/core-settings.php:256
 msgid "Preview and test emails use sample order data for personalization tags."
 msgstr "미리보기 및 테스트 이메일은 개인화 태그를 위한 샘플 주문 데이터를 사용합니다."
 
-#: admin/settings/traits/options/core-settings.php:299
-#: admin/settings/traits/options/core-settings.php:357
-#: admin/settings/traits/options/core-settings.php:424
-#: admin/settings/traits/options/core-settings.php:467
-#: admin/settings/traits/options/core-settings.php:510
-#: admin/settings/traits/options/core-settings.php:553
-#: admin/settings/traits/options/core-settings.php:596
+#: admin/settings/traits/options/core-settings.php:287
+#: admin/settings/traits/options/core-settings.php:345
+#: admin/settings/traits/options/core-settings.php:412
+#: admin/settings/traits/options/core-settings.php:455
+#: admin/settings/traits/options/core-settings.php:498
+#: admin/settings/traits/options/core-settings.php:541
+#: admin/settings/traits/options/core-settings.php:584
 msgid "Send to admin?"
 msgstr "관리자에게 전송하시겠습니까?"
 
-#: admin/settings/traits/options/core-settings.php:320
-#: admin/settings/traits/options/core-settings.php:378
+#: admin/settings/traits/options/core-settings.php:308
+#: admin/settings/traits/options/core-settings.php:366
 msgid "Body Text"
 msgstr "본문 텍스트"
 
-#: admin/settings/traits/options/core-settings.php:404
+#: admin/settings/traits/options/core-settings.php:392
 msgid "Use WordPress Default Notification"
 msgstr "WordPress 기본 알림 사용"
 
-#: admin/settings/traits/options/core-settings.php:408
+#: admin/settings/traits/options/core-settings.php:396
 msgid ""
 "If enabled, WordPress default new user notification will be used instead of "
 "custom email template."
 msgstr "사용하도록 설정하면 WordPress 기본 신규 사용자 알림이 사용자 지정 이메일 템플릿 대신 사용됩니다."
 
-#: admin/settings/traits/options/core-settings.php:434
-#: admin/settings/traits/options/core-settings.php:477
-#: admin/settings/traits/options/core-settings.php:520
-#: admin/settings/traits/options/core-settings.php:563
+#: admin/settings/traits/options/core-settings.php:422
+#: admin/settings/traits/options/core-settings.php:465
+#: admin/settings/traits/options/core-settings.php:508
+#: admin/settings/traits/options/core-settings.php:551
 msgid "Body"
 msgstr "본문"
 
-#: admin/settings/traits/options/core-settings.php:447
-#: admin/settings/traits/options/core-settings.php:490
-#: admin/settings/traits/options/core-settings.php:533
-#: admin/settings/traits/options/core-settings.php:576
+#: admin/settings/traits/options/core-settings.php:435
+#: admin/settings/traits/options/core-settings.php:478
+#: admin/settings/traits/options/core-settings.php:521
+#: admin/settings/traits/options/core-settings.php:564
 msgid "Enable/Disable"
 msgstr "사용/사용 안 함"
 
-#: admin/settings/traits/options/core-settings.php:606
+#: admin/settings/traits/options/core-settings.php:594
 msgid "Subscription Canceled"
 msgstr "구독 취소됨"
 
@@ -5488,11 +5476,30 @@ msgstr "청구서 형식"
 msgid "Current Invoice Number"
 msgstr "현재 청구서 번호"
 
-#: admin/settings/traits/options/payment-fields.php:43, fuzzy
+#: admin/settings/traits/options/payment-fields.php:22
+msgid ""
+"Create the Client ID and Secret in the PayPal Developer Dashboard, under "
+"your app. Cart uses them for on-page checkout, refunds and subscription "
+"changes."
+msgstr ""
+"PayPal 개발자 dashboard에서 앱 아래에 Client ID와 Secret을 만드세요. 장바구니는 이를 사용해 페이지 내 "
+"결제, 환불 및 구독 변경을 처리합니다."
+
+#: admin/settings/traits/options/payment-fields.php:23
+msgid ""
+"Optional. With this token, the confirmation page verifies the payment at "
+"once. Without it, PayPal confirms the payment in the background. Find the "
+"token in PayPal under Account Settings, Website payments, Website "
+"preferences."
+msgstr ""
+"선택 사항입니다. 이 토큰을 사용하면 확인 페이지에서 결제를 즉시 확인합니다. 토큰이 없으면 PayPal에서 백그라운드로 결제를 "
+"확인합니다. PayPal의 계정 설정, 웹사이트 결제, 웹사이트 기본 설정에서 토큰을 찾으세요."
+
+#: admin/settings/traits/options/payment-fields.php:51, fuzzy
 msgid "API"
 msgstr "API"
 
-#: admin/settings/traits/options/payment-fields.php:47
+#: admin/settings/traits/options/payment-fields.php:55
 msgid ""
 "GOING LIVE? Click the \"Update\" button on any subscription products "
 "created on the Test API after switching this setting to Live!"
@@ -5500,199 +5507,219 @@ msgstr ""
 "라이브로 전환 중인가요? 이 설정을 라이브로 전환한 후 Test API에서 생성된 모든 구독 제품에 대해 \"업데이트\" 버튼을 "
 "클릭하세요!"
 
-#: admin/settings/traits/options/payment-fields.php:49
+#: admin/settings/traits/options/payment-fields.php:57
 msgid "More Information"
 msgstr "추가 정보"
 
-#: admin/settings/traits/options/payment-fields.php:62
+#: admin/settings/traits/options/payment-fields.php:70
 msgid "Connection Status"
 msgstr "연결 상태"
 
-#: admin/settings/traits/options/payment-fields.php:71
-#: admin/settings/traits/options/payment-fields.php:182
+#: admin/settings/traits/options/payment-fields.php:79
+#: admin/settings/traits/options/payment-fields.php:190
 msgid "Checkout experience"
 msgstr "결제 경험"
 
-#: admin/settings/traits/options/payment-fields.php:80
+#: admin/settings/traits/options/payment-fields.php:88
 msgid "Express Payment"
 msgstr "빠른 결제"
 
-#: admin/settings/traits/options/payment-fields.php:90
+#: admin/settings/traits/options/payment-fields.php:98
 msgid "Customer Portal"
 msgstr "고객 포털"
 
-#: admin/settings/traits/options/payment-fields.php:101
+#: admin/settings/traits/options/payment-fields.php:109
 msgid "Hosted Checkout"
 msgstr "호스팅된 체크아웃"
 
-#: admin/settings/traits/options/payment-fields.php:111
+#: admin/settings/traits/options/payment-fields.php:119
 msgid "Payment Element"
 msgstr "결제 요소"
 
-#: admin/settings/traits/options/payment-fields.php:121
+#: admin/settings/traits/options/payment-fields.php:129
 msgid "Statement Descriptor"
 msgstr "명세 설명"
 
-#: admin/settings/traits/options/payment-fields.php:125
+#: admin/settings/traits/options/payment-fields.php:133
 msgid "Required. 22 character maximum, no special characters"
 msgstr "필수. 최대 22자, 특수 문자 사용 불가"
 
-#: admin/settings/traits/options/payment-fields.php:132
+#: admin/settings/traits/options/payment-fields.php:140
 msgid "Update subscription payment status in webhook only"
 msgstr "웹후크에서만 구독 결제 상태 업데이트"
 
-#: admin/settings/traits/options/payment-fields.php:155
+#: admin/settings/traits/options/payment-fields.php:163
 msgid "Enable Sandbox"
 msgstr "샌드박스 활성화"
 
-#: admin/settings/traits/options/payment-fields.php:160
+#: admin/settings/traits/options/payment-fields.php:168
 msgid "Yes"
 msgstr "예"
 
-#: admin/settings/traits/options/payment-fields.php:161
+#: admin/settings/traits/options/payment-fields.php:169
 msgid "No"
 msgstr "아니요"
 
-#: admin/settings/traits/options/payment-fields.php:168
+#: admin/settings/traits/options/payment-fields.php:176
 msgid "Verify SSL certificates"
 msgstr "SSL 인증서 확인"
 
-#: admin/settings/traits/options/payment-fields.php:172
+#: admin/settings/traits/options/payment-fields.php:180
 msgid ""
 "Verifies PayPal TLS certificates and hostname matches for server-side "
 "PayPal API requests."
 msgstr "PayPal TLS 인증서 및 서버측 PayPal API 요청을 위한 호스트 이름 일치를 확인합니다."
 
-#: admin/settings/traits/options/payment-fields.php:187
+#: admin/settings/traits/options/payment-fields.php:195
 msgid "Redirect to PayPal"
 msgstr "PayPal로 리디렉션"
 
-#: admin/settings/traits/options/payment-fields.php:188
+#: admin/settings/traits/options/payment-fields.php:196
 msgid "On this page (PayPal popup)"
 msgstr "이 페이지에서 (PayPal 팝업)"
 
-#: admin/settings/traits/options/payment-fields.php:190
-msgid ""
-"On-page checkout needs the PayPal Email, Client ID and Secret of the "
-"selected mode. Without the Client ID and Secret the checkout redirects to "
-"PayPal."
-msgstr ""
-"페이지 내 체크아웃에는 선택한 모드의 PayPal 이메일, 클라이언트 ID 및 비밀이 필요합니다. 클라이언트 ID와 비밀이 없으면 "
-"체크아웃이 PayPal로 리디렉션됩니다."
+#: admin/settings/traits/options/payment-fields.php:201
+msgid "The buyer pays on PayPal, then comes back to your site."
+msgstr "구매자는 PayPal에서 결제한 다음 사이트로 돌아옵니다."
 
-#: admin/settings/traits/options/payment-fields.php:197
+#: admin/settings/traits/options/payment-fields.php:202
+msgid "The buyer pays in a PayPal popup and stays on your site."
+msgstr "구매자는 PayPal 팝업에서 결제하며 사이트에 계속 머뭅니다."
+
+#: admin/settings/traits/options/payment-fields.php:210
 msgid "PayPal Email"
 msgstr "PayPal 이메일"
 
-#: admin/settings/traits/options/payment-fields.php:207
+#: admin/settings/traits/options/payment-fields.php:220
 msgid "Client ID"
 msgstr "클라이언트 ID"
 
-#: admin/settings/traits/options/payment-fields.php:217
+#: admin/settings/traits/options/payment-fields.php:230
 msgid "Secret"
 msgstr "비밀"
 
-#: admin/settings/traits/options/payment-fields.php:227
+#: admin/settings/traits/options/payment-fields.php:240
 msgid "PDT Token"
 msgstr "PDT 토큰"
 
-#: admin/settings/traits/options/payment-fields.php:237
+#: admin/settings/traits/options/payment-fields.php:250
 msgid "Sandbox Email"
 msgstr "샌드박스 이메일"
 
-#: admin/settings/traits/options/payment-fields.php:247
+#: admin/settings/traits/options/payment-fields.php:260
 msgid "Sandbox Client ID"
 msgstr "샌드박스 클라이언트 ID"
 
-#: admin/settings/traits/options/payment-fields.php:257
+#: admin/settings/traits/options/payment-fields.php:270
 msgid "Sandbox Secret"
 msgstr "샌드박스 비밀"
 
-#: admin/settings/traits/options/payment-fields.php:267
+#: admin/settings/traits/options/payment-fields.php:280
 msgid "Sandbox PDT Token"
 msgstr "샌드박스 PDT 토큰"
 
-#: admin/settings/traits/options/shop-cart-fields.php:11
+#: admin/settings/traits/options/shop-cart-fields.php:9
 msgid "Enable shopping cart"
 msgstr "장바구니 사용"
 
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:13
+msgid "Cart pages"
+msgstr "장바구니 페이지"
+
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop page"
 msgstr "상점 페이지"
 
-#: admin/settings/traits/options/shop-cart-fields.php:18
+#: admin/settings/traits/options/shop-cart-fields.php:17
 msgid "Cart page"
 msgstr "장바구니 페이지"
 
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 msgid "Checkout page"
 msgstr "결제 페이지"
 
-#: admin/settings/traits/options/shop-cart-fields.php:24
+#: admin/settings/traits/options/shop-cart-fields.php:19
+msgid "My Account Page"
+msgstr "내 계정 페이지"
+
+#: admin/settings/traits/options/shop-cart-fields.php:19
+#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
+msgid "My Account"
+msgstr "내 계정"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Confirmation page"
+msgstr "확인 페이지"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Used when Confirmation is set to Show a page in Shop & Cart."
+msgstr "상점 및 장바구니에서 확인 페이지 표시로 설정했을 때 사용됩니다."
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Order Confirmation"
+msgstr "주문 확인"
+
+#: admin/settings/traits/options/shop-cart-fields.php:25
 #: includes/shopping-cart/functions-shopping-cart.php:156
 #: public/templates/shopping-cart/shop-card.php:53
 msgid "Add to cart"
 msgstr "장바구니에 담기"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "After add to cart"
 msgstr "장바구니에 담은 후"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Open the mini cart"
 msgstr "미니 장바구니 열기"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to the Cart page"
 msgstr "장바구니 페이지로 이동"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to checkout"
 msgstr "결제하기"
 
-#: admin/settings/traits/options/shop-cart-fields.php:32
+#: admin/settings/traits/options/shop-cart-fields.php:33
 msgid "Show phone field"
 msgstr "전화번호 입력란 표시"
 
-#: admin/settings/traits/options/shop-cart-fields.php:33
+#: admin/settings/traits/options/shop-cart-fields.php:34
 msgid "Show address fields"
 msgstr "주소 입력란 표시"
 
-#: admin/settings/traits/options/shop-cart-fields.php:34
+#: admin/settings/traits/options/shop-cart-fields.php:35
 msgid "Terms checkbox"
 msgstr "약관 동의 체크박스"
 
-#: admin/settings/traits/options/shop-cart-fields.php:35
+#: admin/settings/traits/options/shop-cart-fields.php:36
 msgid "Terms URL"
 msgstr "약관 URL"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay button text"
 msgstr "결제 버튼 텍스트"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay {total}"
 msgstr "{total} 결제"
 
-#: admin/settings/traits/options/shop-cart-fields.php:40
+#: admin/settings/traits/options/shop-cart-fields.php:41
 msgid "After payment"
 msgstr "결제 후"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a message"
 msgstr "메시지 표시"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a page"
 msgstr "페이지 표시"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Redirect to a URL"
 msgstr "URL로 리디렉션"
-
-#: admin/settings/traits/options/shop-cart-fields.php:43
-msgid "Confirmation page"
-msgstr "확인 페이지"
 
 #: admin/settings/traits/options/shop-cart-fields.php:44
 msgid "Confirmation URL"
@@ -5708,7 +5735,7 @@ msgstr "감사합니다. 영수증을 이메일에서 확인하세요."
 
 #: admin/settings/traits/options/shop-cart-fields.php:49
 msgid "Storage"
-msgstr "저장소"
+msgstr "저장 공간"
 
 #: admin/settings/traits/options/shop-cart-fields.php:51
 msgid "Keep carts for (days)"
@@ -6041,7 +6068,9 @@ msgid "Tags"
 msgstr "태그"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:289
+#: admin/welcome/shell.php:55
 #. translators: %s: plugin title.
+#. translators: %s: plugin name.
 #, php-format
 msgid "Welcome to %s"
 msgstr "%s에 오신 것을 환영합니다"
@@ -6057,23 +6086,23 @@ msgstr "시작하려면, 설정 페이지로 이동하여 Stripe 계정을 연�
 msgid "Get Started!"
 msgstr "시작하기!"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:65
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:71
 msgid "Tax Options"
 msgstr "세금 옵션"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:85
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:91
 msgid "Invoice Options"
 msgstr "청구서 옵션"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:117
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:123
 msgid "Import Stripe subscriptions"
 msgstr "Stripe 구독 가져오기"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:124
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:130
 msgid "Import a Stripe payment"
 msgstr "Stripe 결제 가져오기"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:131
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:137
 msgid "Stripe fees"
 msgstr "Stripe 수수료"
 
@@ -6173,6 +6202,36 @@ msgstr "Square 애드온 활성화에 실패했습니다."
 msgid "Square Addon deactivation failed."
 msgstr "Square 애드온 비활성화에 실패했습니다."
 
+#: admin/templates/extensions-list.php:14
+msgid ""
+"Run referral, influencer, and affiliate programs effortlessly. Recruit "
+"partners, customize commission plans, and automate payouts. The trusted "
+"plugin to expand reach, boost sales, grow your brand, and maximize ROI."
+msgstr ""
+"추천, 인플루언서 및 제휴 프로그램을 손쉽게 운영하세요. 파트너를 모집하고, 수수료 플랜을 맞춤 설정하고, 지급을 자동화하세요. 도달 "
+"범위를 넓히고, 매출을 늘리고, 브랜드를 성장시키며, 투자 수익률을 극대화하는 데 믿고 사용할 수 있는 플러그인입니다."
+
+#: admin/templates/extensions-list.php:23
+msgid ""
+"Offer global and local payment methods and get onboarded in minutes, with "
+"support in your language."
+msgstr "전 세계 및 현지 결제 수단을 제공하고, 한국어 지원을 받으며 몇 분 만에 가입을 완료하세요."
+
+#: admin/templates/extensions-list.php:32
+msgid ""
+"Accept payments in your PublishPress Cart store with Razorpay. Integration "
+"and online onboarding included."
+msgstr "Razorpay로 PublishPress Cart 스토어에서 간편하게 결제를 받으세요. 연동 및 온라인 가입이 포함되어 있습니다."
+
+#: admin/templates/extensions-list.php:41
+msgid ""
+"Accepting payments is easy with Square. Clear rates, fast deposits (1-2 "
+"business days). Sell online and in person, and sync all payments, items and "
+"inventory."
+msgstr ""
+"Square를 사용하면 간편하게 결제를 받을 수 있습니다. 투명한 요금과 빠른 입금(영업일 기준 1~2일)을 제공하며, 온라인과 "
+"오프라인에서 판매하고 모든 결제, 상품 및 재고를 동기화할 수 있습니다."
+
 #: admin/templates/order-admin-save-post-ppcart-order.php:111
 #. translators: %1$s is replaced with "string"
 #, php-format
@@ -6227,7 +6286,7 @@ msgstr "주문 ID가 없습니다."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:66
 msgid "Sync this order with Stripe?"
-msgstr "이 주문을 Stripe와 동기화하시겠습니까?"
+msgstr "이 주문을 Stripe와 동기화할까요?"
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:68
 msgid "Migration required"
@@ -6252,7 +6311,9 @@ msgid "Encryption updated"
 msgstr "암호화 업데이트됨"
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:73
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:203
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:189
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:223
 msgid "Continue"
 msgstr "계속"
 
@@ -6447,14 +6508,13 @@ msgstr "Mailchimp 태그 동기화 오류: %s"
 #: public/controllers/checkout/traits/templates/checkout-validation-check-purchase-limit.php:16
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:14
 #: public/controllers/order/traits/templates/order-cart-ppcart-update-cart-amount.php:13
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:34
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:109
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:32
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:111
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:35
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:43
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:48
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:64
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:11
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:36
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:59
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:73
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:22
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:19
 #: public/controllers/payment/traits/trait-ppcart-public-payment-intent.php:30
@@ -6792,6 +6852,158 @@ msgstr "제품이 중복되었습니다. 새 제품 ID: %d."
 msgid "Address Line 2"
 msgstr "주소 줄 2"
 
+#: admin/welcome/class-ppcart-welcome-pages.php:10
+msgid "Customers browse your products."
+msgstr "고객이 상품을 둘러봅니다."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:11
+msgid "Customers review what they selected."
+msgstr "고객이 선택한 항목을 확인합니다."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:12
+msgid "Customers enter their details and pay."
+msgstr "고객이 정보를 입력하고 결제합니다."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:13
+msgid "Customers find their orders and downloads."
+msgstr "고객이 주문 및 다운로드 항목을 찾습니다."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:14
+msgid "Customers see this page after they pay."
+msgstr "고객이 결제 후 이 페이지를 확인합니다."
+
+#: admin/welcome/class-ppcart-welcome-steps.php:12
+#: admin/welcome/store.php:12
+msgid "Store name"
+msgstr "스토어 이름"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:17
+msgid "Save and continue"
+msgstr "저장 후 계속"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+msgid "Create pages"
+msgstr "페이지 만들기"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:28
+msgid "Finish"
+msgstr "완료"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:41
+msgid "Enter a store name to continue."
+msgstr "계속하려면 스토어 이름을 입력하세요."
+
+#: admin/welcome/finish.php:7
+msgid "Set up payments"
+msgstr "결제 설정"
+
+#: admin/welcome/finish.php:7
+msgid "Choose how customers pay at checkout."
+msgstr "체크아웃 시 고객이 결제하는 방법을 선택하세요."
+
+#: admin/welcome/finish.php:8
+msgid "Getting started guide"
+msgstr "시작 가이드"
+
+#: admin/welcome/finish.php:8
+msgid "Learn how to publish and share a checkout page."
+msgstr "체크아웃 페이지를 게시하고 공유하는 방법을 알아보세요."
+
+#: admin/welcome/finish.php:9
+msgid "Dashboard"
+msgstr "dashboard"
+
+#: admin/welcome/finish.php:9
+msgid "See your orders and sales."
+msgstr "주문 및 매출을 확인하세요."
+
+#: admin/welcome/finish.php:12
+msgid "Your store is ready."
+msgstr "스토어가 준비되었습니다."
+
+#: admin/welcome/finish.php:13
+msgid ""
+"Add a product and set its price. Then share its checkout page with your "
+"customers."
+msgstr "상품을 추가하고 가격을 설정하세요. 그런 다음 고객과 결제 페이지를 공유하세요."
+
+#: admin/welcome/finish.php:14
+msgid "Create your first product"
+msgstr "첫 번째 제품 만들기"
+
+#: admin/welcome/finish.php:15
+msgid "Next steps"
+msgstr "다음 단계"
+
+#: admin/welcome/pages.php:6
+msgid "Create your store pages."
+msgstr "스토어 페이지를 만드세요."
+
+#: admin/welcome/pages.php:7
+msgid ""
+"Customers need these pages. We keep the pages you have and create the "
+"missing ones."
+msgstr "고객에게 필요한 페이지입니다. 기존 페이지는 그대로 두고 누락된 페이지를 만듭니다."
+
+#: admin/welcome/pages.php:15
+msgid "Ready"
+msgstr "준비됨"
+
+#: admin/welcome/pages.php:17
+msgid "Will be created"
+msgstr "생성 예정"
+
+#: admin/welcome/pages.php:22
+msgid "View page"
+msgstr "페이지 보기"
+
+#: admin/welcome/shell.php:25
+msgid "Get Support"
+msgstr "지원 받기"
+
+#: admin/welcome/shell.php:29
+msgid "Setup steps"
+msgstr "설정 단계"
+
+#: admin/welcome/shell.php:38
+msgid "(completed)"
+msgstr "(완료됨)"
+
+#: admin/welcome/shell.php:44
+msgid "Exit setup"
+msgstr "설정 종료"
+
+#: admin/welcome/shell.php:58
+#. translators: 1: current step number, 2: number of steps.
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "%1$d단계 중 %2$d단계"
+
+#: admin/welcome/shell.php:69
+#: public/templates/my-account/order-detail.php:13
+#: public/templates/my-account/slm-plan-detail.php:9
+#: public/templates/my-account/subscription-detail.php:9
+msgid "Back"
+msgstr "뒤로"
+
+#: admin/welcome/shell.php:72
+msgid "Skip this step"
+msgstr "이 단계 건너뛰기"
+
+#: admin/welcome/store.php:10
+msgid "Let’s set up your store."
+msgstr "스토어를 설정해 보겠습니다."
+
+#: admin/welcome/store.php:11
+msgid ""
+"A few short steps and you are ready for your first customer. Start with "
+"your store name."
+msgstr "몇 가지 간단한 단계만 거치면 첫 고객을 맞이할 준비가 끝납니다. 먼저 스토어 이름을 입력하세요."
+
+#: admin/welcome/store.php:14
+msgid "Shown on invoices and emails. You can change it later in Settings."
+msgstr "청구서와 이메일에 표시됩니다. 나중에 설정에서 변경할 수 있습니다."
+
 #: includes/schedule-event.php:28
 #: includes/scheduled-reports/report-email-template.php:25
 #. translators: %s: plugin title.
@@ -7126,11 +7338,11 @@ msgstr "암호화에는 wp-config.php에 AUTH_KEY 또는 PPCART_SECRETS_KEY가 �
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:35
 msgid "This product cannot be added to the cart."
-msgstr "이 제품은 장바구니에 담을 수 없습니다."
+msgstr "이 상품은 장바구니에 추가할 수 없습니다."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:39
 msgid "This plan cannot be added to the cart."
-msgstr "이 요금제는 장바구니에 담을 수 없습니다."
+msgstr "이 요금제는 장바구니에 추가할 수 없습니다."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:87
 #. translators: %s: lowest plan price.
@@ -7165,29 +7377,29 @@ msgstr "장바구니가 변경되었습니다. 내용을 확인한 후 다시 �
 #. translators: %s: product name.
 #, php-format
 msgid "%s does not have enough stock for your cart."
-msgstr "%s의 재고가 장바구니에 담기에는 부족합니다."
+msgstr "%s의 재고가 장바구니에 담을 수량보다 부족합니다."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-rest.php:110
 msgid "Your session expired. Please try again."
 msgstr "세션이 만료되었습니다. 다시 시도해 주세요."
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:50
 msgid "First name"
 msgstr "이름"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
 msgid "Last name"
 msgstr "성"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Address line 2"
 msgstr "주소 입력란 2"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Postal code"
 msgstr "우편번호"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:65
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:64
 msgid "I agree to the terms and conditions"
 msgstr "이용약관에 동의합니다"
 
@@ -7208,11 +7420,11 @@ msgstr[0] "주문 #%1$d (%2$d개 항목)"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:68
 #: public/controllers/checkout/traits/templates/checkout-upsell-ppcart-process-upsell.php:168
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:209
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:220
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:75
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:252
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:152
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:167
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:251
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:159
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:174
 msgid "This checkout could not be started. Please contact the site administrator."
 msgstr "이 체크아웃을 시작할 수 없습니다. 사이트 관리자에게 문의하십시오."
 
@@ -7225,7 +7437,7 @@ msgstr "결제가 완료되지 않았습니다."
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:56
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:40
 msgid "The shopping cart is not available."
-msgstr "쇼핑 카트를 사용할 수 없습니다."
+msgstr "장바구니를 사용할 수 없습니다."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:65
 msgid "This item is already in your cart."
@@ -7241,7 +7453,7 @@ msgstr "이 항목은 장바구니에 없습니다."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:101
 msgid "This quantity is not available."
-msgstr "이 수량은 사용할 수 없습니다."
+msgstr "이 수량은 구매할 수 없습니다."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:110
 msgid "This cart meta key is reserved."
@@ -7249,13 +7461,13 @@ msgstr "이 장바구니 메타 키는 예약되어 있습니다."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:211
 msgid "An item was removed from your cart because it is no longer available."
-msgstr "더 이상 사용할 수 없어 항목이 장바구니에서 삭제되었습니다."
+msgstr "더 이상 구매할 수 없어 항목이 장바구니에서 삭제되었습니다."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:214
 #. translators: %s: product name.
 #, php-format
 msgid "%s was removed from your cart because it is no longer available."
-msgstr "더 이상 사용할 수 없어 %s이(가) 장바구니에서 삭제되었습니다."
+msgstr "더 이상 구매할 수 없어 %s이(가) 장바구니에서 삭제되었습니다."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:224
 #. translators: 1: product name, 2: old price, 3: new price.
@@ -7266,7 +7478,7 @@ msgstr "%1$s의 가격이 %2$s에서 %3$s(으)로 변경되었습니다."
 #: includes/shopping-cart/functions-shopping-cart.php:157
 #: public/templates/shopping-cart/shop-card.php:53
 msgid "✓ In cart"
-msgstr "✓ 장바구니에 있음"
+msgstr "✓ 장바구니에 담김"
 
 #: includes/shopping-cart/functions-shopping-cart.php:158
 msgid "Added to your cart."
@@ -7294,7 +7506,7 @@ msgstr "← 쇼핑 계속하기"
 
 #: includes/stripe-sync/traits/templates/stripe-sync-subscriptions-resume-subscription.php:19
 msgid "Canceled Stripe subscriptions cannot be resumed locally."
-msgstr "취소된 Stripe 구독은 로컬에서 재개할 수 없습니다."
+msgstr "취소된 Stripe 구독은 이 시스템에서 재개할 수 없습니다."
 
 #: includes/stripe-sync/traits/templates/stripe-sync-subscriptions-sync-subscription-by-local.php:14
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:29
@@ -7320,7 +7532,7 @@ msgstr "백그라운드 동기화로 Stripe에서 가져온 갱신 주문이 없
 #. translators: 1: manual refund total, 2: Stripe refund IDs
 #, php-format
 msgid "Manual refund of %1$s matched to Stripe refund %2$s."
-msgstr "%1$s의 수동 환불이 Stripe 환불 %2$s에 일치하도록 처리되었습니다."
+msgstr "%1$s의 수동 환불이 Stripe 환불 %2$s와 일치합니다."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:68
 #. translators: 1: manual refund total, 2: Stripe refund IDs
@@ -7328,7 +7540,7 @@ msgstr "%1$s의 수동 환불이 Stripe 환불 %2$s에 일치하도록 처리되
 msgid ""
 "Manual refund of %1$s replaced by Stripe refund %2$s, because Stripe fully "
 "refunded this payment."
-msgstr "Stripe에서 이 결제 금액을 전액 환불했으므로 %1$s의 수동 환불이 Stripe 환불 %2$s로 대체되었습니다."
+msgstr "Stripe에서 이 결제를 전액 환불했으므로 %1$s의 수동 환불이 Stripe 환불 %2$s로 대체되었습니다."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:75
 #. translators: 1: Stripe refund IDs, 2: Stripe refund total, 3: manual refund total
@@ -7337,7 +7549,7 @@ msgid ""
 "Stripe refund %1$s (%2$s) was not recorded because the manual refund total "
 "(%3$s) is different. Check the refunds in Stripe and update this order."
 msgstr ""
-"수동 환불 총액(%3$s)이 달라 Stripe 환불 %1$s(%2$s)이(가) 기록되지 않았습니다. Stripe에서 환불 내역을 "
+"Stripe 환불 %1$s(%2$s)은(는) 수동 환불 총액(%3$s)과 달라 기록되지 않았습니다. Stripe에서 환불 내역을 "
 "확인하고 이 주문을 업데이트하세요."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:121
@@ -7346,7 +7558,7 @@ msgstr ""
 msgid ""
 "Manual refund of %1$s removed, because Stripe refund %2$s already records "
 "it."
-msgstr "Stripe 환불 %2$s에 이미 기록되어 있어 %1$s의 수동 환불이 삭제되었습니다."
+msgstr "Stripe 환불 %2$s에 이미 기록되어 있으므로 %1$s의 수동 환불이 삭제되었습니다."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refunds.php:206
 msgid "Payment method set to Stripe by Stripe sync."
@@ -7363,11 +7575,11 @@ msgstr "이 주문에는 Stripe 결제가 없습니다."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:166
 msgid "The Stripe payment has not succeeded."
-msgstr "Stripe 결제가 성공하지 않았습니다."
+msgstr "Stripe 결제가 완료되지 않았습니다."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:170
 msgid "Stripe has no balance transaction for this payment yet."
-msgstr "Stripe에 아직 이 결제의 잔액 거래가 없습니다."
+msgstr "Stripe에 아직 이 결제의 잔액 거래 내역이 없습니다."
 
 #: includes/stripe/templates/order-save.php:109
 #. translators: %s: order status.
@@ -7498,12 +7710,12 @@ msgstr "가격에 포함됨"
 msgid "accepted"
 msgstr "수락됨"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:290
+#: models/order/traits/trait-ppcart-order-invoices.php:329
 #: public/templates/my-account/slm-plan-detail.php:129
 msgid "Download Invoice"
 msgstr "청구서 다운로드"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:324
+#: models/order/traits/trait-ppcart-order-invoices.php:363
 msgid "Download Receipt"
 msgstr "영수증 다운로드"
 
@@ -7511,7 +7723,7 @@ msgstr "영수증 다운로드"
 #. translators: 1: name of the first product in the order, 2: number of other products.
 #, php-format
 msgid "%1$s + %2$d more"
-msgstr "%1$s 외 %2$d개"
+msgstr "%1$s 외 %2$d개 더"
 
 #: models/order/traits/trait-ppcart-order-shopping-cart.php:53
 msgid ""
@@ -7599,11 +7811,11 @@ msgstr "결제 수단을 선택하세요."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:45
 msgid "Your session expired. Reload the page and try again."
-msgstr "세션이 만료되었습니다. 페이지를 새로고침한 후 다시 시도하세요."
+msgstr "세션이 만료되었습니다. 페이지를 새로고침하고 다시 시도하세요."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:50
 msgid "Choose a product and payment plan."
-msgstr "제품과 결제 요금제를 선택하세요."
+msgstr "상품과 결제 플랜을 선택하세요."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:57
 msgid "Choose an item and a quantity."
@@ -7628,9 +7840,18 @@ msgstr "청구 금액"
 msgid "Due Today"
 msgstr "오늘 만기"
 
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:129
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:72
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:48
+msgid "This product is unavailable for checkout."
+msgstr "이 상품은 결제할 수 없습니다."
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:132
 msgid "No items added"
 msgstr "추가된 항목이 없습니다."
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:141
+msgid "This Stripe payment could not be matched to the checkout."
+msgstr "이 Stripe 결제와 결제 정보를 일치시킬 수 없습니다."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:25
 msgid "Authentication required."
@@ -7666,25 +7887,36 @@ msgstr "새 카드가 저장되었지만 다른 일부 구독은 업데이트할
 msgid "The new card was saved, but the payment failed: "
 msgstr "새 카드가 저장되었지만 결제에 실패했습니다: "
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:201
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:187
+msgid "Waiting for your payment"
+msgstr "결제를 기다리는 중"
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:188
+msgid ""
+"We received your order. It is waiting for your payment. Follow the payment "
+"instructions you received, and we will email you when the payment is "
+"confirmed."
+msgstr "주문이 접수되었습니다. 결제를 기다리고 있습니다. 안내받은 결제 지침을 따르세요. 결제가 확인되면 이메일을 보내드리겠습니다."
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
 msgid "Processing payment…"
 msgstr "결제 처리 중…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:202
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:222
 msgid "Your payment is being confirmed. This page will refresh automatically…"
 msgstr "귀하의 결제가 확인되고 있습니다. 이 페이지는 자동으로 새로 고쳐질 것입니다…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:218
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:238
 msgid "Payment processing"
 msgstr "결제 처리 중"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:219
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:239
 msgid ""
 "We are still confirming your payment. You can leave this page open and "
 "refresh shortly, or check your email for a confirmation."
 msgstr "아직 귀하의 결제를 확인하고 있습니다. 이 페이지를 열어 두고 잠시 후 새로 고치거나 확인을 위해 이메일을 확인할 수 있습니다."
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:241
 msgid "View order status"
 msgstr "주문 상태 보기"
 
@@ -7692,12 +7924,17 @@ msgstr "주문 상태 보기"
 msgid "Invalid request."
 msgstr "유효하지 않은 요청입니다."
 
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:49
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:15
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:55
 msgid "Payment preparation is unavailable for this checkout."
 msgstr "이 체크아웃에 대한 결제 준비가 불가능합니다."
 
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:67
+msgid "This payment plan is unavailable for checkout."
+msgstr "이 결제 플랜은 결제할 수 없습니다."
+
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:77
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:119
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:118
 msgid "There was an error, please try again."
 msgstr "오류가 발생했습니다. 다시 시도해 주십시오."
 
@@ -7719,7 +7956,7 @@ msgstr "맞춤 추가 기능"
 msgid "Hosted Checkout is not enabled."
 msgstr "호스팅된 체크아웃이 활성화되어 있지 않습니다."
 
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:186
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:185
 msgid ""
 "This subscription is not ready for checkout, please contact the site "
 "administrator."
@@ -7735,9 +7972,10 @@ msgstr "이 주문에 접근할 권한이 없습니다."
 msgid "You do not have permission to access this subscription."
 msgstr "이 구독에 접근할 권한이 없습니다."
 
-#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
-msgid "My Account"
-msgstr "내 계정"
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:106
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:136
+msgid "This plan is not ready for checkout yet. Please contact the store."
+msgstr "이 플랜은 아직 결제할 수 없습니다. 스토어에 문의하세요."
 
 #: public/partials/csv-export.php:20
 #: public/partials/csv-export.php:139
@@ -8077,12 +8315,6 @@ msgstr "로그인 상태 유지"
 msgid "Log In"
 msgstr "로그인"
 
-#: public/templates/my-account/order-detail.php:13
-#: public/templates/my-account/slm-plan-detail.php:9
-#: public/templates/my-account/subscription-detail.php:9
-msgid "Back"
-msgstr "뒤로"
-
 #: public/templates/my-account/order-detail.php:46
 #: public/templates/my-account/slm-plan-detail.php:158
 msgid "No orders found."
@@ -8265,7 +8497,7 @@ msgstr "장바구니"
 #: public/templates/shopping-cart/checkout.php:32
 #: public/templates/shopping-cart/drawer.php:31
 msgid "Add a product from the shop to start."
-msgstr "시작하려면 상점에서 제품을 추가하세요."
+msgstr "시작하려면 상점에서 상품을 추가하세요."
 
 #: public/templates/shopping-cart/cart.php:32
 #: public/templates/shopping-cart/checkout.php:34
@@ -8283,7 +8515,7 @@ msgstr "결제 수단"
 
 #: public/templates/shopping-cart/checkout.php:105
 msgid "You pay when you receive your order."
-msgstr "주문을 받으실 때 결제하시면 됩니다."
+msgstr "주문을 받으실 때 결제합니다."
 
 #: public/templates/shopping-cart/checkout.php:108
 msgid "Pay securely with PayPal."
@@ -8291,7 +8523,7 @@ msgstr "PayPal로 안전하게 결제하세요."
 
 #: public/templates/shopping-cart/checkout.php:135
 msgid "Turn on JavaScript in your browser to pay for your cart."
-msgstr "장바구니 결제를 진행하려면 브라우저에서 JavaScript를 활성화하세요."
+msgstr "장바구니 결제를 하려면 브라우저에서 JavaScript를 켜세요."
 
 #: public/templates/shopping-cart/confirmation.php:21
 msgid ""
@@ -8313,11 +8545,11 @@ msgstr "장바구니 보기"
 
 #: public/templates/shopping-cart/shop-card.php:24
 msgid "Purchased"
-msgstr "구매함"
+msgstr "구매 완료"
 
 #: public/templates/shopping-cart/shop-card.php:56
 msgid "Subscribe"
-msgstr "구독"
+msgstr "구독하기"
 
 #: public/templates/shopping-cart/shop-card.php:56
 msgid "View"
@@ -8339,7 +8571,7 @@ msgstr "이전"
 #. translators: 1: current page number, 2: number of pages.
 #, php-format
 msgid "Page %1$d of %2$d"
-msgstr "%1$d / %2$d 페이지"
+msgstr "%2$d개 페이지 중 %1$d페이지"
 
 #: public/templates/shopping-cart/shop-pagination.php:36
 msgid "Next"

@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.1\n"
+"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-11-19T14:02:15+00:00\n"
-"PO-Revision-Date: 2026-11-30 09:50+0000\n"
+"PO-Revision-Date: 2026-12-07 09:40+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: publishpress-cart\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -32,13 +32,13 @@ msgid ""
 "Create order pages and simplified sales flow creation that helps you sell "
 "digital products, programs, and services."
 msgstr ""
-"Skapa beställningssidor och förenklad försäljningsflödes skapande som "
-"hjälper dig att sälja digitala produkter, program och tjänster."
+"Skapa beställningssidor och förenklad försäljningsflödes skapande som hjälper "
+"dig att sälja digitala produkter, program och tjänster."
 
 #: publishpress-cart.php:21
-#: admin/class-ppcart-welcome.php:81
 #: admin/partials/settings-page/tabs/topbar.php:9
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:115
+#: admin/welcome/shell.php:20
 #. Author of the plugin
 msgid "PublishPress"
 msgstr "PublishPress"
@@ -59,7 +59,7 @@ msgstr[1] "Väntar på avbokning <span class=\"count\">(%s)</span>"
 
 #: admin/class-ppcart-admin-reports.php:89
 #: admin/class-ppcart-admin-reports.php:90
-#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/ppcart-admin-page-settings.php:155
 #: admin/reports/templates/admin-reports-page.php:43
 msgid "Reports"
 msgstr "Rapporter"
@@ -94,7 +94,7 @@ msgstr "Hämtar avgifter: %1$s klara, %2$s misslyckades."
 #. translators: 1: number of orders done, 2: number of orders that failed.
 #, php-format
 msgid "Finished: %1$s done, %2$s failed."
-msgstr "Slutfört: %1$s klara, %2$s misslyckades."
+msgstr "Klart: %1$s klara, %2$s misslyckades."
 
 #: admin/class-ppcart-admin-stripe-fees.php:32
 msgid ""
@@ -102,8 +102,9 @@ msgid ""
 "have them yet. New orders get their fees automatically. Nothing changes in "
 "Stripe."
 msgstr ""
-"Hämta Stripe-avgiften och nettobeloppet för Stripe-ordrar som ännu saknar "
-"dem. Nya ordrar får sina avgifter automatiskt. Inget ändras i Stripe."
+"Hämta Stripe-avgiften och nettobeloppet för Stripe-beställningar som ännu "
+"saknar dessa uppgifter. Nya beställningar får sina avgifter automatiskt. Inget "
+"ändras i Stripe."
 
 #: admin/class-ppcart-admin-stripe-fees.php:36
 msgid "Fetch fees"
@@ -123,8 +124,8 @@ msgstr "Hämta Stripe-avgifter"
 #, php-format
 msgid "%s Stripe order has no fee data."
 msgid_plural "%s Stripe orders have no fee data."
-msgstr[0] "%s Stripe-order saknar avgiftsuppgifter."
-msgstr[1] "%s Stripe-ordrar saknar avgiftsuppgifter."
+msgstr[0] "%s Stripe-beställning saknar avgiftsuppgifter."
+msgstr[1] "%s Stripe-beställningar saknar avgiftsuppgifter."
 
 #: admin/class-ppcart-admin-stripe-fees.php:81
 msgid "You are not allowed to fetch Stripe fees."
@@ -132,12 +133,12 @@ msgstr "Du har inte behörighet att hämta Stripe-avgifter."
 
 #: admin/class-ppcart-admin-stripe-import.php:33
 msgid ""
-"Add Stripe subscriptions that are missing from Cart. Each one becomes a "
-"Cart subscription, and its paid invoices become orders. Nothing changes in "
-"Stripe, and integrations don't run."
+"Add Stripe subscriptions that are missing from Cart. Each one becomes a Cart "
+"subscription, and its paid invoices become orders. Nothing changes in Stripe, "
+"and integrations don't run."
 msgstr ""
-"Lägg till Stripe-prenumerationer som saknas i Cart. Varje prenumeration "
-"blir en Cart-prenumeration, och dess betalda fakturor blir ordrar. Inget "
+"Lägg till Stripe-prenumerationer som saknas i Cart. Varje prenumeration blir "
+"en Cart-prenumeration, och dess betalda fakturor blir beställningar. Inget "
 "ändras i Stripe och integrationer körs inte."
 
 #: admin/class-ppcart-admin-stripe-import.php:37
@@ -148,7 +149,7 @@ msgstr "Stripe-prenumerations-ID:n"
 #. translators: %d: maximum number of subscriptions
 #, php-format
 msgid "One per line, up to %d at a time."
-msgstr "Ett per rad, högst %d åt gången."
+msgstr "Ett per rad, upp till %d åt gången."
 
 #: admin/class-ppcart-admin-stripe-import.php:49
 #: admin/class-ppcart-admin-stripe-import.php:124
@@ -168,11 +169,11 @@ msgstr "Produkt"
 
 #: admin/class-ppcart-admin-stripe-import.php:52
 msgid "Find it from the Stripe price"
-msgstr "Hitta det via Stripe-priset"
+msgstr "Hitta den via Stripe-priset"
 
 #: admin/class-ppcart-admin-stripe-import.php:57
 msgid "Choose a product when no Cart product sells the subscription's Stripe price."
-msgstr "Välj en produkt när ingen Cart-produkt säljer prenumerationens Stripe-pris."
+msgstr "Välj en produkt om ingen Cart-produkt säljer prenumerationens Stripe-pris."
 
 #: admin/class-ppcart-admin-stripe-import.php:61
 #: admin/class-ppcart-admin-stripe-import.php:72
@@ -194,12 +195,12 @@ msgstr "Importen misslyckades. Försök igen med färre prenumerationer."
 
 #: admin/class-ppcart-admin-stripe-import.php:91
 msgid ""
-"Add a Stripe payment that has no invoice, such as a charge made in the "
-"Stripe Dashboard. Nothing changes in Stripe, and integrations don't run."
+"Add a Stripe payment that has no invoice, such as a charge made in the Stripe "
+"Dashboard. Nothing changes in Stripe, and integrations don't run."
 msgstr ""
-"Lägg till en Stripe-betalning som saknar faktura, till exempel en "
-"debitering som gjorts i Stripe-dashboarden. Inget ändras i Stripe och "
-"integrationer körs inte."
+"Lägg till en Stripe-betalning som saknar faktura, till exempel en debitering "
+"som gjorts i Stripe-dashboarden. Inget ändras i Stripe och integrationer körs "
+"inte."
 
 #: admin/class-ppcart-admin-stripe-import.php:95
 msgid "Stripe payment ID"
@@ -212,11 +213,11 @@ msgstr "Lägg till som"
 
 #: admin/class-ppcart-admin-stripe-import.php:107
 msgid "An order of a Cart subscription"
-msgstr "En order för en Cart-prenumeration"
+msgstr "En beställning för en Cart-prenumeration"
 
 #: admin/class-ppcart-admin-stripe-import.php:111
 msgid "A one-time order of a product"
-msgstr "En engångsorder för en produkt"
+msgstr "En engångsbeställning av en produkt"
 
 #: admin/class-ppcart-admin-stripe-import.php:117
 msgid "Subscription number"
@@ -247,7 +248,7 @@ msgstr "Välj en produkt."
 #: admin/class-ppcart-admin-stripe-import.php:144
 #: admin/class-ppcart-admin-stripe-import.php:198
 msgid "Enter the Cart subscription number, for example 1234."
-msgstr "Ange Cart-prenumerationsnumret, till exempel 1234."
+msgstr "Ange Cart-prenumerationens nummer, till exempel 1234."
 
 #: admin/class-ppcart-admin-stripe-import.php:145
 msgid "Importing the payment."
@@ -265,11 +266,11 @@ msgstr "Du har inte behörighet att importera betalningar."
 #. translators: %d: subscription ID
 #, php-format
 msgid "Imported as an order of subscription #%d."
-msgstr "Importerad som en order för prenumeration nr %d."
+msgstr "Importerad som en beställning för prenumeration #%d."
 
 #: admin/class-ppcart-admin-stripe-import.php:222
 msgid "Imported as a one-time order."
-msgstr "Importerad som en engångsorder."
+msgstr "Importerad som en engångsbeställning."
 
 #: admin/class-ppcart-admin-stripe-import.php:254
 msgid "You are not allowed to import subscriptions."
@@ -280,8 +281,8 @@ msgstr "Du har inte behörighet att importera prenumerationer."
 #, php-format
 msgid "Imported with %d order."
 msgid_plural "Imported with %d orders."
-msgstr[0] "Importerad med %d order."
-msgstr[1] "Importerad med %d ordrar."
+msgstr[0] "Importerad med %d beställning."
+msgstr[1] "Importerad med %d beställningar."
 
 #: admin/class-ppcart-contacts-page.php:80
 #: admin/class-ppcart-contacts-page.php:81
@@ -331,9 +332,9 @@ msgstr "Datum"
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:207
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:48
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:216
-#: admin/partials/ppcart-admin-page-settings.php:152
+#: admin/partials/ppcart-admin-page-settings.php:153
 #: admin/partials/settings-page/sections/email-notifications.php:10
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:53
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
 #: public/partials/csv-export.php:22
 #: public/partials/csv-export.php:141
 #: public/templates/functions/plan-coupon-fields.php:584
@@ -434,13 +435,13 @@ msgstr "Samlingar"
 
 #: admin/class-ppcart-pro-menu-previews.php:11
 msgid ""
-"Collections combine multiple products in a single checkout. Add products to "
-"a collection and choose whether to use their existing prices or set custom "
+"Collections combine multiple products in a single checkout. Add products to a "
+"collection and choose whether to use their existing prices or set custom "
 "prices for the collection."
 msgstr ""
-"Samlingar kombinerar flera produkter i en enda kassa. Lägg till produkter i "
-"en samling och välj om du vill använda deras befintliga priser eller ställa "
-"in anpassade priser för samlingen."
+"Samlingar kombinerar flera produkter i en enda kassa. Lägg till produkter i en "
+"samling och välj om du vill använda deras befintliga priser eller ställa in "
+"anpassade priser för samlingen."
 
 #: admin/class-ppcart-pro-menu-previews.php:12
 msgid "Subscription upgrades"
@@ -448,23 +449,22 @@ msgstr "Prenumerationsuppgraderingar"
 
 #: admin/class-ppcart-pro-menu-previews.php:12
 msgid ""
-"Subscription upgrades let customers switch an existing subscription to "
-"another product or payment plan. Choose which products and payment plans "
-"are available for upgrades or downgrades."
+"Subscription upgrades let customers switch an existing subscription to another "
+"product or payment plan. Choose which products and payment plans are available "
+"for upgrades or downgrades."
 msgstr ""
-"Prenumerationsuppgraderingar låter kunder byta en befintlig prenumeration "
-"till en annan produkt eller betalningsplan. Välj vilka produkter och "
-"betalningsplaner som är tillgängliga för uppgraderingar eller "
-"nedgraderingar."
+"Prenumerationsuppgraderingar låter kunder byta en befintlig prenumeration till "
+"en annan produkt eller betalningsplan. Välj vilka produkter och "
+"betalningsplaner som är tillgängliga för uppgraderingar eller nedgraderingar."
 
 #: admin/class-ppcart-pro-menu-previews.php:13
 msgid "Coupons"
-msgstr "Rabattkoder"
+msgstr "Kuponger"
 
 #: admin/class-ppcart-pro-menu-previews.php:13
 msgid ""
-"Offer customers discounts across products using coupon codes. Set the "
-"discount amount or percentage and choose when each coupon can be used."
+"Offer customers discounts across products using coupon codes. Set the discount "
+"amount or percentage and choose when each coupon can be used."
 msgstr ""
 "Erbjud kunder rabatter på produkter med hjälp av kupongkoder. Ställ in "
 "rabatterbeloppet eller procenten och välj när varje kupong kan användas."
@@ -479,9 +479,8 @@ msgid ""
 "Let affiliates earn commissions for referring customers to your products. "
 "Choose whether affiliate sales are enabled and set the commission rules."
 msgstr ""
-"Låt affiliates tjäna provisioner för att hänvisa kunder till dina "
-"produkter. Välj om affiliateförsäljning är aktiverad och ställ in "
-"provisionsregler."
+"Låt affiliates tjäna provisioner för att hänvisa kunder till dina produkter. "
+"Välj om affiliateförsäljning är aktiverad och ställ in provisionsregler."
 
 #: admin/class-ppcart-pro-menu-previews.php:62
 msgid "Add new"
@@ -512,74 +511,25 @@ msgstr "Status"
 msgid "Active"
 msgstr "Aktiv"
 
-#: admin/class-ppcart-welcome.php:45
-#: admin/class-ppcart-welcome.php:91
+#: admin/class-ppcart-welcome.php:47
 msgid "Welcome to Cart"
 msgstr "Välkommen till Cart"
 
-#: admin/class-ppcart-welcome.php:72
-#: admin/reports/templates/admin-reports-page.php:121
-#: includes/templates/post-types-create-custom-post-type.php:12
-msgid "Products"
-msgstr "Produkter"
+#: admin/class-ppcart-welcome.php:76
+msgid "Use the setup form to save this step."
+msgstr "Använd konfigurationsformuläret för att spara det här steget."
 
-#: admin/class-ppcart-welcome.php:72
-msgid "Add a digital product and set its price."
-msgstr "Lägg till en digital produkt och ställ in dess pris."
+#: admin/class-ppcart-welcome.php:79
+msgid "You cannot manage store setup."
+msgstr "Du kan inte hantera butikens konfiguration."
 
-#: admin/class-ppcart-welcome.php:73
-msgid "Payments"
-msgstr "Betalningar"
-
-#: admin/class-ppcart-welcome.php:73
-msgid "Choose how customers pay at checkout."
-msgstr "Välj hur kunder betalar vid kassan."
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Getting started guide"
-msgstr "Kom igång-guide"
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Learn how to publish and share a checkout page."
-msgstr "Lär dig hur du publicerar och delar en kassasida."
-
-#: admin/class-ppcart-welcome.php:83
-#: admin/partials/ppcart-admin-page-settings.php:24
-#: admin/partials/settings-page/tabs/shortcodes.php:37
-#: admin/settings/traits/options/shop-cart-fields.php:18
-#: public/templates/shopping-cart/mini-cart.php:17
-msgid "Cart"
-msgstr "Kundvagn"
-
-#: admin/class-ppcart-welcome.php:86
-msgid "Get support"
-msgstr "Få stöd"
-
-#: admin/class-ppcart-welcome.php:92
-msgid "Start selling from your WordPress site"
-msgstr "Börja sälja från din WordPress-sajt"
-
-#: admin/class-ppcart-welcome.php:93
-msgid ""
-"Create a product, set its price, and share its checkout page with your "
-"customers."
-msgstr ""
-"Skapa en produkt, ställ in dess pris och dela dess kassasida med dina "
-"kunder."
-
-#: admin/class-ppcart-welcome.php:95
-msgid "Create your first product"
-msgstr "Skapa din första produkt"
-
-#: admin/class-ppcart-welcome.php:110
-msgid "Set up your store"
-msgstr "Ställ in din butik"
+#: admin/class-ppcart-welcome.php:85
+msgid "This setup step cannot be saved."
+msgstr "Det här installationssteget kan inte sparas."
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:49
 msgid "Studiocart custom tracking scripts are not available in PublishPress Cart."
-msgstr ""
-"Studiocart anpassade spårningsskript är inte tillgängliga i PublishPress "
-"Cart."
+msgstr "Studiocart anpassade spårningsskript är inte tillgängliga i PublishPress Cart."
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:50
 msgid ""
@@ -588,8 +538,8 @@ msgid ""
 "and is not executed."
 msgstr ""
 "De ersätts av strukturerade Meta Pixel och Google Analytics-händelser. "
-"Kvarvarande spårningskod på dessa produkter sparas i postmeta för referens "
-"och körs inte."
+"Kvarvarande spårningskod på dessa produkter sparas i postmeta för referens och "
+"körs inte."
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:51
 msgid "Affected products:"
@@ -743,47 +693,43 @@ msgstr[1] "%s misslyckades; se deras prenumerationsloggar för orsaken."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:339
 msgid ""
-"Each run syncs a limited number of subscriptions. Select the rest and run "
-"it again to continue."
+"Each run syncs a limited number of subscriptions. Select the rest and run it "
+"again to continue."
 msgstr ""
-"Varje körning synkroniserar ett begränsat antal prenumerationer. Välj "
-"resten och kör igen för att fortsätta."
+"Varje körning synkroniserar ett begränsat antal prenumerationer. Välj resten "
+"och kör igen för att fortsätta."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:354
 #. translators: %s: number of orders synced.
 #, php-format
 msgid "%s order synced from Stripe."
 msgid_plural "%s orders synced from Stripe."
-msgstr[0] "%s order synkroniserad från Stripe."
-msgstr[1] "%s ordrar synkroniserade från Stripe."
+msgstr[0] "%s beställning har synkroniserats från Stripe."
+msgstr[1] "%s beställningar har synkroniserats från Stripe."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:366
 #. translators: %s: number of orders that failed to sync.
 #, php-format
 msgid "%s failed; see its order log for the reason."
 msgid_plural "%s failed; see their order logs for the reason."
-msgstr[0] "%s misslyckades; se orderloggen för orsaken."
-msgstr[1] "%s misslyckades; se deras orderloggar för orsaken."
+msgstr[0] "%s misslyckades; se beställningens logg för orsaken."
+msgstr[1] "%s misslyckades; se beställningarnas loggar för orsaken."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:379
 #. translators: %s: number of orders skipped.
 #, php-format
 msgid "%s skipped because it has no Stripe payment to sync from."
 msgid_plural "%s skipped because they have no Stripe payment to sync from."
-msgstr[0] ""
-"%s har hoppats över eftersom det inte finns någon Stripe-betalning att "
-"synka från."
-msgstr[1] ""
-"%s har hoppats över eftersom det inte finns några Stripe-betalningar att "
-"synka från."
+msgstr[0] "%s hoppades över eftersom den inte har någon Stripe-betalning att synkronisera."
+msgstr[1] "%s hoppades över eftersom de inte har någon Stripe-betalning att synkronisera."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:389
 msgid ""
-"Each run syncs a limited number of orders. Select the rest and run it again "
-"to continue."
+"Each run syncs a limited number of orders. Select the rest and run it again to "
+"continue."
 msgstr ""
-"Varje körning synkar ett begränsat antal beställningar. Markera resten och "
-"kör igen för att fortsätta."
+"Varje körning synkroniserar ett begränsat antal beställningar. Markera resten "
+"och kör igen för att fortsätta."
 
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:44
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:51
@@ -934,9 +880,7 @@ msgstr "Stäng"
 
 #: admin/controllers/order/templates/product-form.php:398
 msgid "Refunds are processed using the payment method associated with this order."
-msgstr ""
-"Återbetalningar behandlas med betalningsmetoden kopplad till denna "
-"beställning."
+msgstr "Återbetalningar behandlas med betalningsmetoden kopplad till denna beställning."
 
 #: admin/controllers/order/templates/product-form.php:402
 msgid "Refund amount"
@@ -950,8 +894,8 @@ msgstr "Återställ återbetalda artiklar"
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:168
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:169
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:87
-#: admin/partials/settings-page/sections/payment-method.php:268
-#: admin/partials/settings-page/tabs/panels.php:457
+#: admin/partials/settings-page/sections/payment-method.php:276
+#: admin/partials/settings-page/tabs/panels.php:458
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:74
 #: public/templates/my-account/subscription-detail.php:56
 #: public/templates/my-account/tabs/user-profile.php:92
@@ -1147,7 +1091,7 @@ msgstr "Faktureringsadress"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:225
 #: admin/reports/templates/customer-report/page.php:258
 #: admin/traits/trait-ppcart-admin-profile.php:28
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:56
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:55
 #: public/partials/csv-export.php:142
 #: public/templates/my-account/tabs/user-profile.php:32
 #: public/templates/my-account/tabs/user-profile.php:33
@@ -1175,7 +1119,7 @@ msgstr "Momsnummer"
 #: admin/controllers/order/templates/product-info-metabox.php:246
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:196
 #: admin/traits/trait-ppcart-admin-profile.php:22
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/templates/functions/payment-address.php:311
 #: public/templates/my-account/order-detail.php:35
 #: public/templates/my-account/tabs/user-profile.php:38
@@ -1196,7 +1140,7 @@ msgstr "Adress 2"
 #: admin/partials/ppcart-admin-page-settings-tax.php:25
 #: admin/traits/templates/admin-assets-tax-rate-templates.php:39
 #: admin/traits/trait-ppcart-admin-profile.php:24
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:145
 #: public/templates/my-account/tabs/user-profile.php:48
 #: public/templates/my-account/tabs/user-profile.php:49
@@ -1206,7 +1150,7 @@ msgstr "Stad"
 #: admin/controllers/order/templates/product-info-metabox.php:258
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:208
 #: admin/traits/trait-ppcart-admin-profile.php:25
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:146
 #: public/templates/my-account/tabs/user-profile.php:53
 #: public/templates/my-account/tabs/user-profile.php:54
@@ -1227,7 +1171,7 @@ msgstr "Postnummer"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:129
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:297
 #: admin/traits/trait-ppcart-admin-profile.php:27
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:148
 #: public/templates/functions/payment-address.php:300
 #: public/templates/my-account/tabs/user-profile.php:63
@@ -1264,7 +1208,7 @@ msgid "Order status"
 msgstr "Orderstatus"
 
 #: admin/controllers/order/templates/product-info-metabox.php:297
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 #: public/templates/shopping-cart/summary.php:58
 msgid "Checkout"
 msgstr "Kassa"
@@ -1343,7 +1287,10 @@ msgstr "Orderanteckningar"
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:103
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-render.php:26
 #: admin/partials/ppcart-admin-page-settings.php:37
-#: admin/traits/trait-ppcart-admin-profile.php:32, fuzzy
+#: admin/traits/trait-ppcart-admin-profile.php:32
+#: admin/welcome/shell.php:14
+#: admin/welcome/shell.php:55, fuzzy
+#. translators: %s: plugin name.
 msgid "PublishPress Cart"
 msgstr "PublishPress Cart"
 
@@ -1353,7 +1300,7 @@ msgstr "När kassan för denna produkt stängs, omdirigeras besökare till denna
 
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:126
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:164
-#: admin/settings/traits/options/core-settings.php:187
+#: admin/settings/traits/options/core-settings.php:175
 msgid "None"
 msgstr "Ingen"
 
@@ -1366,7 +1313,7 @@ msgstr "Inga anteckningar hittades"
 #, php-format
 msgid "Partially Refunded <span class=\"count\">(%s)</span>"
 msgid_plural "Partially Refunded <span class=\"count\">(%s)</span>"
-msgstr[0] "Delvis återbetalda <span class=\"count\">(%s)</span>"
+msgstr[0] "Delvis återbetald <span class=\"count\">(%s)</span>"
 msgstr[1] "Delvis återbetalda <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:38
@@ -1420,11 +1367,11 @@ msgstr "Slutar den %s"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:141
 msgid ""
-"Refresh status and next bill date from Stripe, and import any invoices "
-"missing from the order history"
+"Refresh status and next bill date from Stripe, and import any invoices missing "
+"from the order history"
 msgstr ""
-"Uppdatera status och nästa fakturadatum från Stripe, och importera "
-"eventuella fakturor som saknas från orderhistoriken"
+"Uppdatera status och nästa fakturadatum från Stripe, och importera eventuella "
+"fakturor som saknas från orderhistoriken"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:161
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:33
@@ -1565,18 +1512,18 @@ msgstr "Prenumeration och fakturor synkroniserades framgångsrikt."
 #: admin/controllers/templates/order-list-bulk-action-handler.php:66
 msgid "Order synced from Stripe by admin. The refund needs a check."
 msgstr ""
-"Beställning synkad från Stripe av admin. Återbetalningen behöver "
+"Beställning synkroniserad från Stripe av admin. Återbetalningen behöver "
 "kontrolleras."
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:67
 msgid "Order synced from Stripe by admin"
-msgstr "Beställning synkad från Stripe av admin"
+msgstr "Beställning synkroniserad från Stripe av admin"
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:72
 #. translators: %s: error message.
 #, php-format
 msgid "Error syncing order from Stripe! Message: %s"
-msgstr "Fel vid synkning av beställning från Stripe! Meddelande: %s"
+msgstr "Fel vid synkronisering av beställning från Stripe! Meddelande: %s"
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:86
 msgid "Subscription synced from Stripe by admin"
@@ -1593,8 +1540,8 @@ msgid ""
 "Stripe-backed order status was not changed locally. Sync from Stripe or "
 "perform the action in Stripe."
 msgstr ""
-"Stripe-backad orderstatus ändrades inte lokalt. Synkronisera från Stripe "
-"eller utför åtgärden i Stripe."
+"Stripe-backad orderstatus ändrades inte lokalt. Synkronisera från Stripe eller "
+"utför åtgärden i Stripe."
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:131
 msgid "Subscription resumed from Stripe by admin"
@@ -1962,7 +1909,7 @@ msgid "Message"
 msgstr "Meddelande"
 
 #: admin/metaboxes/field-groups/message-fields.php:31
-#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:31
+#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:35
 #: public/templates/functions/checkout-core.php:389
 msgid "Thank you. We've received your order."
 msgstr "Tack. Vi har mottagit din beställning."
@@ -2043,12 +1990,12 @@ msgstr "Meddelande etikett"
 
 #: admin/metaboxes/field-groups/message-fields.php:158
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:30
-#: admin/settings/traits/options/core-settings.php:278
-#: admin/settings/traits/options/core-settings.php:336
-#: admin/settings/traits/options/core-settings.php:394
-#: admin/settings/traits/options/payment-fields.php:21
-#: admin/settings/traits/options/payment-fields.php:33
-#: admin/settings/traits/options/payment-fields.php:145
+#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:324
+#: admin/settings/traits/options/core-settings.php:382
+#: admin/settings/traits/options/payment-fields.php:29
+#: admin/settings/traits/options/payment-fields.php:41
+#: admin/settings/traits/options/payment-fields.php:153
 msgid "Enable"
 msgstr "Aktivera"
 
@@ -2097,13 +2044,13 @@ msgid "Bcc"
 msgstr "Bcc"
 
 #: admin/metaboxes/field-groups/message-fields.php:266
-#: admin/settings/traits/options/core-settings.php:288
-#: admin/settings/traits/options/core-settings.php:346
-#: admin/settings/traits/options/core-settings.php:414
-#: admin/settings/traits/options/core-settings.php:457
-#: admin/settings/traits/options/core-settings.php:500
-#: admin/settings/traits/options/core-settings.php:543
-#: admin/settings/traits/options/core-settings.php:586
+#: admin/settings/traits/options/core-settings.php:276
+#: admin/settings/traits/options/core-settings.php:334
+#: admin/settings/traits/options/core-settings.php:402
+#: admin/settings/traits/options/core-settings.php:445
+#: admin/settings/traits/options/core-settings.php:488
+#: admin/settings/traits/options/core-settings.php:531
+#: admin/settings/traits/options/core-settings.php:574
 msgid "Subject"
 msgstr "Ämne"
 
@@ -2214,18 +2161,18 @@ msgstr "Använd standardinställning"
 #: admin/partials/ppcart-admin-field-repeater.php:156
 #: admin/partials/settings-page/render-helpers.php:7
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:137
 msgid "Disabled"
 msgstr "Inaktiverad"
 
 #: admin/metaboxes/field-groups/sales-checkout-fields.php:55
 msgid ""
-"Default: a required Privacy checkbox shows when a Privacy Policy URL is set "
-"in Cart settings > Pages."
+"Default: a required Privacy checkbox shows when a Privacy Policy URL is set in "
+"Cart settings > Pages."
 msgstr ""
-"Standard: en obligatorisk sekretess-checkbox visas när en "
-"sekretesspolicy-URL är inställd i kundvagnsinställningar > Sidor."
+"Standard: en obligatorisk sekretess-checkbox visas när en sekretesspolicy-URL "
+"är inställd i kundvagnsinställningar > Sidor."
 
 #: admin/metaboxes/field-groups/sales-checkout-fields.php:57
 msgid "Show privacy checkbox"
@@ -2303,6 +2250,18 @@ msgstr "Visa det ordinarie priset genomstruket under en rea."
 msgid "Show original price"
 msgstr "Visa ursprungspris"
 
+#: admin/metaboxes/field-groups/sales-payment-fields.php:17
+msgid "Stripe checkout experience"
+msgstr "Stripe-kassaupplevelse"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:20
+msgid "Use store default"
+msgstr "Använd butikens standardinställning"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:21
+msgid "Stripe-hosted page:"
+msgstr "Sida som Stripe står värd för:"
+
 #: admin/metaboxes/field-groups/sales-plan-fields.php:10
 msgid "Hide the plan list at checkout."
 msgstr "Dölj planlistan vid kassan."
@@ -2365,7 +2324,7 @@ msgid "Sale billing"
 msgstr "Reafakturering"
 
 #: admin/metaboxes/field-groups/sales-plan-fields.php:71
-#: admin/partials/ppcart-admin-page-settings.php:157
+#: admin/partials/ppcart-admin-page-settings.php:158
 #: admin/partials/settings-page/metadata.php:116
 msgid "Advanced"
 msgstr "Avancerat"
@@ -2388,8 +2347,8 @@ msgstr "Återstående belopp"
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:13
 msgid ""
-"Used in links, shortcodes and plan rules. If you change it, existing links "
-"can break."
+"Used in links, shortcodes and plan rules. If you change it, existing links can "
+"break."
 msgstr ""
 "Används i länkar, kortkoder och planregler. Om du ändrar det kan befintliga "
 "länkar gå sönder."
@@ -2414,15 +2373,13 @@ msgstr "Betala vad du vill"
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:65
 msgid "Optional. Set a slug to preselect this plan from a checkout link."
-msgstr ""
-"Valfritt. Ställ in en slug för att förvalja denna plan från en "
-"checkout-länk."
+msgstr "Valfritt. Ställ in en slug för att förvalja denna plan från en checkout-länk."
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:66
 msgid ""
 "For example, enter annual and add ?ppcart-pay-plan=annual to the checkout "
-"link. Use letters, numbers, dashes or underscores. The slug must be unique "
-"for this product."
+"link. Use letters, numbers, dashes or underscores. The slug must be unique for "
+"this product."
 msgstr ""
 "Till exempel, ange årlig och lägg till ?ppcart-pay-plan=annual till "
 "checkout-länken. Använd bokstäver, siffror, bindestreck eller understreck. "
@@ -2457,12 +2414,10 @@ msgid "e.g. One payment of $50 (that's 50% off!)"
 msgstr "t.ex. En betalning på $50 (det är 50% rabatt!)"
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:131
-msgid ""
-"Used while the sale is on. Turn the sale on in the Sale card below the "
-"plans."
+msgid "Used while the sale is on. Turn the sale on in the Sale card below the plans."
 msgstr ""
-"Används medan försäljningen pågår. Aktivera försäljningen i "
-"försäljningskortet nedan för planerna."
+"Används medan försäljningen pågår. Aktivera försäljningen i försäljningskortet "
+"nedan för planerna."
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:133
 msgid "Sale price"
@@ -2665,12 +2620,11 @@ msgstr "Fältkarta"
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-01.php:151
 msgid ""
-"Put each field pair on a separate line and use a colon (\":\") to separate "
-"the field key from the field value. For example: field_key:ppcart_field_id"
+"Put each field pair on a separate line and use a colon (\":\") to separate the "
+"field key from the field value. For example: field_key:ppcart_field_id"
 msgstr ""
 "Sätt varje fältpar på en separat rad och använd ett kolon (\":\") för att "
-"separera fältnyckeln från fältvärdet. Till exempel: "
-"field_key:ppcart_field_id"
+"separera fältnyckeln från fältvärdet. Till exempel: field_key:ppcart_field_id"
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-01.php:167
 #: admin/metaboxes/traits/templates/integration-fields/fields-03.php:86
@@ -2716,13 +2670,13 @@ msgstr "ActiveCampaign-taggar"
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-02.php:73
 msgid ""
-"Put each field pair on a separate line and use a colon (\":\") to separate "
-"the ActiveCampaign personalization tag from the field value. For example: "
+"Put each field pair on a separate line and use a colon (\":\") to separate the "
+"ActiveCampaign personalization tag from the field value. For example: "
 "%TAG%:ppcart_field_id"
 msgstr ""
 "Sätt varje fältpar på en separat rad och använd ett kolon (\":\") för att "
-"separera ActiveCampaign-personaliseringstaggen från fältvärdet. Till "
-"exempel: %TAG%:ppcart_field_id"
+"separera ActiveCampaign-personaliseringstaggen från fältvärdet. Till exempel: "
+"%TAG%:ppcart_field_id"
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-02.php:89
 msgid "SendFox list"
@@ -2919,7 +2873,7 @@ msgstr "Öka försäljningen"
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:9
 #: admin/partials/ppcart-admin-page-settings.php:145
 #: admin/partials/settings-page/tabs/topbar.php:12
-#: admin/settings/traits/options/shop-cart-fields.php:9
+#: admin/settings/traits/options/shop-cart-fields.php:7
 msgid "General"
 msgstr "Allmän"
 
@@ -2932,23 +2886,27 @@ msgid "Availability"
 msgstr "Tillgänglighet"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:12
+msgid "Payments"
+msgstr "Betalningar"
+
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
 #: admin/partials/settings-page/tabs/shortcodes.php:9
-#: admin/settings/traits/options/shop-cart-fields.php:30
+#: admin/settings/traits/options/shop-cart-fields.php:31
 msgid "Checkout form"
 msgstr "Kassa-formulär"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Confirmation"
 msgstr "Bekräftelse"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
 msgid "Emails"
 msgstr "E-postmeddelanden"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
-#: admin/partials/ppcart-admin-page-settings.php:153
-#: admin/partials/settings-page/tabs/panels.php:71
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:16
+#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/settings-page/tabs/panels.php:72
 msgid "Integrations"
 msgstr "Integrationer"
 
@@ -2987,13 +2945,13 @@ msgstr "Sidhuvud"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:24
 msgid ""
-"Customize the header on the default Cart product page. For the split "
-"layout, set a featured image on the product to change the background. Edit "
-"custom block templates in the Site Editor."
+"Customize the header on the default Cart product page. For the split layout, "
+"set a featured image on the product to change the background. Edit custom "
+"block templates in the Site Editor."
 msgstr ""
-"Anpassa rubriken på den förvalda Cart-produkt sidan. För den delade "
-"layouten, ställ in en utvald bild på produkten för att ändra bakgrunden. "
-"Redigera anpassade blockmallar i Webbplatsredigeraren."
+"Anpassa rubriken på den förvalda Cart-produkt sidan. För den delade layouten, "
+"ställ in en utvald bild på produkten för att ändra bakgrunden. Redigera "
+"anpassade blockmallar i Webbplatsredigeraren."
 
 #: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:31
 msgid "Payment plans"
@@ -3032,48 +2990,48 @@ msgstr "När kassan är stängd"
 msgid "Before it opens, after it ends, or when stock runs out."
 msgstr "Innan den öppnas, efter att den avslutas, eller när lagret tar slut."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:60
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:65
 msgid "Form fields"
 msgstr "Formfält"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:64
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:69
 msgid "Button and checkboxes"
 msgstr "Knapp och kryssrutor"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:80
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:85
 msgid "Opt-in checkbox"
 msgstr "Opt-in kryssruta"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:81
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:86
 msgid "Ask for consent before customers join a mailing list."
 msgstr "Fråga om samtycke innan kunder går med i en e-postlista."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:87
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
 msgid "Default emails"
 msgstr "Standard e-post"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:88
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
 msgid "Turn an email off to skip it for this product only."
 msgstr "Stäng av en e-post för att hoppa över den för denna produkt endast."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:97
 msgid "Custom notifications"
 msgstr "Anpassade meddelanden"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:98
 msgid "Send more emails when someone buys this product."
 msgstr "Skicka fler e-post när någon köper denna produkt."
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:18
 msgid ""
-"Use integrations to add customers to mailing lists or run actions in "
-"connected services when an order or subscription event occurs. Connect your "
-"services in Cart settings, then choose a service and trigger below."
+"Use integrations to add customers to mailing lists or run actions in connected "
+"services when an order or subscription event occurs. Connect your services in "
+"Cart settings, then choose a service and trigger below."
 msgstr ""
 "Använd integrationer för att lägga till kunder i e-postlistor eller utföra "
 "åtgärder i anslutna tjänster när en beställning eller prenumerationsevent "
-"inträffar. Anslut dina tjänster i kassan inställningar, välj sedan en "
-"tjänst och trigger nedan."
+"inträffar. Anslut dina tjänster i kassan inställningar, välj sedan en tjänst "
+"och trigger nedan."
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:24
 msgid "+ Add integration"
@@ -3096,12 +3054,10 @@ msgid "No integrations yet"
 msgstr "Inga integrationer än"
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:35
-msgid ""
-"Add one to send customers to a mailing list or another service when they "
-"buy."
+msgid "Add one to send customers to a mailing list or another service when they buy."
 msgstr ""
-"Lägg till en för att skicka kunder till en e-postlista eller en annan "
-"tjänst när de köper."
+"Lägg till en för att skicka kunder till en e-postlista eller en annan tjänst "
+"när de köper."
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:44
 msgid "Refresh mailing lists"
@@ -3132,7 +3088,7 @@ msgstr "Välj"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:107
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:156
-#: admin/settings/traits/options/core-settings.php:253
+#: admin/settings/traits/options/core-settings.php:241
 msgid "-- Select --"
 msgstr "-- Välj --"
 
@@ -3228,8 +3184,8 @@ msgid "Checkbox label"
 msgstr "Checkbox etikett"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:143
-#: admin/settings/traits/options/core-settings.php:309
-#: admin/settings/traits/options/core-settings.php:367
+#: admin/settings/traits/options/core-settings.php:297
+#: admin/settings/traits/options/core-settings.php:355
 msgid "Headline"
 msgstr "Rubrik"
 
@@ -3379,10 +3335,10 @@ msgstr "Sparade ändringar"
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:88
 #: admin/partials/settings-page/sections/email-notifications.php:121
 #: admin/partials/settings-page/sections/email-notifications.php:122
-#: admin/partials/settings-page/sections/payment-method.php:269
+#: admin/partials/settings-page/sections/payment-method.php:277
 #: admin/partials/settings-page/tabs/form-actions.php:7
 #: admin/partials/settings-page/tabs/form-actions.php:8
-#: admin/partials/settings-page/tabs/panels.php:458
+#: admin/partials/settings-page/tabs/panels.php:459
 #: admin/partials/settings-page/tabs/savebar.php:12
 msgid "Save changes"
 msgstr "Spara ändringar"
@@ -3426,9 +3382,7 @@ msgid "Custom Tax Rates"
 msgstr "Anpassade skattesatser"
 
 #: admin/partials/ppcart-admin-page-settings-tax.php:10
-msgid ""
-"Define country, state, postcode, and city-specific rates used during "
-"checkout."
+msgid "Define country, state, postcode, and city-specific rates used during checkout."
 msgstr ""
 "Definiera land, stat, postnummer och stadsspecifika satser som används vid "
 "kassan."
@@ -3495,6 +3449,14 @@ msgstr "Exportera CSV"
 msgid "Loading&hellip;"
 msgstr "Laddar&hellip;"
 
+#: admin/partials/ppcart-admin-page-settings.php:24
+#: admin/partials/settings-page/tabs/shortcodes.php:37
+#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/welcome/shell.php:14
+#: public/templates/shopping-cart/mini-cart.php:17
+msgid "Cart"
+msgstr "Kundvagn"
+
 #: admin/partials/ppcart-admin-page-settings.php:42
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:176
 #. translators: %s: plugin title.
@@ -3523,7 +3485,7 @@ msgid "Stripe webhook log cleared."
 msgstr "Stripe webhook-logg rensad."
 
 #: admin/partials/ppcart-admin-page-settings.php:146
-#: admin/settings/traits/options/shop-cart-fields.php:15
+#: admin/welcome/class-ppcart-welcome-steps.php:20
 msgid "Pages"
 msgstr "Sidor"
 
@@ -3536,30 +3498,34 @@ msgid "Payment Methods"
 msgstr "Betalningsmetoder"
 
 #: admin/partials/ppcart-admin-page-settings.php:149
+msgid "Taxes"
+msgstr "Skatter"
+
+#: admin/partials/ppcart-admin-page-settings.php:150
 msgid "Shop & Cart"
 msgstr "Butik och varukorg"
 
-#: admin/partials/ppcart-admin-page-settings.php:150
+#: admin/partials/ppcart-admin-page-settings.php:151
 msgid "Invoices"
 msgstr "Fakturor"
 
-#: admin/partials/ppcart-admin-page-settings.php:151
+#: admin/partials/ppcart-admin-page-settings.php:152
 msgid "Downloads"
 msgstr "Nedladdningar"
 
-#: admin/partials/ppcart-admin-page-settings.php:155
+#: admin/partials/ppcart-admin-page-settings.php:156
 msgid "Debug"
 msgstr "Felsökning"
 
-#: admin/partials/ppcart-admin-page-settings.php:156
+#: admin/partials/ppcart-admin-page-settings.php:157
 msgid "Maintenance"
 msgstr "Underhåll"
 
-#: admin/partials/ppcart-admin-page-settings.php:158, fuzzy
+#: admin/partials/ppcart-admin-page-settings.php:159, fuzzy
 msgid "Shortcodes"
 msgstr "Shortcodes"
 
-#: admin/partials/ppcart-admin-page-settings.php:173
+#: admin/partials/ppcart-admin-page-settings.php:174
 msgid "White Label"
 msgstr "Vit etikett"
 
@@ -3572,20 +3538,20 @@ msgid "Move down"
 msgstr "Flytta ner"
 
 #: admin/partials/settings-page/metadata.php:9
-msgid ""
-"Turn the shopping cart on, choose its pages and set up the cart checkout "
-"form."
-msgstr ""
-"Aktivera varukorgen, välj dess sidor och konfigurera kass formuläret för "
-"varukorgen."
+msgid "Turn the shopping cart on and configure checkout and post-payment behavior."
+msgstr "Aktivera varukorgen och konfigurera kassan och beteendet efter betalning."
 
 #: admin/partials/settings-page/metadata.php:14
 msgid "Currency and pricing defaults for your store."
 msgstr "Valuta- och prissättningsstandarder för din butik."
 
 #: admin/partials/settings-page/metadata.php:19
-msgid "Choose the customer account page and policy links."
-msgstr "Välj kundkontosidan och policy-länkar."
+msgid ""
+"Create or select your store pages and set your policy links. Click Save "
+"changes to assign a selected page."
+msgstr ""
+"Skapa eller välj butikssidor och ange länkar till dina policyer. Klicka på "
+"Spara ändringar för att tilldela en vald sida."
 
 #: admin/partials/settings-page/metadata.php:24
 msgid "Set the company details and logo used across customer documents."
@@ -3593,9 +3559,7 @@ msgstr "Ange företagsinformation och logotyp som används i kunddokument."
 
 #: admin/partials/settings-page/metadata.php:29
 msgid "Choose which gateways accept payments and configure their keys."
-msgstr ""
-"Välj vilka gateways som accepterar betalningar och konfigurera deras "
-"nycklar."
+msgstr "Välj vilka gateways som accepterar betalningar och konfigurera deras nycklar."
 
 #: admin/partials/settings-page/metadata.php:34
 msgid "Configure tax rules and tax rates that apply at checkout."
@@ -3619,9 +3583,7 @@ msgstr "Koppla din butik med marknadsförings-, analys- och automatiseringsverkt
 
 #: admin/partials/settings-page/metadata.php:59
 msgid "Run a referral program with affiliate tracking, commissions, and payouts."
-msgstr ""
-"Kör ett referensprogram med affiliate-spårning, provisioner och "
-"utbetalningar."
+msgstr "Kör ett referensprogram med affiliate-spårning, provisioner och utbetalningar."
 
 #: admin/partials/settings-page/metadata.php:64
 msgid "Configure sales report recipients and email schedules."
@@ -3643,8 +3605,8 @@ msgstr "Konfigurera butikens alternativ som inte hör hemma i huvudinställninga
 
 #: admin/partials/settings-page/metadata.php:84
 msgid ""
-"Copy a shortcode into a Shortcode block or a page builder. Replace example "
-"IDs with your own."
+"Copy a shortcode into a Shortcode block or a page builder. Replace example IDs "
+"with your own."
 msgstr ""
 "Kopiera en shortcode till ett shortcode-block eller en sidbyggare. Ersätt "
 "exempel-ID:n med dina egna."
@@ -3652,8 +3614,8 @@ msgstr ""
 #: admin/partials/settings-page/metadata.php:89
 msgid "Configure plugin branding, menu labels and white-label documentation links."
 msgstr ""
-"Konfigurera plugin-varumärke, menyetiketter och dokumentationslänkar för "
-"vit etikett."
+"Konfigurera plugin-varumärke, menyetiketter och dokumentationslänkar för vit "
+"etikett."
 
 #: admin/partials/settings-page/metadata.php:114
 msgid "Store"
@@ -3713,11 +3675,11 @@ msgstr "Facebook Annons Händelser"
 
 #: admin/partials/settings-page/metadata.php:168
 msgid ""
-"Send Cart events to an existing Meta Pixel or enter a Pixel ID to load it "
-"on checkout and paid confirmation pages."
+"Send Cart events to an existing Meta Pixel or enter a Pixel ID to load it on "
+"checkout and paid confirmation pages."
 msgstr ""
-"Skicka Cart-händelser till en befintlig Meta Pixel eller ange ett Pixel-ID "
-"för att ladda den på kassan och betalda bekräftelsessidor."
+"Skicka Cart-händelser till en befintlig Meta Pixel eller ange ett Pixel-ID för "
+"att ladda den på kassan och betalda bekräftelsessidor."
 
 #: admin/partials/settings-page/metadata.php:176, fuzzy
 msgid "Google Analytics"
@@ -3729,8 +3691,8 @@ msgid ""
 "installation. PublishPress Cart does not install or connect the analytics "
 "script."
 msgstr ""
-"Skicka kundvagnshändelser till en befintlig Google Analytics eller Google "
-"Tag Manager-installation. PublishPress Cart installerar eller kopplar inte "
+"Skicka kundvagnshändelser till en befintlig Google Analytics eller Google Tag "
+"Manager-installation. PublishPress Cart installerar eller kopplar inte "
 "analys-skriptet."
 
 #: admin/partials/settings-page/metadata.php:185, fuzzy
@@ -4040,7 +4002,7 @@ msgid "Membership"
 msgstr "Medlemskap"
 
 #: admin/partials/settings-page/metadata.php:490
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:110
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:116
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:30
 msgid "Security"
 msgstr "Säkerhet"
@@ -4051,7 +4013,7 @@ msgstr "Byggare"
 
 #: admin/partials/settings-page/metadata.php:496
 #: admin/reports/templates/admin-reports-page.php:371
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:34
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:40
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:56
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:176
 #: public/templates/functions/payment-address.php:74
@@ -4074,7 +4036,7 @@ msgid "Manage"
 msgstr "Hantera"
 
 #: admin/partials/settings-page/metadata.php:503
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:35
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:41
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:57, fuzzy
 msgid "Stripe"
 msgstr "Stripe"
@@ -4089,7 +4051,7 @@ msgid "Accept credit cards and other payments securely via Stripe."
 msgstr "Acceptera kreditkort och andra betalningar säkert via Stripe."
 
 #: admin/partials/settings-page/metadata.php:511
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:36
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:42
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:58
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:173
 #: public/paypal/traits/trait-ppcart-paypal-settings.php:48
@@ -4109,8 +4071,8 @@ msgstr "Acceptera betalningar säkert via PayPal."
 #: admin/partials/settings-page/metadata.php:522
 msgid "Sent after an order is received (pending payment). Useful for COD orders."
 msgstr ""
-"Skickas efter att en order har mottagits (väntande betalning). Användbart "
-"för efterkravsorder."
+"Skickas efter att en order har mottagits (väntande betalning). Användbart för "
+"efterkravsorder."
 
 #: admin/partials/settings-page/metadata.php:526
 msgid "Sent to customers after purchase (paid)."
@@ -4159,7 +4121,7 @@ msgstr "Konfigurera denna automatiserade e-postavisering."
 
 #: admin/partials/settings-page/render-helpers.php:8
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:136
 msgid "Enabled"
 msgstr "Aktiverad"
@@ -4224,17 +4186,17 @@ msgid "Close payment method settings"
 msgstr "Stäng inställningar för betalningsmetod"
 
 #: admin/partials/settings-page/sections/payment-method.php:194
-#: admin/settings/traits/options/payment-fields.php:54, fuzzy
+#: admin/settings/traits/options/payment-fields.php:62, fuzzy
 msgid "Test"
 msgstr "Test"
 
 #: admin/partials/settings-page/sections/payment-method.php:201
 #: admin/partials/settings-page/sections/payment-method.php:230
-#: admin/settings/traits/options/payment-fields.php:55, fuzzy
+#: admin/settings/traits/options/payment-fields.php:63, fuzzy
 msgid "Live"
 msgstr "Live"
 
-#: admin/partials/settings-page/sections/payment-method.php:274
+#: admin/partials/settings-page/sections/payment-method.php:282
 #. translators: %s is the payment method name.
 #, php-format
 msgid "Save %s"
@@ -4248,103 +4210,103 @@ msgstr "Kan't hitta den integration du behöver?"
 msgid "Request an integration."
 msgstr "Begär en integration."
 
-#: admin/partials/settings-page/tabs/panels.php:51
+#: admin/partials/settings-page/tabs/panels.php:52
 msgid "Payment methods"
 msgstr "Betalningsmetoder"
 
-#: admin/partials/settings-page/tabs/panels.php:60
 #: admin/partials/settings-page/tabs/panels.php:61
+#: admin/partials/settings-page/tabs/panels.php:62
 msgid "Search integrations"
 msgstr "Sök integrationer"
 
-#: admin/partials/settings-page/tabs/panels.php:63
+#: admin/partials/settings-page/tabs/panels.php:64
 msgid "Integration categories"
 msgstr "Integrationskategorier"
 
-#: admin/partials/settings-page/tabs/panels.php:172
+#: admin/partials/settings-page/tabs/panels.php:173
 msgid "Log file:"
 msgstr "Loggfil:"
 
-#: admin/partials/settings-page/tabs/panels.php:176
-#: admin/partials/settings-page/tabs/panels.php:190
+#: admin/partials/settings-page/tabs/panels.php:177
+#: admin/partials/settings-page/tabs/panels.php:191
 msgid "Size:"
 msgstr "Storlek:"
 
-#: admin/partials/settings-page/tabs/panels.php:180
-#: admin/partials/settings-page/tabs/panels.php:194
+#: admin/partials/settings-page/tabs/panels.php:181
+#: admin/partials/settings-page/tabs/panels.php:195
 msgid "Last written:"
 msgstr "Senast skriven:"
 
-#: admin/partials/settings-page/tabs/panels.php:186
+#: admin/partials/settings-page/tabs/panels.php:187
 msgid "Stripe webhook file:"
 msgstr "Stripe webhook-fil:"
 
-#: admin/partials/settings-page/tabs/panels.php:202
+#: admin/partials/settings-page/tabs/panels.php:203
 msgid "Debug log"
 msgstr "Felsökningslogg"
 
-#: admin/partials/settings-page/tabs/panels.php:204
-#: admin/partials/settings-page/tabs/panels.php:225
+#: admin/partials/settings-page/tabs/panels.php:205
+#: admin/partials/settings-page/tabs/panels.php:226
 msgid "View log"
 msgstr "Visa logg"
 
-#: admin/partials/settings-page/tabs/panels.php:205
-#: admin/partials/settings-page/tabs/panels.php:226
+#: admin/partials/settings-page/tabs/panels.php:206
+#: admin/partials/settings-page/tabs/panels.php:227
 msgid "Download"
 msgstr "Ladda ner"
 
-#: admin/partials/settings-page/tabs/panels.php:206
-#: admin/partials/settings-page/tabs/panels.php:227
+#: admin/partials/settings-page/tabs/panels.php:207
+#: admin/partials/settings-page/tabs/panels.php:228
 msgid "Clear log"
 msgstr "Rensa logg"
 
-#: admin/partials/settings-page/tabs/panels.php:212
+#: admin/partials/settings-page/tabs/panels.php:213
 msgid "Showing the latest log entries."
 msgstr "Visar de senaste loggposter."
 
-#: admin/partials/settings-page/tabs/panels.php:217
+#: admin/partials/settings-page/tabs/panels.php:218
 msgid "No debug log entries yet."
 msgstr "Inga felsökningsloggposter ännu."
 
-#: admin/partials/settings-page/tabs/panels.php:223
+#: admin/partials/settings-page/tabs/panels.php:224
 msgid "Stripe webhook log"
 msgstr "Stripe webhook-logg"
 
-#: admin/partials/settings-page/tabs/panels.php:234
+#: admin/partials/settings-page/tabs/panels.php:235
 msgid "No Stripe webhook log entries yet."
 msgstr "Inga Stripe webhook-loggposter ännu."
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Configured"
 msgstr "Konfigurerad"
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Not configured"
 msgstr "Inte konfigurerad"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin active"
 msgstr "Tillägg aktivt"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin inactive"
 msgstr "Tillägg inaktivt"
 
-#: admin/partials/settings-page/tabs/panels.php:397
+#: admin/partials/settings-page/tabs/panels.php:398
 msgid "Configure"
 msgstr "Konfigurera"
 
-#: admin/partials/settings-page/tabs/panels.php:422
+#: admin/partials/settings-page/tabs/panels.php:423
 msgid "Close integration settings"
 msgstr "Stäng integrationsinställningar"
 
-#: admin/partials/settings-page/tabs/panels.php:443
+#: admin/partials/settings-page/tabs/panels.php:444
 #. translators: %s is the integration name.
 #, php-format
 msgid "Learn more about %s"
 msgstr "Läs mer om %s"
 
-#: admin/partials/settings-page/tabs/panels.php:451
+#: admin/partials/settings-page/tabs/panels.php:452
 msgid "Configuration"
 msgstr "Konfiguration"
 
@@ -4367,20 +4329,20 @@ msgstr "Produktformulär"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:18
 msgid "Display a product checkout using its configured template."
-msgstr "Visa en produktkassa med dess konfigurerade mall."
+msgstr "Visa en produktkassa med den konfigurerade mallen."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:23
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop"
 msgstr "Butik"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:25
 msgid ""
-"Put this on the Shop page. It lists the products that have Show in Shop "
-"Page turned on."
+"Put this on the Shop page. It lists the products that have Show in Shop Page "
+"turned on."
 msgstr ""
-"Placera detta på butikssidan. Den listar produkterna där Visa på "
-"butikssidan är aktiverat."
+"Placera detta på butikssidan. Den visar produkterna där Visa på butikssidan är "
+"aktiverat."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:30
 msgid "Mini cart"
@@ -4391,8 +4353,8 @@ msgid ""
 "Put this in the site header. It shows a cart icon with the item count and "
 "opens the cart drawer."
 msgstr ""
-"Placera detta i sidhuvudet. Det visar en varukorgsikon med antalet artiklar "
-"och öppnar varukorgspanelen."
+"Placera detta i webbplatsens sidhuvud. Den visar en varukorgsikon med antal "
+"artiklar och öppnar varukorgspanelen."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:39
 msgid ""
@@ -4404,15 +4366,15 @@ msgstr ""
 
 #: admin/partials/settings-page/tabs/shortcodes.php:44
 msgid "Cart checkout"
-msgstr "Varukorgskassa"
+msgstr "Varukorgens kassa"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:46
 msgid ""
 "Put this on the Checkout page. It shows the checkout form that pays for the "
 "whole cart."
 msgstr ""
-"Placera detta på kassasidan. Den visar kassformuläret som används för att "
-"betala för hela varukorgen."
+"Placera detta på kassasidan. Det visar kassaformuläret där hela varukorgen "
+"betalas."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:53
 msgid "Display the receipt for the current order on the confirmation page."
@@ -4424,7 +4386,7 @@ msgstr "Konto"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:60
 msgid "Display the standard customer account page."
-msgstr "Visa kundens standardsida för konto."
+msgstr "Visa standardsidan för kundkontot."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:65
 msgid "Account page builder"
@@ -4440,7 +4402,7 @@ msgstr "Kontonavigering"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:74
 msgid "Display tab navigation and its account sections."
-msgstr "Visa fliknavigering och dess kontosektioner."
+msgstr "Visa fliknavigering och kontoavsnitten."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:79
 msgid "Account tab"
@@ -4451,7 +4413,7 @@ msgid ""
 "Display one account section. Use account-orders, account-subscriptions, "
 "account-payment-plans, account-profile, or account-downloads."
 msgstr ""
-"Visa en kontosektion. Använd account-orders, account-subscriptions, "
+"Visa ett kontoavsnitt. Använd account-orders, account-subscriptions, "
 "account-payment-plans, account-profile eller account-downloads."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:86
@@ -4460,7 +4422,7 @@ msgstr "Kontobeställningar"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:88
 msgid "Display the account orders section."
-msgstr "Visa sektionen för kontobeställningar."
+msgstr "Visa kontoavsnittet för beställningar."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:93
 msgid "Account subscriptions"
@@ -4468,7 +4430,7 @@ msgstr "Kontoprenumerationer"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:95
 msgid "Display the account subscriptions section."
-msgstr "Visa sektionen för kontoprenumerationer."
+msgstr "Visa kontoavsnittet för prenumerationer."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:100
 msgid "Account payment plans"
@@ -4476,7 +4438,7 @@ msgstr "Kontobetalningsplaner"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:102
 msgid "Display the account payment plans section."
-msgstr "Visa sektionen för kontobetalningsplaner."
+msgstr "Visa kontoavsnittet för betalningsplaner."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:107
 msgid "Account profile"
@@ -4484,7 +4446,7 @@ msgstr "Kontoprofil"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:109
 msgid "Display the account profile section."
-msgstr "Visa sektionen för kontoprofilen."
+msgstr "Visa kontoavsnittet för profilen."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:114
 msgid "Account login"
@@ -4492,7 +4454,7 @@ msgstr "Kontoinloggning"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:116
 msgid "Display the account login section."
-msgstr "Visa sektionen för kontoinloggning."
+msgstr "Visa kontoavsnittet för inloggning."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:121
 msgid "Account downloads"
@@ -4500,7 +4462,7 @@ msgstr "Kontonedladdningar"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:123
 msgid "Display the account downloads section."
-msgstr "Visa sektionen för kontonedladdningar."
+msgstr "Visa kontoavsnittet för nedladdningar."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:128
 msgid "Account link"
@@ -4508,7 +4470,7 @@ msgstr "Kontolänk"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:130
 msgid "Link to the customer account page."
-msgstr "Länka till kundens kontosida."
+msgstr "Länka till kundkontosidan."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:135
 msgid "Order details"
@@ -4532,7 +4494,7 @@ msgstr "Beställningsnedladdningar"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:151
 msgid "Display downloads for an order. Replace 123 with the order ID."
-msgstr "Visa nedladdningar för en beställning. Ersätt 123 med beställnings-ID:t."
+msgstr "Visa nedladdningar för en beställning. Ersätt 123 med beställningens ID."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:156
 msgid "Checkout and receipts"
@@ -4593,6 +4555,11 @@ msgstr "Alla produkter"
 msgid "Filters by the order or subscription's primary product"
 msgstr "Filtrera efter ordning eller abonnemangets primära produkt"
 
+#: admin/reports/templates/admin-reports-page.php:121
+#: includes/templates/post-types-create-custom-post-type.php:12
+msgid "Products"
+msgstr "Produkter"
+
 #: admin/reports/templates/admin-reports-page.php:124
 #: admin/reports/templates/customer-report/page.php:83
 msgid "Apply"
@@ -4609,8 +4576,8 @@ msgstr "Exportera beställningar"
 
 #: admin/reports/templates/admin-reports-page.php:130
 msgid ""
-"The product filter matches the primary product on each order or "
-"subscription, not bump or upsell line items."
+"The product filter matches the primary product on each order or subscription, "
+"not bump or upsell line items."
 msgstr ""
 "Produktfiltret matchar den primära produkten på varje beställning eller "
 "abonnemang, inte bump- eller upsell-postpositioner."
@@ -4725,11 +4692,11 @@ msgid_plural ""
 "%s Stripe orders in this period have no fee data yet, so the fee totals are "
 "incomplete."
 msgstr[0] ""
-"%s Stripe-beställning under den här perioden saknar ännu avgiftsuppgifter, "
-"så avgiftssummorna är ofullständiga."
+"%s Stripe-beställning under den här perioden saknar ännu avgiftsdata, så "
+"avgiftssummorna är ofullständiga."
 msgstr[1] ""
-"%s Stripe-beställningar under den här perioden saknar ännu "
-"avgiftsuppgifter, så avgiftssummorna är ofullständiga."
+"%s Stripe-beställningar under den här perioden saknar ännu avgiftsdata, så "
+"avgiftssummorna är ofullständiga."
 
 #: admin/reports/templates/admin-reports-page.php:499
 msgid "Revenue Trend"
@@ -4834,8 +4801,8 @@ msgstr "Inga gatewaytransaktioner under denna period"
 
 #: admin/reports/templates/admin-reports-page.php:649
 msgid ""
-"Paid transactions will be grouped by gateway here after checkout activity "
-"is recorded."
+"Paid transactions will be grouped by gateway here after checkout activity is "
+"recorded."
 msgstr ""
 "Betalda transaktioner kommer att grupperas per gateway här efter att "
 "kassaaktivitet har registrerats."
@@ -4887,8 +4854,8 @@ msgstr "Rapportdatumintervall"
 #, php-format
 msgid "%s order not fetched yet"
 msgid_plural "%s orders not fetched yet"
-msgstr[0] "%s beställning har inte hämtats ännu"
-msgstr[1] "%s beställningar har inte hämtats ännu"
+msgstr[0] "%s beställning har inte hämtats än"
+msgstr[1] "%s beställningar har inte hämtats än"
 
 #: admin/reports/templates/customer-report/page.php:124
 msgid "Average Order"
@@ -4911,8 +4878,8 @@ msgstr "Beställningens tidslinje"
 #: admin/reports/templates/customer-report/page.php:155
 msgid "Paid, refunded, upsell, downsell, and bump activity for the selected period."
 msgstr ""
-"Betald, återbetalad, uppsäljning, nedsäljning och bump-aktivitet för den "
-"valda perioden."
+"Betald, återbetalad, uppsäljning, nedsäljning och bump-aktivitet för den valda "
+"perioden."
 
 #: admin/reports/templates/customer-report/page.php:157
 msgid "Open Orders List"
@@ -4930,8 +4897,8 @@ msgstr "Inga beställningar inom detta dataintervall"
 #: admin/reports/templates/customer-report/page.php:192
 msgid "Try a broader date range or open the full orders list for this customer."
 msgstr ""
-"Försök med ett bredare dataintervall eller öppna hela beställningslistan "
-"för denna kund."
+"Försök med ett bredare dataintervall eller öppna hela beställningslistan för "
+"denna kund."
 
 #: admin/reports/templates/customer-report/page.php:203
 msgid ""
@@ -4970,12 +4937,10 @@ msgid "No subscriptions in this date range"
 msgstr "Inga prenumerationer inom detta dataintervall"
 
 #: admin/reports/templates/customer-report/page.php:239
-msgid ""
-"Try a broader date range or open the full subscriptions list for this "
-"customer."
+msgid "Try a broader date range or open the full subscriptions list for this customer."
 msgstr ""
-"Försök med ett bredare dataintervall eller öppna hela prenumerationslistan "
-"för denna kund."
+"Försök med ett bredare dataintervall eller öppna hela prenumerationslistan för "
+"denna kund."
 
 #: admin/reports/templates/customer-report/page.php:246
 msgid "Customer details"
@@ -5065,19 +5030,17 @@ msgstr "Ingen intäkt under denna period"
 
 #: admin/reports/traits/templates/reports-render-render-revenue-chart.php:18
 msgid ""
-"Paid orders will appear in this chart after checkout activity is recorded "
-"for the selected date range."
+"Paid orders will appear in this chart after checkout activity is recorded for "
+"the selected date range."
 msgstr ""
 "Betalda beställningar kommer att visas i denna grafik efter att "
 "kassaaktiviteten har registrerats för det valda dataintervallet."
 
 #: admin/reports/traits/templates/reports-render-render-revenue-chart.php:58
-msgid ""
-"Revenue trend chart. The revenue data table after the chart lists each "
-"period."
+msgid "Revenue trend chart. The revenue data table after the chart lists each period."
 msgstr ""
-"Intäktstrenddiagram. Datatabellen för intäkter efter diagrammet listar "
-"varje period."
+"Intäktstrenddiagram. Datatabellen för intäkter efter diagrammet listar varje "
+"period."
 
 #: admin/reports/traits/templates/reports-render-render-revenue-chart.php:84
 msgid "Show data table"
@@ -5117,21 +5080,20 @@ msgstr "PayPal webhook registrerad för %1$s-läge på %2$s."
 #. translators: 1: live or sandbox, 2: PayPal error, 3: webhook URL, 4: event names.
 #, php-format
 msgid ""
-"PayPal refused the webhook for %1$s mode: %2$s. Add it yourself in your "
-"PayPal app (Developer Dashboard, your app, Webhooks) with the URL %3$s and "
-"these events: %4$s. Until then, the hourly check completes payments."
+"PayPal refused the webhook for %1$s mode: %2$s. Add it yourself in your PayPal "
+"app (Developer Dashboard, your app, Webhooks) with the URL %3$s and these "
+"events: %4$s. Until then, the hourly check completes payments."
 msgstr ""
 "PayPal vägrade webhooken för %1$s-läge: %2$s. Lägg till det själv i din "
 "PayPal-app (Developer Dashboard, din app, Webhooks) med URL: %3$s och dessa "
-"händelser: %4$s. Tills dess slutförs betalningar genom den timvisa "
-"kontrollen."
+"händelser: %4$s. Tills dess slutförs betalningar genom den timvisa kontrollen."
 
 #: admin/settings/class-ppcart-admin-paypal-webhook.php:169
 #. translators: %s: webhook URL.
 #, php-format
 msgid ""
-"The PayPal webhook is registered when you save with Client ID and Secret "
-"set. URL: %s"
+"The PayPal webhook is registered when you save with Client ID and Secret set. "
+"URL: %s"
 msgstr ""
 "PayPal-webhooken är registrerad när du sparar med Client ID och Secret "
 "inställt. URL: %s"
@@ -5146,26 +5108,26 @@ msgstr "PayPal kunde inte nås."
 msgid "HTTP %d"
 msgstr "HTTP %d"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:16
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:15
 msgid "Use the Create missing pages button to create pages."
 msgstr "Använd knappen Skapa saknade sidor för att skapa sidor."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:19
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:18
 msgid "You cannot create shop pages."
 msgstr "Du kan inte skapa butikssidor."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:23
-msgid "Shop, Cart and Checkout pages are ready."
-msgstr "Sidorna Butik, Varukorg och Kassa är klara."
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:22
+msgid "Shop, Cart, Checkout, My Account, and Confirmation pages are ready."
+msgstr "Sidorna Butik, Varukorg, Kassa, Mitt konto och Bekräftelse är klara."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:44
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:43
 #. translators: %s: page title.
 #, php-format
-msgid "The page \"%s\" was empty, so its Shop & Cart block was added."
-msgstr "Sidan \"%s\" var tom, så blocket Butik och varukorg lades till."
+msgid "The page \"%s\" was empty, so its Cart content was added."
+msgstr "Sidan \"%s\" var tom, så innehållet för Varukorg lades till."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:53
-#: admin/settings/traits/options/shop-cart-fields.php:20
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:52
+#: admin/settings/traits/options/shop-cart-fields.php:21
 msgid "Create missing pages"
 msgstr "Skapa saknade sidor"
 
@@ -5173,11 +5135,11 @@ msgstr "Skapa saknade sidor"
 #. translators: %s: the Stripe permission name, wrapped in strong tags.
 #, php-format
 msgid ""
-"Stripe needs a temporary restricted key with %s. We use it once, install "
-"the endpoint, and never store it."
+"Stripe needs a temporary restricted key with %s. We use it once, install the "
+"endpoint, and never store it."
 msgstr ""
-"Stripe behöver en temporär begränsad nyckel med %s. Vi använder den en "
-"gång, installerar slutpunkten och lagrar den aldrig."
+"Stripe behöver en temporär begränsad nyckel med %s. Vi använder den en gång, "
+"installerar slutpunkten och lagrar den aldrig."
 
 #: admin/settings/templates/stripe-webhook-settings-get-manual-setup-html.php:29
 msgid "Webhook endpoints: Write"
@@ -5210,8 +5172,8 @@ msgid ""
 "Select the %d events listed in our documentation, then paste that endpoint "
 "signing secret:"
 msgstr ""
-"Välj de %d händelser som listas i vår dokumentation, och klistra sedan in "
-"den slutpunkts signeringshemlighet:"
+"Välj de %d händelser som listas i vår dokumentation, och klistra sedan in den "
+"slutpunkts signeringshemlighet:"
 
 #: admin/settings/templates/stripe-webhook-settings-get-manual-setup-html.php:73
 msgid "Signing secret"
@@ -5239,9 +5201,7 @@ msgid "Some events are missing, so parts of your store will not update."
 msgstr "Vissa händelser saknas, så delar av din butik kommer inte att uppdateras."
 
 #: admin/settings/templates/stripe-webhook-settings-get-webhook-state.php:103
-msgid ""
-"This account does not let us re-check the endpoint, so no live status is "
-"shown."
+msgid "This account does not let us re-check the endpoint, so no live status is shown."
 msgstr ""
 "Detta konto tillåter oss inte att återkontrollera slutpunkten, så ingen "
 "live-status visas."
@@ -5261,32 +5221,31 @@ msgid ""
 "That key does not look like a Stripe key for the selected mode. Copy a "
 "restricted key that starts with rk_, or a secret key that starts with sk_."
 msgstr ""
-"Den nyckeln ser inte ut som en Stripe-nyckel för det valda läget. Kopiera "
-"en begränsad nyckel som börjar med rk_, eller en hemlig nyckel som börjar "
-"med sk_."
+"Den nyckeln ser inte ut som en Stripe-nyckel för det valda läget. Kopiera en "
+"begränsad nyckel som börjar med rk_, eller en hemlig nyckel som börjar med sk_."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:44
 msgid ""
-"Webhook is active and the signing secret is saved. The key you pasted was "
-"not stored, so you can delete it in Stripe now."
+"Webhook is active and the signing secret is saved. The key you pasted was not "
+"stored, so you can delete it in Stripe now."
 msgstr ""
-"Webhook är aktiv och signeringshemligheten är sparad. Nyckeln du klistrade "
-"in sparades inte, så du kan ta bort den i Stripe nu."
+"Webhook är aktiv och signeringshemligheten är sparad. Nyckeln du klistrade in "
+"sparades inte, så du kan ta bort den i Stripe nu."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:49
 msgid ""
 "Webhook events were updated. The key you pasted was not stored, so you can "
 "delete it in Stripe now."
 msgstr ""
-"Webhook-händelser har uppdaterats. Nyckeln du klistrade in sparades inte, "
-"så du kan ta bort den i Stripe nu."
+"Webhook-händelser har uppdaterats. Nyckeln du klistrade in sparades inte, så "
+"du kan ta bort den i Stripe nu."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:56
 #: admin/settings/templates/stripe-webhook-settings-maybe-handle-stripe-webhook-setup.php:47
 msgid ""
 "That webhook endpoint already existed, so Stripe did not return a signing "
-"secret. Open the endpoint in your Stripe Dashboard, copy the signing "
-"secret, and paste it below."
+"secret. Open the endpoint in your Stripe Dashboard, copy the signing secret, "
+"and paste it below."
 msgstr ""
 "Den slutpunkten för webhook fanns redan, så Stripe returnerade ingen "
 "signeringshemlighet. Öppna slutpunkten i din Stripe Dashboard, kopiera "
@@ -5302,8 +5261,8 @@ msgstr ""
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:77
 msgid ""
-"Signing secret saved. Send a test event from Stripe to confirm that your "
-"site accepts it."
+"Signing secret saved. Send a test event from Stripe to confirm that your site "
+"accepts it."
 msgstr ""
 "Signeringshemlighet sparad. Skicka en testhändelse från Stripe för att "
 "bekräfta att din webbplats accepterar den."
@@ -5315,8 +5274,8 @@ msgstr "Klistra in en Stripe-nyckel eller en signeringshemlighet innan du sparar
 #: admin/settings/templates/stripe-webhook-settings-maybe-handle-stripe-webhook-setup.php:30
 msgid ""
 "This connected account cannot update webhooks automatically. Paste a "
-"restricted key with Webhook endpoints: Write, or create the endpoint in "
-"Stripe yourself."
+"restricted key with Webhook endpoints: Write, or create the endpoint in Stripe "
+"yourself."
 msgstr ""
 "Detta anslutna konto kan inte uppdatera webhooks automatiskt. Klistra in en "
 "begränsad nyckel med Webhook-slutpunkter: Skriv, eller skapa slutpunkten i "
@@ -5334,9 +5293,9 @@ msgstr ""
 
 #: admin/settings/templates/stripe-webhook-settings-sync-stripe-webhook-for-mode.php:14
 msgid ""
-"Stripe cannot reach local-only webhook URLs (like .test/.local). Use a "
-"public tunnel URL for webhook testing, or use Stripe CLI forwarding while "
-"testing locally."
+"Stripe cannot reach local-only webhook URLs (like .test/.local). Use a public "
+"tunnel URL for webhook testing, or use Stripe CLI forwarding while testing "
+"locally."
 msgstr ""
 "Stripe kan inte nå lokala webhook-URL:er (som .test/.local). Använd en "
 "offentlig tunnel-URL för webhook-testning, eller använd Stripe CLI "
@@ -5350,242 +5309,237 @@ msgstr ""
 "Den här anslutna kontotoken kan inte hantera webhooks automatiskt. Vänligen "
 "skapa webhooken manuellt i Stripe dashboard för den aktiva läget."
 
-#: admin/settings/traits/options/core-settings.php:11
+#: admin/settings/traits/options/core-settings.php:9
 msgid "Currency"
 msgstr "Valuta"
 
-#: admin/settings/traits/options/core-settings.php:21
+#: admin/settings/traits/options/core-settings.php:19
 msgid "Default Country"
 msgstr "Standardland"
 
-#: admin/settings/traits/options/core-settings.php:31
+#: admin/settings/traits/options/core-settings.php:29
 msgid "Currency Position"
 msgstr "Valuta Position"
 
-#: admin/settings/traits/options/core-settings.php:41
+#: admin/settings/traits/options/core-settings.php:39
 msgid "Thousand Separator"
 msgstr "Tusentalsavskiljare"
 
-#: admin/settings/traits/options/core-settings.php:52
+#: admin/settings/traits/options/core-settings.php:50
 msgid "Decimal Separator"
 msgstr "Decimalavskiljare"
 
-#: admin/settings/traits/options/core-settings.php:63
+#: admin/settings/traits/options/core-settings.php:61
 msgid "Number of Decimals"
 msgstr "Antal decimaler"
 
-#: admin/settings/traits/options/core-settings.php:69
+#: admin/settings/traits/options/core-settings.php:67
 msgid "The number of decimal points shown in prices."
 msgstr "Antalet decimalpunkter som visas i priser."
 
-#: admin/settings/traits/options/core-settings.php:74
-msgid "My Account Page"
-msgstr "Min Kontosida"
-
-#: admin/settings/traits/options/core-settings.php:84
+#: admin/settings/traits/options/core-settings.php:72
 msgid "Hide free orders in My Account"
 msgstr "Dölj gratisbeställningar i Min Konto"
 
-#: admin/settings/traits/options/core-settings.php:89
+#: admin/settings/traits/options/core-settings.php:77
 msgid "Turn on to hide free orders from the \"Orders\" tab in My Account"
 msgstr ""
-"Slå på för att dölja gratisbeställningar från fliken \"Beställningar\" i "
-"Min Konto"
+"Slå på för att dölja gratisbeställningar från fliken \"Beställningar\" i Min "
+"Konto"
 
-#: admin/settings/traits/options/core-settings.php:94
+#: admin/settings/traits/options/core-settings.php:82
 msgid "When the buyer's email already has an account"
 msgstr "När köparens e-postadress redan har ett konto"
 
-#: admin/settings/traits/options/core-settings.php:100
+#: admin/settings/traits/options/core-settings.php:88
 msgid "Do nothing"
 msgstr "Gör ingenting"
 
-#: admin/settings/traits/options/core-settings.php:101
+#: admin/settings/traits/options/core-settings.php:89
 msgid "Ask the buyer to log in or reset their password"
 msgstr "Be köparen att logga in eller återställa sitt lösenord"
 
-#: admin/settings/traits/options/core-settings.php:103
+#: admin/settings/traits/options/core-settings.php:91
 msgid ""
 "Applies to products that create or update a user account. The checkout then "
 "tells visitors whether an email is registered on this site."
 msgstr ""
-"Gäller produkter som skapar eller uppdaterar ett användarkonto. I kassan "
-"får besökarna då veta om en e-postadress är registrerad på den här "
-"webbplatsen."
+"Gäller produkter som skapar eller uppdaterar ett användarkonto. I kassan får "
+"besökarna då veta om en e-postadress är registrerad på den här webbplatsen."
 
-#: admin/settings/traits/options/core-settings.php:108
+#: admin/settings/traits/options/core-settings.php:96
 msgid "Terms and Conditions URL"
 msgstr "Villkor och användarvillkor URL"
 
-#: admin/settings/traits/options/core-settings.php:118
+#: admin/settings/traits/options/core-settings.php:106
 msgid "Privacy Policy URL"
 msgstr "Integritetspolicy URL"
 
-#: admin/settings/traits/options/core-settings.php:128
+#: admin/settings/traits/options/core-settings.php:116
 #: public/templates/functions/plan-coupon-fields.php:590
 msgid "Company Name"
 msgstr "Företagsnamn"
 
-#: admin/settings/traits/options/core-settings.php:138
+#: admin/settings/traits/options/core-settings.php:126
 msgid "Company Address"
 msgstr "Företagsadress"
 
-#: admin/settings/traits/options/core-settings.php:148
+#: admin/settings/traits/options/core-settings.php:136
 msgid "Logo Image"
 msgstr "Logotypbild"
 
-#: admin/settings/traits/options/core-settings.php:155
+#: admin/settings/traits/options/core-settings.php:143
 msgid "Remove Image"
 msgstr "Ta bort bild"
 
-#: admin/settings/traits/options/core-settings.php:156
+#: admin/settings/traits/options/core-settings.php:144
 msgid "Set Image"
 msgstr "Ställ in bild"
 
-#: admin/settings/traits/options/core-settings.php:161
+#: admin/settings/traits/options/core-settings.php:149
 msgid "Enable product duplicate action"
 msgstr "Aktivera åtgärden för produktkopior"
 
-#: admin/settings/traits/options/core-settings.php:165
+#: admin/settings/traits/options/core-settings.php:153
 msgid "Show the Duplicate row action for products in wp-admin."
 msgstr "Visa åtgärden för att duplicera raden för produkter i wp-admin."
 
-#: admin/settings/traits/options/core-settings.php:172
+#: admin/settings/traits/options/core-settings.php:160
 msgid "Email reports and confirmations to"
 msgstr "E-postrapporter och bekräftelser till"
 
-#: admin/settings/traits/options/core-settings.php:175, fuzzy
+#: admin/settings/traits/options/core-settings.php:163, fuzzy
 msgid "admin@example.com, another@example.com"
 msgstr "admin@example.com, another@example.com"
 
-#: admin/settings/traits/options/core-settings.php:176
+#: admin/settings/traits/options/core-settings.php:164
 msgid "Recipients for sales reports and order confirmations. Comma-separated."
 msgstr "Mottagare för försäljningsrapporter och orderbekräftelser. Komma-separerad."
 
-#: admin/settings/traits/options/core-settings.php:183
+#: admin/settings/traits/options/core-settings.php:171
 msgid "Email Report Schedule"
 msgstr "E-postrapportschema"
 
-#: admin/settings/traits/options/core-settings.php:188
+#: admin/settings/traits/options/core-settings.php:176
 #: includes/schedule-event.php:46
 msgid "Daily"
 msgstr "Daglig"
 
-#: admin/settings/traits/options/core-settings.php:189
+#: admin/settings/traits/options/core-settings.php:177
 #: includes/schedule-event.php:47
 msgid "Weekly"
 msgstr "Veckovis"
 
-#: admin/settings/traits/options/core-settings.php:190
+#: admin/settings/traits/options/core-settings.php:178
 msgid "Semi monthly"
 msgstr "Halvmånatlig"
 
-#: admin/settings/traits/options/core-settings.php:192
+#: admin/settings/traits/options/core-settings.php:180
 msgid "How often summary reports should be emailed."
 msgstr "Hur ofta sammanfattningsrapporter ska skickas via e-post."
 
-#: admin/settings/traits/options/core-settings.php:200
+#: admin/settings/traits/options/core-settings.php:188
 msgid "\"From\" Name"
 msgstr "\"Från\" Namn"
 
-#: admin/settings/traits/options/core-settings.php:210
+#: admin/settings/traits/options/core-settings.php:198
 msgid "\"From\" Email"
 msgstr "\"Från\" E-post"
 
-#: admin/settings/traits/options/core-settings.php:220
+#: admin/settings/traits/options/core-settings.php:208
 msgid "Reply-To Email"
 msgstr "Svar-till E-post"
 
-#: admin/settings/traits/options/core-settings.php:225
+#: admin/settings/traits/options/core-settings.php:213
 msgid ""
-"Optional reply address used by transactional emails and inherited by "
-"product notifications."
+"Optional reply address used by transactional emails and inherited by product "
+"notifications."
 msgstr ""
 "Valfri svaradress som används av transaktions-e-post och ärvs av "
 "produktmeddelanden."
 
-#: admin/settings/traits/options/core-settings.php:231
+#: admin/settings/traits/options/core-settings.php:219
 msgid "Footer text"
 msgstr "Fotnotstext"
 
-#: admin/settings/traits/options/core-settings.php:243
+#: admin/settings/traits/options/core-settings.php:231
 msgid "Test email"
 msgstr "Test-e-post"
 
-#: admin/settings/traits/options/core-settings.php:254
+#: admin/settings/traits/options/core-settings.php:242
 msgid "Order Received"
 msgstr "Order mottagen"
 
-#: admin/settings/traits/options/core-settings.php:255
+#: admin/settings/traits/options/core-settings.php:243
 msgid "New User Welcome"
 msgstr "Välkomstmeddelande för Ny Användare"
 
-#: admin/settings/traits/options/core-settings.php:256
+#: admin/settings/traits/options/core-settings.php:244
 msgid "Purchase Confirmation"
 msgstr "Köpebekräftelse"
 
-#: admin/settings/traits/options/core-settings.php:257
+#: admin/settings/traits/options/core-settings.php:245
 msgid "Order Refunded"
 msgstr "Order Återbetalad"
 
-#: admin/settings/traits/options/core-settings.php:258
+#: admin/settings/traits/options/core-settings.php:246
 msgid "Trial Ending Reminder"
 msgstr "Påminnelse om Slut på Provperiod"
 
-#: admin/settings/traits/options/core-settings.php:259
+#: admin/settings/traits/options/core-settings.php:247
 msgid "Upcoming Renewal Reminder"
 msgstr "Kommande Förnyelse Påminnelse"
 
-#: admin/settings/traits/options/core-settings.php:260
+#: admin/settings/traits/options/core-settings.php:248
 msgid "Subscription Renewal Confirmation"
 msgstr "Bekräftelse på Prenumerationsförnyelse"
 
-#: admin/settings/traits/options/core-settings.php:261
+#: admin/settings/traits/options/core-settings.php:249
 msgid "Failed Renewal Payment"
 msgstr "Misslyckad förnyelsebetalning"
 
-#: admin/settings/traits/options/core-settings.php:262
+#: admin/settings/traits/options/core-settings.php:250
 msgid "Subscription Canceled Confirmation"
 msgstr "Bekräftelse på Avbruten Prenumeration"
 
-#: admin/settings/traits/options/core-settings.php:263
+#: admin/settings/traits/options/core-settings.php:251
 msgid "Subscription Paused Confirmation"
 msgstr "Bekräftelse på Pausad Prenumeration"
 
-#: admin/settings/traits/options/core-settings.php:265
+#: admin/settings/traits/options/core-settings.php:253
 msgid "Preview Email"
 msgstr "Förhandsgranska e-post"
 
-#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:254
 msgid "Send Test"
 msgstr "Skicka test"
 
-#: admin/settings/traits/options/core-settings.php:268
+#: admin/settings/traits/options/core-settings.php:256
 msgid "Preview and test emails use sample order data for personalization tags."
 msgstr ""
 "Förhandsgranskningar och test-e-post använder exempelorderdatat för "
 "personaliseringstaggar."
 
-#: admin/settings/traits/options/core-settings.php:299
-#: admin/settings/traits/options/core-settings.php:357
-#: admin/settings/traits/options/core-settings.php:424
-#: admin/settings/traits/options/core-settings.php:467
-#: admin/settings/traits/options/core-settings.php:510
-#: admin/settings/traits/options/core-settings.php:553
-#: admin/settings/traits/options/core-settings.php:596
+#: admin/settings/traits/options/core-settings.php:287
+#: admin/settings/traits/options/core-settings.php:345
+#: admin/settings/traits/options/core-settings.php:412
+#: admin/settings/traits/options/core-settings.php:455
+#: admin/settings/traits/options/core-settings.php:498
+#: admin/settings/traits/options/core-settings.php:541
+#: admin/settings/traits/options/core-settings.php:584
 msgid "Send to admin?"
 msgstr "Skicka till administratör?"
 
-#: admin/settings/traits/options/core-settings.php:320
-#: admin/settings/traits/options/core-settings.php:378
+#: admin/settings/traits/options/core-settings.php:308
+#: admin/settings/traits/options/core-settings.php:366
 msgid "Body Text"
 msgstr "Brödtext"
 
-#: admin/settings/traits/options/core-settings.php:404
+#: admin/settings/traits/options/core-settings.php:392
 msgid "Use WordPress Default Notification"
 msgstr "Använd WordPress standardmeddelande"
 
-#: admin/settings/traits/options/core-settings.php:408
+#: admin/settings/traits/options/core-settings.php:396
 msgid ""
 "If enabled, WordPress default new user notification will be used instead of "
 "custom email template."
@@ -5593,32 +5547,32 @@ msgstr ""
 "Om aktiverat kommer WordPress standardmeddelande för nya användare att "
 "användas istället för anpassad e-postmall."
 
-#: admin/settings/traits/options/core-settings.php:434
-#: admin/settings/traits/options/core-settings.php:477
-#: admin/settings/traits/options/core-settings.php:520
-#: admin/settings/traits/options/core-settings.php:563
+#: admin/settings/traits/options/core-settings.php:422
+#: admin/settings/traits/options/core-settings.php:465
+#: admin/settings/traits/options/core-settings.php:508
+#: admin/settings/traits/options/core-settings.php:551
 msgid "Body"
 msgstr "Kropp"
 
-#: admin/settings/traits/options/core-settings.php:447
-#: admin/settings/traits/options/core-settings.php:490
-#: admin/settings/traits/options/core-settings.php:533
-#: admin/settings/traits/options/core-settings.php:576
+#: admin/settings/traits/options/core-settings.php:435
+#: admin/settings/traits/options/core-settings.php:478
+#: admin/settings/traits/options/core-settings.php:521
+#: admin/settings/traits/options/core-settings.php:564
 msgid "Enable/Disable"
 msgstr "Aktivera/Avaktivera"
 
-#: admin/settings/traits/options/core-settings.php:606
+#: admin/settings/traits/options/core-settings.php:594
 msgid "Subscription Canceled"
 msgstr "Prenumeration Avbruten"
 
 #: admin/settings/traits/options/invoice-fields.php:10
 #. translators: Invoice prefix/suffix help: date tokens. Do not translate {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, or the example INV-{YYYY}{MM}{DD}.
 msgid ""
-"Use date tokens {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, "
-"and custom alphanumeric characters. Example: INV-{YYYY}{MM}{DD}."
+"Use date tokens {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, and "
+"custom alphanumeric characters. Example: INV-{YYYY}{MM}{DD}."
 msgstr ""
-"Använd datumtoken {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, "
-"och anpassade alfanumeriska tecken. Exempel: INV-{YYYY}{MM}{DD}."
+"Använd datumtoken {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, och "
+"anpassade alfanumeriska tecken. Exempel: INV-{YYYY}{MM}{DD}."
 
 #: admin/settings/traits/options/invoice-fields.php:19
 msgid "Learn more"
@@ -5660,213 +5614,252 @@ msgstr "Fakturaformat"
 msgid "Current Invoice Number"
 msgstr "Aktuellt fakturanummer"
 
-#: admin/settings/traits/options/payment-fields.php:43, fuzzy
+#: admin/settings/traits/options/payment-fields.php:22
+msgid ""
+"Create the Client ID and Secret in the PayPal Developer Dashboard, under your "
+"app. Cart uses them for on-page checkout, refunds and subscription changes."
+msgstr ""
+"Skapa klient-ID och hemlighet i PayPals utvecklarpanel, under din app. Cart "
+"använder dem för kassa på sidan, återbetalningar och ändringar av "
+"prenumerationer."
+
+#: admin/settings/traits/options/payment-fields.php:23
+msgid ""
+"Optional. With this token, the confirmation page verifies the payment at once. "
+"Without it, PayPal confirms the payment in the background. Find the token in "
+"PayPal under Account Settings, Website payments, Website preferences."
+msgstr ""
+"Valfritt. Med den här tokenen verifierar bekräftelsesidan betalningen direkt. "
+"Utan den bekräftar PayPal betalningen i bakgrunden. Du hittar tokenen i PayPal "
+"under Kontoinställningar, Webbplatsbetalningar, Webbplatsinställningar."
+
+#: admin/settings/traits/options/payment-fields.php:51, fuzzy
 msgid "API"
 msgstr "API"
 
-#: admin/settings/traits/options/payment-fields.php:47
+#: admin/settings/traits/options/payment-fields.php:55
 msgid ""
-"GOING LIVE? Click the \"Update\" button on any subscription products "
-"created on the Test API after switching this setting to Live!"
+"GOING LIVE? Click the \"Update\" button on any subscription products created "
+"on the Test API after switching this setting to Live!"
 msgstr ""
-"GÅR DU LIVE? Klicka på \"Uppdatera\" knappen på alla abonnemangsprodukter "
-"som skapades på Test-API:n efter att ha bytt denna inställning till Live!"
+"GÅR DU LIVE? Klicka på \"Uppdatera\" knappen på alla abonnemangsprodukter som "
+"skapades på Test-API:n efter att ha bytt denna inställning till Live!"
 
-#: admin/settings/traits/options/payment-fields.php:49
+#: admin/settings/traits/options/payment-fields.php:57
 msgid "More Information"
 msgstr "Mer information"
 
-#: admin/settings/traits/options/payment-fields.php:62
+#: admin/settings/traits/options/payment-fields.php:70
 msgid "Connection Status"
 msgstr "Anslutningsstatus"
 
-#: admin/settings/traits/options/payment-fields.php:71
-#: admin/settings/traits/options/payment-fields.php:182
+#: admin/settings/traits/options/payment-fields.php:79
+#: admin/settings/traits/options/payment-fields.php:190
 msgid "Checkout experience"
 msgstr "Kassan"
 
-#: admin/settings/traits/options/payment-fields.php:80
+#: admin/settings/traits/options/payment-fields.php:88
 msgid "Express Payment"
 msgstr "Expressbetalning"
 
-#: admin/settings/traits/options/payment-fields.php:90
+#: admin/settings/traits/options/payment-fields.php:98
 msgid "Customer Portal"
 msgstr "Kundportal"
 
-#: admin/settings/traits/options/payment-fields.php:101
+#: admin/settings/traits/options/payment-fields.php:109
 msgid "Hosted Checkout"
 msgstr "Hostad Checkout"
 
-#: admin/settings/traits/options/payment-fields.php:111
+#: admin/settings/traits/options/payment-fields.php:119
 msgid "Payment Element"
 msgstr "Betalningselement"
 
-#: admin/settings/traits/options/payment-fields.php:121
+#: admin/settings/traits/options/payment-fields.php:129
 msgid "Statement Descriptor"
 msgstr "Uttagsbeskrivning"
 
-#: admin/settings/traits/options/payment-fields.php:125
+#: admin/settings/traits/options/payment-fields.php:133
 msgid "Required. 22 character maximum, no special characters"
 msgstr "Obligatoriskt. 22 tecken max, inga specialtecken"
 
-#: admin/settings/traits/options/payment-fields.php:132
+#: admin/settings/traits/options/payment-fields.php:140
 msgid "Update subscription payment status in webhook only"
 msgstr "Uppdatera abonnemangsbetalningsstatus endast i webhook"
 
-#: admin/settings/traits/options/payment-fields.php:155
+#: admin/settings/traits/options/payment-fields.php:163
 msgid "Enable Sandbox"
 msgstr "Aktivera Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:160
+#: admin/settings/traits/options/payment-fields.php:168
 msgid "Yes"
 msgstr "Ja"
 
-#: admin/settings/traits/options/payment-fields.php:161
+#: admin/settings/traits/options/payment-fields.php:169
 msgid "No"
 msgstr "Nej"
 
-#: admin/settings/traits/options/payment-fields.php:168
+#: admin/settings/traits/options/payment-fields.php:176
 msgid "Verify SSL certificates"
 msgstr "Verifiera SSL-certifikat"
 
-#: admin/settings/traits/options/payment-fields.php:172
+#: admin/settings/traits/options/payment-fields.php:180
 msgid ""
-"Verifies PayPal TLS certificates and hostname matches for server-side "
-"PayPal API requests."
+"Verifies PayPal TLS certificates and hostname matches for server-side PayPal "
+"API requests."
 msgstr ""
-"Verifierar PayPal TLS-certifikat och kontroll av värdnamn för "
-"serverbaserade PayPal API-förfrågningar."
+"Verifierar PayPal TLS-certifikat och kontroll av värdnamn för serverbaserade "
+"PayPal API-förfrågningar."
 
-#: admin/settings/traits/options/payment-fields.php:187
+#: admin/settings/traits/options/payment-fields.php:195
 msgid "Redirect to PayPal"
 msgstr "Omdirigera till PayPal"
 
-#: admin/settings/traits/options/payment-fields.php:188
+#: admin/settings/traits/options/payment-fields.php:196
 msgid "On this page (PayPal popup)"
 msgstr "På denna sida (PayPal-popup)"
 
-#: admin/settings/traits/options/payment-fields.php:190
-msgid ""
-"On-page checkout needs the PayPal Email, Client ID and Secret of the "
-"selected mode. Without the Client ID and Secret the checkout redirects to "
-"PayPal."
-msgstr ""
-"On-page checkout behöver PayPal-e-post, Client ID och Secret för det valda "
-"läget. Utan Client ID och Secret omdirigeras checkouten till PayPal."
+#: admin/settings/traits/options/payment-fields.php:201
+msgid "The buyer pays on PayPal, then comes back to your site."
+msgstr "Köparen betalar på PayPal och återvänder sedan till din webbplats."
 
-#: admin/settings/traits/options/payment-fields.php:197
+#: admin/settings/traits/options/payment-fields.php:202
+msgid "The buyer pays in a PayPal popup and stays on your site."
+msgstr "Köparen betalar i ett PayPal-popupfönster och stannar kvar på din webbplats."
+
+#: admin/settings/traits/options/payment-fields.php:210
 msgid "PayPal Email"
 msgstr "PayPal-e-post"
 
-#: admin/settings/traits/options/payment-fields.php:207
+#: admin/settings/traits/options/payment-fields.php:220
 msgid "Client ID"
 msgstr "Klient-ID"
 
-#: admin/settings/traits/options/payment-fields.php:217
+#: admin/settings/traits/options/payment-fields.php:230
 msgid "Secret"
 msgstr "Hemlighet"
 
-#: admin/settings/traits/options/payment-fields.php:227
+#: admin/settings/traits/options/payment-fields.php:240
 msgid "PDT Token"
 msgstr "PDT-token"
 
-#: admin/settings/traits/options/payment-fields.php:237
+#: admin/settings/traits/options/payment-fields.php:250
 msgid "Sandbox Email"
 msgstr "Sandbox-e-post"
 
-#: admin/settings/traits/options/payment-fields.php:247
+#: admin/settings/traits/options/payment-fields.php:260
 msgid "Sandbox Client ID"
 msgstr "Sandbox Klient-ID"
 
-#: admin/settings/traits/options/payment-fields.php:257
+#: admin/settings/traits/options/payment-fields.php:270
 msgid "Sandbox Secret"
 msgstr "Sandbox Hemlighet"
 
-#: admin/settings/traits/options/payment-fields.php:267
+#: admin/settings/traits/options/payment-fields.php:280
 msgid "Sandbox PDT Token"
 msgstr "Sandbox PDT-token"
 
-#: admin/settings/traits/options/shop-cart-fields.php:11
+#: admin/settings/traits/options/shop-cart-fields.php:9
 msgid "Enable shopping cart"
-msgstr "Aktivera kundvagn"
+msgstr "Aktivera varukorg"
 
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:13
+msgid "Cart pages"
+msgstr "Varukorgssidor"
+
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop page"
 msgstr "Butikssida"
 
-#: admin/settings/traits/options/shop-cart-fields.php:18
+#: admin/settings/traits/options/shop-cart-fields.php:17
 msgid "Cart page"
-msgstr "Kundvagnssida"
+msgstr "Varukorgssida"
 
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 msgid "Checkout page"
 msgstr "Kassasida"
 
-#: admin/settings/traits/options/shop-cart-fields.php:24
+#: admin/settings/traits/options/shop-cart-fields.php:19
+msgid "My Account Page"
+msgstr "Min Kontosida"
+
+#: admin/settings/traits/options/shop-cart-fields.php:19
+#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
+msgid "My Account"
+msgstr "Mitt konto"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Confirmation page"
+msgstr "Bekräftelsesida"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Used when Confirmation is set to Show a page in Shop & Cart."
+msgstr "Används när Bekräftelse är inställt på Visa en sida i Butik och varukorg."
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Order Confirmation"
+msgstr "Orderbekräftelse"
+
+#: admin/settings/traits/options/shop-cart-fields.php:25
 #: includes/shopping-cart/functions-shopping-cart.php:156
 #: public/templates/shopping-cart/shop-card.php:53
 msgid "Add to cart"
-msgstr "Lägg i kundvagnen"
+msgstr "Lägg i varukorgen"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "After add to cart"
-msgstr "Efter att ha lagt i kundvagnen"
+msgstr "Efter att ha lagts i varukorgen"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Open the mini cart"
-msgstr "Öppna minikundvagnen"
+msgstr "Öppna minivarukorgen"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to the Cart page"
-msgstr "Gå till kundvagnssidan"
+msgstr "Gå till varukorgssidan"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to checkout"
 msgstr "Gå till kassan"
 
-#: admin/settings/traits/options/shop-cart-fields.php:32
+#: admin/settings/traits/options/shop-cart-fields.php:33
 msgid "Show phone field"
 msgstr "Visa telefonfält"
 
-#: admin/settings/traits/options/shop-cart-fields.php:33
+#: admin/settings/traits/options/shop-cart-fields.php:34
 msgid "Show address fields"
 msgstr "Visa adressfält"
 
-#: admin/settings/traits/options/shop-cart-fields.php:34
+#: admin/settings/traits/options/shop-cart-fields.php:35
 msgid "Terms checkbox"
 msgstr "Kryssruta för villkor"
 
-#: admin/settings/traits/options/shop-cart-fields.php:35
+#: admin/settings/traits/options/shop-cart-fields.php:36
 msgid "Terms URL"
 msgstr "URL till villkor"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay button text"
-msgstr "Text på betalningsknapp"
+msgstr "Text på betalningsknappen"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay {total}"
 msgstr "Betala {total}"
 
-#: admin/settings/traits/options/shop-cart-fields.php:40
+#: admin/settings/traits/options/shop-cart-fields.php:41
 msgid "After payment"
 msgstr "Efter betalning"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a message"
 msgstr "Visa ett meddelande"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a page"
 msgstr "Visa en sida"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Redirect to a URL"
 msgstr "Omdirigera till en URL"
-
-#: admin/settings/traits/options/shop-cart-fields.php:43
-msgid "Confirmation page"
-msgstr "Bekräftelsesida"
 
 #: admin/settings/traits/options/shop-cart-fields.php:44
 msgid "Confirmation URL"
@@ -5878,7 +5871,7 @@ msgstr "Bekräftelsemeddelande"
 
 #: admin/settings/traits/options/shop-cart-fields.php:45
 msgid "Thank you. Check your email for your receipt."
-msgstr "Tack. Kontrollera din e-post efter kvittot."
+msgstr "Tack. Kontrollera din e-post för kvittot."
 
 #: admin/settings/traits/options/shop-cart-fields.php:49
 msgid "Storage"
@@ -5886,7 +5879,7 @@ msgstr "Lagring"
 
 #: admin/settings/traits/options/shop-cart-fields.php:51
 msgid "Keep carts for (days)"
-msgstr "Spara kundvagnar i (dagar)"
+msgstr "Behåll kundvagnar i (dagar)"
 
 #: admin/settings/traits/options/tax-fields.php:10
 msgid "Enable Tax"
@@ -5939,8 +5932,8 @@ msgstr "Anslutningsserver är inte konfigurerad"
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:47
 msgid "Set PPCART_STRIPE_CONNECT_SERVER_URL to your PublishPress intermediary URL."
 msgstr ""
-"Ställ in PPCART_STRIPE_CONNECT_SERVER_URL till din PublishPress "
-"mellanliggande URL."
+"Ställ in PPCART_STRIPE_CONNECT_SERVER_URL till din PublishPress mellanliggande "
+"URL."
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:54
 msgid "1. Connect your Stripe account"
@@ -5948,17 +5941,13 @@ msgstr "1. Anslut ditt Stripe-konto"
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:55
 msgid "We sync your API keys automatically, then walk you through the webhook."
-msgstr ""
-"Vi synkroniserar dina API-nycklar automatiskt, och går sedan igenom "
-"webhooken."
+msgstr "Vi synkroniserar dina API-nycklar automatiskt, och går sedan igenom webhooken."
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:58
-msgid ""
-"Your saved keys are not direct Stripe keys, so reconnect before you "
-"continue."
+msgid "Your saved keys are not direct Stripe keys, so reconnect before you continue."
 msgstr ""
-"Dina sparade nycklar är inte direkta Stripe-nycklar, så anslut igen innan "
-"du fortsätter."
+"Dina sparade nycklar är inte direkta Stripe-nycklar, så anslut igen innan du "
+"fortsätter."
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:64
 msgid "Stripe checkout is disabled. You can still connect now."
@@ -6003,8 +5992,8 @@ msgstr "Ersätt webhook-signaturhemligheten"
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:119
 msgid ""
 "Stripe rejects events with \"Invalid Stripe webhook signature\" when this "
-"secret does not match your endpoint. Paste the current signing secret from "
-"the endpoint in your Stripe Dashboard."
+"secret does not match your endpoint. Paste the current signing secret from the "
+"endpoint in your Stripe Dashboard."
 msgstr ""
 "Stripe avvisar händelser med \"Ogiltig Stripe webhook-signatur\" när denna "
 "hemlighet inte matchar din slutpunkt. Klistra in den aktuella "
@@ -6068,11 +6057,11 @@ msgstr "SendFox API-nyckel"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:174
 msgid ""
-"MailPoet is active. Assign lists on each product’s Integrations settings — "
-"no API key is required."
+"MailPoet is active. Assign lists on each product’s Integrations settings — no "
+"API key is required."
 msgstr ""
-"MailPoet är aktivt. Tilldela listor i varje produkts "
-"integrationsinställningar — ingen API-nyckel krävs."
+"MailPoet är aktivt. Tilldela listor i varje produkts integrationsinställningar "
+"— ingen API-nyckel krävs."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:175
 msgid ""
@@ -6091,8 +6080,8 @@ msgid ""
 "Enter the numeric Pixel ID to load Meta Pixel on checkout and paid "
 "confirmation pages. Leave blank if your site already loads Meta Pixel."
 msgstr ""
-"Ange det numeriska Pixel-ID:t för att ladda Meta Pixel på kassan och "
-"betalda bekräftelsessidor. Lämna tomt om din sajt redan laddar Meta Pixel."
+"Ange det numeriska Pixel-ID:t för att ladda Meta Pixel på kassan och betalda "
+"bekräftelsessidor. Lämna tomt om din sajt redan laddar Meta Pixel."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:193
 msgid "Initiate Checkout"
@@ -6112,9 +6101,7 @@ msgstr "Lägg till betalningsinformation"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:207
 msgid "Sends an AddPaymentInfo event to an existing Meta Pixel installation."
-msgstr ""
-"Skickar en AddPaymentInfo-händelse till en befintlig Meta "
-"Pixel-installation."
+msgstr "Skickar en AddPaymentInfo-händelse till en befintlig Meta Pixel-installation."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:208
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:219
@@ -6138,9 +6125,7 @@ msgstr "Lead fångad"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:229
 msgid "Sends a Lead event when a two-step checkout captures customer details."
-msgstr ""
-"Skickar en Lead-händelse när en tvåstegs kassaprocess fångar "
-"kundinformation."
+msgstr "Skickar en Lead-händelse när en tvåstegs kassaprocess fångar kundinformation."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:242
 msgid ""
@@ -6153,16 +6138,14 @@ msgstr ""
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:243
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:254
 msgid ""
-"Requires Google Analytics, Google Tag Manager, or another plugin/theme to "
-"load ga, gtag, or dataLayer on the checkout page."
+"Requires Google Analytics, Google Tag Manager, or another plugin/theme to load "
+"ga, gtag, or dataLayer on the checkout page."
 msgstr ""
 "Kräver Google Analytics, Google Tag Manager eller ett annat plugin/tema för "
 "att ladda ga, gtag eller dataLayer på kassasidan."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:253
-msgid ""
-"Sends a generate_lead event when a two-step checkout captures customer "
-"details."
+msgid "Sends a generate_lead event when a two-step checkout captures customer details."
 msgstr ""
 "Skickar en generate_lead-händelse när en tvåstegs kassaprocess fångar "
 "kundinformation."
@@ -6173,8 +6156,8 @@ msgstr "Typ"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:265
 msgid ""
-"Choose the event format that matches the analytics script already installed "
-"on this site."
+"Choose the event format that matches the analytics script already installed on "
+"this site."
 msgstr ""
 "Välj händelseformatet som matchar det analytiska skript som redan är "
 "installerat på denna webbplats."
@@ -6238,42 +6221,44 @@ msgid "Tags"
 msgstr "Taggar"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:289
+#: admin/welcome/shell.php:55
 #. translators: %s: plugin title.
+#. translators: %s: plugin name.
 #, php-format
 msgid "Welcome to %s"
 msgstr "Välkommen till %s"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:290
 msgid ""
-"To get started, head over to the settings page to connect your Stripe "
-"account and select your currency. Once that's done, you'll be ready to "
-"create your first product!"
+"To get started, head over to the settings page to connect your Stripe account "
+"and select your currency. Once that's done, you'll be ready to create your "
+"first product!"
 msgstr ""
 "För att komma igång, gå till inställningssidan för att ansluta ditt "
-"Stripe-konto och välja din valuta. När det är klart är du redo att skapa "
-"din första produkt!"
+"Stripe-konto och välja din valuta. När det är klart är du redo att skapa din "
+"första produkt!"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:294
 msgid "Get Started!"
 msgstr "Kom igång!"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:65
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:71
 msgid "Tax Options"
 msgstr "Skattealternativ"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:85
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:91
 msgid "Invoice Options"
 msgstr "Fakturaalternativ"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:117
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:123
 msgid "Import Stripe subscriptions"
 msgstr "Importera Stripe-prenumerationer"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:124
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:130
 msgid "Import a Stripe payment"
 msgstr "Importera en Stripe-betalning"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:131
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:137
 msgid "Stripe fees"
 msgstr "Stripe-avgifter"
 
@@ -6304,8 +6289,8 @@ msgstr "Kunde inte hämta Stripe Connect förregistreringspublik nyckel. Fel: %s
 #: admin/settings/traits/trait-ppcart-admin-stripe-connect-flow.php:154
 msgid "The Stripe Connect preregistration public key is unavailable or invalid."
 msgstr ""
-"Den förregistreringspublika nyckeln för Stripe Connect är otillgänglig "
-"eller ogiltig."
+"Den förregistreringspublika nyckeln för Stripe Connect är otillgänglig eller "
+"ogiltig."
 
 #: admin/settings/traits/trait-ppcart-admin-stripe-connect-flow.php:225
 msgid "Stripe account disconnected for the selected mode."
@@ -6375,6 +6360,43 @@ msgstr "Aktivering av Square-tillägget misslyckades."
 msgid "Square Addon deactivation failed."
 msgstr "Avaktivering av Square-tillägget misslyckades."
 
+#: admin/templates/extensions-list.php:14
+msgid ""
+"Run referral, influencer, and affiliate programs effortlessly. Recruit "
+"partners, customize commission plans, and automate payouts. The trusted plugin "
+"to expand reach, boost sales, grow your brand, and maximize ROI."
+msgstr ""
+"Kör rekommendations-, influencer- och affiliateprogram utan krångel. Rekrytera "
+"partner, anpassa provisionsplaner och automatisera utbetalningar. Det betrodda "
+"tillägget för att utöka din räckvidd, öka försäljningen, växa ditt varumärke "
+"och maximera avkastningen på investeringen."
+
+#: admin/templates/extensions-list.php:23
+msgid ""
+"Offer global and local payment methods and get onboarded in minutes, with "
+"support in your language."
+msgstr ""
+"Erbjud globala och lokala betalningsmetoder och kom igång på några minuter, "
+"med support på ditt språk."
+
+#: admin/templates/extensions-list.php:32
+msgid ""
+"Accept payments in your PublishPress Cart store with Razorpay. Integration and "
+"online onboarding included."
+msgstr ""
+"Ta emot betalningar i din PublishPress Cart-butik med Razorpay. Integration "
+"och digital registrering ingår."
+
+#: admin/templates/extensions-list.php:41
+msgid ""
+"Accepting payments is easy with Square. Clear rates, fast deposits (1-2 "
+"business days). Sell online and in person, and sync all payments, items and "
+"inventory."
+msgstr ""
+"Det är enkelt att ta emot betalningar med Square. Tydliga avgifter och snabba "
+"insättningar (1–2 arbetsdagar). Sälj online och personligen och synkronisera "
+"alla betalningar, artiklar och lagersaldon."
+
 #: admin/templates/order-admin-save-post-ppcart-order.php:111
 #. translators: %1$s is replaced with "string"
 #, php-format
@@ -6429,7 +6451,7 @@ msgstr "Order-ID saknas."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:66
 msgid "Sync this order with Stripe?"
-msgstr "Synkronisera den här ordern med Stripe?"
+msgstr "Vill du synkronisera den här ordern med Stripe?"
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:68
 msgid "Migration required"
@@ -6440,8 +6462,8 @@ msgid ""
 "You have 1 stored credential in plaintext. After enabling encryption, run "
 "migration from Settings → Maintenance to encrypt it."
 msgstr ""
-"Du har 1 lagrad behörighet i klartext. Efter att ha aktiverat kryptering, "
-"kör migration från Inställningar → Underhåll för att kryptera den."
+"Du har 1 lagrad behörighet i klartext. Efter att ha aktiverat kryptering, kör "
+"migration från Inställningar → Underhåll för att kryptera den."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:71
 #. translators: %d: number of stored credentials.
@@ -6450,16 +6472,17 @@ msgid ""
 "You have %d stored credentials in plaintext. After enabling encryption, run "
 "migration from Settings → Maintenance to encrypt them."
 msgstr ""
-"Du har %d lagrade behörigheter i klartext. Efter att ha aktiverat "
-"kryptering, kör migration från Inställningar → Underhåll för att kryptera "
-"dem."
+"Du har %d lagrade behörigheter i klartext. Efter att ha aktiverat kryptering, "
+"kör migration från Inställningar → Underhåll för att kryptera dem."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:72
 msgid "Encryption updated"
 msgstr "Kryptering uppdaterad"
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:73
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:203
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:189
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:223
 msgid "Continue"
 msgstr "Fortsätt"
 
@@ -6551,13 +6574,13 @@ msgid ""
 "Encrypt %d plaintext credential(s) in the database? Take a backup first and "
 "run this during a maintenance window."
 msgstr ""
-"Kryptera %d klartextbehörighet(er) i databasen? Ta en säkerhetskopia först "
-"och kör detta under en underhållsfönster."
+"Kryptera %d klartextbehörighet(er) i databasen? Ta en säkerhetskopia först och "
+"kör detta under en underhållsfönster."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:141
 msgid ""
-"Scan stored credentials and encrypt any plaintext values? Take a backup "
-"first and run this during a maintenance window."
+"Scan stored credentials and encrypt any plaintext values? Take a backup first "
+"and run this during a maintenance window."
 msgstr ""
 "Skanna lagrade behörigheter och kryptera eventuella klartextvärden? Ta en "
 "säkerhetskopia först och kör detta under en underhållsfönster."
@@ -6664,14 +6687,13 @@ msgstr "Mailchimp-taggar synkroniseringsfel: %s"
 #: public/controllers/checkout/traits/templates/checkout-validation-check-purchase-limit.php:16
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:14
 #: public/controllers/order/traits/templates/order-cart-ppcart-update-cart-amount.php:13
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:34
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:109
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:32
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:111
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:35
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:43
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:48
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:64
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:11
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:36
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:59
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:73
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:22
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:19
 #: public/controllers/payment/traits/trait-ppcart-public-payment-intent.php:30
@@ -6701,13 +6723,13 @@ msgstr "%s integrationsfel."
 msgid ""
 "Unable to connect to the integration(s) listed below. Go to the %1$s <a "
 "href=\"%2$s\" rel=\"noreferrer noopener\" "
-"data-testid=\"ppcart-admin-notice-integration-settings\">settings page</a> "
-"to check your integration settings.</p>"
+"data-testid=\"ppcart-admin-notice-integration-settings\">settings page</a> to "
+"check your integration settings.</p>"
 msgstr ""
 "Kunde inte ansluta till integrationerna som listas nedan. Gå till %1$s <a "
 "href=\"%2$s\" rel=\"noreferrer noopener\" "
-"data-testid=\"ppcart-admin-notice-integration-settings\">inställningssidan</"
-"a> för att kontrollera dina integrationsinställningar.</p>"
+"data-testid=\"ppcart-admin-notice-integration-settings\">inställningssidan</a> "
+"för att kontrollera dina integrationsinställningar.</p>"
 
 #: admin/traits/templates/notices-admin-notices.php:70
 msgid ""
@@ -6734,8 +6756,8 @@ msgid ""
 "Use a connected account ID that starts with acct_. Values like ca_ are not "
 "valid destinations."
 msgstr ""
-"Använd ett anslutet kontonummer som börjar med acct_. Värden som ca_ är "
-"inte giltiga destinationer."
+"Använd ett anslutet kontonummer som börjar med acct_. Värden som ca_ är inte "
+"giltiga destinationer."
 
 #: admin/traits/templates/notices-admin-notices.php:78
 #: admin/traits/templates/notices-admin-notices.php:82
@@ -6747,17 +6769,16 @@ msgid ""
 "Stripe keys are missing or not readable. Use Connect with Stripe to sync "
 "direct keys."
 msgstr ""
-"Stripe-nycklar saknas eller är inte läsbara. Använd Anslut med Stripe för "
-"att synkronisera direkta nycklar."
+"Stripe-nycklar saknas eller är inte läsbara. Använd Anslut med Stripe för att "
+"synkronisera direkta nycklar."
 
 #: admin/traits/templates/notices-admin-notices.php:83
 msgid ""
-"Stripe is using legacy credentials that are not stored as direct Stripe "
-"keys. Use Connect with Stripe before removing payment decryptor support."
+"Stripe is using legacy credentials that are not stored as direct Stripe keys. "
+"Use Connect with Stripe before removing payment decryptor support."
 msgstr ""
-"Stripe använder äldre referenser som inte lagras som direkta "
-"Stripe-nycklar. Använd Connect med Stripe innan du tar bort stöd för "
-"betalningsdekrypterare."
+"Stripe använder äldre referenser som inte lagras som direkta Stripe-nycklar. "
+"Använd Connect med Stripe innan du tar bort stöd för betalningsdekrypterare."
 
 #: admin/traits/templates/notices-admin-notices.php:86
 msgid "Stripe secret key is missing for the active API mode."
@@ -6783,8 +6804,8 @@ msgstr "Stripe Connect-statusen kräver uppmärksamhet."
 #. translators: 1: charges enabled status, 2: payouts enabled status, 3: currently due count, 4: past due count.
 #, php-format
 msgid ""
-"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, "
-"past_due: %4$d."
+"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, past_due: "
+"%4$d."
 msgstr ""
 "avgifter_aktiverade: %1$s, utbetalningar_aktiverade: %2$s, för "
 "närvarande_skuld: %3$d, förfallen: %4$d."
@@ -6849,13 +6870,13 @@ msgstr "Det uppstod ett problem med att ta bort din %1$s från beställning #%2$
 
 #: admin/traits/trait-ppcart-admin-privacy.php:193
 msgid ""
-"<p class=\"privacy-policy-tutorial\">This sample language includes the "
-"basics around what personal data your PublishPress Cart installation may be "
-"collecting, storing and sharing, as well as who may have access to that "
-"data. Depending on what settings are enabled and which additional plugins "
-"are used, the specific information shared by your site will vary. We "
-"recommend consulting with a lawyer when deciding what information to "
-"disclose on your privacy policy.</p>\n"
+"<p class=\"privacy-policy-tutorial\">This sample language includes the basics "
+"around what personal data your PublishPress Cart installation may be "
+"collecting, storing and sharing, as well as who may have access to that data. "
+"Depending on what settings are enabled and which additional plugins are used, "
+"the specific information shared by your site will vary. We recommend "
+"consulting with a lawyer when deciding what information to disclose on your "
+"privacy policy.</p>\n"
 "<h2>What we collect and store</h2>\n"
 "<p>We collect information about you during the checkout process as well as "
 "some basic activities such as the dates you make purchases, or cancel your "
@@ -6864,16 +6885,15 @@ msgid ""
 "<ul>\n"
 "   <li>— Products you’ve viewed:  we’ll use this to, for example, send you "
 "reminders about products you’ve recently viewed</li>\n"
-"   <li>— IP address: we’ll use this for purposes like tracking which "
-"products you've purchased and what discounts you’re eligible for</li>\n"
-"   <li>— Name, email and physical address: we’ll ask you to enter this so "
-"we can communicate with you about your order and deliver your order to "
-"you!</li>\n"
+"   <li>— IP address: we’ll use this for purposes like tracking which products "
+"you've purchased and what discounts you’re eligible for</li>\n"
+"   <li>— Name, email and physical address: we’ll ask you to enter this so we "
+"can communicate with you about your order and deliver your order to you!</li>\n"
 "</ul>\n"
-"<p>When you purchase from us, we’ll ask you to provide information "
-"including your name, billing/shipping address, email address, phone number, "
-"credit card/payment details and optional account information like username "
-"and password. We’ll use this information for purposes, such as, to:</p>\n"
+"<p>When you purchase from us, we’ll ask you to provide information including "
+"your name, billing/shipping address, email address, phone number, credit "
+"card/payment details and optional account information like username and "
+"password. We’ll use this information for purposes, such as, to:</p>\n"
 "<ul>\n"
 "   <li>— Send you information about your account and order</li>\n"
 "   <li>— Respond to your requests, including refunds and complaints</li>\n"
@@ -6882,20 +6902,19 @@ msgid ""
 "   <li>— Improve our store offerings</li>\n"
 "   <li>— Send you marketing messages, if you choose to receive them</li>\n"
 "</ul>\n"
-"<p>If you create an account, we will store your name, address, email and "
-"phone number, which will be used to populate the checkout for future "
-"orders.</p>\n"
+"<p>If you create an account, we will store your name, address, email and phone "
+"number, which will be used to populate the checkout for future orders.</p>\n"
 "<p>We generally store information about you for as long as we need the "
-"information for the purposes for which we collect and use it, and we are "
-"not legally required to continue to keep it. For example, we will store "
-"order information for XXX years for tax and accounting purposes. This "
-"includes your name, email address and billing/shipping address.</p>\n"
+"information for the purposes for which we collect and use it, and we are not "
+"legally required to continue to keep it. For example, we will store order "
+"information for XXX years for tax and accounting purposes. This includes your "
+"name, email address and billing/shipping address.</p>\n"
 "<h2>Who on our team has access</h2>\n"
 "<p>Members of our team have access to the information you provide us. For "
 "example, site Owner/Administrators can access:</p>\n"
 "<ul>\n"
-"   <li>— Order information like what was purchased, subscription "
-"information, payment dates and amounts, and</li>\n"
+"   <li>— Order information like what was purchased, subscription information, "
+"payment dates and amounts, and</li>\n"
 "   <li>— Customer information like your name, username / email address, and "
 "address information.</li>\n"
 "</ul>\n"
@@ -6903,39 +6922,36 @@ msgid ""
 "process refunds and support you.</p>\n"
 "<h2>What we share with others</h2>\n"
 "<p><em>\n"
-"  In this section you should list who you’re sharing data with, and for "
-"what purpose. This could include, but may not be limited to, "
-"analytics/reporting tools, marketing services (such as email services like "
-"MailChimp, ActiveCampaign or Kit), payment gateways, and third party "
-"embeds.\n"
+"  In this section you should list who you’re sharing data with, and for what "
+"purpose. This could include, but may not be limited to, analytics/reporting "
+"tools, marketing services (such as email services like MailChimp, "
+"ActiveCampaign or Kit), payment gateways, and third party embeds.\n"
 "</em></p>\n"
 "<p><em>\n"
-"We share information with third parties who help us provide additional "
-"contact services to you; for example – [enter your third party platforms "
-"such as Analytics, Email Marketing, or any others and short description of "
-"their purpose. If you have a DPA from that service, this would be a good "
-"place to include that also.]\n"
+"We share information with third parties who help us provide additional contact "
+"services to you; for example – [enter your third party platforms such as "
+"Analytics, Email Marketing, or any others and short description of their "
+"purpose. If you have a DPA from that service, this would be a good place to "
+"include that also.]\n"
 "</em></p>\n"
 "<h3>Payments</h3>\n"
-"<p class=\"privacy-policy-tutorial\">In this subsection you should list "
-"which third party payment processors you’re using to take payments on your "
-"store since these may handle customer data. We’ve included Stripe as an "
-"example, but you should remove this if you’re not using Stripe.</p>\n"
-"<p>We accept payments through Stripe. When processing payments, some of "
-"your data will be passed to Stripe, including information required to "
-"process or support the payment, such as the purchase total and billing "
-"information.</p>\n"
+"<p class=\"privacy-policy-tutorial\">In this subsection you should list which "
+"third party payment processors you’re using to take payments on your store "
+"since these may handle customer data. We’ve included Stripe as an example, but "
+"you should remove this if you’re not using Stripe.</p>\n"
+"<p>We accept payments through Stripe. When processing payments, some of your "
+"data will be passed to Stripe, including information required to process or "
+"support the payment, such as the purchase total and billing information.</p>\n"
 "<p>Please see the <a href=\"https://stripe.com/privacy\">Stripe Privacy "
 "Policy</a> for more details.</p>"
 msgstr ""
 "<p class=\"privacy-policy-tutorial\">Detta exempel på språk innehåller "
-"grunderna kring vilken personlig data din PublishPress Cart-installation "
-"kan samla in, lagra och dela, samt vem som kan ha tillgång till dessa data. "
+"grunderna kring vilken personlig data din PublishPress Cart-installation kan "
+"samla in, lagra och dela, samt vem som kan ha tillgång till dessa data. "
 "Beroende på vilka inställningar som är aktiverade och vilka ytterligare "
 "plug-ins som används, kommer den specifika informationen som delas av din "
-"webbplats att variera. Vi rekommenderar att du konsulterar en advokat när "
-"du bestämmer vilken information som ska avslöjas i din "
-"sekretesspolicy.</p>\r\n"
+"webbplats att variera. Vi rekommenderar att du konsulterar en advokat när du "
+"bestämmer vilken information som ska avslöjas i din sekretesspolicy.</p>\r\n"
 "<h2>Vad vi samlar in och lagrar</h2>\r\n"
 "<p>Vi samlar in information om dig under utcheckningsprocessen samt vissa "
 "grundläggande aktiviteter såsom de datum då du gör köp, eller avbokar dina "
@@ -6946,15 +6962,15 @@ msgstr ""
 "exempel, skicka påminnelser om produkter du nyligen har sett</li>\r\n"
 "   <li>— IP-adress: vi kommer att använda detta för ändamål som att spåra "
 "vilka produkter du har köpt och vilka rabatter du är berättigad till</li>\r\n"
-"   <li>— Namn, e-post och fysisk adress: vi kommer att be dig att ange "
-"detta så att vi kan kommunicera med dig om din beställning och leverera din "
+"   <li>— Namn, e-post och fysisk adress: vi kommer att be dig att ange detta "
+"så att vi kan kommunicera med dig om din beställning och leverera din "
 "beställning till dig!</li>\r\n"
 "</ul>\r\n"
-"<p>När du handlar hos oss kommer vi att be dig att ange information "
-"inklusive ditt namn, fakturerings-/leveransadress, e-postadress, "
-"telefonnummer, kreditkort/betalningsuppgifter och valfri kontoinformation "
-"som användarnamn och lösenord. Vi kommer att använda denna information för "
-"syften, såsom, att:</p>\r\n"
+"<p>När du handlar hos oss kommer vi att be dig att ange information inklusive "
+"ditt namn, fakturerings-/leveransadress, e-postadress, telefonnummer, "
+"kreditkort/betalningsuppgifter och valfri kontoinformation som användarnamn "
+"och lösenord. Vi kommer att använda denna information för syften, såsom, "
+"att:</p>\r\n"
 "<ul>\r\n"
 "   <li>— Skicka information om ditt konto och din beställning</li>\r\n"
 "   <li>— Svara på dina förfrågningar, inklusive återbetalningar och "
@@ -6968,11 +6984,11 @@ msgstr ""
 "<p>Om du skapar ett konto kommer vi att lagra ditt namn, adress, e-post och "
 "telefonnummer, som kommer att användas för att fylla i utcheckningen för "
 "framtida beställningar.</p>\r\n"
-"<p>Vi lagrar vanligtvis information om dig så länge vi behöver "
-"informationen för de syften för vilka vi samlar in och använder den, och vi "
-"är inte juridiskt skyldiga att fortsätta att behålla den. Till exempel "
-"kommer vi att lagra beställningsinformation i XXX år för skatte- och "
-"bokföringsändamål. Detta inkluderar ditt namn, e-postadress och "
+"<p>Vi lagrar vanligtvis information om dig så länge vi behöver informationen "
+"för de syften för vilka vi samlar in och använder den, och vi är inte "
+"juridiskt skyldiga att fortsätta att behålla den. Till exempel kommer vi att "
+"lagra beställningsinformation i XXX år för skatte- och bokföringsändamål. "
+"Detta inkluderar ditt namn, e-postadress och "
 "fakturerings-/leveransadress.</p>\r\n"
 "<h2>Vem i vårt team har tillgång</h2>\r\n"
 "<p>Medlemmar i vårt team har tillgång till den information du ger oss. Till "
@@ -6983,33 +6999,30 @@ msgstr ""
 "   <li>— Kundinformation som ditt namn, användarnamn/e-postadress och "
 "adressinformation.</li>\r\n"
 "</ul>\r\n"
-"<p>Våra teammedlemmar har tillgång till denna information för att hjälpa "
-"till att fullfölja beställningar, bearbeta återbetalningar och stödja "
-"dig.</p>\r\n"
+"<p>Våra teammedlemmar har tillgång till denna information för att hjälpa till "
+"att fullfölja beställningar, bearbeta återbetalningar och stödja dig.</p>\r\n"
 "<h2>Vad vi delar med andra</h2>\r\n"
 "<p><em>\r\n"
 "  I denna sektion bör du lista vem du delar data med, och för vilket syfte. "
-"Detta kan inkludera, men är inte begränsat till, "
-"analys-/rapporteringsverktyg, marknadsföringstjänster (såsom e-posttjänster "
-"som MailChimp, ActiveCampaign eller Kit), betalningsportaler och "
-"tredjepartsinbäddningar.\r\n"
+"Detta kan inkludera, men är inte begränsat till, analys-/rapporteringsverktyg, "
+"marknadsföringstjänster (såsom e-posttjänster som MailChimp, ActiveCampaign "
+"eller Kit), betalningsportaler och tredjepartsinbäddningar.\r\n"
 "</em></p>\r\n"
 "<p><em>\r\n"
 "Vi delar information med tredje parter som hjälper oss att tillhandahålla "
 "ytterligare kontakt tjänster till dig; till exempel – [ange dina "
-"tredjepartsplattformar såsom Analytics, E-postmarknadsföring eller andra "
-"och kort beskrivning av deras syfte. Om du har ett DPA från den tjänsten, "
-"skulle detta vara en bra plats att inkludera det också.]\r\n"
+"tredjepartsplattformar såsom Analytics, E-postmarknadsföring eller andra och "
+"kort beskrivning av deras syfte. Om du har ett DPA från den tjänsten, skulle "
+"detta vara en bra plats att inkludera det också.]\r\n"
 "</em></p>\r\n"
 "<h3>Betalningar</h3>\r\n"
-"<p class=\"privacy-policy-tutorial\">I denna undersektion bör du lista "
-"vilka tredjepartsbetalningsbehandlare du använder för att ta emot "
-"betalningar i din butik eftersom dessa kan hantera kunddata. Vi har "
-"inkluderat Stripe som ett exempel, men du bör ta bort detta om du inte "
-"använder Stripe.</p>\r\n"
+"<p class=\"privacy-policy-tutorial\">I denna undersektion bör du lista vilka "
+"tredjepartsbetalningsbehandlare du använder för att ta emot betalningar i din "
+"butik eftersom dessa kan hantera kunddata. Vi har inkluderat Stripe som ett "
+"exempel, men du bör ta bort detta om du inte använder Stripe.</p>\r\n"
 "<p>Vi accepterar betalningar via Stripe. Vid betalningsbehandling kommer en "
-"del av dina data att skickas till Stripe, inklusive information som krävs "
-"för att behandla eller stödja betalningen, såsom köpesumman och "
+"del av dina data att skickas till Stripe, inklusive information som krävs för "
+"att behandla eller stödja betalningen, såsom köpesumman och "
 "faktureringsinformation.</p>\r\n"
 "<p>Vänligen se <a href=\"https://stripe.com/privacy\">Stripe "
 "sekretesspolicy</a> för mer information.</p>"
@@ -7052,6 +7065,166 @@ msgstr "Produkten duplicerad. Ny produkt-ID: %d."
 msgid "Address Line 2"
 msgstr "Adressrad 2"
 
+#: admin/welcome/class-ppcart-welcome-pages.php:10
+msgid "Customers browse your products."
+msgstr "Kunderna bläddrar bland dina produkter."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:11
+msgid "Customers review what they selected."
+msgstr "Kunderna granskar sina val."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:12
+msgid "Customers enter their details and pay."
+msgstr "Kunderna anger sina uppgifter och betalar."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:13
+msgid "Customers find their orders and downloads."
+msgstr "Kunderna hittar sina ordrar och nedladdningar."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:14
+msgid "Customers see this page after they pay."
+msgstr "Kunderna ser den här sidan efter att de har betalat."
+
+#: admin/welcome/class-ppcart-welcome-steps.php:12
+#: admin/welcome/store.php:12
+msgid "Store name"
+msgstr "Butiksnamn"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:17
+msgid "Save and continue"
+msgstr "Spara och fortsätt"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+msgid "Create pages"
+msgstr "Skapa sidor"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:28
+msgid "Finish"
+msgstr "Slutför"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:41
+msgid "Enter a store name to continue."
+msgstr "Ange ett butiksnamn för att fortsätta."
+
+#: admin/welcome/finish.php:7
+msgid "Set up payments"
+msgstr "Konfigurera betalningar"
+
+#: admin/welcome/finish.php:7
+msgid "Choose how customers pay at checkout."
+msgstr "Välj hur kunder betalar vid kassan."
+
+#: admin/welcome/finish.php:8
+msgid "Getting started guide"
+msgstr "Kom igång-guide"
+
+#: admin/welcome/finish.php:8
+msgid "Learn how to publish and share a checkout page."
+msgstr "Lär dig hur du publicerar och delar en kassasida."
+
+#: admin/welcome/finish.php:9
+msgid "Dashboard"
+msgstr "dashboard"
+
+#: admin/welcome/finish.php:9
+msgid "See your orders and sales."
+msgstr "Se dina ordrar och din försäljning."
+
+#: admin/welcome/finish.php:12
+msgid "Your store is ready."
+msgstr "Din butik är redo."
+
+#: admin/welcome/finish.php:13
+msgid ""
+"Add a product and set its price. Then share its checkout page with your "
+"customers."
+msgstr ""
+"Lägg till en produkt och ange priset. Dela sedan dess kassasida med dina "
+"kunder."
+
+#: admin/welcome/finish.php:14
+msgid "Create your first product"
+msgstr "Skapa din första produkt"
+
+#: admin/welcome/finish.php:15
+msgid "Next steps"
+msgstr "Nästa steg"
+
+#: admin/welcome/pages.php:6
+msgid "Create your store pages."
+msgstr "Skapa sidorna för din butik."
+
+#: admin/welcome/pages.php:7
+msgid ""
+"Customers need these pages. We keep the pages you have and create the missing "
+"ones."
+msgstr ""
+"Kunderna behöver dessa sidor. Vi behåller sidorna du redan har och skapar de "
+"som saknas."
+
+#: admin/welcome/pages.php:15
+msgid "Ready"
+msgstr "Klar"
+
+#: admin/welcome/pages.php:17
+msgid "Will be created"
+msgstr "Kommer att skapas"
+
+#: admin/welcome/pages.php:22
+msgid "View page"
+msgstr "Visa sida"
+
+#: admin/welcome/shell.php:25
+msgid "Get Support"
+msgstr "Få support"
+
+#: admin/welcome/shell.php:29
+msgid "Setup steps"
+msgstr "Konfigurationssteg"
+
+#: admin/welcome/shell.php:38
+msgid "(completed)"
+msgstr "(slutfört)"
+
+#: admin/welcome/shell.php:44
+msgid "Exit setup"
+msgstr "Avsluta konfigurationen"
+
+#: admin/welcome/shell.php:58
+#. translators: 1: current step number, 2: number of steps.
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Steg %1$d av %2$d"
+
+#: admin/welcome/shell.php:69
+#: public/templates/my-account/order-detail.php:13
+#: public/templates/my-account/slm-plan-detail.php:9
+#: public/templates/my-account/subscription-detail.php:9
+msgid "Back"
+msgstr "Tillbaka"
+
+#: admin/welcome/shell.php:72
+msgid "Skip this step"
+msgstr "Hoppa över det här steget"
+
+#: admin/welcome/store.php:10
+msgid "Let’s set up your store."
+msgstr "Nu konfigurerar vi din butik."
+
+#: admin/welcome/store.php:11
+msgid ""
+"A few short steps and you are ready for your first customer. Start with your "
+"store name."
+msgstr ""
+"Några korta steg så är du redo att ta emot din första kund. Börja med att ange "
+"namnet på din butik."
+
+#: admin/welcome/store.php:14
+msgid "Shown on invoices and emails. You can change it later in Settings."
+msgstr ""
+"Visas på fakturor och i e-postmeddelanden. Du kan ändra det senare i "
+"Inställningar."
+
 #: includes/schedule-event.php:28
 #: includes/scheduled-reports/report-email-template.php:25
 #. translators: %s: plugin title.
@@ -7061,7 +7234,7 @@ msgstr "Din %s sammanfattningsrapport"
 
 #: includes/schedule-event.php:48
 msgid "Semi Monthly"
-msgstr "Halvmånadsvis"
+msgstr "Två gånger i månaden"
 
 #: includes/scheduled-reports/report-email-template.php:58
 msgid "Ending Trials"
@@ -7158,8 +7331,8 @@ msgid ""
 "Payment and integration keys are stored in plaintext by default. Enable "
 "encryption to reduce risk if your database is exposed."
 msgstr ""
-"Betalnings- och integrationsnycklar lagras i klartext som standard. "
-"Aktivera kryptering för att minska risken om din databas exponeras."
+"Betalnings- och integrationsnycklar lagras i klartext som standard. Aktivera "
+"kryptering för att minska risken om din databas exponeras."
 
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:58
 msgid "Enable encryption"
@@ -7192,11 +7365,11 @@ msgstr "Kryptering"
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:31
 msgid ""
-"Controlled by PPCART_ENCRYPT_SECRETS in wp-config.php. The database setting "
-"is ignored."
+"Controlled by PPCART_ENCRYPT_SECRETS in wp-config.php. The database setting is "
+"ignored."
 msgstr ""
-"Kontrolleras av PPCART_ENCRYPT_SECRETS i wp-config.php. "
-"Databasinställningen ignoreras."
+"Kontrolleras av PPCART_ENCRYPT_SECRETS i wp-config.php. Databasinställningen "
+"ignoreras."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:44
 msgid "Encrypt payment and integration credentials in the database"
@@ -7258,15 +7431,17 @@ msgstr ""
 #. translators: %d: number of encrypted credentials.
 #, php-format
 msgid ""
-"%d credential remains encrypted in the database until you re-save it or "
-"enable encryption again."
+"%d credential remains encrypted in the database until you re-save it or enable "
+"encryption again."
 msgid_plural ""
 "%d credentials remain encrypted in the database until you re-save them or "
 "enable encryption again."
 msgstr[0] ""
-"%d autentiseringsuppgift förblir krypterad i databasen tills du sparar om "
-"den eller aktiverar kryptering igen."
+"%d autentiseringsuppgifter förblir krypterade i databasen tills du sparar dem "
+"igen eller aktiverar kryptering på nytt."
 msgstr[1] ""
+"Autentiseringsuppgifterna förblir krypterade i databasen tills du sparar dem "
+"igen eller aktiverar kryptering på nytt. Antal: %d."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:112
 msgid ""
@@ -7305,16 +7480,16 @@ msgstr "Krypterade %1$d lagrade uppgifter (%2$d hoppade över, %3$d misslyckades
 
 #: includes/secrets/traits/templates/secrets-render-render-migration-admin-notice.php:48
 msgid ""
-"Do not change AUTH_KEY or PPCART_SECRETS_KEY without re-entering payment "
-"and integration keys in Cart settings."
+"Do not change AUTH_KEY or PPCART_SECRETS_KEY without re-entering payment and "
+"integration keys in Cart settings."
 msgstr ""
 "Ändra inte AUTH_KEY eller PPCART_SECRETS_KEY utan att ange betalnings- och "
 "integrationsnycklarna på nytt i Korginställningar."
 
 #: includes/secrets/traits/templates/secrets-render-render-migration-admin-notice.php:52
 msgid ""
-"Some credentials could not be encrypted. Re-run migration from Cart → "
-"Settings → Maintenance or re-save keys manually."
+"Some credentials could not be encrypted. Re-run migration from Cart → Settings "
+"→ Maintenance or re-save keys manually."
 msgstr ""
 "Vissa uppgifter kunde inte krypteras. Kör migreringen igen från Korg → "
 "Inställningar → Underhåll eller spara nycklar manuellt på nytt."
@@ -7356,9 +7531,7 @@ msgstr "Du har inte behörighet att kryptera lagrade uppgifter."
 #. translators: 1: migrated count, 2: skipped count, 3: failed count.
 #, php-format
 msgid "Migration complete. Encrypted: %1$d. Skipped: %2$d. Failed: %3$d."
-msgstr ""
-"Migrering slutförd. Krypterade: %1$d. Hoppade över: %2$d. Misslyckades: "
-"%3$d."
+msgstr "Migrering slutförd. Krypterade: %1$d. Hoppade över: %2$d. Misslyckades: %3$d."
 
 #: includes/secrets/traits/trait-ppcart-secrets-crypto.php:129
 msgid "Unavailable"
@@ -7374,33 +7547,36 @@ msgid_plural ""
 "Encryption is enabled but %d stored credentials are still in plaintext. Use "
 "Encrypt stored credentials to retry."
 msgstr[0] ""
-"Kryptering är aktiverad men %d lagrad autentiseringsuppgift är fortfarande "
-"i klartext. Använd Kryptera lagrade autentiseringsuppgifter för att försöka "
-"igen."
+"Kryptering är aktiverad, men %d lagrade autentiseringsuppgifter finns "
+"fortfarande i klartext. Använd Kryptera lagrade autentiseringsuppgifter för "
+"att försöka igen."
 msgstr[1] ""
+"Kryptering är aktiverad. Antal lagrade autentiseringsuppgifter i klartext: %d. "
+"Använd Kryptera lagrade autentiseringsuppgifter för att försöka igen."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:94
 #. translators: %d: number of plaintext credentials.
 #, php-format
 msgid ""
-"You have %d stored credential in plaintext. Enabling encryption will "
-"encrypt it automatically."
+"You have %d stored credential in plaintext. Enabling encryption will encrypt "
+"it automatically."
 msgid_plural ""
-"You have %d stored credentials in plaintext. Enabling encryption will "
-"encrypt them automatically."
+"You have %d stored credentials in plaintext. Enabling encryption will encrypt "
+"them automatically."
 msgstr[0] ""
-"Du har %d lagrad autentiseringsuppgift i klartext. Om du aktiverar "
-"kryptering krypteras den automatiskt."
+"Du har %d lagrade autentiseringsuppgifter i klartext. Om du aktiverar "
+"kryptering krypteras de automatiskt."
 msgstr[1] ""
+"Antal autentiseringsuppgifter som lagras i klartext: %d. När kryptering "
+"aktiveras krypteras de automatiskt."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:115
 msgid ""
-"Encryption is not enabled. Enable it in Cart → Settings → Maintenance or "
-"add define( 'PPCART_ENCRYPT_SECRETS', true ); to wp-config.php."
+"Encryption is not enabled. Enable it in Cart → Settings → Maintenance or add "
+"define( 'PPCART_ENCRYPT_SECRETS', true ); to wp-config.php."
 msgstr ""
-"Kryptering är inte aktiverad. Aktivera det i Cart → Inställningar → "
-"Underhåll eller lägg till define( 'PPCART_ENCRYPT_SECRETS', true ); i "
-"wp-config.php."
+"Kryptering är inte aktiverad. Aktivera det i Cart → Inställningar → Underhåll "
+"eller lägg till define( 'PPCART_ENCRYPT_SECRETS', true ); i wp-config.php."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:122
 msgid "Encryption requires AUTH_KEY or PPCART_SECRETS_KEY in wp-config.php."
@@ -7408,11 +7584,11 @@ msgstr "Kryptering kräver AUTH_KEY eller PPCART_SECRETS_KEY i wp-config.php."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:35
 msgid "This product cannot be added to the cart."
-msgstr "Den här produkten kan inte läggas i kundvagnen."
+msgstr "Den här produkten kan inte läggas till i kundvagnen."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:39
 msgid "This plan cannot be added to the cart."
-msgstr "Den här planen kan inte läggas i kundvagnen."
+msgstr "Den här planen kan inte läggas till i kundvagnen."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:87
 #. translators: %s: lowest plan price.
@@ -7451,31 +7627,31 @@ msgstr "%s har inte tillräckligt med lager för din kundvagn."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-rest.php:110
 msgid "Your session expired. Please try again."
-msgstr "Din session har gått ut. Försök igen."
+msgstr "Din session har löpt ut. Försök igen."
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:50
 msgid "First name"
 msgstr "Förnamn"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
 msgid "Last name"
 msgstr "Efternamn"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Address line 2"
 msgstr "Adressrad 2"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Postal code"
 msgstr "Postnummer"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:65
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:64
 msgid "I agree to the terms and conditions"
 msgstr "Jag godkänner villkoren"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:147
 msgid "The cart could not be saved. Please try again."
-msgstr "Kundvagnen kunde inte sparas. Försök igen."
+msgstr "Det gick inte att spara kundvagnen. Försök igen."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:160
 msgid "Your cart changed at the same time. Please try again."
@@ -7486,16 +7662,16 @@ msgstr "Din kundvagn ändrades samtidigt. Försök igen."
 #, php-format
 msgid "Order #%1$d (%2$d item)"
 msgid_plural "Order #%1$d (%2$d items)"
-msgstr[0] "Beställning #%1$d (%2$d vara)"
-msgstr[1] "Beställning #%1$d (%2$d varor)"
+msgstr[0] "Beställning nr %1$d (%2$d artikel)"
+msgstr[1] "Beställning nr %1$d (%2$d artiklar)"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:68
 #: public/controllers/checkout/traits/templates/checkout-upsell-ppcart-process-upsell.php:168
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:209
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:220
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:75
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:252
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:152
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:167
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:251
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:159
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:174
 msgid "This checkout could not be started. Please contact the site administrator."
 msgstr "Denna kassa kunde inte startas. Vänligen kontakta webbplatsadministratören."
 
@@ -7512,19 +7688,19 @@ msgstr "Kundvagnen är inte tillgänglig."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:65
 msgid "This item is already in your cart."
-msgstr "Den här varan finns redan i kundvagnen."
+msgstr "Den här artikeln finns redan i din kundvagn."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:69
 msgid "Your cart is full."
-msgstr "Kundvagnen är full."
+msgstr "Din kundvagn är full."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:97
 msgid "This item is not in your cart."
-msgstr "Den här varan finns inte i kundvagnen."
+msgstr "Den här artikeln finns inte i din kundvagn."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:101
 msgid "This quantity is not available."
-msgstr "Det här antalet är inte tillgängligt."
+msgstr "Den här kvantiteten är inte tillgänglig."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:110
 msgid "This cart meta key is reserved."
@@ -7532,13 +7708,13 @@ msgstr "Den här metanyckeln för kundvagnen är reserverad."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:211
 msgid "An item was removed from your cart because it is no longer available."
-msgstr "En vara togs bort från kundvagnen eftersom den inte längre är tillgänglig."
+msgstr "En artikel togs bort från din kundvagn eftersom den inte längre är tillgänglig."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:214
 #. translators: %s: product name.
 #, php-format
 msgid "%s was removed from your cart because it is no longer available."
-msgstr "%s togs bort från kundvagnen eftersom den inte längre är tillgänglig."
+msgstr "%s togs bort från din kundvagn eftersom den inte längre är tillgänglig."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:224
 #. translators: 1: product name, 2: old price, 3: new price.
@@ -7553,23 +7729,23 @@ msgstr "✓ I kundvagnen"
 
 #: includes/shopping-cart/functions-shopping-cart.php:158
 msgid "Added to your cart."
-msgstr "Tillagd i kundvagnen."
+msgstr "Tillagd i din kundvagn."
 
 #: includes/shopping-cart/functions-shopping-cart.php:159
 msgid "Removed from your cart."
-msgstr "Borttagen från kundvagnen."
+msgstr "Borttagen från din kundvagn."
 
 #: includes/shopping-cart/functions-shopping-cart.php:160
 msgid "Quantity updated."
-msgstr "Antalet har uppdaterats."
+msgstr "Kvantiteten har uppdaterats."
 
 #: includes/shopping-cart/functions-shopping-cart.php:161
 msgid "Already in your cart."
-msgstr "Finns redan i kundvagnen."
+msgstr "Finns redan i din kundvagn."
 
 #: includes/shopping-cart/functions-shopping-cart.php:162
 msgid "The cart could not be updated. Please try again."
-msgstr "Kundvagnen kunde inte uppdateras. Försök igen."
+msgstr "Det gick inte att uppdatera kundvagnen. Försök igen."
 
 #: includes/shopping-cart/functions-shopping-cart.php:244
 msgid "← Continue shopping"
@@ -7587,15 +7763,13 @@ msgstr "Ogiltigt abonnemang."
 
 #: includes/stripe-sync/traits/templates/stripe-sync-subscriptions-sync-subscription-by-local.php:22
 msgid "Stripe subscription is not linked to a PublishPress Cart subscription."
-msgstr ""
-"Stripe-prenumerationen är inte kopplad till en PublishPress "
-"Cart-prenumeration."
+msgstr "Stripe-prenumerationen är inte kopplad till en PublishPress Cart-prenumeration."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-import.php:142
 #. translators: %d: order ID
 #, php-format
 msgid "This payment is already order #%d."
-msgstr "Den här betalningen är redan beställning #%d."
+msgstr "Den här betalningen tillhör redan beställning nr %d."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-reconciliation.php:179
 msgid "Missing renewal orders imported from Stripe by the background sync"
@@ -7605,7 +7779,7 @@ msgstr "Saknade förnyelseorder importerades från Stripe av bakgrundssynkronise
 #. translators: 1: manual refund total, 2: Stripe refund IDs
 #, php-format
 msgid "Manual refund of %1$s matched to Stripe refund %2$s."
-msgstr "Manuell återbetalning på %1$s matchades med Stripe-återbetalning %2$s."
+msgstr "Manuell återbetalning på %1$s matchades mot Stripe-återbetalning %2$s."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:68
 #. translators: 1: manual refund total, 2: Stripe refund IDs
@@ -7614,8 +7788,8 @@ msgid ""
 "Manual refund of %1$s replaced by Stripe refund %2$s, because Stripe fully "
 "refunded this payment."
 msgstr ""
-"Manuell återbetalning på %1$s ersattes med Stripe-återbetalning %2$s, "
-"eftersom Stripe återbetalade hela betalningen."
+"Manuell återbetalning på %1$s ersattes av Stripe-återbetalning %2$s, eftersom "
+"Stripe återbetalade hela betalningen."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:75
 #. translators: 1: Stripe refund IDs, 2: Stripe refund total, 3: manual refund total
@@ -7625,33 +7799,29 @@ msgid ""
 "(%3$s) is different. Check the refunds in Stripe and update this order."
 msgstr ""
 "Stripe-återbetalning %1$s (%2$s) registrerades inte eftersom det manuella "
-"återbetalningsbeloppet (%3$s) skiljer sig. Kontrollera återbetalningarna i "
+"återbetalningsbeloppet (%3$s) skiljer sig åt. Kontrollera återbetalningarna i "
 "Stripe och uppdatera den här beställningen."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:121
 #. translators: 1: manual refund total, 2: Stripe refund IDs
 #, php-format
-msgid ""
-"Manual refund of %1$s removed, because Stripe refund %2$s already records "
-"it."
+msgid "Manual refund of %1$s removed, because Stripe refund %2$s already records it."
 msgstr ""
 "Manuell återbetalning på %1$s togs bort eftersom Stripe-återbetalning %2$s "
 "redan registrerar den."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refunds.php:206
 msgid "Payment method set to Stripe by Stripe sync."
-msgstr "Betalningsmetoden har ställts in på Stripe genom Stripe-synkronisering."
+msgstr "Betalningsmetoden har angetts till Stripe av Stripe-synkroniseringen."
 
 #: includes/stripe/class-ppcart-stripe-checkout-customer.php:472
 #: public/controllers/traits/templates/subscription-create-create-subscription.php:73
 msgid "This payment could not be verified. Please reload the page and try again."
-msgstr ""
-"Denna betalning kunde inte verifieras. Vänligen ladda om sidan och försök "
-"igen."
+msgstr "Denna betalning kunde inte verifieras. Vänligen ladda om sidan och försök igen."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:149
 msgid "This order has no Stripe payment."
-msgstr "Den här beställningen har ingen Stripe-betalning."
+msgstr "Den här ordern har ingen Stripe-betalning."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:166
 msgid "The Stripe payment has not succeeded."
@@ -7790,12 +7960,12 @@ msgstr "Inkluderad i priset"
 msgid "accepted"
 msgstr "accepterad"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:290
+#: models/order/traits/trait-ppcart-order-invoices.php:329
 #: public/templates/my-account/slm-plan-detail.php:129
 msgid "Download Invoice"
 msgstr "Ladda ner faktura"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:324
+#: models/order/traits/trait-ppcart-order-invoices.php:363
 msgid "Download Receipt"
 msgstr "Ladda ner kvitto"
 
@@ -7806,12 +7976,10 @@ msgid "%1$s + %2$d more"
 msgstr "%1$s + %2$d till"
 
 #: models/order/traits/trait-ppcart-order-shopping-cart.php:53
-msgid ""
-"The ppcart_shopping_cart_order_loaded filter must return the order it "
-"received."
+msgid "The ppcart_shopping_cart_order_loaded filter must return the order it received."
 msgstr ""
-"Filtret ppcart_shopping_cart_order_loaded måste returnera beställningen som "
-"det tog emot."
+"Filtret ppcart_shopping_cart_order_loaded måste returnera ordern som det tog "
+"emot."
 
 #: models/traits/templates/subscription-storage-store.php:26
 #: public/controllers/traits/templates/subscription-create-update-subscription-db.php:27
@@ -7830,8 +7998,8 @@ msgid ""
 "There was a problem with your submission, please refresh the page and try "
 "again."
 msgstr ""
-"Det uppstod ett problem med din inlämning, vänligen uppdatera sidan och "
-"försök igen."
+"Det uppstod ett problem med din inlämning, vänligen uppdatera sidan och försök "
+"igen."
 
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:107
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:113
@@ -7862,9 +8030,7 @@ msgid "Enter a valid email"
 msgstr "Ange en giltig e-post"
 
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:180
-msgid ""
-"There was a problem with your submission, please check your info and try "
-"again:"
+msgid "There was a problem with your submission, please check your info and try again:"
 msgstr ""
 "Det uppstod ett problem med din inlämning, vänligen kontrollera din "
 "information och försök igen:"
@@ -7886,7 +8052,7 @@ msgstr "Glömt ditt lösenord?"
 
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:104
 msgid "This order was not found."
-msgstr "Den här beställningen hittades inte."
+msgstr "Den här ordern hittades inte."
 
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:170
 #: public/templates/functions/payment-address.php:62
@@ -7899,7 +8065,7 @@ msgstr "Välj en betalningsmetod."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:45
 msgid "Your session expired. Reload the page and try again."
-msgstr "Din session har gått ut. Läs in sidan igen och försök på nytt."
+msgstr "Din session har löpt ut. Läs in sidan igen och försök på nytt."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:50
 msgid "Choose a product and payment plan."
@@ -7907,11 +8073,11 @@ msgstr "Välj en produkt och en betalningsplan."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:57
 msgid "Choose an item and a quantity."
-msgstr "Välj en vara och ett antal."
+msgstr "Välj en artikel och ett antal."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:64
 msgid "Choose an item to remove."
-msgstr "Välj en vara att ta bort."
+msgstr "Välj en artikel att ta bort."
 
 #: public/controllers/order/traits/templates/order-cart-ppcart-update-cart-amount.php:31
 #: public/templates/functions/checkout-core.php:186
@@ -7928,9 +8094,18 @@ msgstr "Belopp att betala"
 msgid "Due Today"
 msgstr "Förfaller idag"
 
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:129
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:72
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:48
+msgid "This product is unavailable for checkout."
+msgstr "Den här produkten är inte tillgänglig för köp."
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:132
 msgid "No items added"
 msgstr "Inga objekt tillagda"
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:141
+msgid "This Stripe payment could not be matched to the checkout."
+msgstr "Den här Stripe-betalningen kunde inte kopplas till kassan."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:25
 msgid "Authentication required."
@@ -7951,9 +8126,7 @@ msgid "Payment processor is unavailable. Please try again later."
 msgstr "Gränsen för begärningar överskriden. Försök igen senare."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:68
-msgid ""
-"Unable to save the new card. Please check your payment details and try "
-"again."
+msgid "Unable to save the new card. Please check your payment details and try again."
 msgstr ""
 "Kunde inte spara det nya kortet. Kontrollera dina betalningsuppgifter och "
 "försök igen."
@@ -7963,34 +8136,47 @@ msgid ""
 "The new card was saved, but some of your other subscriptions could not be "
 "updated. Please try again."
 msgstr ""
-"Det nya kortet har sparats, men några av dina andra prenumerationer kunde "
-"inte uppdateras. Vänligen försök igen."
+"Det nya kortet har sparats, men några av dina andra prenumerationer kunde inte "
+"uppdateras. Vänligen försök igen."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:86
 msgid "The new card was saved, but the payment failed: "
 msgstr "Det nya kortet har sparats, men betalningen misslyckades: "
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:201
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:187
+msgid "Waiting for your payment"
+msgstr "Väntar på din betalning"
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:188
+msgid ""
+"We received your order. It is waiting for your payment. Follow the payment "
+"instructions you received, and we will email you when the payment is confirmed."
+msgstr ""
+"Vi har tagit emot din order. Den väntar på betalning. Följ "
+"betalningsinstruktionerna du fick, så skickar vi ett e-postmeddelande när "
+"betalningen har bekräftats."
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
 msgid "Processing payment…"
 msgstr "Behandlar betalning…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:202
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:222
 msgid "Your payment is being confirmed. This page will refresh automatically…"
 msgstr "Din betalning bekräftas. Denna sida kommer att uppdateras automatiskt…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:218
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:238
 msgid "Payment processing"
 msgstr "Betalningsbehandling"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:219
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:239
 msgid ""
-"We are still confirming your payment. You can leave this page open and "
-"refresh shortly, or check your email for a confirmation."
+"We are still confirming your payment. You can leave this page open and refresh "
+"shortly, or check your email for a confirmation."
 msgstr ""
 "Vi bekräftar fortfarande din betalning. Du kan lämna denna sida öppen och "
 "uppdatera snart, eller kontrollera din e-post för en bekräftelse."
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:241
 msgid "View order status"
 msgstr "Visa orderstatus"
 
@@ -7998,12 +8184,17 @@ msgstr "Visa orderstatus"
 msgid "Invalid request."
 msgstr "Ogiltig begäran."
 
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:49
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:15
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:55
 msgid "Payment preparation is unavailable for this checkout."
 msgstr "Betalningsförberedelse är inte tillgänglig för denna kassa."
 
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:67
+msgid "This payment plan is unavailable for checkout."
+msgstr "Den här betalningsplanen är inte tillgänglig för köp."
+
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:77
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:119
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:118
 msgid "There was an error, please try again."
 msgstr "Det uppstod ett fel, vänligen försök igen."
 
@@ -8025,7 +8216,7 @@ msgstr "Anpassad tillägg"
 msgid "Hosted Checkout is not enabled."
 msgstr "Hosted Checkout är inte aktiverat."
 
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:186
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:185
 msgid ""
 "This subscription is not ready for checkout, please contact the site "
 "administrator."
@@ -8043,9 +8234,10 @@ msgstr "Du har inte behörighet att komma åt denna beställning."
 msgid "You do not have permission to access this subscription."
 msgstr "Du har inte behörighet att komma åt denna prenumeration."
 
-#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
-msgid "My Account"
-msgstr "Mitt konto"
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:106
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:136
+msgid "This plan is not ready for checkout yet. Please contact the store."
+msgstr "Den här planen är inte redo för köp ännu. Kontakta butiken."
 
 #: public/partials/csv-export.php:20
 #: public/partials/csv-export.php:139
@@ -8108,11 +8300,11 @@ msgstr "Obehörig"
 
 #: public/paypal/class-ppcart-paypal-onpage.php:182
 msgid ""
-"Your PayPal payment is being processed. You will receive a confirmation "
-"email when it completes."
+"Your PayPal payment is being processed. You will receive a confirmation email "
+"when it completes."
 msgstr ""
-"Din PayPal-betalning behandlas. Du kommer att få ett bekräftelsemail när "
-"den är klar."
+"Din PayPal-betalning behandlas. Du kommer att få ett bekräftelsemail när den "
+"är klar."
 
 #: public/paypal/class-ppcart-paypal-onpage.php:183
 msgid "We could not complete your PayPal payment. Please try again."
@@ -8179,7 +8371,7 @@ msgstr "Lösenord"
 
 #: public/templates/checkout/existing-account-notice.php:46
 msgid "Log in on the account page instead"
-msgstr "Logga in på kontosidan i stället"
+msgstr "Logga i stället in på kontosidan"
 
 #: public/templates/checkout1.php:218
 #: public/templates/checkout1.php:260
@@ -8208,16 +8400,16 @@ msgstr "Kundinformation"
 #, php-format
 msgid ""
 "TEST MODE ENABLED: To make a test (US) purchase, use Credit Card Number "
-"\"4242424242424242\" with any CVC and a valid expiration date. <a "
-"href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\" "
+"\"4242424242424242\" with any CVC and a valid expiration date. <a href=\"%s\" "
+"target=\"_blank\" rel=\"noopener noreferrer\" "
 "data-testid=\"ppcart-checkout-stripe-test-card-link\">Find a test card for "
 "another country</a>."
 msgstr ""
-"TESTLÄGE AKTIVERAT: För att göra ett test (US) köp, använd "
-"kreditkortsnummer \"4242424242424242\" med valfri CVC och ett giltigt "
-"utgångsdatum. <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\" "
-"data-testid=\"ppcart-checkout-stripe-test-card-link\">Hitta ett testkort "
-"för ett annat land</a>."
+"TESTLÄGE AKTIVERAT: För att göra ett test (US) köp, använd kreditkortsnummer "
+"\"4242424242424242\" med valfri CVC och ett giltigt utgångsdatum. <a "
+"href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\" "
+"data-testid=\"ppcart-checkout-stripe-test-card-link\">Hitta ett testkort för "
+"ett annat land</a>."
 
 #: public/templates/functions/payment-address.php:86
 #: public/templates/shopping-cart/checkout.php:84
@@ -8226,11 +8418,11 @@ msgstr "Betalningsinformation"
 
 #: public/templates/functions/payment-address.php:106
 msgid ""
-"Sorry, it seems that there are no payment methods available. Please contact "
-"us for assistance."
+"Sorry, it seems that there are no payment methods available. Please contact us "
+"for assistance."
 msgstr ""
-"Förlåt, det verkar som om det inte finns några tillgängliga "
-"betalningsmetoder. Vänligen kontakta oss för hjälp."
+"Förlåt, det verkar som om det inte finns några tillgängliga betalningsmetoder. "
+"Vänligen kontakta oss för hjälp."
 
 #: public/templates/functions/payment-address.php:148
 msgid "Enter VAT number"
@@ -8368,8 +8560,8 @@ msgstr "Tillbaka till Inloggning"
 
 #: public/templates/my-account/forms/login-form.php:64
 msgid ""
-"Please enter your username or email address. You will receive an email "
-"message with instructions on how to reset your password."
+"Please enter your username or email address. You will receive an email message "
+"with instructions on how to reset your password."
 msgstr ""
 "Vänligen ange ditt användarnamn eller e-postadress. Du kommer att få ett "
 "e-postmeddelande med instruktioner om hur du återställer ditt lösenord."
@@ -8393,12 +8585,6 @@ msgstr "Kom ihåg mig"
 #: public/templates/my-account/forms/login-form.php:113
 msgid "Log In"
 msgstr "Logga in"
-
-#: public/templates/my-account/order-detail.php:13
-#: public/templates/my-account/slm-plan-detail.php:9
-#: public/templates/my-account/subscription-detail.php:9
-msgid "Back"
-msgstr "Tillbaka"
 
 #: public/templates/my-account/order-detail.php:46
 #: public/templates/my-account/slm-plan-detail.php:158
@@ -8600,7 +8786,7 @@ msgstr "Betalningsmetod"
 
 #: public/templates/shopping-cart/checkout.php:105
 msgid "You pay when you receive your order."
-msgstr "Du betalar när du får din beställning."
+msgstr "Du betalar när du tar emot din order."
 
 #: public/templates/shopping-cart/checkout.php:108
 msgid "Pay securely with PayPal."
@@ -8612,11 +8798,11 @@ msgstr "Aktivera JavaScript i webbläsaren för att betala för varorna i varuko
 
 #: public/templates/shopping-cart/confirmation.php:21
 msgid ""
-"We are waiting for your payment. This page shows your order when the "
-"payment is complete."
+"We are waiting for your payment. This page shows your order when the payment "
+"is complete."
 msgstr ""
-"Vi väntar på din betalning. Den här sidan visar din beställning när "
-"betalningen har genomförts."
+"Vi väntar på din betalning. Den här sidan visar din order när betalningen är "
+"klar."
 
 #: public/templates/shopping-cart/drawer.php:10
 msgid "Close cart"
@@ -8628,7 +8814,7 @@ msgstr "Läser in din varukorg."
 
 #: public/templates/shopping-cart/drawer.php:39
 msgid "View cart"
-msgstr "Visa varukorgen"
+msgstr "Visa varukorg"
 
 #: public/templates/shopping-cart/shop-card.php:24
 msgid "Purchased"
@@ -8675,11 +8861,11 @@ msgstr "Ordersammanfattning"
 
 #: public/templates/shopping-cart/summary.php:21
 msgid "Edit cart"
-msgstr "Redigera varukorgen"
+msgstr "Redigera varukorg"
 
 #: public/templates/shopping-cart/summary.php:26
 msgid "The items in the cart show here."
-msgstr "Varorna i varukorgen visas här."
+msgstr "Varukorgens artiklar visas här."
 
 #: admin/reports/templates/customer-reports-page.php:48
 #. translators: 1: start date, 2: end date.
