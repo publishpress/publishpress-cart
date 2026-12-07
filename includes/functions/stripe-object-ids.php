@@ -12,9 +12,18 @@ if (! defined('ABSPATH')) {
  * mode are kept in one product meta (`_ppcart_stripe_object_ids`):
  *
  *     [
- *         'test' => ['product' => 'prod_…', 'prices' => ['<option_id>' => 'price_…', '<option_id>_sale' => 'price_…']],
+ *         'test' => [
+ *             'product' => 'prod_…',
+ *             'prices'  => ['<option_id>' => 'price_…', '<option_id>_sale' => 'price_…'],
+ *             'terms'   => ['<option_id>' => '10.0000|month|1', ...],
+ *         ],
  *         'live' => [...],
  *     ]
+ *
+ * "terms" records the plan terms each price was saved for. When a plan changes
+ * in one mode, the other mode's price no longer matches and is not used until
+ * the product is saved in that mode. Checkout then fails instead of charging
+ * an old price.
  *
  * The older fields (`_ppcart_stripe_prod_id` and each plan's `stripe_plan_id` /
  * `sale_stripe_plan_id`) still hold the IDs from the last save, for code that
@@ -58,7 +67,7 @@ function ppcart_stripe_object_other_mode($mode)
  * Return the per-mode Stripe ID map for a product.
  *
  * @param int $post_id Product post ID.
- * @return array<string, array{product: string, prices: array<string, string>}>
+ * @return array<string, array{product: string, prices: array<string, string>, terms: array<string, string>}>
  */
 function ppcart_get_stripe_object_ids($post_id)
 {
@@ -70,6 +79,7 @@ function ppcart_get_stripe_object_ids($post_id)
         $map[ $mode ] = [
             'product' => isset($entry['product']) ? (string) $entry['product'] : '',
             'prices'  => isset($entry['prices']) && is_array($entry['prices']) ? array_map('strval', $entry['prices']) : [],
+            'terms'   => isset($entry['terms']) && is_array($entry['terms']) ? array_map('strval', $entry['terms']) : [],
         ];
     }
 
@@ -98,6 +108,28 @@ function ppcart_save_stripe_object_ids($post_id, array $map)
 function ppcart_stripe_price_key($option_id, $is_sale = false)
 {
     return (string) $option_id . ($is_sale ? '_sale' : '');
+}
+
+/**
+ * Return the terms a plan's Stripe price must have: amount, interval and
+ * frequency.
+ *
+ * @param array $option  Plan row from the product's pay_options.
+ * @param bool  $is_sale Whether this is the sale price.
+ * @return string
+ */
+function ppcart_stripe_price_terms($option, $is_sale = false)
+{
+    $option   = is_array($option) ? $option : [];
+    $prefix   = $is_sale ? 'sale_' : '';
+    $interval = isset($option[ $prefix . 'interval' ]) ? (string) $option[ $prefix . 'interval' ] : '';
+    $count    = isset($option[ $prefix . 'frequency' ]) ? absint($option[ $prefix . 'frequency' ]) : 0;
+
+    return implode('|', [
+        sprintf('%.4F', (float) ($option[ $prefix . 'price' ] ?? 0)),
+        $interval,
+        (string) max(1, $count),
+    ]);
 }
 
 /**
@@ -169,6 +201,12 @@ function ppcart_get_stripe_price_id($post_id, $option, $is_sale = false, $mode =
     $key  = ppcart_stripe_price_key($option['option_id'], $is_sale);
 
     if (! empty($map[ $mode ]['prices'][ $key ])) {
+        $saved_terms = $map[ $mode ]['terms'][ $key ] ?? '';
+        if ('' !== $saved_terms && ppcart_stripe_price_terms($option, $is_sale) !== $saved_terms) {
+            // The plan changed after this price was saved in this mode.
+            return '';
+        }
+
         return $map[ $mode ]['prices'][ $key ];
     }
 
@@ -190,14 +228,71 @@ function ppcart_get_stripe_price_id($post_id, $option, $is_sale = false, $mode =
  * @param bool   $is_sale   Whether this is the sale price.
  * @param string $price_id  Stripe price ID.
  * @param string $mode      Stripe mode. Default: the current mode.
+ * @param string $terms     Plan terms from ppcart_stripe_price_terms(), or empty when unknown.
  * @return void
  */
-function ppcart_set_stripe_price_id($post_id, $option_id, $is_sale, $price_id, $mode = '')
+function ppcart_set_stripe_price_id($post_id, $option_id, $is_sale, $price_id, $mode = '', $terms = '')
 {
     $mode = ppcart_stripe_object_mode($mode);
     $map  = ppcart_get_stripe_object_ids($post_id);
+    $key  = ppcart_stripe_price_key($option_id, $is_sale);
 
-    $map[ $mode ]['prices'][ ppcart_stripe_price_key($option_id, $is_sale) ] = (string) $price_id;
+    $map[ $mode ]['prices'][ $key ] = (string) $price_id;
+    if ('' !== (string) $terms) {
+        $map[ $mode ]['terms'][ $key ] = (string) $terms;
+    } else {
+        unset($map[ $mode ]['terms'][ $key ]);
+    }
+    ppcart_save_stripe_object_ids($post_id, $map);
+}
+
+/**
+ * Whether a Stripe error means the object doesn't exist with this API key.
+ *
+ * @param Throwable $e Error from the Stripe client.
+ * @return bool
+ */
+function ppcart_stripe_error_is_missing($e)
+{
+    return is_object($e) && method_exists($e, 'getStripeCode') && 'resource_missing' === $e->getStripeCode();
+}
+
+/**
+ * Keep an old-field ID that Stripe can't find in this mode as the other mode's ID.
+ *
+ * Products saved before the per-mode map have their IDs only in the old
+ * fields. On the first save in the other mode, those IDs are missing there.
+ * Recording them for the other mode keeps them when the save replaces the
+ * old fields.
+ *
+ * @param int         $post_id   Product post ID.
+ * @param string      $id        Stripe product or price ID that is missing in this mode.
+ * @param string|null $price_key Map price key, or null for the product ID.
+ * @return void
+ */
+function ppcart_keep_stripe_id_for_other_mode($post_id, $id, $price_key = null)
+{
+    $id = (string) $id;
+    if ('' === $id) {
+        return;
+    }
+
+    $mode  = ppcart_stripe_object_mode();
+    $other = ppcart_stripe_object_other_mode($mode);
+    $map   = ppcart_get_stripe_object_ids($post_id);
+
+    if (null === $price_key) {
+        if ('' !== $map[ $mode ]['product'] || '' !== $map[ $other ]['product']) {
+            return;
+        }
+        $map[ $other ]['product'] = $id;
+    } else {
+        if (! empty($map[ $mode ]['prices'][ $price_key ]) || ! empty($map[ $other ]['prices'][ $price_key ])) {
+            return;
+        }
+        $map[ $other ]['prices'][ $price_key ] = $id;
+    }
+
     ppcart_save_stripe_object_ids($post_id, $map);
 }
 
@@ -207,13 +302,14 @@ function ppcart_set_stripe_price_id($post_id, $option_id, $is_sale, $price_id, $
  * Used to find a plan from a Stripe price ID, for example a subscription
  * created in the mode the product was not last saved in.
  *
- * @param int    $post_id   Product post ID.
- * @param string $option_id Plan option ID.
+ * @param int        $post_id   Product post ID.
+ * @param string     $option_id Plan option ID.
+ * @param array|null $map       Map from ppcart_get_stripe_object_ids(), to skip reading it again.
  * @return string[]
  */
-function ppcart_get_stripe_price_ids_for_plan($post_id, $option_id)
+function ppcart_get_stripe_price_ids_for_plan($post_id, $option_id, $map = null)
 {
-    $map = ppcart_get_stripe_object_ids($post_id);
+    $map = is_array($map) ? $map : ppcart_get_stripe_object_ids($post_id);
     $ids = [];
 
     foreach (['test', 'live'] as $mode) {

@@ -22,6 +22,10 @@ if (! isset($objects[ $pay_options_key ]) || ! is_array($objects[ $pay_options_k
     return;
 }
 
+// Map writes wait until the plans are saved, so the map never points at
+// prices the saved plans don't have.
+$pending_prices = [];
+
 foreach ($objects[ $pay_options_key ] as $key => $option) {
     $option['option_name'] ??= '';
     $option['price'] ??= '';
@@ -79,11 +83,11 @@ foreach ($objects[ $pay_options_key ] as $key => $option) {
                         $plan_id = $this->create_plan($plan, $post_id, $stripe_product);
                         if ($plan_id) {
                             $objects[ $pay_options_key ][$key][$plan['field_name']] = $plan_id;
-                            ppcart_set_stripe_price_id($post_id, $option['option_id'], $plan['is_sale'], $plan_id);
+                            $pending_prices[] = [$option, $plan['is_sale'], $plan_id];
                         }
                     } else {
                         $objects[ $pay_options_key ][$key][$plan['field_name']] = $_stripe_id;
-                        ppcart_set_stripe_price_id($post_id, $option['option_id'], $plan['is_sale'], $_stripe_id);
+                        $pending_prices[] = [$option, $plan['is_sale'], $_stripe_id];
                         if (ppcart_stripe_metadata_is_empty($canonical_product_id)) {
                             try {
                                 $stripe->prices->update(
@@ -98,10 +102,13 @@ foreach ($objects[ $pay_options_key ] as $key => $option) {
                         }
                     }
                 } catch (Exception $e) {
+                    if (ppcart_stripe_error_is_missing($e)) {
+                        ppcart_keep_stripe_id_for_other_mode($post_id, $_stripe_id, ppcart_stripe_price_key($option['option_id'], $plan['is_sale']));
+                    }
                     $plan_id = $this->create_plan($plan, $post_id, $stripe_product->id);
                     if ($plan_id) {
                         $objects[ $pay_options_key ][$key][$plan['field_name']] = $plan_id;
-                        ppcart_set_stripe_price_id($post_id, $option['option_id'], $plan['is_sale'], $plan_id);
+                        $pending_prices[] = [$option, $plan['is_sale'], $plan_id];
                     }
                 }
             } else {
@@ -112,5 +119,16 @@ foreach ($objects[ $pay_options_key ] as $key => $option) {
 }
 
 $this->persist_objects($post_id, $pay_options_key, $objects[ $pay_options_key ]);
+
+foreach ($pending_prices as [$pending_option, $pending_is_sale, $pending_price_id]) {
+    ppcart_set_stripe_price_id(
+        $post_id,
+        $pending_option['option_id'],
+        $pending_is_sale,
+        $pending_price_id,
+        '',
+        ppcart_stripe_price_terms($pending_option, $pending_is_sale)
+    );
+}
 
 do_action('ppcart_product_save_stripe_meta', $post_id, $objects, $this->stripe, $ppcart_currency);

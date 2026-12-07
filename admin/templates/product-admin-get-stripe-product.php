@@ -48,6 +48,9 @@ if (!$this->stripe) {
 
         return $product;
     } catch (Exception $e) {
+        if (ppcart_stripe_error_is_missing($e)) {
+            ppcart_keep_stripe_id_for_other_mode($post_id, $pid);
+        }
         return $this->create_stripe_product($post_id);
     }
 }
