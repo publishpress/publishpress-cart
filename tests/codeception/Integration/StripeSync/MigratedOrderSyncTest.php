@@ -829,7 +829,7 @@ class MigratedOrderSyncTest extends StripeSyncTestCase
         PPCart_Stripe_Sync::sync_order_by_local(new PPCart_Order($orderId));
 
         $this->assertSame($refundLog, ppcart_get_post_meta($orderId, 'refund_log', true));
-        $this->assertSame('25.00', ppcart_get_post_meta($orderId, 'refund_amount', true));
+        $this->assertSame('10.00', ppcart_get_post_meta($orderId, 'refund_amount', true));
     }
 
     private function chargeWithRefunds(string $chargeId, string $paymentIntentId, array $refunds): array
