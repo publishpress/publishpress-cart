@@ -50,7 +50,14 @@ trait PPCart_Stripe_Sync_Refund_Records_Trait
                 return isset($entry['refundID']) && 'manual' === $entry['refundID'];
             }
         );
-        if (! $new_refunds || ! $manual_entries) {
+        // Existing Stripe entries do not prove that a separate manual refund
+        // was duplicated. Preserve itemized manual history until a merchant
+        // confirms a match or Stripe reports a newly discovered refund.
+        if (! $new_refunds) {
+            return $current + $stripe_entries;
+        }
+
+        if (! $manual_entries) {
             return self::drop_recorded_manual_refunds($order_id, $current + $stripe_entries, $stripe_refunds, $charge, $currency);
         }
 

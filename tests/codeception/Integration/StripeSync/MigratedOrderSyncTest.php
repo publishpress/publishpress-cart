@@ -814,6 +814,24 @@ class MigratedOrderSyncTest extends StripeSyncTestCase
      * @param array<string, int> $refunds Refund amounts in cents, by refund ID.
      * @return array<string, mixed>
      */
+    public function test_sync_preserves_manual_refund_when_existing_stripe_refund_is_already_recorded(): void
+    {
+        $refundLog = array(
+            'manual' => array('refundID' => 'manual', 'date' => '2026-11-19 23:21', 'amount' => '15.00'),
+            're_existing' => array('refundID' => 're_existing', 'date' => '2026-11-20 10:00', 'amount' => '10.00'),
+        );
+        $orderId = $this->createRefundedOrder('pi_manual_existing', $refundLog);
+        $stripe = (new MigratedOrderSyncFakeStripe())->addCharge(
+            $this->chargeWithRefunds('ch_manual_existing', 'pi_manual_existing', array('re_existing' => 1000))
+        );
+        ApiRequestor::setHttpClient($stripe);
+
+        PPCart_Stripe_Sync::sync_order_by_local(new PPCart_Order($orderId));
+
+        $this->assertSame($refundLog, ppcart_get_post_meta($orderId, 'refund_log', true));
+        $this->assertSame('25.00', ppcart_get_post_meta($orderId, 'refund_amount', true));
+    }
+
     private function chargeWithRefunds(string $chargeId, string $paymentIntentId, array $refunds): array
     {
         $data = array();
