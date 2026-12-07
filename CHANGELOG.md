@@ -1,11 +1,29 @@
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project adheres to [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+[1.3.2] - 07 Dec, 2026
 
-- Fixed: Serve Cart and fixture assets inside the disposable CI web root and verify asset responses before admin and checkout browser tests.
-- Added: Publish one locales archive from the plugin release and register the text domain, repository, and installed version with Hub (#594).
-- Fixed: Use the released shared language workflow and translation library 1.0.6 or newer, and register the Hub translation notice only on Cart admin screens without replacing other plugins' registrations.
-- Fixed: Validate cached Hub catalogs against the installed version, enable scoped Hub notices and support retrying language-pack publication, #594.
+- Added : Set up store and essential Cart pages from a guided welcome screen, #1370
+- Added : Place Cart checkout, shop, and account elements directly in the Breakdance builder with Pro, #1399
+- Added : Apply eligible product and global coupons automatically at checkout, #1381
+- Added : Schedule when product coupons become available, #1385
+- Added : Set how many times each customer can redeem a coupon, #1384
+- Added : Publish version-matched translation packs and make them available through PublishPress Hub, #594, #946
+- Update : Manage the Account page alongside other Cart pages and open configured pages directly from settings, #1386, #1387
+- Update : Open Cart settings from the Checkout block, #1388
+- Update : Find help for coupon links without leaving the coupon form, #1380
+- Update : Clarify that the total coupon redemption limit applies across all customers, #1383
+- Update : Show the PayPal fields and setup instructions relevant to the selected checkout option, #1391
+- Update : Show where to enable tax features available in Pro from the Free settings, #1397
+- Fixed : Keep Stripe products and prices separate in Test and Live mode so checkout keeps working when switching modes, #1427
+- Fixed : Complete the first subscription or payment-plan charge when customers pay with Stripe Link, #1389
+- Fixed : Verify Stripe payments before marking orders as paid, #1409
+- Fixed : Record PayPal renewals reliably when payment notifications contain backslashes, #1375
+- Fixed : Verify PayPal notifications before applying payment or refund updates, #1410
+- Fixed : Check order access before applying checkout status updates, #1408
+- Fixed : Honor automatic sign-in settings and use the account that owns the order when granting purchase access, #1407
+- Fixed : Respect product visibility settings when customers start checkout, #1406
+- Fixed : Allow product coupons to be assigned to payment plans beyond the first one, #1379
+- Fixed : Serve assets correctly during automated admin and checkout browser tests.
 
 [1.3.1] - 30 Nov, 2026
 
