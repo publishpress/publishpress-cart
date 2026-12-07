@@ -101,6 +101,10 @@ if ($order->plan->type == 'recurring') {
         ]);
         $item_args = array_merge(['price' => $price->id], $tax_rates);
     } else {
+        // Empty when the product hasn't been saved in this Stripe mode since its plan changed.
+        if ('' === (string) $order->plan->stripe_id) {
+            wp_send_json_error([ 'error' => esc_html__('This plan is not ready for checkout yet. Please contact the store.', 'publishpress-cart') ]);
+        }
         $item_args = array_merge(['price' => $order->plan->stripe_id], $tax_rates);
     }
     if ($sub->quantity > 1) {
@@ -128,6 +132,9 @@ if (is_array($order->order_bumps)) {
                 ]);
                 $item_args = array_merge(['price' => $price->id], $tax_rates);
             } else {
+                if ('' === (string) $bump['plan']->stripe_id) {
+                    wp_send_json_error([ 'error' => esc_html__('This plan is not ready for checkout yet. Please contact the store.', 'publishpress-cart') ]);
+                }
                 $item_args = array_merge(['price' => $bump['plan']->stripe_id], $tax_rates);
             }
             $args['items'][] = $item_args;

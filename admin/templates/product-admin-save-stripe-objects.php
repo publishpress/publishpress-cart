@@ -102,9 +102,6 @@ foreach ($objects[ $pay_options_key ] as $key => $option) {
                         }
                     }
                 } catch (Exception $e) {
-                    if (ppcart_stripe_error_is_missing($e)) {
-                        ppcart_keep_stripe_id_for_other_mode($post_id, $_stripe_id, ppcart_stripe_price_key($option['option_id'], $plan['is_sale']));
-                    }
                     $plan_id = $this->create_plan($plan, $post_id, $stripe_product->id);
                     if ($plan_id) {
                         $objects[ $pay_options_key ][$key][$plan['field_name']] = $plan_id;

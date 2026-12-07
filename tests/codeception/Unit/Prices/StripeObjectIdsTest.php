@@ -94,9 +94,9 @@ class StripeObjectIdsTest extends Unit
     }
 
     /**
-     * @test-id UT-378
+     * @test-id UT-390
      */
-    public function test_UT_378_product_id_is_kept_per_mode(): void
+    public function test_UT_390_product_id_is_kept_per_mode(): void
     {
         ppcart_set_stripe_product_id(10, 'prod_test');
         $this->useMode('live');
@@ -109,9 +109,9 @@ class StripeObjectIdsTest extends Unit
     }
 
     /**
-     * @test-id UT-379
+     * @test-id UT-391
      */
-    public function test_UT_379_legacy_product_id_is_used_when_mode_is_unknown(): void
+    public function test_UT_391_legacy_product_id_is_used_when_mode_is_unknown(): void
     {
         $this->meta[10]['_ppcart_stripe_prod_id'] = 'prod_legacy';
 
@@ -121,9 +121,9 @@ class StripeObjectIdsTest extends Unit
     }
 
     /**
-     * @test-id UT-380
+     * @test-id UT-392
      */
-    public function test_UT_380_legacy_product_id_from_other_mode_is_not_used(): void
+    public function test_UT_392_legacy_product_id_from_other_mode_is_not_used(): void
     {
         $this->useMode('live');
         ppcart_set_stripe_product_id(10, 'prod_live');
@@ -133,9 +133,9 @@ class StripeObjectIdsTest extends Unit
     }
 
     /**
-     * @test-id UT-381
+     * @test-id UT-393
      */
-    public function test_UT_381_price_ids_are_kept_per_mode(): void
+    public function test_UT_393_price_ids_are_kept_per_mode(): void
     {
         ppcart_set_stripe_price_id(10, 'monthly', false, 'price_test');
         ppcart_set_stripe_price_id(10, 'monthly', true, 'price_test_sale');
@@ -154,9 +154,9 @@ class StripeObjectIdsTest extends Unit
     }
 
     /**
-     * @test-id UT-382
+     * @test-id UT-394
      */
-    public function test_UT_382_legacy_price_id_rules(): void
+    public function test_UT_394_legacy_price_id_rules(): void
     {
         $this->assertSame('price_legacy', ppcart_get_stripe_price_id(10, $this->recurringPlan('price_legacy')));
 
@@ -167,9 +167,9 @@ class StripeObjectIdsTest extends Unit
     }
 
     /**
-     * @test-id UT-383
+     * @test-id UT-395
      */
-    public function test_UT_383_one_time_plan_keeps_its_stored_value(): void
+    public function test_UT_395_one_time_plan_keeps_its_stored_value(): void
     {
         ppcart_set_stripe_price_id(10, 'single', false, 'price_old_recurring');
 
@@ -182,9 +182,9 @@ class StripeObjectIdsTest extends Unit
     }
 
     /**
-     * @test-id UT-384
+     * @test-id UT-396
      */
-    public function test_UT_384_price_saved_for_other_terms_is_not_used(): void
+    public function test_UT_396_price_saved_for_other_terms_is_not_used(): void
     {
         $this->useMode('live');
         $plan = $this->recurringPlan();
@@ -205,34 +205,34 @@ class StripeObjectIdsTest extends Unit
     }
 
     /**
-     * @test-id UT-385
+     * @test-id UT-397
      */
-    public function test_UT_385_first_switch_keeps_old_ids_for_the_other_mode(): void
+    public function test_UT_397_first_switch_keeps_the_old_product_but_not_the_old_price(): void
     {
         // Saved before the map existed, in Test.
         $this->meta[10]['_ppcart_stripe_prod_id'] = 'prod_test_old';
 
-        // First save in Live: Stripe can't find the old IDs there.
+        // First save in Live: Stripe can't find the old product there.
         $this->useMode('live');
         ppcart_keep_stripe_id_for_other_mode(10, 'prod_test_old');
-        ppcart_keep_stripe_id_for_other_mode(10, 'price_test_old', ppcart_stripe_price_key('monthly'));
         ppcart_set_stripe_product_id(10, 'prod_live_new');
-        ppcart_set_stripe_price_id(10, 'monthly', false, 'price_live_new');
+        ppcart_set_stripe_price_id(10, 'monthly', false, 'price_live_new', '', ppcart_stripe_price_terms($this->recurringPlan()));
 
         $this->useMode('test');
         $this->assertSame('prod_test_old', ppcart_get_stripe_product_id(10));
-        $this->assertSame('price_test_old', ppcart_get_stripe_price_id(10, $this->recurringPlan('price_live_new')));
+        // The old Test price's terms are unknown, so Test needs a save first.
+        $this->assertSame('', ppcart_get_stripe_price_id(10, $this->recurringPlan('price_live_new')));
 
-        // A known ID for either mode is never replaced.
+        // A known product for either mode is never replaced.
         $this->useMode('live');
         ppcart_keep_stripe_id_for_other_mode(10, 'prod_other');
         $this->assertSame('prod_test_old', ppcart_get_stripe_object_ids(10)['test']['product']);
     }
 
     /**
-     * @test-id UT-386
+     * @test-id UT-398
      */
-    public function test_UT_386_plan_lookup_uses_the_current_mode_price(): void
+    public function test_UT_398_plan_lookup_uses_the_current_mode_price(): void
     {
         $plan = $this->recurringPlan('price_live');
         $this->meta[10]['_ppcart_pay_options'] = [$plan];

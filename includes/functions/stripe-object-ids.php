@@ -258,19 +258,21 @@ function ppcart_stripe_error_is_missing($e)
 }
 
 /**
- * Keep an old-field ID that Stripe can't find in this mode as the other mode's ID.
+ * Keep an old-field product ID that Stripe can't find in this mode as the
+ * other mode's product ID.
  *
  * Products saved before the per-mode map have their IDs only in the old
  * fields. On the first save in the other mode, those IDs are missing there.
- * Recording them for the other mode keeps them when the save replaces the
- * old fields.
+ * Keeping the product ID lets a later save in the first mode reuse its Stripe
+ * product. Prices are not kept: their plan terms are unknown, so the first
+ * mode needs a save before checkout, which creates a price for the current
+ * terms.
  *
- * @param int         $post_id   Product post ID.
- * @param string      $id        Stripe product or price ID that is missing in this mode.
- * @param string|null $price_key Map price key, or null for the product ID.
+ * @param int    $post_id Product post ID.
+ * @param string $id      Stripe product ID that is missing in this mode.
  * @return void
  */
-function ppcart_keep_stripe_id_for_other_mode($post_id, $id, $price_key = null)
+function ppcart_keep_stripe_id_for_other_mode($post_id, $id)
 {
     $id = (string) $id;
     if ('' === $id) {
@@ -281,18 +283,11 @@ function ppcart_keep_stripe_id_for_other_mode($post_id, $id, $price_key = null)
     $other = ppcart_stripe_object_other_mode($mode);
     $map   = ppcart_get_stripe_object_ids($post_id);
 
-    if (null === $price_key) {
-        if ('' !== $map[ $mode ]['product'] || '' !== $map[ $other ]['product']) {
-            return;
-        }
-        $map[ $other ]['product'] = $id;
-    } else {
-        if (! empty($map[ $mode ]['prices'][ $price_key ]) || ! empty($map[ $other ]['prices'][ $price_key ])) {
-            return;
-        }
-        $map[ $other ]['prices'][ $price_key ] = $id;
+    if ('' !== $map[ $mode ]['product'] || '' !== $map[ $other ]['product']) {
+        return;
     }
 
+    $map[ $other ]['product'] = $id;
     ppcart_save_stripe_object_ids($post_id, $map);
 }
 
