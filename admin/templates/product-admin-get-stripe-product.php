@@ -38,7 +38,11 @@ if (!$this->stripe) {
             );
         }
         // Record the product for this mode, so a later save in the other mode keeps it.
-        if ($product->id !== ppcart_get_stripe_object_ids($post_id)[ppcart_stripe_object_mode()]['product']) {
+        // This also points the old field back at this mode's product.
+        if (
+            $product->id !== ppcart_get_stripe_object_ids($post_id)[ppcart_stripe_object_mode()]['product']
+            || $product->id !== (string) ppcart_get_post_meta($post_id, 'stripe_prod_id', true)
+        ) {
             ppcart_set_stripe_product_id($post_id, $product->id);
         }
 
