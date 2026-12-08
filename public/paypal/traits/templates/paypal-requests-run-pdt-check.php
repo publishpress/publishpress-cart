@@ -50,6 +50,10 @@ if (ppcart_order_is_shopping_cart($cart_order) && ! PPCart_Paypal::shopping_cart
 
 $subscription_id = false;
 
+if (empty($final_data['custom']) || ! $cart_order->id) {
+    return false;
+}
+
 // Read PublishPress Cart order/subscription IDs from custom meta.
 if (isset($final_data['custom'])) {
     $custom = urldecode($final_data['custom']);
@@ -63,14 +67,18 @@ if (isset($final_data['custom'])) {
         }
     } else {
         $custom = json_decode($custom);
-        $order_id = $custom->order_id;
+        $order_id = is_object($custom) ? ($custom->order_id ?? 0) : 0;
         if (isset($custom->subscription_id)) {
             $subscription_id = $custom->subscription_id;
         }
     }
 
-    if (!$cart_order || $cart_order->id != $order_id) {
-        $cart_order = new PPCart_Order($order_id);
+    if (! is_numeric($order_id) || (string) $cart_order->id !== (string) $order_id) {
+        return false;
+    }
+
+    if ($subscription_id && (! $sub || (string) $sub->id !== (string) $subscription_id)) {
+        return false;
     }
 
     if (ppcart_order_is_shopping_cart($cart_order) && ! PPCart_Paypal::shopping_cart_standard_matches($cart_order, $final_data)) {
@@ -103,7 +111,7 @@ if (!empty($final_data['payment_status'])) {
             $sub->store();
         }
 
-        return true;
+        return (int) $cart_order->id;
     }
 }
 
