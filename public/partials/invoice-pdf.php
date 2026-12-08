@@ -77,15 +77,16 @@ if ($order) {
             // Output the generated PDF to Browser
             $dompdf->stream($fileName, ["Attachment" => $download]);
         } else {
-            $upload_dir   = wp_upload_dir();
-            $invoicePath = $upload_dir['basedir'] . DIRECTORY_SEPARATOR . 'invoices' . DIRECTORY_SEPARATOR;
-            if (!is_dir($invoicePath)) {
-                wp_mkdir_p($invoicePath);
+            $invoicePath = ppcart_temporary_invoice_file();
+            if (! $invoicePath) {
+                return false;
             }
-            $invoicePath .= $fileName;
             $output = $dompdf->output();
-            // phpcs:ignore WordPressVIPMinimum.Functions.RestrictedFunctions.file_ops_file_put_contents -- Generated invoice is written to wp_upload_dir() for download/caching.
-            file_put_contents($invoicePath, $output);
+            // phpcs:ignore WordPressVIPMinimum.Functions.RestrictedFunctions.file_ops_file_put_contents -- Writes only to the private temporary invoice file.
+            if (false === file_put_contents($invoicePath, $output)) {
+                ppcart_temporary_invoice_file($invoicePath);
+                return false;
+            }
             return $invoicePath;
         }
     } catch (EXCEPTION $ex) {
