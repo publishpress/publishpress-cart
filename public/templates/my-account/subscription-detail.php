@@ -23,14 +23,10 @@ if (false !== $ppcart_plan && null !== $ppcart_plan && ppcart_current_user_can_v
     $subscription_order = (object) $sub->get_data();
 
     if (ppcart_is_subscription_post_type(get_post_type($subscription_post_id))) {
-        $is_cancellable = apply_filters('ppcart_is_sub_type_valid_for_cancel', $subscription_order->sub_installments == '-1', $subscription_order);
-        $cancellable_statuses = apply_filters('ppcart_valid_sub_statuses_for_cancel', ['trialing','active','paused'], $subscription_order);
         $update_statuses = apply_filters('ppcart_valid_sub_statuses_for_update', ['trialing','active','paused', 'past_due', 'unpaid', 'incomplete'], $subscription_order);
-        $show_cancel = ($is_cancellable && in_array($subscription_order->status, $cancellable_statuses) && !isset($subscription_order->cancel_request_date));
+        $show_cancel = PPCart_Subscription_Actions::customer_action_allowed($subscription_order, 'cancel');
 
-        $is_pausable = apply_filters('ppcart_is_sub_type_valid_for_pause_restart', $subscription_order->sub_installments == '-1', $subscription_order);
-        $pausable_statuses = apply_filters('ppcart_valid_sub_statuses_for_pause_restart', ['trialing','active','paused'], $subscription_order);
-        $show_pause = ($is_pausable && in_array($subscription_order->status, $pausable_statuses) && !isset($subscription_order->cancel_request_date));
+        $show_pause = PPCart_Subscription_Actions::customer_action_allowed($subscription_order, 'pause_restart');
 
         $product_id = $subscription_order->product_id;
         if (!is_numeric($subscription_order->sub_next_bill_date)) {
