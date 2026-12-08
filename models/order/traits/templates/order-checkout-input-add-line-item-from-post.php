@@ -24,6 +24,10 @@ foreach ($ppcart_product->custom_fields as $field) {
     $posted_custom_fields = $posted['ppcart_custom_fields'] ?? [];
     if ($field['field_type'] == 'quantity' && isset($field['qty_price']) && isset($posted_custom_fields[$field['field_id']]) && !empty($posted_custom_fields[$field['field_id']])) {
         $qty = intval($posted_custom_fields[$field['field_id']]);
+        if ($qty < 0) {
+            continue;
+        }
+
         $qty_price = $field['qty_price'] * $qty;
         $this->custom_prices[$field['field_id']] = $qty_price;
 
