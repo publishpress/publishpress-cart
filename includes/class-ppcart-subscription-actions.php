@@ -11,10 +11,26 @@ defined('ABSPATH') || exit;
 
 class PPCart_Subscription_Actions
 {
+    /** Determine whether account self-service is allowed for this record. */
+    public static function customer_action_allowed($order, $action)
+    {
+        if (! in_array($action, ['cancel', 'pause_restart'], true)) {
+            return false;
+        }
+
+        $order = (object) $order;
+        $eligible = apply_filters('ppcart_is_sub_type_valid_for_' . $action, '-1' === (string) ($order->sub_installments ?? ''), $order);
+        $statuses = apply_filters('ppcart_valid_sub_statuses_for_' . $action, ['trialing', 'active', 'paused'], $order);
+
+        return $eligible
+            && in_array($order->status ?? '', (array) $statuses, true)
+            && ! isset($order->cancel_request_date);
+    }
+
     /** @since 1.1.0 @param PPCart_Subscription $sub Subscription. @return bool */
     public static function permitted($sub)
     {
-        return current_user_can('manage_options') || (get_current_user_id() > 0
+        return current_user_can('manage_options') || ppcart_user_can('manage_orders') || (get_current_user_id() > 0
             && (int) $sub->user_account === get_current_user_id());
     }
 
@@ -30,6 +46,13 @@ class PPCart_Subscription_Actions
         $sub = new PPCart_Subscription($id);
         if (! self::permitted($sub)) {
             return new WP_Error('ppcart_subscription_forbidden', __('Permission denied.', 'publishpress-cart'));
+        }
+        if (
+            ! current_user_can('manage_options')
+            && ! ppcart_user_can('manage_orders')
+            && ! self::customer_action_allowed($sub->get_data(), 'pause_restart')
+        ) {
+            return new WP_Error('ppcart_subscription_forbidden', __('This subscription does not allow this account action.', 'publishpress-cart'));
         }
         if ('paused' === $type ? ! in_array($sub->status, ['active', 'trialing', 'past_due'], true) : 'paused' !== $sub->status) {
             return new WP_Error('ppcart_subscription_state', __('The subscription cannot make this transition.', 'publishpress-cart'));
