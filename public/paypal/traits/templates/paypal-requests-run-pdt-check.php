@@ -44,7 +44,7 @@ foreach ($response_array as $data) {
     }
 }
 
-if (ppcart_order_is_shopping_cart($cart_order) && ! PPCart_Paypal::shopping_cart_standard_matches($cart_order, $final_data)) {
+if (! PPCart_Paypal::standard_payment_matches($cart_order, $final_data)) {
     return false;
 }
 
