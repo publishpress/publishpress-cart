@@ -89,6 +89,26 @@ $ppcart_order = new PPCart_Order();
 $ppcart_order->load_from_post();
 $ppcart_order = apply_filters('ppcart_after_order_load_from_post', $ppcart_order);
 
+$has_main_item = false;
+foreach ((array) $ppcart_order->items as $item) {
+    if (isset($item['item_type']) && 'main' === $item['item_type']) {
+        $has_main_item = true;
+        break;
+    }
+}
+
+if (! is_object($ppcart_order->plan) || ! $has_main_item) {
+    $ppcart_debug_logger->log_event(
+        'checkout.hosted_session.failed',
+        'Hosted Checkout requires a resolved plan and a priced main product item.',
+        [
+            'product_id' => $ppcart_product_id,
+        ],
+        4
+    );
+    wp_send_json_error([ 'error' => __('Please select a valid payment plan and try again.', 'publishpress-cart') ]);
+}
+
 $ppcart_order->order_bumps = false;
 
 // stripe only fields
