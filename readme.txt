@@ -2,7 +2,7 @@
 Contributors: publishpress, andergmartins, rizaardiyanto, ojopaul, stevejburge
 Tags: ecommerce, shopping cart, digital products, memberships, subscriptions
 Requires at least: 6.7
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.2
 Stable tag: 1.3.1
 License: GPLv2 or later
