@@ -157,7 +157,7 @@ if ($ppcart_order->id && ppcart_get_post_meta($ppcart_order->id, 'paypal_onpage'
     exit();
 }
 
-if (ppcart_order_is_shopping_cart($ppcart_order) && (! $paypal_ipn_verified || ! PPCart_Paypal::shopping_cart_standard_matches($ppcart_order, $request_data))) {
+if (! $paypal_ipn_verified || ! PPCart_Paypal::standard_payment_matches($ppcart_order, $request_data)) {
     http_response_code(200);
     exit();
 }
@@ -176,7 +176,7 @@ if ($subscription_id) {
     // integrations can run. Otherwise, create a renewal.
     if ($sub->order_count() == 1 && $ppcart_order->status != 'paid') {
         $ppcart_debug_logger->log_debug('first payment failed/pending: ' . wp_json_encode([$ppcart_order->status, ($sub->order_count() == 1), ($ppcart_order->status === 'failed')]));
-    } elseif ($ppcart_order->transaction_id != ($request_data['txn_id'] ?? '')) {
+    } elseif ('subscr_payment' === ($request_data['txn_type'] ?? '') && $ppcart_order->transaction_id != ($request_data['txn_id'] ?? '')) {
         $ppcart_order = $sub->new_order();
     }
 }
@@ -269,7 +269,7 @@ if (($data['subscr_id'] || $data['txn_id']) && $paypal_ipn_verified) {
         // free trial start
         if ($data['txn_type'] == 'subscr_signup' || $data['txn_type'] == 'subscr_payment') {
             //set a txn_id for free trials
-            if (isset($request_data['amount1']) && floatval($request_data['amount1']) === 0.0) {
+            if ($data['txn_type'] === 'subscr_signup' && isset($request_data['amount1']) && floatval($request_data['amount1']) === 0.0) {
                 $data['txn_id'] = $data['subscr_id'];
                 $data['payment_status'] = 'paid';
             }
@@ -278,7 +278,6 @@ if (($data['subscr_id'] || $data['txn_id']) && $paypal_ipn_verified) {
 
     // update transaction ID
     $ppcart_order->transaction_id = $data['txn_id'];
-    $ppcart_order->amount = $data['payment_amount'];
     $ppcart_order->status = ($data['payment_status']) ? $data['payment_status'] : $ppcart_order->status;
     $ppcart_order->payment_status = $data['paypal_status'];
     $ppcart_order->paypal_payer_email = $data['payer_email'];

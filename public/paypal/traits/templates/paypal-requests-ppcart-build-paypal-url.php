@@ -100,6 +100,14 @@ $data['lc'] = !empty($order->country) ? $order->country : get_option('_ppcart_co
 // Build the query string from the data.
 $data = apply_filters('ppcart_paypal_payment_vars', $data, $order, $sub);
 
+update_post_meta($order->id, '_ppcart_paypal_standard_terms', [
+    'mode' => 'disable' === $enableSandbox ? 'live' : 'test',
+    'merchant' => (string) $business,
+    'currency' => strtoupper($ppcart_currency),
+    'amount' => $order->amount,
+    'renewal_amount' => ! empty($sub) ? $sub->sub_amount : null,
+]);
+
 $queryString = http_build_query($data);
 
 // Redirect to paypal IPN
