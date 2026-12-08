@@ -321,7 +321,7 @@ class ShoppingCartPaypalTest extends ShoppingCartTestCase
             $this->assertSame('pending-payment', (new \PPCart_Order($order->id))->status);
             $this->pdt[$key] = $good;
         }
-        $this->assertTrue($check());
+        $this->assertSame((int) $order->id, $check());
         $this->assertPaidOnce($order->id);
     }
 
