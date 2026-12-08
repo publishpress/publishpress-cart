@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.1\n"
+"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-11-19T14:02:15+00:00\n"
-"PO-Revision-Date: 2026-11-30 09:50+0000\n"
+"PO-Revision-Date: 2026-12-07 09:39+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: publishpress-cart\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -37,9 +37,9 @@ msgstr ""
 "értékesítésében."
 
 #: publishpress-cart.php:21
-#: admin/class-ppcart-welcome.php:81
 #: admin/partials/settings-page/tabs/topbar.php:9
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:115
+#: admin/welcome/shell.php:20
 #. Author of the plugin
 msgid "PublishPress"
 msgstr "PublishPress"
@@ -55,12 +55,12 @@ msgstr "https://publishpress.com/publishpress-cart/"
 #, php-format
 msgid "Pending Cancellation <span class=\"count\">(%s)</span>"
 msgid_plural "Pending Cancellation <span class=\"count\">(%s)</span>"
-msgstr[0] "Függőben lévő lemondás <span class=\"count\">(%s)</span>"
-msgstr[1] "Függőben lévő lemondások <span class=\"count\">(%s)</span>"
+msgstr[0] "Lemondásra váró előfizetés <span class=\"count\">(%s)</span>"
+msgstr[1] "Lemondásra váró előfizetések <span class=\"count\">(%s)</span>"
 
 #: admin/class-ppcart-admin-reports.php:89
 #: admin/class-ppcart-admin-reports.php:90
-#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/ppcart-admin-page-settings.php:155
 #: admin/reports/templates/admin-reports-page.php:43
 msgid "Reports"
 msgstr "Jelentések"
@@ -105,9 +105,9 @@ msgid ""
 "have them yet. New orders get their fees automatically. Nothing changes in "
 "Stripe."
 msgstr ""
-"A Stripe-feldolgozási díj és a nettó összeg lekérése azokhoz a "
-"Stripe-rendelésekhez, amelyeknél ezek még hiányoznak. Az új rendelések "
-"díjai automatikusan lekérésre kerülnek. A Stripe-ban semmi sem változik."
+"A Stripe-megrendelések Stripe-feldolgozási díjának és nettó összegének "
+"lekérése azokhoz, amelyeknél ezek még hiányoznak. Az új megrendelések díjai "
+"automatikusan megjelennek. A Stripe-ban semmi sem változik."
 
 #: admin/class-ppcart-admin-stripe-fees.php:36
 msgid "Fetch fees"
@@ -127,8 +127,8 @@ msgstr "Stripe-díjak lekérése"
 #, php-format
 msgid "%s Stripe order has no fee data."
 msgid_plural "%s Stripe orders have no fee data."
-msgstr[0] "%s Stripe-rendeléshez hiányzik a díjadat."
-msgstr[1] "%s Stripe-rendeléshez hiányoznak a díjadatok."
+msgstr[0] "%s Stripe-megrendelésnél hiányzik a díjadat."
+msgstr[1] "%s Stripe-megrendelésnél hiányoznak a díjadatok."
 
 #: admin/class-ppcart-admin-stripe-fees.php:81
 msgid "You are not allowed to fetch Stripe fees."
@@ -136,13 +136,14 @@ msgstr "Nincs jogosultsága Stripe-díjak lekéréséhez."
 
 #: admin/class-ppcart-admin-stripe-import.php:33
 msgid ""
-"Add Stripe subscriptions that are missing from Cart. Each one becomes a "
-"Cart subscription, and its paid invoices become orders. Nothing changes in "
-"Stripe, and integrations don't run."
+"Add Stripe subscriptions that are missing from Cart. Each one becomes a Cart "
+"subscription, and its paid invoices become orders. Nothing changes in Stripe, "
+"and integrations don't run."
 msgstr ""
-"Adja hozzá a Cartból hiányzó Stripe-előfizetéseket. Mindegyik "
-"Cart-előfizetéssé válik, a kifizetett számlái pedig rendelésekké. A "
-"Stripe-ban semmi sem változik, és az integrációk nem futnak le."
+"Adjon hozzá olyan Stripe-előfizetéseket, amelyek hiányoznak a Cartból. "
+"Mindegyik Cart-előfizetéssé válik, a kifizetett számláik pedig "
+"megrendelésekké. A Stripe-ban semmi sem változik, és az integrációk sem futnak "
+"le."
 
 #: admin/class-ppcart-admin-stripe-import.php:37
 msgid "Stripe subscription IDs"
@@ -152,7 +153,7 @@ msgstr "Stripe-előfizetés-azonosítók"
 #. translators: %d: maximum number of subscriptions
 #, php-format
 msgid "One per line, up to %d at a time."
-msgstr "Soronként egyet, egyszerre legfeljebb %d értéket."
+msgstr "Soronként egyet adjon meg, egyszerre legfeljebb %d darabot."
 
 #: admin/class-ppcart-admin-stripe-import.php:49
 #: admin/class-ppcart-admin-stripe-import.php:124
@@ -172,12 +173,12 @@ msgstr "Termék"
 
 #: admin/class-ppcart-admin-stripe-import.php:52
 msgid "Find it from the Stripe price"
-msgstr "A Stripe ár alapján kereshető meg"
+msgstr "Keresés a Stripe-áron alapul"
 
 #: admin/class-ppcart-admin-stripe-import.php:57
 msgid "Choose a product when no Cart product sells the subscription's Stripe price."
 msgstr ""
-"Válasszon terméket, ha egyetlen Cart-termék sem értékesíti az előfizetés "
+"Válasszon terméket, ha egyetlen Cart-termék sem kínálja az előfizetés "
 "Stripe-árát."
 
 #: admin/class-ppcart-admin-stripe-import.php:61
@@ -193,21 +194,21 @@ msgstr "Adjon meg legalább egy Stripe-előfizetés-azonosítót."
 #: admin/class-ppcart-admin-stripe-import.php:69
 msgid "Importing. This can take a minute for subscriptions with many payments."
 msgstr ""
-"Importálás folyamatban. Sok befizetéssel rendelkező előfizetések esetén ez "
-"eltarthat egy percig."
+"Importálás folyamatban. Sok fizetést tartalmazó előfizetéseknél ez egy percig "
+"is eltarthat."
 
 #: admin/class-ppcart-admin-stripe-import.php:70
 msgid "The import failed. Try again with fewer subscriptions."
-msgstr "Az importálás nem sikerült. Próbálja újra kevesebb előfizetéssel."
+msgstr "Az importálás nem sikerült. Próbálkozzon újra kevesebb előfizetéssel."
 
 #: admin/class-ppcart-admin-stripe-import.php:91
 msgid ""
-"Add a Stripe payment that has no invoice, such as a charge made in the "
-"Stripe Dashboard. Nothing changes in Stripe, and integrations don't run."
+"Add a Stripe payment that has no invoice, such as a charge made in the Stripe "
+"Dashboard. Nothing changes in Stripe, and integrations don't run."
 msgstr ""
-"Adjon hozzá egy számla nélküli Stripe-fizetést, például egy Stripe "
-"dashboardon végrehajtott terhelést. A Stripe-ban semmi sem változik, és az "
-"integrációk nem futnak le."
+"Adjon hozzá olyan Stripe-fizetést, amelyhez nem tartozik számla, például a "
+"Stripe Dashboardon végrehajtott terhelést. A Stripe-ban semmi sem változik, és "
+"az integrációk sem futnak le."
 
 #: admin/class-ppcart-admin-stripe-import.php:95
 msgid "Stripe payment ID"
@@ -220,11 +221,11 @@ msgstr "Hozzáadás mint"
 
 #: admin/class-ppcart-admin-stripe-import.php:107
 msgid "An order of a Cart subscription"
-msgstr "Egy Cart-előfizetés rendelése"
+msgstr "Egy Cart-előfizetés megrendelése"
 
 #: admin/class-ppcart-admin-stripe-import.php:111
 msgid "A one-time order of a product"
-msgstr "Egy termék egyszeri rendelése"
+msgstr "Egy termék egyszeri megrendelése"
 
 #: admin/class-ppcart-admin-stripe-import.php:117
 msgid "Subscription number"
@@ -259,7 +260,7 @@ msgstr "Adja meg a Cart-előfizetés számát, például: 1234."
 
 #: admin/class-ppcart-admin-stripe-import.php:145
 msgid "Importing the payment."
-msgstr "Fizetés importálása folyamatban."
+msgstr "A fizetés importálása folyamatban."
 
 #: admin/class-ppcart-admin-stripe-import.php:146
 msgid "The import failed. Try again."
@@ -273,11 +274,11 @@ msgstr "Nincs jogosultsága fizetések importálásához."
 #. translators: %d: subscription ID
 #, php-format
 msgid "Imported as an order of subscription #%d."
-msgstr "Importálva a #%d előfizetés rendelésként."
+msgstr "Importálva a #%d előfizetés megrendeléseként."
 
 #: admin/class-ppcart-admin-stripe-import.php:222
 msgid "Imported as a one-time order."
-msgstr "Importálva egyszeri rendelésként."
+msgstr "Importálva egyszeri megrendelésként."
 
 #: admin/class-ppcart-admin-stripe-import.php:254
 msgid "You are not allowed to import subscriptions."
@@ -288,8 +289,8 @@ msgstr "Nincs jogosultsága előfizetések importálásához."
 #, php-format
 msgid "Imported with %d order."
 msgid_plural "Imported with %d orders."
-msgstr[0] "Importálva %d rendeléssel."
-msgstr[1] "Importálva %d rendelésekkel."
+msgstr[0] "Importálva %d megrendeléssel."
+msgstr[1] "Importálva %d megrendeléssel."
 
 #: admin/class-ppcart-contacts-page.php:80
 #: admin/class-ppcart-contacts-page.php:81
@@ -339,9 +340,9 @@ msgstr "Dátum"
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:207
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:48
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:216
-#: admin/partials/ppcart-admin-page-settings.php:152
+#: admin/partials/ppcart-admin-page-settings.php:153
 #: admin/partials/settings-page/sections/email-notifications.php:10
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:53
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
 #: public/partials/csv-export.php:22
 #: public/partials/csv-export.php:141
 #: public/templates/functions/plan-coupon-fields.php:584
@@ -442,13 +443,13 @@ msgstr "Gyűjtemények"
 
 #: admin/class-ppcart-pro-menu-previews.php:11
 msgid ""
-"Collections combine multiple products in a single checkout. Add products to "
-"a collection and choose whether to use their existing prices or set custom "
+"Collections combine multiple products in a single checkout. Add products to a "
+"collection and choose whether to use their existing prices or set custom "
 "prices for the collection."
 msgstr ""
-"A gyűjtemények több terméket kombinálnak egyetlen pénztárban. Adjon "
-"termékeket egy gyűjteményhez, és válassza ki, hogy az meglévő árakat "
-"használja, vagy állítson be egyedi árakat a gyűjteményhez."
+"A gyűjtemények több terméket kombinálnak egyetlen pénztárban. Adjon termékeket "
+"egy gyűjteményhez, és válassza ki, hogy az meglévő árakat használja, vagy "
+"állítson be egyedi árakat a gyűjteményhez."
 
 #: admin/class-ppcart-pro-menu-previews.php:12
 msgid "Subscription upgrades"
@@ -456,9 +457,9 @@ msgstr "Előfizetés frissítések"
 
 #: admin/class-ppcart-pro-menu-previews.php:12
 msgid ""
-"Subscription upgrades let customers switch an existing subscription to "
-"another product or payment plan. Choose which products and payment plans "
-"are available for upgrades or downgrades."
+"Subscription upgrades let customers switch an existing subscription to another "
+"product or payment plan. Choose which products and payment plans are available "
+"for upgrades or downgrades."
 msgstr ""
 "Az előfizetés frissítések lehetővé teszik az ügyfelek számára, hogy egy "
 "meglévő előfizetést egy másik termékre vagy fizetési tervre váltsanak. "
@@ -471,12 +472,12 @@ msgstr "Kuponok"
 
 #: admin/class-ppcart-pro-menu-previews.php:13
 msgid ""
-"Offer customers discounts across products using coupon codes. Set the "
-"discount amount or percentage and choose when each coupon can be used."
+"Offer customers discounts across products using coupon codes. Set the discount "
+"amount or percentage and choose when each coupon can be used."
 msgstr ""
 "Ajánljon az ügyfeleknek kedvezményeket a termékek között kuponkódok "
-"használatával. Állítsa be a kedvezmény mértékét vagy százalékát, és "
-"válassza ki, hogy mikor használhatóak a kuponok."
+"használatával. Állítsa be a kedvezmény mértékét vagy százalékát, és válassza "
+"ki, hogy mikor használhatóak a kuponok."
 
 #: admin/class-ppcart-pro-menu-previews.php:14
 #: admin/partials/settings-page/tabs/shortcodes.php:159
@@ -521,68 +522,21 @@ msgstr "Állapot"
 msgid "Active"
 msgstr "Aktív"
 
-#: admin/class-ppcart-welcome.php:45
-#: admin/class-ppcart-welcome.php:91
+#: admin/class-ppcart-welcome.php:47
 msgid "Welcome to Cart"
 msgstr "Üdvözöljük a Kosárban"
 
-#: admin/class-ppcart-welcome.php:72
-#: admin/reports/templates/admin-reports-page.php:121
-#: includes/templates/post-types-create-custom-post-type.php:12
-msgid "Products"
-msgstr "Termékek"
+#: admin/class-ppcart-welcome.php:76
+msgid "Use the setup form to save this step."
+msgstr "A lépés mentéséhez használja a beállítási űrlapot."
 
-#: admin/class-ppcart-welcome.php:72
-msgid "Add a digital product and set its price."
-msgstr "Adjon hozzá egy digitális terméket, és állítsa be az árát."
+#: admin/class-ppcart-welcome.php:79
+msgid "You cannot manage store setup."
+msgstr "Nem kezelheti az áruház beállításait."
 
-#: admin/class-ppcart-welcome.php:73
-msgid "Payments"
-msgstr "Fizetések"
-
-#: admin/class-ppcart-welcome.php:73
-msgid "Choose how customers pay at checkout."
-msgstr "Válassza ki, hogyan fizetnek az ügyfelek a pénztárnál."
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Getting started guide"
-msgstr "Kezdő útmutató"
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Learn how to publish and share a checkout page."
-msgstr "Tanulja meg, hogyan lehet közzétenni és megosztani egy pénztári oldalt."
-
-#: admin/class-ppcart-welcome.php:83
-#: admin/partials/ppcart-admin-page-settings.php:24
-#: admin/partials/settings-page/tabs/shortcodes.php:37
-#: admin/settings/traits/options/shop-cart-fields.php:18
-#: public/templates/shopping-cart/mini-cart.php:17
-msgid "Cart"
-msgstr "Kosár"
-
-#: admin/class-ppcart-welcome.php:86
-msgid "Get support"
-msgstr "Támogatás kérése"
-
-#: admin/class-ppcart-welcome.php:92
-msgid "Start selling from your WordPress site"
-msgstr "Kezdje el az értékesítést a WordPress webhelyéről"
-
-#: admin/class-ppcart-welcome.php:93
-msgid ""
-"Create a product, set its price, and share its checkout page with your "
-"customers."
-msgstr ""
-"Hozzon létre egy terméket, állítsa be az árát, és ossza meg a pénztári "
-"oldalát az ügyfeleivel."
-
-#: admin/class-ppcart-welcome.php:95
-msgid "Create your first product"
-msgstr "Hozza létre első termékét"
-
-#: admin/class-ppcart-welcome.php:110
-msgid "Set up your store"
-msgstr "Állítsa be az áruházát"
+#: admin/class-ppcart-welcome.php:85
+msgid "This setup step cannot be saved."
+msgstr "Ez a beállítási lépés nem menthető."
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:49
 msgid "Studiocart custom tracking scripts are not available in PublishPress Cart."
@@ -596,9 +550,9 @@ msgid ""
 "Leftover tracking code on these products is kept in post meta for reference "
 "and is not executed."
 msgstr ""
-"Ezeket a strukturált Meta Pixel és Google Analytics események váltják fel. "
-"A termékekhez tartozó maradék nyomkövető kódot a bejegyzés meta adatai "
-"között tárolják referencia céljából, és nem hajtják végre."
+"Ezeket a strukturált Meta Pixel és Google Analytics események váltják fel. A "
+"termékekhez tartozó maradék nyomkövető kódot a bejegyzés meta adatai között "
+"tárolják referencia céljából, és nem hajtják végre."
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:51
 msgid "Affected products:"
@@ -752,11 +706,11 @@ msgstr[1] "%s meghiúsult; lásd az előfizetési naplóikat az okért."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:339
 msgid ""
-"Each run syncs a limited number of subscriptions. Select the rest and run "
-"it again to continue."
+"Each run syncs a limited number of subscriptions. Select the rest and run it "
+"again to continue."
 msgstr ""
-"Minden futtatás egy korlátozott számú előfizetést szinkronizál. Válaszd ki "
-"a többit, és futtasd újra a folytatáshoz."
+"Minden futtatás egy korlátozott számú előfizetést szinkronizál. Válaszd ki a "
+"többit, és futtasd újra a folytatáshoz."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:354
 #. translators: %s: number of orders synced.
@@ -771,24 +725,26 @@ msgstr[1] "%s rendelés szinkronizálva a Stripe-ból."
 #, php-format
 msgid "%s failed; see its order log for the reason."
 msgid_plural "%s failed; see their order logs for the reason."
-msgstr[0] "%s sikertelen; az okért tekintse meg a rendelés naplóját."
-msgstr[1] "%s sikertelen; az okért tekintse meg a rendelések naplóit."
+msgstr[0] "%s szinkronizálása nem sikerült; az okért tekintse meg a rendelési naplóját."
+msgstr[1] "%s szinkronizálása nem sikerült; az okért tekintse meg a rendelési naplóikat."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:379
 #. translators: %s: number of orders skipped.
 #, php-format
 msgid "%s skipped because it has no Stripe payment to sync from."
 msgid_plural "%s skipped because they have no Stripe payment to sync from."
-msgstr[0] "%s kihagyva, mert nincs hozzá szinkronizálható Stripe-fizetés."
-msgstr[1] "%s kihagyva, mert nincs hozzájuk szinkronizálható Stripe-fizetés."
+msgstr[0] "%s kihagyva, mert nincs hozzá Stripe-fizetés, amelyből szinkronizálni lehetne."
+msgstr[1] ""
+"%s kihagyva, mert nincs hozzájuk Stripe-fizetés, amelyből szinkronizálni "
+"lehetne."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:389
 msgid ""
-"Each run syncs a limited number of orders. Select the rest and run it again "
-"to continue."
+"Each run syncs a limited number of orders. Select the rest and run it again to "
+"continue."
 msgstr ""
-"Egy futtatás korlátozott számú rendelést szinkronizál. Jelölje ki a többit, "
-"és futtassa újra a folytatáshoz."
+"Egy futtatás csak korlátozott számú rendelést szinkronizál. Jelölje ki a "
+"többit, majd futtassa újra a folytatáshoz."
 
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:44
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:51
@@ -955,8 +911,8 @@ msgstr "Visszatérített termékek újra készletbe vétele"
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:168
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:169
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:87
-#: admin/partials/settings-page/sections/payment-method.php:268
-#: admin/partials/settings-page/tabs/panels.php:457
+#: admin/partials/settings-page/sections/payment-method.php:276
+#: admin/partials/settings-page/tabs/panels.php:458
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:74
 #: public/templates/my-account/subscription-detail.php:56
 #: public/templates/my-account/tabs/user-profile.php:92
@@ -1152,7 +1108,7 @@ msgstr "Számlázási cím"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:225
 #: admin/reports/templates/customer-report/page.php:258
 #: admin/traits/trait-ppcart-admin-profile.php:28
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:56
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:55
 #: public/partials/csv-export.php:142
 #: public/templates/my-account/tabs/user-profile.php:32
 #: public/templates/my-account/tabs/user-profile.php:33
@@ -1180,7 +1136,7 @@ msgstr "ÁFA szám"
 #: admin/controllers/order/templates/product-info-metabox.php:246
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:196
 #: admin/traits/trait-ppcart-admin-profile.php:22
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/templates/functions/payment-address.php:311
 #: public/templates/my-account/order-detail.php:35
 #: public/templates/my-account/tabs/user-profile.php:38
@@ -1201,7 +1157,7 @@ msgstr "Cím 2"
 #: admin/partials/ppcart-admin-page-settings-tax.php:25
 #: admin/traits/templates/admin-assets-tax-rate-templates.php:39
 #: admin/traits/trait-ppcart-admin-profile.php:24
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:145
 #: public/templates/my-account/tabs/user-profile.php:48
 #: public/templates/my-account/tabs/user-profile.php:49
@@ -1211,7 +1167,7 @@ msgstr "Város"
 #: admin/controllers/order/templates/product-info-metabox.php:258
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:208
 #: admin/traits/trait-ppcart-admin-profile.php:25
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:146
 #: public/templates/my-account/tabs/user-profile.php:53
 #: public/templates/my-account/tabs/user-profile.php:54
@@ -1232,7 +1188,7 @@ msgstr "Irányítószám"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:129
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:297
 #: admin/traits/trait-ppcart-admin-profile.php:27
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:148
 #: public/templates/functions/payment-address.php:300
 #: public/templates/my-account/tabs/user-profile.php:63
@@ -1269,7 +1225,7 @@ msgid "Order status"
 msgstr "Megrendelés állapota"
 
 #: admin/controllers/order/templates/product-info-metabox.php:297
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 #: public/templates/shopping-cart/summary.php:58
 msgid "Checkout"
 msgstr "Pénztár"
@@ -1348,7 +1304,10 @@ msgstr "Rendelési megjegyzések"
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:103
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-render.php:26
 #: admin/partials/ppcart-admin-page-settings.php:37
-#: admin/traits/trait-ppcart-admin-profile.php:32, fuzzy
+#: admin/traits/trait-ppcart-admin-profile.php:32
+#: admin/welcome/shell.php:14
+#: admin/welcome/shell.php:55, fuzzy
+#. translators: %s: plugin name.
 msgid "PublishPress Cart"
 msgstr "PublishPress Cart"
 
@@ -1360,7 +1319,7 @@ msgstr ""
 
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:126
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:164
-#: admin/settings/traits/options/core-settings.php:187
+#: admin/settings/traits/options/core-settings.php:175
 msgid "None"
 msgstr "Nincs"
 
@@ -1373,8 +1332,8 @@ msgstr "Nincs megjegyzés találva"
 #, php-format
 msgid "Partially Refunded <span class=\"count\">(%s)</span>"
 msgid_plural "Partially Refunded <span class=\"count\">(%s)</span>"
-msgstr[0] "Részben visszatérített rendelés <span class=\"count\">(%s)</span>"
-msgstr[1] "Részben visszatérített rendelések <span class=\"count\">(%s)</span>"
+msgstr[0] "Részben visszatérítve <span class=\"count\">(%s)</span>"
+msgstr[1] "Részleges visszatérítés <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:38
 #: public/templates/functions/plan-coupon-fields.php:525
@@ -1427,11 +1386,11 @@ msgstr "Lejárat dátuma: %s"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:141
 msgid ""
-"Refresh status and next bill date from Stripe, and import any invoices "
-"missing from the order history"
+"Refresh status and next bill date from Stripe, and import any invoices missing "
+"from the order history"
 msgstr ""
-"Frissítsd a státuszt és a következő számla dátumát a Stripe-ból, és "
-"importáld a rendelési előzményekből hiányzó számlákat"
+"Frissítsd a státuszt és a következő számla dátumát a Stripe-ból, és importáld "
+"a rendelési előzményekből hiányzó számlákat"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:161
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:33
@@ -1969,7 +1928,7 @@ msgid "Message"
 msgstr "Üzenet"
 
 #: admin/metaboxes/field-groups/message-fields.php:31
-#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:31
+#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:35
 #: public/templates/functions/checkout-core.php:389
 msgid "Thank you. We've received your order."
 msgstr "Köszönjük. Megkaptuk a rendelését."
@@ -2052,12 +2011,12 @@ msgstr "Értesítési címke"
 
 #: admin/metaboxes/field-groups/message-fields.php:158
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:30
-#: admin/settings/traits/options/core-settings.php:278
-#: admin/settings/traits/options/core-settings.php:336
-#: admin/settings/traits/options/core-settings.php:394
-#: admin/settings/traits/options/payment-fields.php:21
-#: admin/settings/traits/options/payment-fields.php:33
-#: admin/settings/traits/options/payment-fields.php:145
+#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:324
+#: admin/settings/traits/options/core-settings.php:382
+#: admin/settings/traits/options/payment-fields.php:29
+#: admin/settings/traits/options/payment-fields.php:41
+#: admin/settings/traits/options/payment-fields.php:153
 msgid "Enable"
 msgstr "Engedélyezés"
 
@@ -2106,13 +2065,13 @@ msgid "Bcc"
 msgstr "Bcc"
 
 #: admin/metaboxes/field-groups/message-fields.php:266
-#: admin/settings/traits/options/core-settings.php:288
-#: admin/settings/traits/options/core-settings.php:346
-#: admin/settings/traits/options/core-settings.php:414
-#: admin/settings/traits/options/core-settings.php:457
-#: admin/settings/traits/options/core-settings.php:500
-#: admin/settings/traits/options/core-settings.php:543
-#: admin/settings/traits/options/core-settings.php:586
+#: admin/settings/traits/options/core-settings.php:276
+#: admin/settings/traits/options/core-settings.php:334
+#: admin/settings/traits/options/core-settings.php:402
+#: admin/settings/traits/options/core-settings.php:445
+#: admin/settings/traits/options/core-settings.php:488
+#: admin/settings/traits/options/core-settings.php:531
+#: admin/settings/traits/options/core-settings.php:574
 msgid "Subject"
 msgstr "Tárgy"
 
@@ -2207,8 +2166,8 @@ msgid ""
 "settings > Pages."
 msgstr ""
 "Alapértelmezett: egy kötelező Általános Szerződési Feltételek jelölőnégyzet "
-"jelenik meg, amikor egy Általános Szerződési Feltételek URL be van állítva "
-"a Kosár beállítások > Oldalak alatt."
+"jelenik meg, amikor egy Általános Szerződési Feltételek URL be van állítva a "
+"Kosár beállítások > Oldalak alatt."
 
 #: admin/metaboxes/field-groups/sales-checkout-fields.php:42
 msgid "Show terms checkbox"
@@ -2224,15 +2183,15 @@ msgstr "Alapértelmezett beállítás használata"
 #: admin/partials/ppcart-admin-field-repeater.php:156
 #: admin/partials/settings-page/render-helpers.php:7
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:137
 msgid "Disabled"
 msgstr "Letiltva"
 
 #: admin/metaboxes/field-groups/sales-checkout-fields.php:55
 msgid ""
-"Default: a required Privacy checkbox shows when a Privacy Policy URL is set "
-"in Cart settings > Pages."
+"Default: a required Privacy checkbox shows when a Privacy Policy URL is set in "
+"Cart settings > Pages."
 msgstr ""
 "Alapértelmezett: egy kötelező Adatvédelmi jelölőnégyzet jelenik meg, amikor "
 "egy Adatvédelmi irányelvek URL be van állítva a Kosár beállítások > Oldalak "
@@ -2314,6 +2273,18 @@ msgstr "A normál ár áthúzva jelenik meg akció alatt."
 msgid "Show original price"
 msgstr "Eredeti ár megjelenítése"
 
+#: admin/metaboxes/field-groups/sales-payment-fields.php:17
+msgid "Stripe checkout experience"
+msgstr "Stripe-pénztárélmény"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:20
+msgid "Use store default"
+msgstr "Áruház alapértelmezésének használata"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:21
+msgid "Stripe-hosted page:"
+msgstr "Stripe által üzemeltetett oldal:"
+
 #: admin/metaboxes/field-groups/sales-plan-fields.php:10
 msgid "Hide the plan list at checkout."
 msgstr "Rejtse el a tervlistát a pénztárnál."
@@ -2366,8 +2337,8 @@ msgstr "Még nincs fizetési terv"
 #: admin/metaboxes/field-groups/sales-plan-fields.php:50
 msgid "Add a plan to set the price customers pay for this product."
 msgstr ""
-"Adjon hozzá egy tervet, hogy beállítsa az ügyfelek által fizetendő árat "
-"erre a termékre."
+"Adjon hozzá egy tervet, hogy beállítsa az ügyfelek által fizetendő árat erre a "
+"termékre."
 
 #: admin/metaboxes/field-groups/sales-plan-fields.php:60
 msgid "Billing"
@@ -2378,7 +2349,7 @@ msgid "Sale billing"
 msgstr "Akciós számlázás"
 
 #: admin/metaboxes/field-groups/sales-plan-fields.php:71
-#: admin/partials/ppcart-admin-page-settings.php:157
+#: admin/partials/ppcart-admin-page-settings.php:158
 #: admin/partials/settings-page/metadata.php:116
 msgid "Advanced"
 msgstr "Haladó"
@@ -2401,11 +2372,11 @@ msgstr "Hátralévő összeg"
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:13
 msgid ""
-"Used in links, shortcodes and plan rules. If you change it, existing links "
-"can break."
+"Used in links, shortcodes and plan rules. If you change it, existing links can "
+"break."
 msgstr ""
-"Linkekben, rövidkódokban és tervszabályokban használatos. Ha "
-"megváltoztatja, a meglévő linkek megsérülhetnek."
+"Linkekben, rövidkódokban és tervszabályokban használatos. Ha megváltoztatja, a "
+"meglévő linkek megsérülhetnek."
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:14
 msgid "Plan ID"
@@ -2434,12 +2405,12 @@ msgstr ""
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:66
 msgid ""
 "For example, enter annual and add ?ppcart-pay-plan=annual to the checkout "
-"link. Use letters, numbers, dashes or underscores. The slug must be unique "
-"for this product."
+"link. Use letters, numbers, dashes or underscores. The slug must be unique for "
+"this product."
 msgstr ""
 "Például, írja be az éveset, és adja hozzá a ?ppcart-pay-plan=annual-t a "
-"pénztár linkhez. Használjon betűket, számokat, kötőjeleket vagy "
-"aláhúzásokat. A slug-nak egyedinek kell lennie ehhez a termékhez."
+"pénztár linkhez. Használjon betűket, számokat, kötőjeleket vagy aláhúzásokat. "
+"A slug-nak egyedinek kell lennie ehhez a termékhez."
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:68
 msgid "Checkout link slug"
@@ -2467,12 +2438,10 @@ msgstr "Akciós pénztári címke"
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:93
 msgid "e.g. One payment of $50 (that's 50% off!)"
-msgstr "pl. Egy 50 dolláros egyszeri fizetés (ez 50% kedvezményt jelent!)"
+msgstr "pl. Egyszeri 50 dolláros fizetés (ez 50% kedvezmény!)"
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:131
-msgid ""
-"Used while the sale is on. Turn the sale on in the Sale card below the "
-"plans."
+msgid "Used while the sale is on. Turn the sale on in the Sale card below the plans."
 msgstr ""
 "Használatban az akció ideje alatt. Kapcsolja be az akciót az alábbi Terv "
 "kártyán."
@@ -2582,8 +2551,8 @@ msgid ""
 "Billing stops after this many payments. Otherwise it continues until the "
 "subscription is canceled."
 msgstr ""
-"A számlázás ezek után a kifizetések után leáll. Különben folytatódik, amíg "
-"a feliratkozás meg nem szűnik."
+"A számlázás ezek után a kifizetések után leáll. Különben folytatódik, amíg a "
+"feliratkozás meg nem szűnik."
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:267
 msgid "Number of payments"
@@ -2640,8 +2609,8 @@ msgstr "Hagyja üresen, hogy minden tervre fusson."
 #: admin/metaboxes/traits/templates/integration-fields/fields-01.php:47
 msgid "Run only when the order uses this payment plan or purchase type."
 msgstr ""
-"Csak akkor fusson, ha a rendelés ezt a fizetési tervet vagy vásárlási "
-"típust használja."
+"Csak akkor fusson, ha a rendelés ezt a fizetési tervet vagy vásárlási típust "
+"használja."
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-01.php:49
 msgid "Restrict by payment plan / purchase type"
@@ -2680,8 +2649,8 @@ msgstr "Mezőtérkép"
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-01.php:151
 msgid ""
-"Put each field pair on a separate line and use a colon (\":\") to separate "
-"the field key from the field value. For example: field_key:ppcart_field_id"
+"Put each field pair on a separate line and use a colon (\":\") to separate the "
+"field key from the field value. For example: field_key:ppcart_field_id"
 msgstr ""
 "Minden mezőpárt külön sorba helyezzen, és használjon kettőspontot (\":\") a "
 "mező kulcsának és a mező értékének elválasztására. Például: "
@@ -2731,13 +2700,13 @@ msgstr "ActiveCampaign címkék"
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-02.php:73
 msgid ""
-"Put each field pair on a separate line and use a colon (\":\") to separate "
-"the ActiveCampaign personalization tag from the field value. For example: "
+"Put each field pair on a separate line and use a colon (\":\") to separate the "
+"ActiveCampaign personalization tag from the field value. For example: "
 "%TAG%:ppcart_field_id"
 msgstr ""
-"Minden mezőpárt külön sorba helyezzen, és használjon kettőspontot (\":\") "
-"az ActiveCampaign személyre szabási címke és a mező értékének "
-"elválasztására. Például: %TAG%:ppcart_field_id"
+"Minden mezőpárt külön sorba helyezzen, és használjon kettőspontot (\":\") az "
+"ActiveCampaign személyre szabási címke és a mező értékének elválasztására. "
+"Például: %TAG%:ppcart_field_id"
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-02.php:89
 msgid "SendFox list"
@@ -2934,7 +2903,7 @@ msgstr "Növelje az eladásokat"
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:9
 #: admin/partials/ppcart-admin-page-settings.php:145
 #: admin/partials/settings-page/tabs/topbar.php:12
-#: admin/settings/traits/options/shop-cart-fields.php:9
+#: admin/settings/traits/options/shop-cart-fields.php:7
 msgid "General"
 msgstr "Általános"
 
@@ -2947,23 +2916,27 @@ msgid "Availability"
 msgstr "Elérhetőség"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:12
+msgid "Payments"
+msgstr "Fizetések"
+
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
 #: admin/partials/settings-page/tabs/shortcodes.php:9
-#: admin/settings/traits/options/shop-cart-fields.php:30
+#: admin/settings/traits/options/shop-cart-fields.php:31
 msgid "Checkout form"
 msgstr "Pénztári űrlap"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Confirmation"
 msgstr "Megerősítés"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
 msgid "Emails"
 msgstr "E-mailek"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
-#: admin/partials/ppcart-admin-page-settings.php:153
-#: admin/partials/settings-page/tabs/panels.php:71
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:16
+#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/settings-page/tabs/panels.php:72
 msgid "Integrations"
 msgstr "Integrációk"
 
@@ -2981,8 +2954,8 @@ msgstr "Email előnézet"
 #: admin/metaboxes/traits/templates/product-metabox-render-render-product-notification-modal.php:23
 msgid "This notification is currently disabled. Preview and test email still work."
 msgstr ""
-"Ez az értesítés jelenleg le van tiltva. Az előnézet és a teszt e-mail "
-"továbbra is működik."
+"Ez az értesítés jelenleg le van tiltva. Az előnézet és a teszt e-mail továbbra "
+"is működik."
 
 #: admin/metaboxes/traits/templates/product-metabox-render-render-product-notification-modal.php:32
 msgid "Send test to"
@@ -3002,9 +2975,9 @@ msgstr "Oldal fejléc"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:24
 msgid ""
-"Customize the header on the default Cart product page. For the split "
-"layout, set a featured image on the product to change the background. Edit "
-"custom block templates in the Site Editor."
+"Customize the header on the default Cart product page. For the split layout, "
+"set a featured image on the product to change the background. Edit custom "
+"block templates in the Site Editor."
 msgstr ""
 "Személyre szabja az alapértelmezett Kosár terméklapjának fejlécét. A "
 "megosztott elrendezéshez állítson be egy kiemelt képet a terméken, hogy "
@@ -3027,8 +3000,8 @@ msgstr "Akció"
 #: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:37
 msgid "Enter a sale price in each payment plan you want to discount."
 msgstr ""
-"Adjon meg egy akciós árat minden fizetési tervhez, amelyet "
-"kedvezményesíteni szeretne."
+"Adjon meg egy akciós árat minden fizetési tervhez, amelyet kedvezményesíteni "
+"szeretne."
 
 #: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:43
 msgid "Sales limits"
@@ -3050,43 +3023,43 @@ msgstr "Amikor a pénztár zárva van"
 msgid "Before it opens, after it ends, or when stock runs out."
 msgstr "Mielőtt megnyílik, miután véget ért, vagy amikor a készlet elfogy."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:60
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:65
 msgid "Form fields"
 msgstr "Űrlap mezők"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:64
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:69
 msgid "Button and checkboxes"
 msgstr "Gombok és jelölőnégyzetek"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:80
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:85
 msgid "Opt-in checkbox"
 msgstr "Opt-in jelölőnégyzet"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:81
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:86
 msgid "Ask for consent before customers join a mailing list."
 msgstr "Kérje a beleegyezést, mielőtt a vásárlók csatlakoznának a levelezőlistához."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:87
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
 msgid "Default emails"
 msgstr "Alapértelmezett e-mailek"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:88
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
 msgid "Turn an email off to skip it for this product only."
 msgstr "Kapcsolja ki az e-mailt, hogy ezt a terméket kihagyja."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:97
 msgid "Custom notifications"
 msgstr "Egyedi értesítések"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:98
 msgid "Send more emails when someone buys this product."
 msgstr "További e-mailek küldése, amikor valaki megvásárolja ezt a terméket."
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:18
 msgid ""
-"Use integrations to add customers to mailing lists or run actions in "
-"connected services when an order or subscription event occurs. Connect your "
-"services in Cart settings, then choose a service and trigger below."
+"Use integrations to add customers to mailing lists or run actions in connected "
+"services when an order or subscription event occurs. Connect your services in "
+"Cart settings, then choose a service and trigger below."
 msgstr ""
 "Használja az integrációkat, hogy vásárlókat adjon hozzá a levelezőlistákhoz "
 "vagy műveleteket hajtson végre a csatlakoztatott szolgáltatásokban, amikor "
@@ -3115,12 +3088,10 @@ msgid "No integrations yet"
 msgstr "Még nincs integráció"
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:35
-msgid ""
-"Add one to send customers to a mailing list or another service when they "
-"buy."
+msgid "Add one to send customers to a mailing list or another service when they buy."
 msgstr ""
-"Adjon hozzá egyet, hogy vásárlókat küldjön egy levelezőlistára vagy egy "
-"másik szolgáltatásra, amikor vásárolnak."
+"Adjon hozzá egyet, hogy vásárlókat küldjön egy levelezőlistára vagy egy másik "
+"szolgáltatásra, amikor vásárolnak."
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:44
 msgid "Refresh mailing lists"
@@ -3128,9 +3099,7 @@ msgstr "Levelezőlisták frissítése"
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:46
 msgid "Get new lists, groups and tags from your connected services."
-msgstr ""
-"Új listák, csoportok és címkék beszerzése a csatlakoztatott "
-"szolgáltatásokból."
+msgstr "Új listák, csoportok és címkék beszerzése a csatlakoztatott szolgáltatásokból."
 
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:13
 msgid "-- Select Membership Level --"
@@ -3153,7 +3122,7 @@ msgstr "Kiválasztás"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:107
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:156
-#: admin/settings/traits/options/core-settings.php:253
+#: admin/settings/traits/options/core-settings.php:241
 msgid "-- Select --"
 msgstr "-- Válasszon --"
 
@@ -3249,8 +3218,8 @@ msgid "Checkbox label"
 msgstr "Jelölőnégyzet címke"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:143
-#: admin/settings/traits/options/core-settings.php:309
-#: admin/settings/traits/options/core-settings.php:367
+#: admin/settings/traits/options/core-settings.php:297
+#: admin/settings/traits/options/core-settings.php:355
 msgid "Headline"
 msgstr "Cím"
 
@@ -3294,11 +3263,11 @@ msgstr "Oldalcím elrejtése"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:45
 msgid "Show in Shop Page"
-msgstr "Megjelenítés az üzlet oldalán"
+msgstr "Megjelenítés az Áruház oldalon"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:46
 msgid "List this product on the Shop page."
-msgstr "A termék megjelenítése az Üzlet oldalon."
+msgstr "A termék megjelenítése az Áruház oldalon."
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:58
 msgid "Header background color"
@@ -3402,10 +3371,10 @@ msgstr "El nem mentett változtatások"
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:88
 #: admin/partials/settings-page/sections/email-notifications.php:121
 #: admin/partials/settings-page/sections/email-notifications.php:122
-#: admin/partials/settings-page/sections/payment-method.php:269
+#: admin/partials/settings-page/sections/payment-method.php:277
 #: admin/partials/settings-page/tabs/form-actions.php:7
 #: admin/partials/settings-page/tabs/form-actions.php:8
-#: admin/partials/settings-page/tabs/panels.php:458
+#: admin/partials/settings-page/tabs/panels.php:459
 #: admin/partials/settings-page/tabs/savebar.php:12
 msgid "Save changes"
 msgstr "Változtatások mentése"
@@ -3449,9 +3418,7 @@ msgid "Custom Tax Rates"
 msgstr "Egyedi adómértékek"
 
 #: admin/partials/ppcart-admin-page-settings-tax.php:10
-msgid ""
-"Define country, state, postcode, and city-specific rates used during "
-"checkout."
+msgid "Define country, state, postcode, and city-specific rates used during checkout."
 msgstr ""
 "Határozza meg az országra, államra, irányítószámra és városra vonatkozó "
 "díjakat, amelyeket a pénztárnál használnak."
@@ -3518,6 +3485,14 @@ msgstr "CSV exportálása"
 msgid "Loading&hellip;"
 msgstr "Betöltés&hellip;"
 
+#: admin/partials/ppcart-admin-page-settings.php:24
+#: admin/partials/settings-page/tabs/shortcodes.php:37
+#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/welcome/shell.php:14
+#: public/templates/shopping-cart/mini-cart.php:17
+msgid "Cart"
+msgstr "Kosár"
+
 #: admin/partials/ppcart-admin-page-settings.php:42
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:176
 #. translators: %s: plugin title.
@@ -3546,7 +3521,7 @@ msgid "Stripe webhook log cleared."
 msgstr "A Stripe webhook napló kiürítve."
 
 #: admin/partials/ppcart-admin-page-settings.php:146
-#: admin/settings/traits/options/shop-cart-fields.php:15
+#: admin/welcome/class-ppcart-welcome-steps.php:20
 msgid "Pages"
 msgstr "Oldalak"
 
@@ -3559,30 +3534,34 @@ msgid "Payment Methods"
 msgstr "Fizetési módok"
 
 #: admin/partials/ppcart-admin-page-settings.php:149
-msgid "Shop & Cart"
-msgstr "Üzlet és kosár"
+msgid "Taxes"
+msgstr "Adók"
 
 #: admin/partials/ppcart-admin-page-settings.php:150
+msgid "Shop & Cart"
+msgstr "Áruház és kosár"
+
+#: admin/partials/ppcart-admin-page-settings.php:151
 msgid "Invoices"
 msgstr "Számlák"
 
-#: admin/partials/ppcart-admin-page-settings.php:151
+#: admin/partials/ppcart-admin-page-settings.php:152
 msgid "Downloads"
 msgstr "Letöltések"
 
-#: admin/partials/ppcart-admin-page-settings.php:155
+#: admin/partials/ppcart-admin-page-settings.php:156
 msgid "Debug"
 msgstr "Hibaelhárítás"
 
-#: admin/partials/ppcart-admin-page-settings.php:156
+#: admin/partials/ppcart-admin-page-settings.php:157
 msgid "Maintenance"
 msgstr "Karbantartás"
 
-#: admin/partials/ppcart-admin-page-settings.php:158
+#: admin/partials/ppcart-admin-page-settings.php:159
 msgid "Shortcodes"
 msgstr "Shortcode-ok"
 
-#: admin/partials/ppcart-admin-page-settings.php:173
+#: admin/partials/ppcart-admin-page-settings.php:174
 msgid "White Label"
 msgstr "Fehér címke"
 
@@ -3595,20 +3574,23 @@ msgid "Move down"
 msgstr "Lentebb léptetés"
 
 #: admin/partials/settings-page/metadata.php:9
-msgid ""
-"Turn the shopping cart on, choose its pages and set up the cart checkout "
-"form."
+msgid "Turn the shopping cart on and configure checkout and post-payment behavior."
 msgstr ""
-"Kapcsolja be a bevásárlókosarat, válassza ki az oldalait, és állítsa be a "
-"kosár pénztári űrlapját."
+"Kapcsolja be a bevásárlókosarat, és állítsa be a pénztár, valamint a fizetés "
+"utáni működés beállításait."
 
 #: admin/partials/settings-page/metadata.php:14
 msgid "Currency and pricing defaults for your store."
 msgstr "Valuta és árképzési alapértelmezések az üzlethez."
 
 #: admin/partials/settings-page/metadata.php:19
-msgid "Choose the customer account page and policy links."
-msgstr "Válassza ki az ügyfél fiókoldalt és a szabályzat linkjeit."
+msgid ""
+"Create or select your store pages and set your policy links. Click Save "
+"changes to assign a selected page."
+msgstr ""
+"Hozza létre vagy válassza ki az áruház oldalait, és állítsa be az irányelvekre "
+"mutató hivatkozásokat. A kiválasztott oldal hozzárendeléséhez kattintson a "
+"Módosítások mentése gombra."
 
 #: admin/partials/settings-page/metadata.php:24
 msgid "Set the company details and logo used across customer documents."
@@ -3665,28 +3647,26 @@ msgstr ""
 #: admin/partials/settings-page/metadata.php:74
 msgid "Operational tools including security encryption and credential migration."
 msgstr ""
-"Működési eszközök, beleértve a biztonsági titkosítást és a hitelesítési "
-"adatok migrálását."
+"Működési eszközök, beleértve a biztonsági titkosítást és a hitelesítési adatok "
+"migrálását."
 
 #: admin/partials/settings-page/metadata.php:79
 msgid "Configure store options that do not belong in the main setup tabs."
 msgstr ""
-"Állítsa be azokat a boltbeállításokat, amelyek nem tartoznak a fő "
-"beállítási lapokhoz."
+"Állítsa be azokat a boltbeállításokat, amelyek nem tartoznak a fő beállítási "
+"lapokhoz."
 
 #: admin/partials/settings-page/metadata.php:84
 msgid ""
-"Copy a shortcode into a Shortcode block or a page builder. Replace example "
-"IDs with your own."
+"Copy a shortcode into a Shortcode block or a page builder. Replace example IDs "
+"with your own."
 msgstr ""
-"Másoljon be egy shortcode-ot egy Shortcode blokkba vagy egy oldalkészítőbe. "
-"Cserélje le a példaazonosítókat a sajátjaira."
+"Másoljon egy shortcode-ot egy Shortcode-blokkba vagy egy oldalépítőbe. "
+"Cserélje le a példaként megadott azonosítókat a sajátjaira."
 
 #: admin/partials/settings-page/metadata.php:89
 msgid "Configure plugin branding, menu labels and white-label documentation links."
-msgstr ""
-"Plugin márka, menü címkék és fehér címkés dokumentációs linkek "
-"konfigurálása."
+msgstr "Plugin márka, menü címkék és fehér címkés dokumentációs linkek konfigurálása."
 
 #: admin/partials/settings-page/metadata.php:114
 msgid "Store"
@@ -3748,12 +3728,11 @@ msgstr "Facebook Hirdetési Események"
 
 #: admin/partials/settings-page/metadata.php:168
 msgid ""
-"Send Cart events to an existing Meta Pixel or enter a Pixel ID to load it "
-"on checkout and paid confirmation pages."
+"Send Cart events to an existing Meta Pixel or enter a Pixel ID to load it on "
+"checkout and paid confirmation pages."
 msgstr ""
-"Küldje el a Kosár eseményeket egy meglévő Meta Pixelhez, vagy adja meg a "
-"Pixel azonosítót, hogy betöltődjön a pénztári és a kifizetett megerősítő "
-"oldalakon."
+"Küldje el a Kosár eseményeket egy meglévő Meta Pixelhez, vagy adja meg a Pixel "
+"azonosítót, hogy betöltődjön a pénztári és a kifizetett megerősítő oldalakon."
 
 #: admin/partials/settings-page/metadata.php:176, fuzzy
 msgid "Google Analytics"
@@ -3766,8 +3745,8 @@ msgid ""
 "script."
 msgstr ""
 "Küldje el a Kosár eseményeket egy meglévő Google Analytics vagy Google Tag "
-"Manager telepítéshez. A PublishPress Cart nem telepíti vagy csatlakoztatja "
-"az analytics szkriptet."
+"Manager telepítéshez. A PublishPress Cart nem telepíti vagy csatlakoztatja az "
+"analytics szkriptet."
 
 #: admin/partials/settings-page/metadata.php:185, fuzzy
 msgid "Google reCAPTCHA"
@@ -4080,7 +4059,7 @@ msgid "Membership"
 msgstr "Tagság"
 
 #: admin/partials/settings-page/metadata.php:490
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:110
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:116
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:30
 msgid "Security"
 msgstr "Biztonság"
@@ -4091,7 +4070,7 @@ msgstr "Készítők"
 
 #: admin/partials/settings-page/metadata.php:496
 #: admin/reports/templates/admin-reports-page.php:371
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:34
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:40
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:56
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:176
 #: public/templates/functions/payment-address.php:74
@@ -4116,7 +4095,7 @@ msgid "Manage"
 msgstr "Kezelés"
 
 #: admin/partials/settings-page/metadata.php:503
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:35
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:41
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:57, fuzzy
 msgid "Stripe"
 msgstr "Stripe"
@@ -4131,7 +4110,7 @@ msgid "Accept credit cards and other payments securely via Stripe."
 msgstr "Kártyás és egyéb fizetések biztonságos elfogadása a Stripe-on keresztül."
 
 #: admin/partials/settings-page/metadata.php:511
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:36
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:42
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:58
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:173
 #: public/paypal/traits/trait-ppcart-paypal-settings.php:48
@@ -4201,7 +4180,7 @@ msgstr "Konfiguráld ezt az automatikus email értesítést."
 
 #: admin/partials/settings-page/render-helpers.php:8
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:136
 msgid "Enabled"
 msgstr "Engedélyezve"
@@ -4266,17 +4245,17 @@ msgid "Close payment method settings"
 msgstr "Fizetési mód beállítások bezárása"
 
 #: admin/partials/settings-page/sections/payment-method.php:194
-#: admin/settings/traits/options/payment-fields.php:54
+#: admin/settings/traits/options/payment-fields.php:62
 msgid "Test"
 msgstr "Teszt"
 
 #: admin/partials/settings-page/sections/payment-method.php:201
 #: admin/partials/settings-page/sections/payment-method.php:230
-#: admin/settings/traits/options/payment-fields.php:55
+#: admin/settings/traits/options/payment-fields.php:63
 msgid "Live"
 msgstr "Élő"
 
-#: admin/partials/settings-page/sections/payment-method.php:274
+#: admin/partials/settings-page/sections/payment-method.php:282
 #. translators: %s is the payment method name.
 #, php-format
 msgid "Save %s"
@@ -4290,103 +4269,103 @@ msgstr "Nem találja a szükséges integrációt?"
 msgid "Request an integration."
 msgstr "Kérjen egy integrációt."
 
-#: admin/partials/settings-page/tabs/panels.php:51
+#: admin/partials/settings-page/tabs/panels.php:52
 msgid "Payment methods"
 msgstr "Fizetési módok"
 
-#: admin/partials/settings-page/tabs/panels.php:60
 #: admin/partials/settings-page/tabs/panels.php:61
+#: admin/partials/settings-page/tabs/panels.php:62
 msgid "Search integrations"
 msgstr "Integrációk keresése"
 
-#: admin/partials/settings-page/tabs/panels.php:63
+#: admin/partials/settings-page/tabs/panels.php:64
 msgid "Integration categories"
 msgstr "Integrációs kategóriák"
 
-#: admin/partials/settings-page/tabs/panels.php:172
+#: admin/partials/settings-page/tabs/panels.php:173
 msgid "Log file:"
 msgstr "Naplófájl:"
 
-#: admin/partials/settings-page/tabs/panels.php:176
-#: admin/partials/settings-page/tabs/panels.php:190
+#: admin/partials/settings-page/tabs/panels.php:177
+#: admin/partials/settings-page/tabs/panels.php:191
 msgid "Size:"
 msgstr "Méret:"
 
-#: admin/partials/settings-page/tabs/panels.php:180
-#: admin/partials/settings-page/tabs/panels.php:194
+#: admin/partials/settings-page/tabs/panels.php:181
+#: admin/partials/settings-page/tabs/panels.php:195
 msgid "Last written:"
 msgstr "Utolsó írás:"
 
-#: admin/partials/settings-page/tabs/panels.php:186
+#: admin/partials/settings-page/tabs/panels.php:187
 msgid "Stripe webhook file:"
 msgstr "Stripe webhook fájl:"
 
-#: admin/partials/settings-page/tabs/panels.php:202
+#: admin/partials/settings-page/tabs/panels.php:203
 msgid "Debug log"
 msgstr "Hibakeresési napló"
 
-#: admin/partials/settings-page/tabs/panels.php:204
-#: admin/partials/settings-page/tabs/panels.php:225
+#: admin/partials/settings-page/tabs/panels.php:205
+#: admin/partials/settings-page/tabs/panels.php:226
 msgid "View log"
 msgstr "Napló megtekintése"
 
-#: admin/partials/settings-page/tabs/panels.php:205
-#: admin/partials/settings-page/tabs/panels.php:226
+#: admin/partials/settings-page/tabs/panels.php:206
+#: admin/partials/settings-page/tabs/panels.php:227
 msgid "Download"
 msgstr "Letöltés"
 
-#: admin/partials/settings-page/tabs/panels.php:206
-#: admin/partials/settings-page/tabs/panels.php:227
+#: admin/partials/settings-page/tabs/panels.php:207
+#: admin/partials/settings-page/tabs/panels.php:228
 msgid "Clear log"
 msgstr "Napló törlése"
 
-#: admin/partials/settings-page/tabs/panels.php:212
+#: admin/partials/settings-page/tabs/panels.php:213
 msgid "Showing the latest log entries."
 msgstr "A legfrissebb naplóbejegyzések megjelenítése."
 
-#: admin/partials/settings-page/tabs/panels.php:217
+#: admin/partials/settings-page/tabs/panels.php:218
 msgid "No debug log entries yet."
 msgstr "Még nincs hibakeresési naplóbejegyzés."
 
-#: admin/partials/settings-page/tabs/panels.php:223
+#: admin/partials/settings-page/tabs/panels.php:224
 msgid "Stripe webhook log"
 msgstr "Stripe webhook napló"
 
-#: admin/partials/settings-page/tabs/panels.php:234
+#: admin/partials/settings-page/tabs/panels.php:235
 msgid "No Stripe webhook log entries yet."
 msgstr "Még nincs Stripe webhook naplóbejegyzés."
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Configured"
 msgstr "Beállítva"
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Not configured"
 msgstr "Nincs beállítva"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin active"
 msgstr "Bővítmény aktív"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin inactive"
 msgstr "Bővítmény inaktív"
 
-#: admin/partials/settings-page/tabs/panels.php:397
+#: admin/partials/settings-page/tabs/panels.php:398
 msgid "Configure"
 msgstr "Konfigurálás"
 
-#: admin/partials/settings-page/tabs/panels.php:422
+#: admin/partials/settings-page/tabs/panels.php:423
 msgid "Close integration settings"
 msgstr "Integrációs beállítások bezárása"
 
-#: admin/partials/settings-page/tabs/panels.php:443
+#: admin/partials/settings-page/tabs/panels.php:444
 #. translators: %s is the integration name.
 #, php-format
 msgid "Learn more about %s"
 msgstr "Tudjon meg többet a(z) %s-ről"
 
-#: admin/partials/settings-page/tabs/panels.php:451
+#: admin/partials/settings-page/tabs/panels.php:452
 msgid "Configuration"
 msgstr "Konfiguráció"
 
@@ -4412,17 +4391,17 @@ msgid "Display a product checkout using its configured template."
 msgstr "Termékpénztár megjelenítése a beállított sablon használatával."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:23
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop"
-msgstr "Üzlet"
+msgstr "Áruház"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:25
 msgid ""
-"Put this on the Shop page. It lists the products that have Show in Shop "
-"Page turned on."
+"Put this on the Shop page. It lists the products that have Show in Shop Page "
+"turned on."
 msgstr ""
-"Helyezze el ezt az Üzlet oldalon. Azokat a termékeket listázza, amelyeknél "
-"be van kapcsolva a „Megjelenítés az üzlet oldalán” beállítás."
+"Helyezze el ezt az Áruház oldalon. Felsorolja azokat a termékeket, amelyeknél "
+"be van kapcsolva a „Megjelenítés az Áruház oldalon” beállítás."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:30
 msgid "Mini cart"
@@ -4433,7 +4412,7 @@ msgid ""
 "Put this in the site header. It shows a cart icon with the item count and "
 "opens the cart drawer."
 msgstr ""
-"Helyezze el ezt a webhely fejlécében. Megjelenít egy kosárikont a tételek "
+"Helyezze el ezt az oldal fejlécében. Megjelenít egy kosárikont a termékek "
 "számával, és megnyitja a kosárpanelt."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:39
@@ -4441,24 +4420,24 @@ msgid ""
 "Put this on the Cart page. It shows the items in the cart and the order "
 "summary."
 msgstr ""
-"Helyezze el ezt a Kosár oldalon. Megjeleníti a kosárban lévő tételeket és a "
+"Helyezze el ezt a Kosár oldalon. Megjeleníti a kosárban lévő termékeket és a "
 "rendelés összesítését."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:44
 msgid "Cart checkout"
-msgstr "Kosár pénztár"
+msgstr "Kosár fizetése"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:46
 msgid ""
 "Put this on the Checkout page. It shows the checkout form that pays for the "
 "whole cart."
 msgstr ""
-"Helyezze el ezt a Pénztár oldalon. Megjeleníti a teljes kosár kifizetésére "
-"szolgáló pénztári űrlapot."
+"Helyezd el ezt a Pénztár oldalon. Megjeleníti a teljes kosár kifizetéséhez "
+"szükséges űrlapot."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:53
 msgid "Display the receipt for the current order on the confirmation page."
-msgstr "Az aktuális rendelés nyugtájának megjelenítése a megerősítő oldalon."
+msgstr "Jelenítse meg az aktuális rendelés nyugtáját a visszaigazoló oldalon."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:58
 msgid "Account"
@@ -4466,15 +4445,15 @@ msgstr "Fiók"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:60
 msgid "Display the standard customer account page."
-msgstr "A szabványos ügyfélfiók-oldal megjelenítése."
+msgstr "Jelenítse meg a szokásos vásárlói fiókoldalt."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:65
 msgid "Account page builder"
-msgstr "Fiókoldal-készítő"
+msgstr "Fiókoldal-szerkesztő"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:67
 msgid "Display the account layout with navigation and its sections."
-msgstr "A fiókelrendezés megjelenítése a navigációval és annak szakaszaival."
+msgstr "Jelenítse meg a fiók elrendezését a navigációval és a szakaszaival együtt."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:72
 msgid "Account navigation"
@@ -4482,44 +4461,44 @@ msgstr "Fióknavigáció"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:74
 msgid "Display tab navigation and its account sections."
-msgstr "A lapfül-navigáció és a fiók szakaszainak megjelenítése."
+msgstr "Jelenítse meg a lapfüles navigációt és a fiók szakaszait."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:79
 msgid "Account tab"
-msgstr "Fiók lapfül"
+msgstr "Fióklap"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:81
 msgid ""
 "Display one account section. Use account-orders, account-subscriptions, "
 "account-payment-plans, account-profile, or account-downloads."
 msgstr ""
-"Egy fiókszakasz megjelenítése. Használja az account-orders, "
+"Jelenítse meg a fiók egyik szakaszát. Használja az account-orders, "
 "account-subscriptions, account-payment-plans, account-profile vagy "
-"account-downloads értéket."
+"account-downloads elemet."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:86
 msgid "Account orders"
-msgstr "Fiók rendelései"
+msgstr "Fiókrendelések"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:88
 msgid "Display the account orders section."
-msgstr "A fiók rendelései szakasz megjelenítése."
+msgstr "Jelenítse meg a fiók rendeléseinek szakaszát."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:93
 msgid "Account subscriptions"
-msgstr "Fiók előfizetései"
+msgstr "Fiók-előfizetések"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:95
 msgid "Display the account subscriptions section."
-msgstr "A fiók előfizetései szakasz megjelenítése."
+msgstr "Jelenítse meg a fiók előfizetéseinek szakaszát."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:100
 msgid "Account payment plans"
-msgstr "Fiók fizetési ütemezései"
+msgstr "Fiók fizetési tervei"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:102
 msgid "Display the account payment plans section."
-msgstr "A fiók fizetési ütemezései szakasz megjelenítése."
+msgstr "Jelenítse meg a fiók fizetési terveinek szakaszát."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:107
 msgid "Account profile"
@@ -4527,7 +4506,7 @@ msgstr "Fiókprofil"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:109
 msgid "Display the account profile section."
-msgstr "A fiókprofil szakasz megjelenítése."
+msgstr "Jelenítse meg a fiók profiljának szakaszát."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:114
 msgid "Account login"
@@ -4535,7 +4514,7 @@ msgstr "Fiókbejelentkezés"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:116
 msgid "Display the account login section."
-msgstr "A fiókbejelentkezés szakasz megjelenítése."
+msgstr "Jelenítse meg a fiók bejelentkezési szakaszát."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:121
 msgid "Account downloads"
@@ -4543,7 +4522,7 @@ msgstr "Fiókletöltések"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:123
 msgid "Display the account downloads section."
-msgstr "A fiókletöltések szakasz megjelenítése."
+msgstr "Jelenítse meg a fiók letöltéseinek szakaszát."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:128
 msgid "Account link"
@@ -4551,7 +4530,7 @@ msgstr "Fiókhivatkozás"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:130
 msgid "Link to the customer account page."
-msgstr "Hivatkozás az ügyfélfiók oldalára."
+msgstr "Hivatkozás a vásárlói fiók oldalára."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:135
 msgid "Order details"
@@ -4559,7 +4538,7 @@ msgstr "Rendelés részletei"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:137
 msgid "Display order details on the account page."
-msgstr "A rendelés részleteinek megjelenítése a fiók oldalon."
+msgstr "Jelenítse meg a rendelés részleteit a fiókoldalon."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:142
 msgid "Subscription details"
@@ -4567,7 +4546,7 @@ msgstr "Előfizetés részletei"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:144
 msgid "Display subscription details on the account page."
-msgstr "Az előfizetés részleteinek megjelenítése a fiók oldalon."
+msgstr "Jelenítse meg az előfizetés részleteit a fiókoldalon."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:149
 msgid "Order downloads"
@@ -4576,12 +4555,12 @@ msgstr "Rendelés letöltései"
 #: admin/partials/settings-page/tabs/shortcodes.php:151
 msgid "Display downloads for an order. Replace 123 with the order ID."
 msgstr ""
-"A rendeléshez tartozó letöltések megjelenítése. Cserélje le a 123-at a "
+"Jelenítse meg egy rendelés letöltéseit. Cserélje le a 123 értékét a "
 "rendelésazonosítóra."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:156
 msgid "Checkout and receipts"
-msgstr "Pénztár és nyugták"
+msgstr "Fizetés és nyugták"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:157
 msgid "Shop and cart"
@@ -4638,6 +4617,11 @@ msgstr "Összes termék"
 msgid "Filters by the order or subscription's primary product"
 msgstr "Szűrők a megrendelés vagy előfizetés alapterméke szerint"
 
+#: admin/reports/templates/admin-reports-page.php:121
+#: includes/templates/post-types-create-custom-post-type.php:12
+msgid "Products"
+msgstr "Termékek"
+
 #: admin/reports/templates/admin-reports-page.php:124
 #: admin/reports/templates/customer-report/page.php:83
 msgid "Apply"
@@ -4654,8 +4638,8 @@ msgstr "Rendelések exportálása"
 
 #: admin/reports/templates/admin-reports-page.php:130
 msgid ""
-"The product filter matches the primary product on each order or "
-"subscription, not bump or upsell line items."
+"The product filter matches the primary product on each order or subscription, "
+"not bump or upsell line items."
 msgstr ""
 "A termék szűrője megfelel az alapterméknek minden megrendelésnél vagy "
 "előfizetésnél, nem a kiegészítő vagy upsell tételnek."
@@ -4700,7 +4684,7 @@ msgstr "Plusz %s platformdíj"
 
 #: admin/reports/templates/admin-reports-page.php:423
 msgid "Processing fees on Stripe payments"
-msgstr "Stripe-fizetések feldolgozási díjai"
+msgstr "A Stripe-fizetések feldolgozási díjai"
 
 #: admin/reports/templates/admin-reports-page.php:426
 #: admin/reports/templates/customer-report/page.php:111
@@ -4770,11 +4754,11 @@ msgid_plural ""
 "%s Stripe orders in this period have no fee data yet, so the fee totals are "
 "incomplete."
 msgstr[0] ""
-"%s Stripe-rendelés díjadatai még nem érhetők el erre az időszakra, ezért a "
+"Ebben az időszakban még nincs díjadat a(z) %s Stripe-megrendeléshez, ezért a "
 "díjak összesítése nem teljes."
 msgstr[1] ""
-"%s Stripe-rendelés esetében még nem érhetők el a díjadatok erre az "
-"időszakra, ezért a díjak összesítése nem teljes."
+"Ebben az időszakban még nem áll rendelkezésre díjadat %s Stripe-megrendelés "
+"esetében, ezért a díjak összesítése hiányos."
 
 #: admin/reports/templates/admin-reports-page.php:499
 msgid "Revenue Trend"
@@ -4879,8 +4863,8 @@ msgstr "Nincsenek kapu tranzakciók ebben az időszakban"
 
 #: admin/reports/templates/admin-reports-page.php:649
 msgid ""
-"Paid transactions will be grouped by gateway here after checkout activity "
-"is recorded."
+"Paid transactions will be grouped by gateway here after checkout activity is "
+"recorded."
 msgstr ""
 "A kifizetett tranzakciók itt fognak csoportosulni kapu szerint, miután a "
 "pénztár tevékenységét rögzítik."
@@ -4983,8 +4967,8 @@ msgid ""
 "Recurring plans, status, collected revenue, and remaining payments for this "
 "customer."
 msgstr ""
-"Ismétlődő tervek, státusz, beszedett bevétel és fennmaradó kifizetések "
-"ennek az ügyfélnek."
+"Ismétlődő tervek, státusz, beszedett bevétel és fennmaradó kifizetések ennek "
+"az ügyfélnek."
 
 #: admin/reports/templates/customer-report/page.php:205
 msgid "Open Subscriptions List"
@@ -5015,9 +4999,7 @@ msgid "No subscriptions in this date range"
 msgstr "Nincsenek előfizetések ebben a dátumtartományban"
 
 #: admin/reports/templates/customer-report/page.php:239
-msgid ""
-"Try a broader date range or open the full subscriptions list for this "
-"customer."
+msgid "Try a broader date range or open the full subscriptions list for this customer."
 msgstr ""
 "Próbáljon meg szélesebb dátumtartományt használni, vagy nyissa meg a teljes "
 "előfizetési listát ennek az ügyfélnek."
@@ -5110,19 +5092,17 @@ msgstr "Nincs bevétel ebben az időszakban"
 
 #: admin/reports/traits/templates/reports-render-render-revenue-chart.php:18
 msgid ""
-"Paid orders will appear in this chart after checkout activity is recorded "
-"for the selected date range."
+"Paid orders will appear in this chart after checkout activity is recorded for "
+"the selected date range."
 msgstr ""
 "A kifizetett rendelések akkor jelennek meg ezen a diagramon, ha a pénztári "
 "tevékenység rögzítve van a kiválasztott időszakban."
 
 #: admin/reports/traits/templates/reports-render-render-revenue-chart.php:58
-msgid ""
-"Revenue trend chart. The revenue data table after the chart lists each "
-"period."
+msgid "Revenue trend chart. The revenue data table after the chart lists each period."
 msgstr ""
-"Bevételi trenddiagram. A diagram után a bevételi adatokat tartalmazó "
-"táblázat listázza az egyes időszakokat."
+"Bevételi trenddiagram. A diagram után a bevételi adatokat tartalmazó táblázat "
+"listázza az egyes időszakokat."
 
 #: admin/reports/traits/templates/reports-render-render-revenue-chart.php:84
 msgid "Show data table"
@@ -5162,21 +5142,21 @@ msgstr "PayPal webhook regisztrálva a %1$s módban a %2$s címen."
 #. translators: 1: live or sandbox, 2: PayPal error, 3: webhook URL, 4: event names.
 #, php-format
 msgid ""
-"PayPal refused the webhook for %1$s mode: %2$s. Add it yourself in your "
-"PayPal app (Developer Dashboard, your app, Webhooks) with the URL %3$s and "
-"these events: %4$s. Until then, the hourly check completes payments."
+"PayPal refused the webhook for %1$s mode: %2$s. Add it yourself in your PayPal "
+"app (Developer Dashboard, your app, Webhooks) with the URL %3$s and these "
+"events: %4$s. Until then, the hourly check completes payments."
 msgstr ""
 "A PayPal elutasította a webhookot a %1$s módban: %2$s. Adja hozzá saját "
-"magának a PayPal alkalmazásában (Fejlesztői irányítópult, az ön "
-"alkalmazása, Webhookok) a %3$s URL-lel és ezekkel az eseményekkel: %4$s. "
-"Addig is, a óránkénti ellenőrzés befejezi a kifizetéseket."
+"magának a PayPal alkalmazásában (Fejlesztői irányítópult, az ön alkalmazása, "
+"Webhookok) a %3$s URL-lel és ezekkel az eseményekkel: %4$s. Addig is, a "
+"óránkénti ellenőrzés befejezi a kifizetéseket."
 
 #: admin/settings/class-ppcart-admin-paypal-webhook.php:169
 #. translators: %s: webhook URL.
 #, php-format
 msgid ""
-"The PayPal webhook is registered when you save with Client ID and Secret "
-"set. URL: %s"
+"The PayPal webhook is registered when you save with Client ID and Secret set. "
+"URL: %s"
 msgstr ""
 "A PayPal webhook akkor van regisztrálva, amikor menti az Ügyfélazonosító és "
 "Titkos kulcs beállításával. URL: %s"
@@ -5191,26 +5171,28 @@ msgstr "A PayPal nem volt elérhető."
 msgid "HTTP %d"
 msgstr "HTTP %d"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:16
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:15
 msgid "Use the Create missing pages button to create pages."
 msgstr "Az oldalak létrehozásához használja a Hiányzó oldalak létrehozása gombot."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:19
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:18
 msgid "You cannot create shop pages."
 msgstr "Nem hozhat létre webáruházi oldalakat."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:23
-msgid "Shop, Cart and Checkout pages are ready."
-msgstr "A Webáruház, Kosár és Pénztár oldalak készen állnak."
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:22
+msgid "Shop, Cart, Checkout, My Account, and Confirmation pages are ready."
+msgstr ""
+"Az Üzlet, a Kosár, a Pénztár, a Fiókom és a Visszaigazolás oldalak készen "
+"állnak."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:44
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:43
 #. translators: %s: page title.
 #, php-format
-msgid "The page \"%s\" was empty, so its Shop & Cart block was added."
-msgstr "A(z) \"%s\" oldal üres volt, ezért hozzáadtuk a Webáruház és kosár blokkot."
+msgid "The page \"%s\" was empty, so its Cart content was added."
+msgstr "A(z) „%s” oldal üres volt, ezért hozzáadtuk a Kosár tartalmát."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:53
-#: admin/settings/traits/options/shop-cart-fields.php:20
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:52
+#: admin/settings/traits/options/shop-cart-fields.php:21
 msgid "Create missing pages"
 msgstr "Hiányzó oldalak létrehozása"
 
@@ -5218,8 +5200,8 @@ msgstr "Hiányzó oldalak létrehozása"
 #. translators: %s: the Stripe permission name, wrapped in strong tags.
 #, php-format
 msgid ""
-"Stripe needs a temporary restricted key with %s. We use it once, install "
-"the endpoint, and never store it."
+"Stripe needs a temporary restricted key with %s. We use it once, install the "
+"endpoint, and never store it."
 msgstr ""
 "A Stripe-nek ideiglenesen korlátozott kulcsra van szüksége %s. Egyszer "
 "használjuk, telepítjük a végpontot, és soha nem tároljuk."
@@ -5284,12 +5266,10 @@ msgid "Some events are missing, so parts of your store will not update."
 msgstr "Néhány esemény hiányzik, így az üzleted egyes részei nem frissülnek."
 
 #: admin/settings/templates/stripe-webhook-settings-get-webhook-state.php:103
-msgid ""
-"This account does not let us re-check the endpoint, so no live status is "
-"shown."
+msgid "This account does not let us re-check the endpoint, so no live status is shown."
 msgstr ""
-"Ez a fiók nem engedi újraellenőrizni a végpontot, így élő állapot nem "
-"jelenik meg."
+"Ez a fiók nem engedi újraellenőrizni a végpontot, így élő állapot nem jelenik "
+"meg."
 
 #: admin/settings/templates/stripe-webhook-settings-get-webhook-state.php:115
 #. translators: %s: error message from Stripe.
@@ -5307,13 +5287,13 @@ msgid ""
 "restricted key that starts with rk_, or a secret key that starts with sk_."
 msgstr ""
 "Ez a kulcs nem tűnik Stripe kulcsnak a kiválasztott módhoz. Másolj egy "
-"korlátozott kulcsot, amely rk_ -val kezdődik, vagy egy titkos kulcsot, "
-"amely sk_ -val kezdődik."
+"korlátozott kulcsot, amely rk_ -val kezdődik, vagy egy titkos kulcsot, amely "
+"sk_ -val kezdődik."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:44
 msgid ""
-"Webhook is active and the signing secret is saved. The key you pasted was "
-"not stored, so you can delete it in Stripe now."
+"Webhook is active and the signing secret is saved. The key you pasted was not "
+"stored, so you can delete it in Stripe now."
 msgstr ""
 "A webhook aktív, és az aláíró titok elmentve. A beillesztett kulcsot nem "
 "tároltuk, így most törölheted a Stripe-ban."
@@ -5323,15 +5303,15 @@ msgid ""
 "Webhook events were updated. The key you pasted was not stored, so you can "
 "delete it in Stripe now."
 msgstr ""
-"A webhook események frissítve lettek. A beillesztett kulcsot nem tároltuk, "
-"így most törölheted a Stripe-ban."
+"A webhook események frissítve lettek. A beillesztett kulcsot nem tároltuk, így "
+"most törölheted a Stripe-ban."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:56
 #: admin/settings/templates/stripe-webhook-settings-maybe-handle-stripe-webhook-setup.php:47
 msgid ""
 "That webhook endpoint already existed, so Stripe did not return a signing "
-"secret. Open the endpoint in your Stripe Dashboard, copy the signing "
-"secret, and paste it below."
+"secret. Open the endpoint in your Stripe Dashboard, copy the signing secret, "
+"and paste it below."
 msgstr ""
 "Ez a webhook végpont már létezett, így a Stripe nem adott vissza aláíró "
 "titkot. Nyisd meg a végpontot a Stripe irányítópultodon, másold az aláíró "
@@ -5347,8 +5327,8 @@ msgstr ""
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:77
 msgid ""
-"Signing secret saved. Send a test event from Stripe to confirm that your "
-"site accepts it."
+"Signing secret saved. Send a test event from Stripe to confirm that your site "
+"accepts it."
 msgstr ""
 "Aláíró titok elmentve. Küldj egy teszt eseményt a Stripe-ból, hogy "
 "megerősítsd, hogy a webhelyed elfogadja azt."
@@ -5360,8 +5340,8 @@ msgstr "Illesztd be a Stripe kulcsot vagy az aláíró titkot, mielőtt mentené
 #: admin/settings/templates/stripe-webhook-settings-maybe-handle-stripe-webhook-setup.php:30
 msgid ""
 "This connected account cannot update webhooks automatically. Paste a "
-"restricted key with Webhook endpoints: Write, or create the endpoint in "
-"Stripe yourself."
+"restricted key with Webhook endpoints: Write, or create the endpoint in Stripe "
+"yourself."
 msgstr ""
 "Ez a csatlakoztatott fiók nem tudja automatikusan frissíteni a webhookokat. "
 "Illesztd be a korlátozott kulcsot a Webhook végpontok: Írás-hoz, vagy hozz "
@@ -5373,15 +5353,13 @@ msgstr "A Stripe webhook konfigurálva van a kiválasztott módban."
 
 #: admin/settings/templates/stripe-webhook-settings-sync-stripe-webhook-for-mode.php:9
 msgid "Cannot configure webhooks without a Stripe secret key for the active mode."
-msgstr ""
-"Nem lehet webhookokat konfigurálni aktív módban a Stripe titkos kulcsa "
-"nélkül."
+msgstr "Nem lehet webhookokat konfigurálni aktív módban a Stripe titkos kulcsa nélkül."
 
 #: admin/settings/templates/stripe-webhook-settings-sync-stripe-webhook-for-mode.php:14
 msgid ""
-"Stripe cannot reach local-only webhook URLs (like .test/.local). Use a "
-"public tunnel URL for webhook testing, or use Stripe CLI forwarding while "
-"testing locally."
+"Stripe cannot reach local-only webhook URLs (like .test/.local). Use a public "
+"tunnel URL for webhook testing, or use Stripe CLI forwarding while testing "
+"locally."
 msgstr ""
 "A Stripe nem tudja elérni a helyi webhook URL-eket (mint .test/.local). "
 "Használjon nyilvános alagút URL-t a webhook teszteléséhez, vagy használja a "
@@ -5392,248 +5370,243 @@ msgid ""
 "This connected account token cannot manage webhooks automatically. Please "
 "create the webhook manually in Stripe dashboard for the active mode."
 msgstr ""
-"Ez a csatlakoztatott fiók token nem tudja automatikusan kezelni a "
-"webhookokat. Kérjük, manuálisan hozzon létre webhookot a Stripe dashboardon "
-"az aktív módban."
+"Ez a csatlakoztatott fiók token nem tudja automatikusan kezelni a webhookokat. "
+"Kérjük, manuálisan hozzon létre webhookot a Stripe dashboardon az aktív módban."
 
-#: admin/settings/traits/options/core-settings.php:11
+#: admin/settings/traits/options/core-settings.php:9
 msgid "Currency"
 msgstr "Valuta"
 
-#: admin/settings/traits/options/core-settings.php:21
+#: admin/settings/traits/options/core-settings.php:19
 msgid "Default Country"
 msgstr "Alapértelmezett ország"
 
-#: admin/settings/traits/options/core-settings.php:31
+#: admin/settings/traits/options/core-settings.php:29
 msgid "Currency Position"
 msgstr "Valuta pozíció"
 
-#: admin/settings/traits/options/core-settings.php:41
+#: admin/settings/traits/options/core-settings.php:39
 msgid "Thousand Separator"
 msgstr "Ezres elválasztó"
 
-#: admin/settings/traits/options/core-settings.php:52
+#: admin/settings/traits/options/core-settings.php:50
 msgid "Decimal Separator"
 msgstr "Tizedes elválasztó"
 
-#: admin/settings/traits/options/core-settings.php:63
+#: admin/settings/traits/options/core-settings.php:61
 msgid "Number of Decimals"
 msgstr "Tizedesjegyek száma"
 
-#: admin/settings/traits/options/core-settings.php:69
+#: admin/settings/traits/options/core-settings.php:67
 msgid "The number of decimal points shown in prices."
 msgstr "A megjelenített tizedes pontok száma az árakban."
 
-#: admin/settings/traits/options/core-settings.php:74
-msgid "My Account Page"
-msgstr "Fiókom oldal"
-
-#: admin/settings/traits/options/core-settings.php:84
+#: admin/settings/traits/options/core-settings.php:72
 msgid "Hide free orders in My Account"
 msgstr "Ingyenes rendeléseket elrejteni a Fiókomban"
 
-#: admin/settings/traits/options/core-settings.php:89
+#: admin/settings/traits/options/core-settings.php:77
 msgid "Turn on to hide free orders from the \"Orders\" tab in My Account"
 msgstr ""
 "Kapcsolja be az ingyenes rendeléseket elrejteni a \"Rendelések\" lapon a "
 "Fiókomban"
 
-#: admin/settings/traits/options/core-settings.php:94
+#: admin/settings/traits/options/core-settings.php:82
 msgid "When the buyer's email already has an account"
 msgstr "Ha a vásárló e-mail-címéhez már tartozik fiók"
 
-#: admin/settings/traits/options/core-settings.php:100
+#: admin/settings/traits/options/core-settings.php:88
 msgid "Do nothing"
 msgstr "Ne tegyen semmit"
 
-#: admin/settings/traits/options/core-settings.php:101
+#: admin/settings/traits/options/core-settings.php:89
 msgid "Ask the buyer to log in or reset their password"
 msgstr "Kérje meg a vásárlót, hogy jelentkezzen be, vagy állítsa vissza a jelszavát"
 
-#: admin/settings/traits/options/core-settings.php:103
+#: admin/settings/traits/options/core-settings.php:91
 msgid ""
 "Applies to products that create or update a user account. The checkout then "
 "tells visitors whether an email is registered on this site."
 msgstr ""
-"Azokra a termékekre vonatkozik, amelyek felhasználói fiókot hoznak létre "
-"vagy frissítenek. A fizetési folyamat ekkor tájékoztatja a látogatókat "
-"arról, hogy az e-mail-cím regisztrálva van-e ezen az oldalon."
+"Azokra a termékekre vonatkozik, amelyek felhasználói fiókot hoznak létre vagy "
+"frissítenek. A fizetési folyamat ekkor tájékoztatja a látogatókat arról, hogy "
+"az e-mail-cím regisztrálva van-e ezen az oldalon."
 
-#: admin/settings/traits/options/core-settings.php:108
+#: admin/settings/traits/options/core-settings.php:96
 msgid "Terms and Conditions URL"
 msgstr "Felhasználási feltételek URL"
 
-#: admin/settings/traits/options/core-settings.php:118
+#: admin/settings/traits/options/core-settings.php:106
 msgid "Privacy Policy URL"
 msgstr "Adatvédelmi irányelvek URL"
 
-#: admin/settings/traits/options/core-settings.php:128
+#: admin/settings/traits/options/core-settings.php:116
 #: public/templates/functions/plan-coupon-fields.php:590
 msgid "Company Name"
 msgstr "Cégnév"
 
-#: admin/settings/traits/options/core-settings.php:138
+#: admin/settings/traits/options/core-settings.php:126
 msgid "Company Address"
 msgstr "Cégcím"
 
-#: admin/settings/traits/options/core-settings.php:148
+#: admin/settings/traits/options/core-settings.php:136
 msgid "Logo Image"
 msgstr "Logó kép"
 
-#: admin/settings/traits/options/core-settings.php:155
+#: admin/settings/traits/options/core-settings.php:143
 msgid "Remove Image"
 msgstr "Kép eltávolítása"
 
-#: admin/settings/traits/options/core-settings.php:156
+#: admin/settings/traits/options/core-settings.php:144
 msgid "Set Image"
 msgstr "Kép beállítása"
 
-#: admin/settings/traits/options/core-settings.php:161
+#: admin/settings/traits/options/core-settings.php:149
 msgid "Enable product duplicate action"
 msgstr "Termék másolat művelet engedélyezése"
 
-#: admin/settings/traits/options/core-settings.php:165
+#: admin/settings/traits/options/core-settings.php:153
 msgid "Show the Duplicate row action for products in wp-admin."
 msgstr "Másolat sor művelet megjelenítése a termékeknél a wp-adminban."
 
-#: admin/settings/traits/options/core-settings.php:172
+#: admin/settings/traits/options/core-settings.php:160
 msgid "Email reports and confirmations to"
 msgstr "Email jelentések és megerősítések a"
 
-#: admin/settings/traits/options/core-settings.php:175, fuzzy
+#: admin/settings/traits/options/core-settings.php:163, fuzzy
 msgid "admin@example.com, another@example.com"
 msgstr "admin@example.com, another@example.com"
 
-#: admin/settings/traits/options/core-settings.php:176
+#: admin/settings/traits/options/core-settings.php:164
 msgid "Recipients for sales reports and order confirmations. Comma-separated."
 msgstr ""
 "Címzettek az értékesítési jelentésekhez és rendelési megerősítésekhez. "
 "Vesszővel elválasztva."
 
-#: admin/settings/traits/options/core-settings.php:183
+#: admin/settings/traits/options/core-settings.php:171
 msgid "Email Report Schedule"
 msgstr "Email Jelentés Ütemezés"
 
-#: admin/settings/traits/options/core-settings.php:188
+#: admin/settings/traits/options/core-settings.php:176
 #: includes/schedule-event.php:46
 msgid "Daily"
 msgstr "Napi"
 
-#: admin/settings/traits/options/core-settings.php:189
+#: admin/settings/traits/options/core-settings.php:177
 #: includes/schedule-event.php:47
 msgid "Weekly"
 msgstr "Heti"
 
-#: admin/settings/traits/options/core-settings.php:190
+#: admin/settings/traits/options/core-settings.php:178
 msgid "Semi monthly"
 msgstr "Félhavonta"
 
-#: admin/settings/traits/options/core-settings.php:192
+#: admin/settings/traits/options/core-settings.php:180
 msgid "How often summary reports should be emailed."
 msgstr "Milyen gyakran kell összefoglaló jelentéseket küldeni emailben."
 
-#: admin/settings/traits/options/core-settings.php:200
+#: admin/settings/traits/options/core-settings.php:188
 msgid "\"From\" Name"
 msgstr "\"Feladó\" Név"
 
-#: admin/settings/traits/options/core-settings.php:210
+#: admin/settings/traits/options/core-settings.php:198
 msgid "\"From\" Email"
 msgstr "\"Feladó\" Email"
 
-#: admin/settings/traits/options/core-settings.php:220
+#: admin/settings/traits/options/core-settings.php:208
 msgid "Reply-To Email"
 msgstr "Válasz Email"
 
-#: admin/settings/traits/options/core-settings.php:225
+#: admin/settings/traits/options/core-settings.php:213
 msgid ""
-"Optional reply address used by transactional emails and inherited by "
-"product notifications."
+"Optional reply address used by transactional emails and inherited by product "
+"notifications."
 msgstr ""
-"Opcionális válasz cím, amelyet a tranzakciós e-mailek használnak, és "
-"amelyet a termékértesítések örökölnek."
+"Opcionális válasz cím, amelyet a tranzakciós e-mailek használnak, és amelyet a "
+"termékértesítések örökölnek."
 
-#: admin/settings/traits/options/core-settings.php:231
+#: admin/settings/traits/options/core-settings.php:219
 msgid "Footer text"
 msgstr "Lábjegyzet szöveg"
 
-#: admin/settings/traits/options/core-settings.php:243
+#: admin/settings/traits/options/core-settings.php:231
 msgid "Test email"
 msgstr "Teszt e-mail"
 
-#: admin/settings/traits/options/core-settings.php:254
+#: admin/settings/traits/options/core-settings.php:242
 msgid "Order Received"
 msgstr "Megrendelés megérkezett"
 
-#: admin/settings/traits/options/core-settings.php:255
+#: admin/settings/traits/options/core-settings.php:243
 msgid "New User Welcome"
 msgstr "Új felhasználó üdvözlése"
 
-#: admin/settings/traits/options/core-settings.php:256
+#: admin/settings/traits/options/core-settings.php:244
 msgid "Purchase Confirmation"
 msgstr "Vásárlás megerősítése"
 
-#: admin/settings/traits/options/core-settings.php:257
+#: admin/settings/traits/options/core-settings.php:245
 msgid "Order Refunded"
 msgstr "Rendelés visszatérítve"
 
-#: admin/settings/traits/options/core-settings.php:258
+#: admin/settings/traits/options/core-settings.php:246
 msgid "Trial Ending Reminder"
 msgstr "Próbaidőszak lejáratának emlékeztetője"
 
-#: admin/settings/traits/options/core-settings.php:259
+#: admin/settings/traits/options/core-settings.php:247
 msgid "Upcoming Renewal Reminder"
 msgstr "Közelgő megújítás emlékeztetője"
 
-#: admin/settings/traits/options/core-settings.php:260
+#: admin/settings/traits/options/core-settings.php:248
 msgid "Subscription Renewal Confirmation"
 msgstr "Előfizetés megújításának megerősítése"
 
-#: admin/settings/traits/options/core-settings.php:261
+#: admin/settings/traits/options/core-settings.php:249
 msgid "Failed Renewal Payment"
 msgstr "Megújítási fizetés sikertelen"
 
-#: admin/settings/traits/options/core-settings.php:262
+#: admin/settings/traits/options/core-settings.php:250
 msgid "Subscription Canceled Confirmation"
 msgstr "Előfizetés lemondásának megerősítése"
 
-#: admin/settings/traits/options/core-settings.php:263
+#: admin/settings/traits/options/core-settings.php:251
 msgid "Subscription Paused Confirmation"
 msgstr "Előfizetés szüneteltetésének megerősítése"
 
-#: admin/settings/traits/options/core-settings.php:265
+#: admin/settings/traits/options/core-settings.php:253
 msgid "Preview Email"
 msgstr "E-mail előnézet"
 
-#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:254
 msgid "Send Test"
 msgstr "Teszt küldése"
 
-#: admin/settings/traits/options/core-settings.php:268
+#: admin/settings/traits/options/core-settings.php:256
 msgid "Preview and test emails use sample order data for personalization tags."
 msgstr ""
 "Az e-mailek előnézete és tesztelése minta rendelési adatokat használ a "
 "személyre szabási címkékhez."
 
-#: admin/settings/traits/options/core-settings.php:299
-#: admin/settings/traits/options/core-settings.php:357
-#: admin/settings/traits/options/core-settings.php:424
-#: admin/settings/traits/options/core-settings.php:467
-#: admin/settings/traits/options/core-settings.php:510
-#: admin/settings/traits/options/core-settings.php:553
-#: admin/settings/traits/options/core-settings.php:596
+#: admin/settings/traits/options/core-settings.php:287
+#: admin/settings/traits/options/core-settings.php:345
+#: admin/settings/traits/options/core-settings.php:412
+#: admin/settings/traits/options/core-settings.php:455
+#: admin/settings/traits/options/core-settings.php:498
+#: admin/settings/traits/options/core-settings.php:541
+#: admin/settings/traits/options/core-settings.php:584
 msgid "Send to admin?"
 msgstr "Küldés az adminisztrátornak?"
 
-#: admin/settings/traits/options/core-settings.php:320
-#: admin/settings/traits/options/core-settings.php:378
+#: admin/settings/traits/options/core-settings.php:308
+#: admin/settings/traits/options/core-settings.php:366
 msgid "Body Text"
 msgstr "Törzs szöveg"
 
-#: admin/settings/traits/options/core-settings.php:404
+#: admin/settings/traits/options/core-settings.php:392
 msgid "Use WordPress Default Notification"
 msgstr "WordPress alapértelmezett értesítés használata"
 
-#: admin/settings/traits/options/core-settings.php:408
+#: admin/settings/traits/options/core-settings.php:396
 msgid ""
 "If enabled, WordPress default new user notification will be used instead of "
 "custom email template."
@@ -5641,32 +5614,32 @@ msgstr ""
 "Ha engedélyezve van, a WordPress alapértelmezett új felhasználói értesítése "
 "kerül felhasználásra a testreszabott e-mail sablon helyett."
 
-#: admin/settings/traits/options/core-settings.php:434
-#: admin/settings/traits/options/core-settings.php:477
-#: admin/settings/traits/options/core-settings.php:520
-#: admin/settings/traits/options/core-settings.php:563
+#: admin/settings/traits/options/core-settings.php:422
+#: admin/settings/traits/options/core-settings.php:465
+#: admin/settings/traits/options/core-settings.php:508
+#: admin/settings/traits/options/core-settings.php:551
 msgid "Body"
 msgstr "Törzs"
 
-#: admin/settings/traits/options/core-settings.php:447
-#: admin/settings/traits/options/core-settings.php:490
-#: admin/settings/traits/options/core-settings.php:533
-#: admin/settings/traits/options/core-settings.php:576
+#: admin/settings/traits/options/core-settings.php:435
+#: admin/settings/traits/options/core-settings.php:478
+#: admin/settings/traits/options/core-settings.php:521
+#: admin/settings/traits/options/core-settings.php:564
 msgid "Enable/Disable"
 msgstr "Engedélyezés/Kikapcsolás"
 
-#: admin/settings/traits/options/core-settings.php:606
+#: admin/settings/traits/options/core-settings.php:594
 msgid "Subscription Canceled"
 msgstr "Előfizetés törölve"
 
 #: admin/settings/traits/options/invoice-fields.php:10
 #. translators: Invoice prefix/suffix help: date tokens. Do not translate {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, or the example INV-{YYYY}{MM}{DD}.
 msgid ""
-"Use date tokens {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, "
-"and custom alphanumeric characters. Example: INV-{YYYY}{MM}{DD}."
+"Use date tokens {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, and "
+"custom alphanumeric characters. Example: INV-{YYYY}{MM}{DD}."
 msgstr ""
-"Használj dátum tokeneket {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, "
-"{N}, {S}, és egyéni alfanumerikus karaktereket. Példa: INV-{YYYY}{MM}{DD}."
+"Használj dátum tokeneket {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, "
+"{S}, és egyéni alfanumerikus karaktereket. Példa: INV-{YYYY}{MM}{DD}."
 
 #: admin/settings/traits/options/invoice-fields.php:19
 msgid "Learn more"
@@ -5708,215 +5681,256 @@ msgstr "Számla Formátum"
 msgid "Current Invoice Number"
 msgstr "Jelenlegi Számla Szám"
 
-#: admin/settings/traits/options/payment-fields.php:43, fuzzy
+#: admin/settings/traits/options/payment-fields.php:22
+msgid ""
+"Create the Client ID and Secret in the PayPal Developer Dashboard, under your "
+"app. Cart uses them for on-page checkout, refunds and subscription changes."
+msgstr ""
+"Hozza létre az ügyfél-azonosítót és a titkos kulcsot a PayPal Developer "
+"Dashboardon, az alkalmazásánál. A Kosár ezeket használja az oldalon történő "
+"fizetéshez, a visszatérítésekhez és az előfizetések módosításához."
+
+#: admin/settings/traits/options/payment-fields.php:23
+msgid ""
+"Optional. With this token, the confirmation page verifies the payment at once. "
+"Without it, PayPal confirms the payment in the background. Find the token in "
+"PayPal under Account Settings, Website payments, Website preferences."
+msgstr ""
+"Nem kötelező. Ezzel a tokennel a visszaigazoló oldal azonnal ellenőrzi a "
+"fizetést. Enélkül a PayPal a háttérben erősíti meg a fizetést. A tokent a "
+"PayPal-fiókban, a Fiókbeállítások > Webes fizetések > Webhelybeállítások "
+"menüpontban találja."
+
+#: admin/settings/traits/options/payment-fields.php:51, fuzzy
 msgid "API"
 msgstr "API"
 
-#: admin/settings/traits/options/payment-fields.php:47
+#: admin/settings/traits/options/payment-fields.php:55
 msgid ""
-"GOING LIVE? Click the \"Update\" button on any subscription products "
-"created on the Test API after switching this setting to Live!"
+"GOING LIVE? Click the \"Update\" button on any subscription products created "
+"on the Test API after switching this setting to Live!"
 msgstr ""
 "ÉLŐBEN MEGY? Kattints a \"Frissítés\" gombra bármely előfizetési termék "
 "esetén, amelyet a Teszt API-n hoztak létre, miután ezt a beállítást Élőre "
 "állítottad!"
 
-#: admin/settings/traits/options/payment-fields.php:49
+#: admin/settings/traits/options/payment-fields.php:57
 msgid "More Information"
 msgstr "További információ"
 
-#: admin/settings/traits/options/payment-fields.php:62
+#: admin/settings/traits/options/payment-fields.php:70
 msgid "Connection Status"
 msgstr "Kapcsolati állapot"
 
-#: admin/settings/traits/options/payment-fields.php:71
-#: admin/settings/traits/options/payment-fields.php:182
+#: admin/settings/traits/options/payment-fields.php:79
+#: admin/settings/traits/options/payment-fields.php:190
 msgid "Checkout experience"
 msgstr "Fizetési élmény"
 
-#: admin/settings/traits/options/payment-fields.php:80
+#: admin/settings/traits/options/payment-fields.php:88
 msgid "Express Payment"
 msgstr "Expressz Fizetés"
 
-#: admin/settings/traits/options/payment-fields.php:90
+#: admin/settings/traits/options/payment-fields.php:98
 msgid "Customer Portal"
 msgstr "Ügyfélportál"
 
-#: admin/settings/traits/options/payment-fields.php:101
+#: admin/settings/traits/options/payment-fields.php:109
 msgid "Hosted Checkout"
 msgstr "Hostolt pénztár"
 
-#: admin/settings/traits/options/payment-fields.php:111
+#: admin/settings/traits/options/payment-fields.php:119
 msgid "Payment Element"
 msgstr "Fizetési elem"
 
-#: admin/settings/traits/options/payment-fields.php:121
+#: admin/settings/traits/options/payment-fields.php:129
 msgid "Statement Descriptor"
 msgstr "Kimutatás leírása"
 
-#: admin/settings/traits/options/payment-fields.php:125
+#: admin/settings/traits/options/payment-fields.php:133
 msgid "Required. 22 character maximum, no special characters"
 msgstr "Kötelező. Maximum 22 karakter, különleges karakterek nélkül"
 
-#: admin/settings/traits/options/payment-fields.php:132
+#: admin/settings/traits/options/payment-fields.php:140
 msgid "Update subscription payment status in webhook only"
 msgstr "Frissítse az előfizetés fizetési állapotát csak webhookban"
 
-#: admin/settings/traits/options/payment-fields.php:155
+#: admin/settings/traits/options/payment-fields.php:163
 msgid "Enable Sandbox"
 msgstr "Sandbox engedélyezése"
 
-#: admin/settings/traits/options/payment-fields.php:160
+#: admin/settings/traits/options/payment-fields.php:168
 msgid "Yes"
 msgstr "Igen"
 
-#: admin/settings/traits/options/payment-fields.php:161
+#: admin/settings/traits/options/payment-fields.php:169
 msgid "No"
 msgstr "Nem"
 
-#: admin/settings/traits/options/payment-fields.php:168
+#: admin/settings/traits/options/payment-fields.php:176
 msgid "Verify SSL certificates"
 msgstr "SSL tanúsítványok ellenőrzése"
 
-#: admin/settings/traits/options/payment-fields.php:172
+#: admin/settings/traits/options/payment-fields.php:180
 msgid ""
-"Verifies PayPal TLS certificates and hostname matches for server-side "
-"PayPal API requests."
+"Verifies PayPal TLS certificates and hostname matches for server-side PayPal "
+"API requests."
 msgstr ""
 "Ellenőrzi a PayPal TLS tanúsítványokat és a hosztnevek egyezését a "
 "szerveroldali PayPal API kérésekhez."
 
-#: admin/settings/traits/options/payment-fields.php:187
+#: admin/settings/traits/options/payment-fields.php:195
 msgid "Redirect to PayPal"
 msgstr "Átirányítás a PayPal-ra"
 
-#: admin/settings/traits/options/payment-fields.php:188
+#: admin/settings/traits/options/payment-fields.php:196
 msgid "On this page (PayPal popup)"
 msgstr "Ezen az oldalon (PayPal felugró ablak)"
 
-#: admin/settings/traits/options/payment-fields.php:190
-msgid ""
-"On-page checkout needs the PayPal Email, Client ID and Secret of the "
-"selected mode. Without the Client ID and Secret the checkout redirects to "
-"PayPal."
-msgstr ""
-"Az oldalon történő pénztárhoz szükséges a PayPal e-mail, Ügyfélazonosító és "
-"a kiválasztott mód titkos kulcsa. Ügyfélazonosító és titkos kulcs nélkül a "
-"pénztár átirányít a PayPal-ra."
+#: admin/settings/traits/options/payment-fields.php:201
+msgid "The buyer pays on PayPal, then comes back to your site."
+msgstr "A vásárló a PayPalon fizet, majd visszatér az Ön webhelyére."
 
-#: admin/settings/traits/options/payment-fields.php:197
+#: admin/settings/traits/options/payment-fields.php:202
+msgid "The buyer pays in a PayPal popup and stays on your site."
+msgstr "A vásárló egy PayPal-előugró ablakban fizet, és az Ön webhelyén marad."
+
+#: admin/settings/traits/options/payment-fields.php:210
 msgid "PayPal Email"
 msgstr "PayPal e-mail"
 
-#: admin/settings/traits/options/payment-fields.php:207
+#: admin/settings/traits/options/payment-fields.php:220
 msgid "Client ID"
 msgstr "Kliens azonosító"
 
-#: admin/settings/traits/options/payment-fields.php:217
+#: admin/settings/traits/options/payment-fields.php:230
 msgid "Secret"
 msgstr "Titkos"
 
-#: admin/settings/traits/options/payment-fields.php:227
+#: admin/settings/traits/options/payment-fields.php:240
 msgid "PDT Token"
 msgstr "PDT token"
 
-#: admin/settings/traits/options/payment-fields.php:237
+#: admin/settings/traits/options/payment-fields.php:250
 msgid "Sandbox Email"
 msgstr "Sandbox e-mail"
 
-#: admin/settings/traits/options/payment-fields.php:247
+#: admin/settings/traits/options/payment-fields.php:260
 msgid "Sandbox Client ID"
 msgstr "Sandbox kliens azonosító"
 
-#: admin/settings/traits/options/payment-fields.php:257
+#: admin/settings/traits/options/payment-fields.php:270
 msgid "Sandbox Secret"
 msgstr "Sandbox titkos"
 
-#: admin/settings/traits/options/payment-fields.php:267
+#: admin/settings/traits/options/payment-fields.php:280
 msgid "Sandbox PDT Token"
 msgstr "Sandbox PDT token"
 
-#: admin/settings/traits/options/shop-cart-fields.php:11
+#: admin/settings/traits/options/shop-cart-fields.php:9
 msgid "Enable shopping cart"
 msgstr "Bevásárlókosár engedélyezése"
 
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:13
+msgid "Cart pages"
+msgstr "Kosároldalak"
+
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop page"
 msgstr "Bolt oldal"
 
-#: admin/settings/traits/options/shop-cart-fields.php:18
+#: admin/settings/traits/options/shop-cart-fields.php:17
 msgid "Cart page"
 msgstr "Kosár oldal"
 
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 msgid "Checkout page"
 msgstr "Fizetési oldal"
 
-#: admin/settings/traits/options/shop-cart-fields.php:24
+#: admin/settings/traits/options/shop-cart-fields.php:19
+msgid "My Account Page"
+msgstr "Fiókom oldal"
+
+#: admin/settings/traits/options/shop-cart-fields.php:19
+#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
+msgid "My Account"
+msgstr "Saját fiók"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Confirmation page"
+msgstr "Megerősítő oldal"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Used when Confirmation is set to Show a page in Shop & Cart."
+msgstr ""
+"Akkor használatos, ha a Kosár és az Üzlet beállításainál a Visszaigazolás "
+"értéke „Oldal megjelenítése”."
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Order Confirmation"
+msgstr "Rendelés visszaigazolása"
+
+#: admin/settings/traits/options/shop-cart-fields.php:25
 #: includes/shopping-cart/functions-shopping-cart.php:156
 #: public/templates/shopping-cart/shop-card.php:53
 msgid "Add to cart"
 msgstr "Kosárba"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "After add to cart"
 msgstr "Kosárba helyezés után"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Open the mini cart"
 msgstr "Mini kosár megnyitása"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to the Cart page"
 msgstr "Ugrás a kosár oldalra"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to checkout"
 msgstr "Ugrás a fizetéshez"
 
-#: admin/settings/traits/options/shop-cart-fields.php:32
+#: admin/settings/traits/options/shop-cart-fields.php:33
 msgid "Show phone field"
 msgstr "Telefonszámmező megjelenítése"
 
-#: admin/settings/traits/options/shop-cart-fields.php:33
+#: admin/settings/traits/options/shop-cart-fields.php:34
 msgid "Show address fields"
 msgstr "Címmezők megjelenítése"
 
-#: admin/settings/traits/options/shop-cart-fields.php:34
+#: admin/settings/traits/options/shop-cart-fields.php:35
 msgid "Terms checkbox"
 msgstr "Feltételek jelölőnégyzete"
 
-#: admin/settings/traits/options/shop-cart-fields.php:35
+#: admin/settings/traits/options/shop-cart-fields.php:36
 msgid "Terms URL"
 msgstr "Feltételek URL-je"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay button text"
 msgstr "Fizetés gomb szövege"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay {total}"
 msgstr "Fizetés: {total}"
 
-#: admin/settings/traits/options/shop-cart-fields.php:40
+#: admin/settings/traits/options/shop-cart-fields.php:41
 msgid "After payment"
 msgstr "Fizetés után"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a message"
 msgstr "Üzenet megjelenítése"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a page"
 msgstr "Oldal megjelenítése"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Redirect to a URL"
 msgstr "Átirányítás egy URL-re"
-
-#: admin/settings/traits/options/shop-cart-fields.php:43
-msgid "Confirmation page"
-msgstr "Megerősítő oldal"
 
 #: admin/settings/traits/options/shop-cart-fields.php:44
 msgid "Confirmation URL"
@@ -5936,7 +5950,7 @@ msgstr "Tárhely"
 
 #: admin/settings/traits/options/shop-cart-fields.php:51
 msgid "Keep carts for (days)"
-msgstr "Kosarak megőrzése (nap)"
+msgstr "Kosarak megőrzése (napig)"
 
 #: admin/settings/traits/options/tax-fields.php:10
 msgid "Enable Tax"
@@ -5998,14 +6012,10 @@ msgstr "1. Csatlakoztassa a Stripe fiókját"
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:55
 msgid "We sync your API keys automatically, then walk you through the webhook."
-msgstr ""
-"Automatikusan szinkronizáljuk az API kulcsait, majd végigvezetjük a "
-"webhookon."
+msgstr "Automatikusan szinkronizáljuk az API kulcsait, majd végigvezetjük a webhookon."
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:58
-msgid ""
-"Your saved keys are not direct Stripe keys, so reconnect before you "
-"continue."
+msgid "Your saved keys are not direct Stripe keys, so reconnect before you continue."
 msgstr ""
 "A mentett kulcsai nem közvetlen Stripe kulcsok, ezért csatlakozzon újra, "
 "mielőtt folytatná."
@@ -6053,13 +6063,12 @@ msgstr "A webhook aláírás titkos kulcsának cseréje"
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:119
 msgid ""
 "Stripe rejects events with \"Invalid Stripe webhook signature\" when this "
-"secret does not match your endpoint. Paste the current signing secret from "
-"the endpoint in your Stripe Dashboard."
+"secret does not match your endpoint. Paste the current signing secret from the "
+"endpoint in your Stripe Dashboard."
 msgstr ""
-"A Stripe elutasítja az eseményeket az \"Érvénytelen Stripe webhook "
-"aláírás\" üzenettel, ha ez a titkos kulcs nem egyezik a végpontjával. "
-"Másolja be a jelenlegi aláírási titkos kulcsot a végpontból a Stripe "
-"irányítópultján."
+"A Stripe elutasítja az eseményeket az \"Érvénytelen Stripe webhook aláírás\" "
+"üzenettel, ha ez a titkos kulcs nem egyezik a végpontjával. Másolja be a "
+"jelenlegi aláírási titkos kulcsot a végpontból a Stripe irányítópultján."
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:130
 msgid "1. Stripe account connected"
@@ -6119,8 +6128,8 @@ msgstr "SendFox API Kulcs"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:174
 msgid ""
-"MailPoet is active. Assign lists on each product’s Integrations settings — "
-"no API key is required."
+"MailPoet is active. Assign lists on each product’s Integrations settings — no "
+"API key is required."
 msgstr ""
 "A MailPoet aktív. Lista hozzárendelése minden termék Integrációk "
 "beállításaiban — API kulcsra nincs szükség."
@@ -6142,9 +6151,9 @@ msgid ""
 "Enter the numeric Pixel ID to load Meta Pixel on checkout and paid "
 "confirmation pages. Leave blank if your site already loads Meta Pixel."
 msgstr ""
-"Adja meg a numerikus Pixel azonosítót, hogy betöltse a Meta Pixelt a "
-"pénztári és a kifizetett megerősítő oldalakon. Hagyja üresen, ha webhelye "
-"már betölti a Meta Pixelt."
+"Adja meg a numerikus Pixel azonosítót, hogy betöltse a Meta Pixelt a pénztári "
+"és a kifizetett megerősítő oldalakon. Hagyja üresen, ha webhelye már betölti a "
+"Meta Pixelt."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:193
 msgid "Initiate Checkout"
@@ -6190,9 +6199,7 @@ msgstr "Lead rögzítve"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:229
 msgid "Sends a Lead event when a two-step checkout captures customer details."
-msgstr ""
-"Egy Lead eseményt küld, amikor egy kétszintű pénztár rögzíti az ügyfél "
-"adatait."
+msgstr "Egy Lead eseményt küld, amikor egy kétszintű pénztár rögzíti az ügyfél adatait."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:242
 msgid ""
@@ -6205,16 +6212,14 @@ msgstr ""
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:243
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:254
 msgid ""
-"Requires Google Analytics, Google Tag Manager, or another plugin/theme to "
-"load ga, gtag, or dataLayer on the checkout page."
+"Requires Google Analytics, Google Tag Manager, or another plugin/theme to load "
+"ga, gtag, or dataLayer on the checkout page."
 msgstr ""
-"Google Analytics, Google Tag Manager, vagy másik bővítmény/ téma szükséges "
-"a ga, gtag vagy dataLayer betöltéséhez a pénztár oldalon."
+"Google Analytics, Google Tag Manager, vagy másik bővítmény/ téma szükséges a "
+"ga, gtag vagy dataLayer betöltéséhez a pénztár oldalon."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:253
-msgid ""
-"Sends a generate_lead event when a two-step checkout captures customer "
-"details."
+msgid "Sends a generate_lead event when a two-step checkout captures customer details."
 msgstr ""
 "Egy generate_lead eseményt küld, amikor egy kétszintű pénztár rögzíti az "
 "ügyfél adatait."
@@ -6225,11 +6230,11 @@ msgstr "Típus"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:265
 msgid ""
-"Choose the event format that matches the analytics script already installed "
-"on this site."
+"Choose the event format that matches the analytics script already installed on "
+"this site."
 msgstr ""
-"Válassza ki az eseményformátumot, amely megfelel a már telepített "
-"analitikai szkriptnek ezen a webhelyen."
+"Válassza ki az eseményformátumot, amely megfelel a már telepített analitikai "
+"szkriptnek ezen a webhelyen."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:267, fuzzy
 msgid "analytics.js"
@@ -6290,42 +6295,44 @@ msgid "Tags"
 msgstr "Címkék"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:289
+#: admin/welcome/shell.php:55
 #. translators: %s: plugin title.
+#. translators: %s: plugin name.
 #, php-format
 msgid "Welcome to %s"
 msgstr "Üdvözöljük a %s-nél"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:290
 msgid ""
-"To get started, head over to the settings page to connect your Stripe "
-"account and select your currency. Once that's done, you'll be ready to "
-"create your first product!"
+"To get started, head over to the settings page to connect your Stripe account "
+"and select your currency. Once that's done, you'll be ready to create your "
+"first product!"
 msgstr ""
-"A kezdéshez látogasson el a beállítási oldalra, hogy összekapcsolja a "
-"Stripe fiókját és kiválassza a pénznemét. Miután ez megtörtént, készen áll "
-"a legelső terméke létrehozására!"
+"A kezdéshez látogasson el a beállítási oldalra, hogy összekapcsolja a Stripe "
+"fiókját és kiválassza a pénznemét. Miután ez megtörtént, készen áll a legelső "
+"terméke létrehozására!"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:294
 msgid "Get Started!"
 msgstr "Kezdjünk neki!"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:65
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:71
 msgid "Tax Options"
 msgstr "Adóbeállítások"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:85
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:91
 msgid "Invoice Options"
 msgstr "Számla beállítások"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:117
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:123
 msgid "Import Stripe subscriptions"
 msgstr "Stripe-előfizetések importálása"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:124
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:130
 msgid "Import a Stripe payment"
 msgstr "Stripe-fizetés importálása"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:131
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:137
 msgid "Stripe fees"
 msgstr "Stripe-díjak"
 
@@ -6429,6 +6436,44 @@ msgstr "A Square bővítmény aktiválása nem sikerült."
 msgid "Square Addon deactivation failed."
 msgstr "A Square bővítmény deaktiválása nem sikerült."
 
+#: admin/templates/extensions-list.php:14
+msgid ""
+"Run referral, influencer, and affiliate programs effortlessly. Recruit "
+"partners, customize commission plans, and automate payouts. The trusted plugin "
+"to expand reach, boost sales, grow your brand, and maximize ROI."
+msgstr ""
+"Futtass ajánlói, influenszer- és partnerprogramokat egyszerűen. Toborozz "
+"partnereket, állíts össze egyéni jutalékterveket, és automatizáld a "
+"kifizetéseket. A megbízható bővítmény az elérésed bővítéséhez, az értékesítés "
+"fellendítéséhez, a márkád növeléséhez és a befektetés megtérülésének "
+"maximalizálásához."
+
+#: admin/templates/extensions-list.php:23
+msgid ""
+"Offer global and local payment methods and get onboarded in minutes, with "
+"support in your language."
+msgstr ""
+"Kínálj globális és helyi fizetési módokat, és végezd el a regisztrációt percek "
+"alatt, az anyanyelveden elérhető támogatással."
+
+#: admin/templates/extensions-list.php:32
+msgid ""
+"Accept payments in your PublishPress Cart store with Razorpay. Integration and "
+"online onboarding included."
+msgstr ""
+"Fogadj el fizetéseket a PublishPress Cart áruházadban a Razorpay segítségével. "
+"Az integráció és az online regisztráció is biztosított."
+
+#: admin/templates/extensions-list.php:41
+msgid ""
+"Accepting payments is easy with Square. Clear rates, fast deposits (1-2 "
+"business days). Sell online and in person, and sync all payments, items and "
+"inventory."
+msgstr ""
+"A Square segítségével egyszerű a fizetések elfogadása. Átlátható díjak, gyors "
+"jóváírás (1–2 munkanap). Értékesíts online és személyesen, és szinkronizáld az "
+"összes fizetést, terméket és készletet."
+
 #: admin/templates/order-admin-save-post-ppcart-order.php:111
 #. translators: %1$s is replaced with "string"
 #, php-format
@@ -6483,7 +6528,7 @@ msgstr "Hiányzik a rendelésazonosító."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:66
 msgid "Sync this order with Stripe?"
-msgstr "Szinkronizálja ezt a rendelést a Stripe-pal?"
+msgstr "Szinkronizálod ezt a rendelést a Stripe-pal?"
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:68
 msgid "Migration required"
@@ -6494,9 +6539,8 @@ msgid ""
 "You have 1 stored credential in plaintext. After enabling encryption, run "
 "migration from Settings → Maintenance to encrypt it."
 msgstr ""
-"1 tárolt hitelesítő adata van szöveges formátumban. Titkosítás "
-"engedélyezése után futtassa a migrációt a Beállítások → Karbantartás "
-"menüből a titkosításhoz."
+"1 tárolt hitelesítő adata van szöveges formátumban. Titkosítás engedélyezése "
+"után futtassa a migrációt a Beállítások → Karbantartás menüből a titkosításhoz."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:71
 #. translators: %d: number of stored credentials.
@@ -6506,15 +6550,17 @@ msgid ""
 "migration from Settings → Maintenance to encrypt them."
 msgstr ""
 "Önnek %d tárolt hitelesítő adata van szöveges formátumban. Titkosítás "
-"engedélyezése után futtassa a migrációt a Beállítások → Karbantartás "
-"menüből a titkosításhoz."
+"engedélyezése után futtassa a migrációt a Beállítások → Karbantartás menüből a "
+"titkosításhoz."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:72
 msgid "Encryption updated"
 msgstr "A titkosítás frissítve lett"
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:73
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:203
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:189
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:223
 msgid "Continue"
 msgstr "Folytatás"
 
@@ -6606,14 +6652,13 @@ msgid ""
 "Encrypt %d plaintext credential(s) in the database? Take a backup first and "
 "run this during a maintenance window."
 msgstr ""
-"Titkosítsa a %d szöveges hitelesítő adatot az adatbázisban? Kérjük, "
-"készítsen biztonsági másolatot először, és futtassa ezt karbantartási "
-"időszakban."
+"Titkosítsa a %d szöveges hitelesítő adatot az adatbázisban? Kérjük, készítsen "
+"biztonsági másolatot először, és futtassa ezt karbantartási időszakban."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:141
 msgid ""
-"Scan stored credentials and encrypt any plaintext values? Take a backup "
-"first and run this during a maintenance window."
+"Scan stored credentials and encrypt any plaintext values? Take a backup first "
+"and run this during a maintenance window."
 msgstr ""
 "Beolvassa a tárolt hitelesítő adatokat és titkosítja az összes szöveges "
 "értéket? Kérjük, készítsen biztonsági másolatot először, és futtassa ezt "
@@ -6660,8 +6705,8 @@ msgstr "Teszt e-mail küldése…"
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:172
 msgid "Test email failed to send. Please refresh the page and try again."
 msgstr ""
-"A teszt e-mail nem küldhető el. Kérjük, frissítse az oldalt, és "
-"próbálkozzon újra."
+"A teszt e-mail nem küldhető el. Kérjük, frissítse az oldalt, és próbálkozzon "
+"újra."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:173
 msgid "Enter an email address to send the test to."
@@ -6721,14 +6766,13 @@ msgstr "Mailchimp címkék szinkronizálási hiba: %s"
 #: public/controllers/checkout/traits/templates/checkout-validation-check-purchase-limit.php:16
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:14
 #: public/controllers/order/traits/templates/order-cart-ppcart-update-cart-amount.php:13
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:34
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:109
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:32
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:111
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:35
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:43
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:48
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:64
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:11
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:36
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:59
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:73
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:22
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:19
 #: public/controllers/payment/traits/trait-ppcart-public-payment-intent.php:30
@@ -6758,8 +6802,8 @@ msgstr "%s integrációs hiba."
 msgid ""
 "Unable to connect to the integration(s) listed below. Go to the %1$s <a "
 "href=\"%2$s\" rel=\"noreferrer noopener\" "
-"data-testid=\"ppcart-admin-notice-integration-settings\">settings page</a> "
-"to check your integration settings.</p>"
+"data-testid=\"ppcart-admin-notice-integration-settings\">settings page</a> to "
+"check your integration settings.</p>"
 msgstr ""
 "Nem sikerült csatlakozni az alábbi integráció(k)hoz. Lépjen a %1$s <a "
 "href=\"%2$s\" rel=\"noreferrer noopener\" "
@@ -6770,17 +6814,15 @@ msgstr ""
 msgid ""
 "Stripe Connect is enabled, but the destination account is missing for the "
 "active API mode."
-msgstr ""
-"A Stripe Connect engedélyezve van, de a célfiók hiányzik az aktív API "
-"módban."
+msgstr "A Stripe Connect engedélyezve van, de a célfiók hiányzik az aktív API módban."
 
 #: admin/traits/templates/notices-admin-notices.php:71
 msgid ""
 "Use the Connect with Stripe button in Stripe settings to connect an account "
 "for this mode."
 msgstr ""
-"Használj a Stripe beállításokban található Csatlakozás a Stripe-hoz gombot "
-"a fiók csatlakoztatásához ehhez a módhoz."
+"Használj a Stripe beállításokban található Csatlakozás a Stripe-hoz gombot a "
+"fiók csatlakoztatásához ehhez a módhoz."
 
 #: admin/traits/templates/notices-admin-notices.php:74
 msgid "Stripe Connect destination account format is invalid."
@@ -6791,8 +6833,8 @@ msgid ""
 "Use a connected account ID that starts with acct_. Values like ca_ are not "
 "valid destinations."
 msgstr ""
-"Használj egy csatlakoztatott fiókazonosítót, amely acct_ -t kezdődik. Az "
-"olyan értékek, mint a ca_, nem érvényes célok."
+"Használj egy csatlakoztatott fiókazonosítót, amely acct_ -t kezdődik. Az olyan "
+"értékek, mint a ca_, nem érvényes célok."
 
 #: admin/traits/templates/notices-admin-notices.php:78
 #: admin/traits/templates/notices-admin-notices.php:82
@@ -6809,8 +6851,8 @@ msgstr ""
 
 #: admin/traits/templates/notices-admin-notices.php:83
 msgid ""
-"Stripe is using legacy credentials that are not stored as direct Stripe "
-"keys. Use Connect with Stripe before removing payment decryptor support."
+"Stripe is using legacy credentials that are not stored as direct Stripe keys. "
+"Use Connect with Stripe before removing payment decryptor support."
 msgstr ""
 "A Stripe örökségi hitelesítő adatokkal rendelkezik, amelyek nem közvetlen "
 "Stripe kulcsokként vannak tárolva. Használja a Stripe Connectet, mielőtt "
@@ -6842,11 +6884,11 @@ msgstr "A Stripe Connect állapot figyelmet igényel."
 #. translators: 1: charges enabled status, 2: payouts enabled status, 3: currently due count, 4: past due count.
 #, php-format
 msgid ""
-"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, "
-"past_due: %4$d."
+"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, past_due: "
+"%4$d."
 msgstr ""
-"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, "
-"past_due: %4$d."
+"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, past_due: "
+"%4$d."
 
 #: admin/traits/templates/notices-admin-notices.php:117
 msgid "Open connected account in Stripe"
@@ -6908,13 +6950,13 @@ msgstr "Hiba történt a %1$s eltávolításakor a #%2$d rendelésből."
 
 #: admin/traits/trait-ppcart-admin-privacy.php:193
 msgid ""
-"<p class=\"privacy-policy-tutorial\">This sample language includes the "
-"basics around what personal data your PublishPress Cart installation may be "
-"collecting, storing and sharing, as well as who may have access to that "
-"data. Depending on what settings are enabled and which additional plugins "
-"are used, the specific information shared by your site will vary. We "
-"recommend consulting with a lawyer when deciding what information to "
-"disclose on your privacy policy.</p>\n"
+"<p class=\"privacy-policy-tutorial\">This sample language includes the basics "
+"around what personal data your PublishPress Cart installation may be "
+"collecting, storing and sharing, as well as who may have access to that data. "
+"Depending on what settings are enabled and which additional plugins are used, "
+"the specific information shared by your site will vary. We recommend "
+"consulting with a lawyer when deciding what information to disclose on your "
+"privacy policy.</p>\n"
 "<h2>What we collect and store</h2>\n"
 "<p>We collect information about you during the checkout process as well as "
 "some basic activities such as the dates you make purchases, or cancel your "
@@ -6923,16 +6965,15 @@ msgid ""
 "<ul>\n"
 "   <li>— Products you’ve viewed:  we’ll use this to, for example, send you "
 "reminders about products you’ve recently viewed</li>\n"
-"   <li>— IP address: we’ll use this for purposes like tracking which "
-"products you've purchased and what discounts you’re eligible for</li>\n"
-"   <li>— Name, email and physical address: we’ll ask you to enter this so "
-"we can communicate with you about your order and deliver your order to "
-"you!</li>\n"
+"   <li>— IP address: we’ll use this for purposes like tracking which products "
+"you've purchased and what discounts you’re eligible for</li>\n"
+"   <li>— Name, email and physical address: we’ll ask you to enter this so we "
+"can communicate with you about your order and deliver your order to you!</li>\n"
 "</ul>\n"
-"<p>When you purchase from us, we’ll ask you to provide information "
-"including your name, billing/shipping address, email address, phone number, "
-"credit card/payment details and optional account information like username "
-"and password. We’ll use this information for purposes, such as, to:</p>\n"
+"<p>When you purchase from us, we’ll ask you to provide information including "
+"your name, billing/shipping address, email address, phone number, credit "
+"card/payment details and optional account information like username and "
+"password. We’ll use this information for purposes, such as, to:</p>\n"
 "<ul>\n"
 "   <li>— Send you information about your account and order</li>\n"
 "   <li>— Respond to your requests, including refunds and complaints</li>\n"
@@ -6941,20 +6982,19 @@ msgid ""
 "   <li>— Improve our store offerings</li>\n"
 "   <li>— Send you marketing messages, if you choose to receive them</li>\n"
 "</ul>\n"
-"<p>If you create an account, we will store your name, address, email and "
-"phone number, which will be used to populate the checkout for future "
-"orders.</p>\n"
+"<p>If you create an account, we will store your name, address, email and phone "
+"number, which will be used to populate the checkout for future orders.</p>\n"
 "<p>We generally store information about you for as long as we need the "
-"information for the purposes for which we collect and use it, and we are "
-"not legally required to continue to keep it. For example, we will store "
-"order information for XXX years for tax and accounting purposes. This "
-"includes your name, email address and billing/shipping address.</p>\n"
+"information for the purposes for which we collect and use it, and we are not "
+"legally required to continue to keep it. For example, we will store order "
+"information for XXX years for tax and accounting purposes. This includes your "
+"name, email address and billing/shipping address.</p>\n"
 "<h2>Who on our team has access</h2>\n"
 "<p>Members of our team have access to the information you provide us. For "
 "example, site Owner/Administrators can access:</p>\n"
 "<ul>\n"
-"   <li>— Order information like what was purchased, subscription "
-"information, payment dates and amounts, and</li>\n"
+"   <li>— Order information like what was purchased, subscription information, "
+"payment dates and amounts, and</li>\n"
 "   <li>— Customer information like your name, username / email address, and "
 "address information.</li>\n"
 "</ul>\n"
@@ -6962,59 +7002,56 @@ msgid ""
 "process refunds and support you.</p>\n"
 "<h2>What we share with others</h2>\n"
 "<p><em>\n"
-"  In this section you should list who you’re sharing data with, and for "
-"what purpose. This could include, but may not be limited to, "
-"analytics/reporting tools, marketing services (such as email services like "
-"MailChimp, ActiveCampaign or Kit), payment gateways, and third party "
-"embeds.\n"
+"  In this section you should list who you’re sharing data with, and for what "
+"purpose. This could include, but may not be limited to, analytics/reporting "
+"tools, marketing services (such as email services like MailChimp, "
+"ActiveCampaign or Kit), payment gateways, and third party embeds.\n"
 "</em></p>\n"
 "<p><em>\n"
-"We share information with third parties who help us provide additional "
-"contact services to you; for example – [enter your third party platforms "
-"such as Analytics, Email Marketing, or any others and short description of "
-"their purpose. If you have a DPA from that service, this would be a good "
-"place to include that also.]\n"
+"We share information with third parties who help us provide additional contact "
+"services to you; for example – [enter your third party platforms such as "
+"Analytics, Email Marketing, or any others and short description of their "
+"purpose. If you have a DPA from that service, this would be a good place to "
+"include that also.]\n"
 "</em></p>\n"
 "<h3>Payments</h3>\n"
-"<p class=\"privacy-policy-tutorial\">In this subsection you should list "
-"which third party payment processors you’re using to take payments on your "
-"store since these may handle customer data. We’ve included Stripe as an "
-"example, but you should remove this if you’re not using Stripe.</p>\n"
-"<p>We accept payments through Stripe. When processing payments, some of "
-"your data will be passed to Stripe, including information required to "
-"process or support the payment, such as the purchase total and billing "
-"information.</p>\n"
+"<p class=\"privacy-policy-tutorial\">In this subsection you should list which "
+"third party payment processors you’re using to take payments on your store "
+"since these may handle customer data. We’ve included Stripe as an example, but "
+"you should remove this if you’re not using Stripe.</p>\n"
+"<p>We accept payments through Stripe. When processing payments, some of your "
+"data will be passed to Stripe, including information required to process or "
+"support the payment, such as the purchase total and billing information.</p>\n"
 "<p>Please see the <a href=\"https://stripe.com/privacy\">Stripe Privacy "
 "Policy</a> for more details.</p>"
 msgstr ""
-"<p class=\"privacy-policy-tutorial\">Ez a minta nyelv tartalmazza az "
-"alapokat arról, hogy milyen személyes adatokat gyűjthet, tárolhat és "
-"oszthat meg a PublishPress Cart telepítése, valamint arról, hogy ki férhet "
-"hozzá ezekhez az adatokhoz. Attól függően, hogy milyen beállítások vannak "
-"engedélyezve és milyen kiegészítő bővítmények vannak használatban, a "
-"webhelyén megosztott konkrét információk változhatnak. Javasoljuk, hogy "
-"jogásszal konzultáljon, amikor eldönti, hogy milyen információt oszt meg a "
-"adatvédelmi nyilatkozatában.</p>\r\n"
+"<p class=\"privacy-policy-tutorial\">Ez a minta nyelv tartalmazza az alapokat "
+"arról, hogy milyen személyes adatokat gyűjthet, tárolhat és oszthat meg a "
+"PublishPress Cart telepítése, valamint arról, hogy ki férhet hozzá ezekhez az "
+"adatokhoz. Attól függően, hogy milyen beállítások vannak engedélyezve és "
+"milyen kiegészítő bővítmények vannak használatban, a webhelyén megosztott "
+"konkrét információk változhatnak. Javasoljuk, hogy jogásszal konzultáljon, "
+"amikor eldönti, hogy milyen információt oszt meg a adatvédelmi "
+"nyilatkozatában.</p>\r\n"
 "<h2>Mit gyűjtünk és tárolunk</h2>\r\n"
 "<p>Információkat gyűjtünk Önről a vásárlási folyamat során, valamint néhány "
-"alapvető tevékenységről, például az Ön által végzett vásárlások "
-"időpontjáról, vagy a velünk való előfizetések lemondásáról.</p>\r\n"
+"alapvető tevékenységről, például az Ön által végzett vásárlások időpontjáról, "
+"vagy a velünk való előfizetések lemondásáról.</p>\r\n"
 "<p>Amíg a webhelyünket látogatja, nyomon követjük:</p>\r\n"
 "<ul>\r\n"
-"   <li>— Az Ön által megtekintett termékek: ezt például arra használjuk, "
-"hogy emlékeztetőket küldjünk az Ön által nemrégiben megtekintett "
-"termékekről</li>\r\n"
+"   <li>— Az Ön által megtekintett termékek: ezt például arra használjuk, hogy "
+"emlékeztetőket küldjünk az Ön által nemrégiben megtekintett termékekről</li>\r\n"
 "   <li>— IP cím: ezt olyan célokra használjuk, mint a nyomon követés, hogy "
 "mely termékeket vásárolt, és milyen kedvezményekre jogosult</li>\r\n"
 "   <li>— Név, email és fizikai cím: megkérjük, hogy adja meg ezeket, hogy "
 "kommunikálni tudjunk Önnel a rendeléséről, és hogy a rendelését el tudjuk "
 "juttatni Önnek!</li>\r\n"
 "</ul>\r\n"
-"<p>Amikor tőlünk vásárol, megkérjük, hogy adja meg az információkat, "
-"beleértve a nevét, a számlázási/szállítási címet, az email címet, a "
-"telefonszámot, a hitelkártya/fizetési részleteket és az opcionális "
-"fiókinformációkat, mint például a felhasználónevet és a jelszót. Ezt az "
-"információt olyan célokra használjuk, mint például:</p>\r\n"
+"<p>Amikor tőlünk vásárol, megkérjük, hogy adja meg az információkat, beleértve "
+"a nevét, a számlázási/szállítási címet, az email címet, a telefonszámot, a "
+"hitelkártya/fizetési részleteket és az opcionális fiókinformációkat, mint "
+"például a felhasználónevet és a jelszót. Ezt az információt olyan célokra "
+"használjuk, mint például:</p>\r\n"
 "<ul>\r\n"
 "   <li>— Információt küldeni az Ön fiókjáról és rendeléséről</li>\r\n"
 "   <li>— Válaszolni az Ön kéréseire, beleértve a visszatérítéseket és a "
@@ -7029,48 +7066,48 @@ msgstr ""
 "telefonszámát, amelyeket felhasználunk a jövőbeli rendelések pénztárának "
 "kitöltésére.</p>\r\n"
 "<p>Általában addig tároljuk az Ön adatait, ameddig szükségünk van az "
-"információkra azoknak a céloknak a megvalósításához, amelyek miatt gyűjtjük "
-"és használjuk, és nem vagyunk jogilag kötelesek folytatni a tárolását. "
-"Például, a rendelési információkat XXX évig tároljuk adózási és könyvelési "
-"célokból. Ez magában foglalja az Ön nevét, email címét és a "
-"számlázási/szállítási címet.</p>\r\n"
+"információkra azoknak a céloknak a megvalósításához, amelyek miatt gyűjtjük és "
+"használjuk, és nem vagyunk jogilag kötelesek folytatni a tárolását. Például, a "
+"rendelési információkat XXX évig tároljuk adózási és könyvelési célokból. Ez "
+"magában foglalja az Ön nevét, email címét és a számlázási/szállítási "
+"címet.</p>\r\n"
 "<h2>Ki a csapatunkban férhet hozzá</h2>\r\n"
 "<p>Csapatunk tagjai hozzáféréssel rendelkeznek az Ön által megadott "
 "információkhoz. Például, a webhely tulajdonosai/adminisztrátorai "
 "hozzáférhetnek:</p>\r\n"
 "<ul>\r\n"
-"   <li>— Rendelési információk, mint például, hogy mit vásároltak, "
-"előfizetési információk, fizetési időpontok és összegek, és</li>\r\n"
-"   <li>— Vásárlói információk, mint például az Ön neve, "
-"felhasználónév/email cím és cím információk.</li>\r\n"
+"   <li>— Rendelési információk, mint például, hogy mit vásároltak, előfizetési "
+"információk, fizetési időpontok és összegek, és</li>\r\n"
+"   <li>— Vásárlói információk, mint például az Ön neve, felhasználónév/email "
+"cím és cím információk.</li>\r\n"
 "</ul>\r\n"
-"<p>Csapatunk tagjai hozzáféréssel rendelkeznek ezekhez az információkhoz, "
-"hogy segítsenek a rendelések teljesítésében, a visszatérítések "
-"feldolgozásában és az Ön támogatásában.</p>\r\n"
+"<p>Csapatunk tagjai hozzáféréssel rendelkeznek ezekhez az információkhoz, hogy "
+"segítsenek a rendelések teljesítésében, a visszatérítések feldolgozásában és "
+"az Ön támogatásában.</p>\r\n"
 "<h2>Mit osztunk meg másokkal</h2>\r\n"
 "<p><em>\r\n"
-"  Ebben a szakaszban fel kell sorolni, hogy kikkel osztja meg az adatokat, "
-"és milyen célból. Ez magában foglalhatja, de nem korlátozódik az "
+"  Ebben a szakaszban fel kell sorolni, hogy kikkel osztja meg az adatokat, és "
+"milyen célból. Ez magában foglalhatja, de nem korlátozódik az "
 "analitikai/jelentési eszközökre, marketing szolgáltatásokra (például email "
-"szolgáltatások, mint a MailChimp, ActiveCampaign vagy Kit), fizetési "
-"kapukra és harmadik fél beágyazásokra.\r\n"
+"szolgáltatások, mint a MailChimp, ActiveCampaign vagy Kit), fizetési kapukra "
+"és harmadik fél beágyazásokra.\r\n"
 "</em></p>\r\n"
 "<p><em>\r\n"
-"Megosztjuk az információkat harmadik felekkel, akik segítenek nekünk "
-"további kapcsolattartási szolgáltatásokat nyújtani Önnek; például – [írja "
-"be a harmadik fél platformjait, mint az Analitika, Email Marketing, vagy "
-"bármely más, és rövid leírás a céljukról. Ha van DPA-ja arról a "
-"szolgáltatásról, ez lenne a megfelelő hely, hogy azt is feltüntesse.]\r\n"
+"Megosztjuk az információkat harmadik felekkel, akik segítenek nekünk további "
+"kapcsolattartási szolgáltatásokat nyújtani Önnek; például – [írja be a "
+"harmadik fél platformjait, mint az Analitika, Email Marketing, vagy bármely "
+"más, és rövid leírás a céljukról. Ha van DPA-ja arról a szolgáltatásról, ez "
+"lenne a megfelelő hely, hogy azt is feltüntesse.]\r\n"
 "</em></p>\r\n"
 "<h3>Fizetések</h3>\r\n"
-"<p class=\"privacy-policy-tutorial\">Ebben az alcímben fel kell sorolni, "
-"hogy mely harmadik fél fizetési feldolgozókat használja a boltjában, mivel "
-"ezek kezelhetik az ügyféladatokat. Például a Stripe-t emeltük ki, de ezt el "
-"kell távolítania, ha nem használja a Stripe-ot.</p>\r\n"
-"<p>A Stripe-on keresztül fogadunk el kifizetéseket. A fizetések "
-"feldolgozása során néhány adatát továbbítjuk a Stripe-nak, beleértve a "
-"fizetés feldolgozásához vagy támogatásához szükséges információt, például a "
-"vásárlás összegét és a számlázási információt.</p>\r\n"
+"<p class=\"privacy-policy-tutorial\">Ebben az alcímben fel kell sorolni, hogy "
+"mely harmadik fél fizetési feldolgozókat használja a boltjában, mivel ezek "
+"kezelhetik az ügyféladatokat. Például a Stripe-t emeltük ki, de ezt el kell "
+"távolítania, ha nem használja a Stripe-ot.</p>\r\n"
+"<p>A Stripe-on keresztül fogadunk el kifizetéseket. A fizetések feldolgozása "
+"során néhány adatát továbbítjuk a Stripe-nak, beleértve a fizetés "
+"feldolgozásához vagy támogatásához szükséges információt, például a vásárlás "
+"összegét és a számlázási információt.</p>\r\n"
 "<p>Kérjük, tekintse meg a <a href=\"https://stripe.com/privacy\">Stripe "
 "Adatvédelmi Nyilatkozatát</a> további részletekért.</p></source>\n"
 "<t i=\"3\">Készpénzes Fizetés"
@@ -7113,6 +7150,164 @@ msgstr "A termék megkettőzve. Új termék ID: %d."
 msgid "Address Line 2"
 msgstr "Cím 2"
 
+#: admin/welcome/class-ppcart-welcome-pages.php:10
+msgid "Customers browse your products."
+msgstr "Az ügyfelek böngésznek a termékeid között."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:11
+msgid "Customers review what they selected."
+msgstr "Az ügyfelek áttekintik a kiválasztott termékeket."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:12
+msgid "Customers enter their details and pay."
+msgstr "Az ügyfelek megadják az adataikat, majd fizetnek."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:13
+msgid "Customers find their orders and downloads."
+msgstr "Az ügyfelek megkereshetik rendeléseiket és letöltéseiket."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:14
+msgid "Customers see this page after they pay."
+msgstr "Az ügyfelek ezt az oldalt látják fizetés után."
+
+#: admin/welcome/class-ppcart-welcome-steps.php:12
+#: admin/welcome/store.php:12
+msgid "Store name"
+msgstr "Áruház neve"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:17
+msgid "Save and continue"
+msgstr "Mentés és folytatás"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+msgid "Create pages"
+msgstr "Oldalak létrehozása"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:28
+msgid "Finish"
+msgstr "Befejezés"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:41
+msgid "Enter a store name to continue."
+msgstr "A folytatáshoz add meg az áruház nevét."
+
+#: admin/welcome/finish.php:7
+msgid "Set up payments"
+msgstr "Fizetések beállítása"
+
+#: admin/welcome/finish.php:7
+msgid "Choose how customers pay at checkout."
+msgstr "Válassza ki, hogyan fizetnek az ügyfelek a pénztárnál."
+
+#: admin/welcome/finish.php:8
+msgid "Getting started guide"
+msgstr "Kezdő útmutató"
+
+#: admin/welcome/finish.php:8
+msgid "Learn how to publish and share a checkout page."
+msgstr "Tanulja meg, hogyan lehet közzétenni és megosztani egy pénztári oldalt."
+
+#: admin/welcome/finish.php:9
+msgid "Dashboard"
+msgstr "dashboard"
+
+#: admin/welcome/finish.php:9
+msgid "See your orders and sales."
+msgstr "Tekintsd meg rendeléseidet és értékesítéseidet."
+
+#: admin/welcome/finish.php:12
+msgid "Your store is ready."
+msgstr "Az áruházad készen áll."
+
+#: admin/welcome/finish.php:13
+msgid ""
+"Add a product and set its price. Then share its checkout page with your "
+"customers."
+msgstr ""
+"Adj hozzá egy terméket, és állítsd be az árát. Ezután oszd meg a termék "
+"fizetési oldalát az ügyfeleiddel."
+
+#: admin/welcome/finish.php:14
+msgid "Create your first product"
+msgstr "Hozza létre első termékét"
+
+#: admin/welcome/finish.php:15
+msgid "Next steps"
+msgstr "Következő lépések"
+
+#: admin/welcome/pages.php:6
+msgid "Create your store pages."
+msgstr "Hozd létre az áruház oldalait."
+
+#: admin/welcome/pages.php:7
+msgid ""
+"Customers need these pages. We keep the pages you have and create the missing "
+"ones."
+msgstr ""
+"Az ügyfeleknek szükségük van ezekre az oldalakra. Megtartjuk a már meglévő "
+"oldalakat, és létrehozzuk a hiányzókat."
+
+#: admin/welcome/pages.php:15
+msgid "Ready"
+msgstr "Kész"
+
+#: admin/welcome/pages.php:17
+msgid "Will be created"
+msgstr "Létrehozásra vár"
+
+#: admin/welcome/pages.php:22
+msgid "View page"
+msgstr "Oldal megtekintése"
+
+#: admin/welcome/shell.php:25
+msgid "Get Support"
+msgstr "Ügyfélszolgálat"
+
+#: admin/welcome/shell.php:29
+msgid "Setup steps"
+msgstr "Beállítási lépések"
+
+#: admin/welcome/shell.php:38
+msgid "(completed)"
+msgstr "(befejezve)"
+
+#: admin/welcome/shell.php:44
+msgid "Exit setup"
+msgstr "Kilépés a beállításból"
+
+#: admin/welcome/shell.php:58
+#. translators: 1: current step number, 2: number of steps.
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "A(z) %1$d. lépés a(z) %2$d-ból"
+
+#: admin/welcome/shell.php:69
+#: public/templates/my-account/order-detail.php:13
+#: public/templates/my-account/slm-plan-detail.php:9
+#: public/templates/my-account/subscription-detail.php:9
+msgid "Back"
+msgstr "Vissza"
+
+#: admin/welcome/shell.php:72
+msgid "Skip this step"
+msgstr "Lépés kihagyása"
+
+#: admin/welcome/store.php:10
+msgid "Let’s set up your store."
+msgstr "Állítsuk be az áruházadat."
+
+#: admin/welcome/store.php:11
+msgid ""
+"A few short steps and you are ready for your first customer. Start with your "
+"store name."
+msgstr ""
+"Néhány rövid lépés, és már fogadhatod is az első vásárlódat. Kezdd az áruház "
+"nevével."
+
+#: admin/welcome/store.php:14
+msgid "Shown on invoices and emails. You can change it later in Settings."
+msgstr "A számlákon és e-mailekben jelenik meg. Később a Beállításokban módosíthatja."
+
 #: includes/schedule-event.php:28
 #: includes/scheduled-reports/report-email-template.php:25
 #. translators: %s: plugin title.
@@ -7122,7 +7317,7 @@ msgstr "Az Ön %s Összegző Jelentése"
 
 #: includes/schedule-event.php:48
 msgid "Semi Monthly"
-msgstr "Félhavi"
+msgstr "Havonta kétszer"
 
 #: includes/scheduled-reports/report-email-template.php:58
 msgid "Ending Trials"
@@ -7219,9 +7414,9 @@ msgid ""
 "Payment and integration keys are stored in plaintext by default. Enable "
 "encryption to reduce risk if your database is exposed."
 msgstr ""
-"A fizetési és integrációs kulcsok alapértelmezés szerint szöveges "
-"formátumban vannak tárolva. Engedélyezze a titkosítást, hogy csökkentse a "
-"kockázatot, ha az adatbázisa ki van téve."
+"A fizetési és integrációs kulcsok alapértelmezés szerint szöveges formátumban "
+"vannak tárolva. Engedélyezze a titkosítást, hogy csökkentse a kockázatot, ha "
+"az adatbázisa ki van téve."
 
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:58
 msgid "Enable encryption"
@@ -7254,11 +7449,11 @@ msgstr "Titkosítás"
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:31
 msgid ""
-"Controlled by PPCART_ENCRYPT_SECRETS in wp-config.php. The database setting "
-"is ignored."
+"Controlled by PPCART_ENCRYPT_SECRETS in wp-config.php. The database setting is "
+"ignored."
 msgstr ""
-"A PPCART_ENCRYPT_SECRETS vezérli a wp-config.php-ban. Az adatbázis "
-"beállítását figyelmen kívül hagyják."
+"A PPCART_ENCRYPT_SECRETS vezérli a wp-config.php-ban. Az adatbázis beállítását "
+"figyelmen kívül hagyják."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:44
 msgid "Encrypt payment and integration credentials in the database"
@@ -7287,8 +7482,8 @@ msgid ""
 "Encryption cannot run until AUTH_KEY or PPCART_SECRETS_KEY is configured in "
 "wp-config.php."
 msgstr ""
-"A titkosítás nem futtatható, amíg az AUTH_KEY vagy a PPCART_SECRETS_KEY "
-"nincs konfigurálva a wp-config.php-ban."
+"A titkosítás nem futtatható, amíg az AUTH_KEY vagy a PPCART_SECRETS_KEY nincs "
+"konfigurálva a wp-config.php-ban."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:83
 msgid "Stored credentials"
@@ -7320,15 +7515,17 @@ msgstr ""
 #. translators: %d: number of encrypted credentials.
 #, php-format
 msgid ""
-"%d credential remains encrypted in the database until you re-save it or "
-"enable encryption again."
+"%d credential remains encrypted in the database until you re-save it or enable "
+"encryption again."
 msgid_plural ""
 "%d credentials remain encrypted in the database until you re-save them or "
 "enable encryption again."
 msgstr[0] ""
-"%d hitelesítő adat marad titkosítva az adatbázisban, amíg újra el nem "
-"menti, vagy ismét engedélyezi a titkosítást."
+"%d hitelesítő adat titkosítva marad az adatbázisban, amíg újra el nem menti, "
+"vagy újra nem engedélyezi a titkosítást."
 msgstr[1] ""
+"A hitelesítő adatok titkosítva maradnak az adatbázisban, amíg újra el nem "
+"menti őket vagy újra be nem kapcsolja a titkosítást. Darabszám: %d."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:112
 msgid ""
@@ -7347,8 +7544,8 @@ msgstr "Utolsó migráció: %s"
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:138
 msgid "Enable encryption above or in wp-config.php before running migration."
 msgstr ""
-"Engedélyezze a titkosítást fent vagy a wp-config.php-ban a migráció "
-"futtatása előtt."
+"Engedélyezze a titkosítást fent vagy a wp-config.php-ban a migráció futtatása "
+"előtt."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:156
 msgid ""
@@ -7371,20 +7568,20 @@ msgstr "Titkosítva %1$d tárolt hitelesítő adat (%2$d kihagyva, %3$d sikertel
 
 #: includes/secrets/traits/templates/secrets-render-render-migration-admin-notice.php:48
 msgid ""
-"Do not change AUTH_KEY or PPCART_SECRETS_KEY without re-entering payment "
-"and integration keys in Cart settings."
+"Do not change AUTH_KEY or PPCART_SECRETS_KEY without re-entering payment and "
+"integration keys in Cart settings."
 msgstr ""
 "Ne változtassa meg az AUTH_KEY-t vagy a PPCART_SECRETS_KEY-t anélkül, hogy "
 "újra be ne írná a fizetési és integrációs kulcsokat a Kosár beállításaiban."
 
 #: includes/secrets/traits/templates/secrets-render-render-migration-admin-notice.php:52
 msgid ""
-"Some credentials could not be encrypted. Re-run migration from Cart → "
-"Settings → Maintenance or re-save keys manually."
+"Some credentials could not be encrypted. Re-run migration from Cart → Settings "
+"→ Maintenance or re-save keys manually."
 msgstr ""
-"Néhány hitelesítő adatot nem lehetett titkosítani. Futtassa újra a "
-"migrációt a Kosár → Beállítások → Karbantartás menüpont alatt, vagy mentse "
-"el a kulcsokat manuálisan."
+"Néhány hitelesítő adatot nem lehetett titkosítani. Futtassa újra a migrációt a "
+"Kosár → Beállítások → Karbantartás menüpont alatt, vagy mentse el a kulcsokat "
+"manuálisan."
 
 #: includes/secrets/traits/trait-ppcart-secrets-ajax.php:20
 msgid "You do not have permission to change security encryption settings."
@@ -7439,35 +7636,38 @@ msgid_plural ""
 "Encryption is enabled but %d stored credentials are still in plaintext. Use "
 "Encrypt stored credentials to retry."
 msgstr[0] ""
-"A titkosítás engedélyezve van, de %d tárolt hitelesítő adat még "
-"titkosítatlanul, egyszerű szövegként van tárolva. A művelet megismétléséhez "
-"használja a Tárolt hitelesítő adatok titkosítása lehetőséget."
+"A titkosítás engedélyezve van, de %d tárolt hitelesítő adat továbbra is "
+"titkosítatlan. Az újrapróbálkozáshoz használja a Tárolt hitelesítő adatok "
+"titkosítása lehetőséget."
 msgstr[1] ""
+"A titkosítás be van kapcsolva. A titkosítatlanul tárolt hitelesítő adatok "
+"száma: %d. Az újrapróbálkozáshoz használja a Tárolt hitelesítő adatok "
+"titkosítása lehetőséget."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:94
 #. translators: %d: number of plaintext credentials.
 #, php-format
 msgid ""
-"You have %d stored credential in plaintext. Enabling encryption will "
-"encrypt it automatically."
+"You have %d stored credential in plaintext. Enabling encryption will encrypt "
+"it automatically."
 msgid_plural ""
-"You have %d stored credentials in plaintext. Enabling encryption will "
-"encrypt them automatically."
+"You have %d stored credentials in plaintext. Enabling encryption will encrypt "
+"them automatically."
 msgstr[0] ""
-"%d tárolt hitelesítő adata van egyszerű szövegként tárolva. A titkosítás "
-"engedélyezése automatikusan titkosítja azt."
+"%d tárolt hitelesítő adat van titkosítatlan formában. A titkosítás "
+"engedélyezése automatikusan titkosítja."
 msgstr[1] ""
-"%d tárolt hitelesítő adata van egyszerű szövegként tárolva. A titkosítás "
-"engedélyezése automatikusan titkosítja azokat."
+"%d tárolt hitelesítő adat van titkosítatlan formában. A titkosítás "
+"engedélyezése automatikusan titkosítja őket."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:115
 msgid ""
-"Encryption is not enabled. Enable it in Cart → Settings → Maintenance or "
-"add define( 'PPCART_ENCRYPT_SECRETS', true ); to wp-config.php."
+"Encryption is not enabled. Enable it in Cart → Settings → Maintenance or add "
+"define( 'PPCART_ENCRYPT_SECRETS', true ); to wp-config.php."
 msgstr ""
 "A titkosítás nincs engedélyezve. Engedélyezze a Kosár → Beállítások → "
-"Karbantartás menüben, vagy adja hozzá a define( 'PPCART_ENCRYPT_SECRETS', "
-"true ); sort a wp-config.php fájlhoz."
+"Karbantartás menüben, vagy adja hozzá a define( 'PPCART_ENCRYPT_SECRETS', true "
+"); sort a wp-config.php fájlhoz."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:122
 msgid "Encryption requires AUTH_KEY or PPCART_SECRETS_KEY in wp-config.php."
@@ -7477,17 +7677,17 @@ msgstr ""
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:35
 msgid "This product cannot be added to the cart."
-msgstr "Ez a termék nem tehető a kosárba."
+msgstr "Ez a termék nem adható a kosárhoz."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:39
 msgid "This plan cannot be added to the cart."
-msgstr "Ez a csomag nem tehető a kosárba."
+msgstr "Ez a csomag nem adható a kosárhoz."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:87
 #. translators: %s: lowest plan price.
 #, php-format
 msgid "From %s"
-msgstr "-tól: %s"
+msgstr "Ettől: %s"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-checkout-input.php:46
 msgid "Check the highlighted fields, then try again."
@@ -7516,55 +7716,55 @@ msgstr "A kosár tartalma megváltozott. Ellenőrizze, majd próbálja újra."
 #. translators: %s: product name.
 #, php-format
 msgid "%s does not have enough stock for your cart."
-msgstr "%s készlete nem elegendő a kosárban lévő mennyiséghez."
+msgstr "Nincs elegendő készlet a kosárban lévő mennyiséghez ebből: %s."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-rest.php:110
 msgid "Your session expired. Please try again."
 msgstr "A munkamenet lejárt. Kérjük, próbálja újra."
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:50
 msgid "First name"
 msgstr "Utónév"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
 msgid "Last name"
 msgstr "Vezetéknév"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Address line 2"
 msgstr "Cím 2. sora"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Postal code"
 msgstr "Irányítószám"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:65
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:64
 msgid "I agree to the terms and conditions"
 msgstr "Elfogadom az általános szerződési feltételeket"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:147
 msgid "The cart could not be saved. Please try again."
-msgstr "A kosarat nem sikerült menteni. Kérjük, próbálja újra."
+msgstr "A kosár mentése nem sikerült. Kérjük, próbálja újra."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:160
 msgid "Your cart changed at the same time. Please try again."
-msgstr "A kosár tartalma időközben megváltozott. Kérjük, próbálja újra."
+msgstr "A kosár tartalma eközben megváltozott. Kérjük, próbálja újra."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:53
 #. translators: 1: order ID, 2: number of items in the order.
 #, php-format
 msgid "Order #%1$d (%2$d item)"
 msgid_plural "Order #%1$d (%2$d items)"
-msgstr[0] "Rendelés #%1$d (%2$d termék)"
-msgstr[1] "Rendelés #%1$d (%2$d termék)"
+msgstr[0] "Rendelés #%1$d (%2$d tétel)"
+msgstr[1] "Rendelés #%1$d (%2$d tétel)"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:68
 #: public/controllers/checkout/traits/templates/checkout-upsell-ppcart-process-upsell.php:168
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:209
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:220
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:75
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:252
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:152
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:167
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:251
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:159
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:174
 msgid "This checkout could not be started. Please contact the site administrator."
 msgstr ""
 "A pénztár nem indítható el. Kérjük, lépjen kapcsolatba az oldal "
@@ -7583,15 +7783,15 @@ msgstr "A bevásárlókosár nem érhető el."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:65
 msgid "This item is already in your cart."
-msgstr "Ez a termék már a kosarában van."
+msgstr "Ez a termék már a kosárban van."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:69
 msgid "Your cart is full."
-msgstr "A kosara megtelt."
+msgstr "A kosár megtelt."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:97
 msgid "This item is not in your cart."
-msgstr "Ez a termék nincs a kosarában."
+msgstr "Ez a termék nincs a kosárban."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:101
 msgid "This quantity is not available."
@@ -7599,23 +7799,23 @@ msgstr "Ez a mennyiség nem érhető el."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:110
 msgid "This cart meta key is reserved."
-msgstr "Ez a kosár-meta kulcs le van foglalva."
+msgstr "Ez a kosár-meta kulcs fenntartott."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:211
 msgid "An item was removed from your cart because it is no longer available."
-msgstr "Egy terméket eltávolítottunk a kosarából, mert már nem érhető el."
+msgstr "Egy termék eltávolításra került a kosárból, mert már nem érhető el."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:214
 #. translators: %s: product name.
 #, php-format
 msgid "%s was removed from your cart because it is no longer available."
-msgstr "%s eltávolítva a kosarából, mert már nem érhető el."
+msgstr "%s eltávolításra került a kosárból, mert már nem érhető el."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:224
 #. translators: 1: product name, 2: old price, 3: new price.
 #, php-format
 msgid "The price of %1$s changed from %2$s to %3$s."
-msgstr "%1$s ára %2$s értékről %3$s értékre változott."
+msgstr "%1$s ára megváltozott: %2$s helyett %3$s."
 
 #: includes/shopping-cart/functions-shopping-cart.php:157
 #: public/templates/shopping-cart/shop-card.php:53
@@ -7636,11 +7836,11 @@ msgstr "A mennyiség frissítve."
 
 #: includes/shopping-cart/functions-shopping-cart.php:161
 msgid "Already in your cart."
-msgstr "Már a kosarában van."
+msgstr "Már a kosárban van."
 
 #: includes/shopping-cart/functions-shopping-cart.php:162
 msgid "The cart could not be updated. Please try again."
-msgstr "A kosarat nem sikerült frissíteni. Kérjük, próbálja újra."
+msgstr "A kosár frissítése nem sikerült. Kérjük, próbálja újra."
 
 #: includes/shopping-cart/functions-shopping-cart.php:244
 msgid "← Continue shopping"
@@ -7648,7 +7848,7 @@ msgstr "← Vásárlás folytatása"
 
 #: includes/stripe-sync/traits/templates/stripe-sync-subscriptions-resume-subscription.php:19
 msgid "Canceled Stripe subscriptions cannot be resumed locally."
-msgstr "A lemondott Stripe-előfizetések helyben nem folytathatók."
+msgstr "A lemondott Stripe-előfizetések helyben nem állíthatók vissza."
 
 #: includes/stripe-sync/traits/templates/stripe-sync-subscriptions-sync-subscription-by-local.php:14
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:29
@@ -7668,17 +7868,13 @@ msgstr "Ez a fizetés már a #%d számú rendeléshez tartozik."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-reconciliation.php:179
 msgid "Missing renewal orders imported from Stripe by the background sync"
-msgstr ""
-"Hiányzó megújítási megrendelések importálva a Stripe-ból a háttérszinkron "
-"által"
+msgstr "Hiányzó megújítási megrendelések importálva a Stripe-ból a háttérszinkron által"
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:65
 #. translators: 1: manual refund total, 2: Stripe refund IDs
 #, php-format
 msgid "Manual refund of %1$s matched to Stripe refund %2$s."
-msgstr ""
-"%1$s összegű kézi visszatérítés egyeztetve a(z) %2$s "
-"Stripe-visszatérítéssel."
+msgstr "%1$s összegű kézi visszatérítés egyeztetve a(z) %2$s Stripe-visszatérítéssel."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:68
 #. translators: 1: manual refund total, 2: Stripe refund IDs
@@ -7687,9 +7883,8 @@ msgid ""
 "Manual refund of %1$s replaced by Stripe refund %2$s, because Stripe fully "
 "refunded this payment."
 msgstr ""
-"%1$s összegű kézi visszatérítést felváltotta a(z) %2$s "
-"Stripe-visszatérítés, mert a Stripe teljes egészében visszatérítette ezt a "
-"fizetést."
+"%1$s összegű kézi visszatérítést felváltotta a(z) %2$s Stripe-visszatérítés, "
+"mert a Stripe teljes egészében visszatérítette ezt a fizetést."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:75
 #. translators: 1: Stripe refund IDs, 2: Stripe refund total, 3: manual refund total
@@ -7698,23 +7893,21 @@ msgid ""
 "Stripe refund %1$s (%2$s) was not recorded because the manual refund total "
 "(%3$s) is different. Check the refunds in Stripe and update this order."
 msgstr ""
-"A(z) %1$s Stripe-visszatérítést (%2$s) nem rögzítettük, mert a kézi "
-"visszatérítés teljes összege (%3$s) eltér. Ellenőrizze a visszatérítéseket "
-"a Stripe-ban, és frissítse ezt a rendelést."
+"A(z) %1$s Stripe-visszatérítés (%2$s) nem került rögzítésre, mert a kézi "
+"visszatérítés összege (%3$s) eltér. Ellenőrizze a Stripe-ban a "
+"visszatérítéseket, és frissítse ezt a rendelést."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:121
 #. translators: 1: manual refund total, 2: Stripe refund IDs
 #, php-format
-msgid ""
-"Manual refund of %1$s removed, because Stripe refund %2$s already records "
-"it."
+msgid "Manual refund of %1$s removed, because Stripe refund %2$s already records it."
 msgstr ""
-"A(z) %1$s összegű kézi visszatérítést eltávolítottuk, mert a(z) %2$s "
+"A(z) %1$s összegű kézi visszatérítés eltávolítva, mert a(z) %2$s "
 "Stripe-visszatérítés már rögzíti."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refunds.php:206
 msgid "Payment method set to Stripe by Stripe sync."
-msgstr "A Stripe-szinkronizálás Stripe-ra állította a fizetési módot."
+msgstr "A Stripe szinkronizálása Stripe-ra állította a fizetési módot."
 
 #: includes/stripe/class-ppcart-stripe-checkout-customer.php:472
 #: public/controllers/traits/templates/subscription-create-create-subscription.php:73
@@ -7729,7 +7922,7 @@ msgstr "Ehhez a rendeléshez nem tartozik Stripe-fizetés."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:166
 msgid "The Stripe payment has not succeeded."
-msgstr "A Stripe-fizetés nem volt sikeres."
+msgstr "A Stripe-fizetés nem sikerült."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:170
 msgid "Stripe has no balance transaction for this payment yet."
@@ -7864,12 +8057,12 @@ msgstr "Árban benne van"
 msgid "accepted"
 msgstr "elfogadva"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:290
+#: models/order/traits/trait-ppcart-order-invoices.php:329
 #: public/templates/my-account/slm-plan-detail.php:129
 msgid "Download Invoice"
 msgstr "Számla letöltése"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:324
+#: models/order/traits/trait-ppcart-order-invoices.php:363
 msgid "Download Receipt"
 msgstr "Nyugta letöltése"
 
@@ -7880,9 +8073,7 @@ msgid "%1$s + %2$d more"
 msgstr "%1$s + még %2$d"
 
 #: models/order/traits/trait-ppcart-order-shopping-cart.php:53
-msgid ""
-"The ppcart_shopping_cart_order_loaded filter must return the order it "
-"received."
+msgid "The ppcart_shopping_cart_order_loaded filter must return the order it received."
 msgstr ""
 "A ppcart_shopping_cart_order_loaded szűrőnek a kapott rendelést kell "
 "visszaadnia."
@@ -7903,9 +8094,7 @@ msgstr "Ez az ajánlat már nem elérhető."
 msgid ""
 "There was a problem with your submission, please refresh the page and try "
 "again."
-msgstr ""
-"Probléma történt a beküldésével, kérjük, frissítse az oldalt, és próbálja "
-"újra."
+msgstr "Probléma történt a beküldésével, kérjük, frissítse az oldalt, és próbálja újra."
 
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:107
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:113
@@ -7936,12 +8125,10 @@ msgid "Enter a valid email"
 msgstr "Adjon meg egy érvényes e-mail címet"
 
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:180
-msgid ""
-"There was a problem with your submission, please check your info and try "
-"again:"
+msgid "There was a problem with your submission, please check your info and try again:"
 msgstr ""
-"Probléma történt a beküldésével, kérjük, ellenőrizze az adatait, és "
-"próbálja újra:"
+"Probléma történt a beküldésével, kérjük, ellenőrizze az adatait, és próbálja "
+"újra:"
 
 #: public/controllers/checkout/traits/trait-ppcart-public-checkout-connect.php:110
 #: public/controllers/class-ppcart-public-hosted-checkout-controller.php:56
@@ -7973,19 +8160,19 @@ msgstr "Válasszon fizetési módot."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:45
 msgid "Your session expired. Reload the page and try again."
-msgstr "A munkamenete lejárt. Töltse újra az oldalt, és próbálja újra."
+msgstr "Lejárt a munkamenete. Töltse be újra az oldalt, majd próbálja meg ismét."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:50
 msgid "Choose a product and payment plan."
-msgstr "Válasszon egy terméket és egy fizetési konstrukciót."
+msgstr "Válasszon terméket és fizetési tervet."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:57
 msgid "Choose an item and a quantity."
-msgstr "Válasszon egy tételt és egy mennyiséget."
+msgstr "Válasszon egy terméket és egy mennyiséget."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:64
 msgid "Choose an item to remove."
-msgstr "Válassza ki az eltávolítani kívánt tételt."
+msgstr "Válassza ki az eltávolítandó terméket."
 
 #: public/controllers/order/traits/templates/order-cart-ppcart-update-cart-amount.php:31
 #: public/templates/functions/checkout-core.php:186
@@ -8002,9 +8189,18 @@ msgstr "Fizetendő összeg"
 msgid "Due Today"
 msgstr "Esedékes ma"
 
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:129
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:72
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:48
+msgid "This product is unavailable for checkout."
+msgstr "Ez a termék nem vásárolható meg."
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:132
 msgid "No items added"
 msgstr "Nincs hozzáadott tétel"
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:141
+msgid "This Stripe payment could not be matched to the checkout."
+msgstr "Ezt a Stripe-fizetést nem sikerült összepárosítani a fizetési folyamattal."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:25
 msgid "Authentication required."
@@ -8025,12 +8221,10 @@ msgid "Payment processor is unavailable. Please try again later."
 msgstr "A kérelem sebességkorlátja túllépve. Kérjük, próbálja újra később."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:68
-msgid ""
-"Unable to save the new card. Please check your payment details and try "
-"again."
+msgid "Unable to save the new card. Please check your payment details and try again."
 msgstr ""
-"Nem sikerült menteni az új kártyát. Kérjük, ellenőrizze a fizetési adatait, "
-"és próbálja újra."
+"Nem sikerült menteni az új kártyát. Kérjük, ellenőrizze a fizetési adatait, és "
+"próbálja újra."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:72
 msgid ""
@@ -8044,27 +8238,39 @@ msgstr ""
 msgid "The new card was saved, but the payment failed: "
 msgstr "Az új kártya mentésre került, de a fizetés meghiúsult: "
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:201
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:187
+msgid "Waiting for your payment"
+msgstr "Fizetésére várunk"
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:188
+msgid ""
+"We received your order. It is waiting for your payment. Follow the payment "
+"instructions you received, and we will email you when the payment is confirmed."
+msgstr ""
+"Megkaptuk a rendelését. A fizetésére várunk. Kövesse a kapott fizetési "
+"utasításokat, és e-mailben értesítjük, amint a fizetést megerősítettük."
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
 msgid "Processing payment…"
 msgstr "Fizetés feldolgozása…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:202
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:222
 msgid "Your payment is being confirmed. This page will refresh automatically…"
 msgstr "A fizetése megerősítés alatt áll. Ez az oldal automatikusan frissül…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:218
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:238
 msgid "Payment processing"
 msgstr "Fizetés feldolgozása"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:219
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:239
 msgid ""
-"We are still confirming your payment. You can leave this page open and "
-"refresh shortly, or check your email for a confirmation."
+"We are still confirming your payment. You can leave this page open and refresh "
+"shortly, or check your email for a confirmation."
 msgstr ""
 "Még mindig megerősítjük a fizetését. Ezen az oldalon maradhat, és rövidesen "
 "frissítheti, vagy ellenőrizheti az emailjét a megerősítésért."
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:241
 msgid "View order status"
 msgstr "Rendelés állapotának megtekintése"
 
@@ -8072,12 +8278,17 @@ msgstr "Rendelés állapotának megtekintése"
 msgid "Invalid request."
 msgstr "Érvénytelen kérés."
 
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:49
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:15
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:55
 msgid "Payment preparation is unavailable for this checkout."
 msgstr "A fizetés előkészítése nem elérhető ehhez a vásárláshoz."
 
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:67
+msgid "This payment plan is unavailable for checkout."
+msgstr "Ez a fizetési terv nem választható a fizetési folyamat során."
+
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:77
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:119
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:118
 msgid "There was an error, please try again."
 msgstr "Hiba történt, kérjük, próbálja újra."
 
@@ -8099,7 +8310,7 @@ msgstr "Egyedi bővítmény"
 msgid "Hosted Checkout is not enabled."
 msgstr "A házigazdás pénztár nincs engedélyezve."
 
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:186
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:185
 msgid ""
 "This subscription is not ready for checkout, please contact the site "
 "administrator."
@@ -8117,9 +8328,12 @@ msgstr "Nincs engedélye, hogy hozzáférjen ehhez a rendeléshez."
 msgid "You do not have permission to access this subscription."
 msgstr "Nincs engedélye, hogy hozzáférjen ehhez az előfizetéshez."
 
-#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
-msgid "My Account"
-msgstr "Saját fiók"
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:106
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:136
+msgid "This plan is not ready for checkout yet. Please contact the store."
+msgstr ""
+"Ez a csomag még nem választható a fizetési folyamat során. Kérjük, vegye fel a "
+"kapcsolatot az üzlettel."
 
 #: public/partials/csv-export.php:20
 #: public/partials/csv-export.php:139
@@ -8182,8 +8396,8 @@ msgstr "Jogosulatlan"
 
 #: public/paypal/class-ppcart-paypal-onpage.php:182
 msgid ""
-"Your PayPal payment is being processed. You will receive a confirmation "
-"email when it completes."
+"Your PayPal payment is being processed. You will receive a confirmation email "
+"when it completes."
 msgstr ""
 "A PayPal kifizetése folyamatban van. Meg fogja kapni a megerősítő e-mailt, "
 "amikor befejeződik."
@@ -8238,7 +8452,7 @@ msgstr "Bejelentkezés"
 
 #: public/templates/checkout/existing-account-notice.php:26
 msgid "reset your password"
-msgstr "állítsa vissza jelszavát"
+msgstr "jelszó visszaállítása"
 
 #: public/templates/checkout/existing-account-notice.php:34
 #. translators: 1: "Log in" button, 2: "reset your password" link.
@@ -8282,16 +8496,16 @@ msgstr "Vásárlói információk"
 #, php-format
 msgid ""
 "TEST MODE ENABLED: To make a test (US) purchase, use Credit Card Number "
-"\"4242424242424242\" with any CVC and a valid expiration date. <a "
-"href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\" "
+"\"4242424242424242\" with any CVC and a valid expiration date. <a href=\"%s\" "
+"target=\"_blank\" rel=\"noopener noreferrer\" "
 "data-testid=\"ppcart-checkout-stripe-test-card-link\">Find a test card for "
 "another country</a>."
 msgstr ""
 "TESZT MÓD ENGEDÉLYEZVE: Teszt (USA) vásárláshoz használja a "
-"\"4242424242424242\" hitelkártya számot bármilyen CVC-vel és érvényes "
-"lejárati dátummal. <a href=\"%s\" target=\"_blank\" rel=\"noopener "
-"noreferrer\" data-testid=\"ppcart-checkout-stripe-test-card-link\">Keresni "
-"egy tesztkártyát más országokhoz</a>."
+"\"4242424242424242\" hitelkártya számot bármilyen CVC-vel és érvényes lejárati "
+"dátummal. <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\" "
+"data-testid=\"ppcart-checkout-stripe-test-card-link\">Keresni egy tesztkártyát "
+"más országokhoz</a>."
 
 #: public/templates/functions/payment-address.php:86
 #: public/templates/shopping-cart/checkout.php:84
@@ -8300,11 +8514,11 @@ msgstr "Fizetési információ"
 
 #: public/templates/functions/payment-address.php:106
 msgid ""
-"Sorry, it seems that there are no payment methods available. Please contact "
-"us for assistance."
+"Sorry, it seems that there are no payment methods available. Please contact us "
+"for assistance."
 msgstr ""
-"Sajnáljuk, úgy tűnik, hogy nincsenek elérhető fizetési módok. Kérjük, "
-"lépjen kapcsolatba velünk segítségért."
+"Sajnáljuk, úgy tűnik, hogy nincsenek elérhető fizetési módok. Kérjük, lépjen "
+"kapcsolatba velünk segítségért."
 
 #: public/templates/functions/payment-address.php:148
 msgid "Enter VAT number"
@@ -8442,11 +8656,11 @@ msgstr "Vissza a bejelentkezéshez"
 
 #: public/templates/my-account/forms/login-form.php:64
 msgid ""
-"Please enter your username or email address. You will receive an email "
-"message with instructions on how to reset your password."
+"Please enter your username or email address. You will receive an email message "
+"with instructions on how to reset your password."
 msgstr ""
-"Kérjük, adja meg felhasználónevét vagy email címét. Email üzenetet fog "
-"kapni, amely tartalmazza a jelszó visszaállításának lépéseit."
+"Kérjük, adja meg felhasználónevét vagy email címét. Email üzenetet fog kapni, "
+"amely tartalmazza a jelszó visszaállításának lépéseit."
 
 #: public/templates/my-account/forms/login-form.php:77
 msgid "Username or Email Address"
@@ -8467,12 +8681,6 @@ msgstr "Emlékezz rám"
 #: public/templates/my-account/forms/login-form.php:113
 msgid "Log In"
 msgstr "Bejelentkezés"
-
-#: public/templates/my-account/order-detail.php:13
-#: public/templates/my-account/slm-plan-detail.php:9
-#: public/templates/my-account/subscription-detail.php:9
-msgid "Back"
-msgstr "Vissza"
 
 #: public/templates/my-account/order-detail.php:46
 #: public/templates/my-account/slm-plan-detail.php:158
@@ -8612,22 +8820,22 @@ msgstr "Megjegyzések / Feltételek"
 #. translators: %s: price of one item.
 #, php-format
 msgid "%s each"
-msgstr "Darabonként %s"
+msgstr "%s darabonként"
 
 #: public/templates/shopping-cart/cart-item.php:30
 #, php-format
 msgid "Decrease the quantity of %s"
-msgstr "A(z) %s mennyiségének csökkentése"
+msgstr "%s mennyiségének csökkentése"
 
 #: public/templates/shopping-cart/cart-item.php:31
 #, php-format
 msgid "Quantity of %s"
-msgstr "A(z) %s mennyisége"
+msgstr "%s mennyisége"
 
 #: public/templates/shopping-cart/cart-item.php:32
 #, php-format
 msgid "Increase the quantity of %s"
-msgstr "A(z) %s mennyiségének növelése"
+msgstr "%s mennyiségének növelése"
 
 #: public/templates/shopping-cart/cart-item.php:38
 #: public/templates/shopping-cart/summary.php:41
@@ -8640,7 +8848,7 @@ msgstr "Mennyiség: %d"
 #: public/templates/shopping-cart/cart-item.php:48
 #, php-format
 msgid "Remove %s"
-msgstr "A(z) %s eltávolítása"
+msgstr "%s eltávolítása"
 
 #: public/templates/shopping-cart/cart-item.php:48
 msgid "Remove"
@@ -8650,25 +8858,25 @@ msgstr "Eltávolítás"
 #: public/templates/shopping-cart/drawer.php:7
 #: public/templates/shopping-cart/drawer.php:9
 msgid "Your cart"
-msgstr "Az Ön kosara"
+msgstr "A kosara"
 
 #: public/templates/shopping-cart/cart.php:31
 #: public/templates/shopping-cart/checkout.php:32
 #: public/templates/shopping-cart/drawer.php:31
 msgid "Add a product from the shop to start."
-msgstr "Kezdésként adjon hozzá egy terméket az áruházból."
+msgstr "Kezdésként tegyen egy terméket a kosárba az üzletből."
 
 #: public/templates/shopping-cart/cart.php:32
 #: public/templates/shopping-cart/checkout.php:34
 #: public/templates/shopping-cart/drawer.php:32
 msgid "Browse the shop"
-msgstr "Az áruház böngészése"
+msgstr "Termékek böngészése"
 
 #: public/templates/shopping-cart/checkout.php:86
 msgid "No payment method is available. Please contact the site administrator."
 msgstr ""
-"Nem áll rendelkezésre fizetési mód. Kérjük, vegye fel a kapcsolatot a "
-"webhely adminisztrátorával."
+"Nem érhető el fizetési mód. Kérjük, vegye fel a kapcsolatot a webhely "
+"rendszergazdájával."
 
 #: public/templates/shopping-cart/checkout.php:90
 msgid "Payment method"
@@ -8680,19 +8888,19 @@ msgstr "A rendelés átvételekor fizet."
 
 #: public/templates/shopping-cart/checkout.php:108
 msgid "Pay securely with PayPal."
-msgstr "Fizessen biztonságosan a PayPallal."
+msgstr "Fizessen biztonságosan a PayPallel."
 
 #: public/templates/shopping-cart/checkout.php:135
 msgid "Turn on JavaScript in your browser to pay for your cart."
-msgstr "A kosár kifizetéséhez engedélyezze a JavaScriptet a böngészőjében."
+msgstr "A kosár kifizetéséhez kapcsolja be a JavaScriptet a böngészőjében."
 
 #: public/templates/shopping-cart/confirmation.php:21
 msgid ""
-"We are waiting for your payment. This page shows your order when the "
-"payment is complete."
+"We are waiting for your payment. This page shows your order when the payment "
+"is complete."
 msgstr ""
-"Várjuk a fizetését. Ez az oldal a fizetés befejezése után jeleníti meg a "
-"rendelését."
+"Várjuk a fizetését. Ezen az oldalon a fizetés befejezése után jelenik meg a "
+"rendelése."
 
 #: public/templates/shopping-cart/drawer.php:10
 msgid "Close cart"
@@ -8734,7 +8942,7 @@ msgstr "Előző"
 #. translators: 1: current page number, 2: number of pages.
 #, php-format
 msgid "Page %1$d of %2$d"
-msgstr "%1$d. oldal a(z) %2$d közül"
+msgstr "A(z) %1$d. oldal a(z) %2$d közül"
 
 #: public/templates/shopping-cart/shop-pagination.php:36
 msgid "Next"
@@ -8742,7 +8950,7 @@ msgstr "Következő"
 
 #: public/templates/shopping-cart/shop.php:18
 msgid "No products found."
-msgstr "Nem található termék."
+msgstr "Nem találhatók termékek."
 
 #: public/templates/shopping-cart/summary.php:19
 #: public/templates/shopping-cart/summary.php:49

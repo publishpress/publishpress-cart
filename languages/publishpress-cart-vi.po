@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.1\n"
+"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-10-14T16:18:02+00:00\n"
-"PO-Revision-Date: 2026-11-30 09:46+0000\n"
+"PO-Revision-Date: 2026-12-07 09:24+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: publishpress-cart\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
@@ -36,9 +36,9 @@ msgstr ""
 "phẩm, chương trình và dịch vụ kỹ thuật số."
 
 #: publishpress-cart.php:21
-#: admin/class-ppcart-welcome.php:81
 #: admin/partials/settings-page/tabs/topbar.php:9
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:115
+#: admin/welcome/shell.php:20
 #. Author of the plugin
 msgid "PublishPress"
 msgstr "PublishPress"
@@ -58,7 +58,7 @@ msgstr[0] "Đang chờ hủy <span class=\"count\">(%s)</span>"
 
 #: admin/class-ppcart-admin-reports.php:89
 #: admin/class-ppcart-admin-reports.php:90
-#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/ppcart-admin-page-settings.php:155
 #: admin/reports/templates/admin-reports-page.php:43
 msgid "Reports"
 msgstr "Báo cáo"
@@ -87,13 +87,13 @@ msgstr "Xem Kho kiến thức"
 #. translators: 1: number of orders done, 2: number of orders that failed.
 #, php-format
 msgid "Fetching fees: %1$s done, %2$s failed."
-msgstr "Đang tải phí: %1$s hoàn tất, %2$s thất bại."
+msgstr "Đang lấy phí: hoàn tất %1$s, thất bại %2$s."
 
 #: admin/class-ppcart-admin-stripe-fees.php:30
 #. translators: 1: number of orders done, 2: number of orders that failed.
 #, php-format
 msgid "Finished: %1$s done, %2$s failed."
-msgstr "Đã hoàn tất: %1$s thành công, %2$s thất bại."
+msgstr "Đã hoàn tất: thành công %1$s, thất bại %2$s."
 
 #: admin/class-ppcart-admin-stripe-fees.php:32
 msgid ""
@@ -123,7 +123,7 @@ msgstr "Lấy phí Stripe"
 #, php-format
 msgid "%s Stripe order has no fee data."
 msgid_plural "%s Stripe orders have no fee data."
-msgstr[0] "%s đơn hàng Stripe không có dữ liệu phí."
+msgstr[0] "%s đơn hàng Stripe chưa có dữ liệu phí."
 
 #: admin/class-ppcart-admin-stripe-fees.php:81
 msgid "You are not allowed to fetch Stripe fees."
@@ -135,8 +135,8 @@ msgid ""
 "Cart subscription, and its paid invoices become orders. Nothing changes in "
 "Stripe, and integrations don't run."
 msgstr ""
-"Thêm các gói đăng ký Stripe còn thiếu trong Cart. Mỗi gói sẽ trở thành một "
-"gói đăng ký Cart, và các hóa đơn đã thanh toán của gói đó sẽ trở thành đơn "
+"Thêm các gói đăng ký Stripe chưa có trong Cart. Mỗi gói sẽ trở thành một "
+"gói đăng ký Cart và các hóa đơn đã thanh toán của gói đó sẽ trở thành đơn "
 "hàng. Không có gì thay đổi trong Stripe và các tích hợp sẽ không chạy."
 
 #: admin/class-ppcart-admin-stripe-import.php:37
@@ -147,7 +147,7 @@ msgstr "ID gói đăng ký Stripe"
 #. translators: %d: maximum number of subscriptions
 #, php-format
 msgid "One per line, up to %d at a time."
-msgstr "Mỗi dòng một ID, tối đa %d ID mỗi lần."
+msgstr "Mỗi ID trên một dòng, tối đa %d ID mỗi lần."
 
 #: admin/class-ppcart-admin-stripe-import.php:49
 #: admin/class-ppcart-admin-stripe-import.php:124
@@ -167,13 +167,13 @@ msgstr "Sản phẩm"
 
 #: admin/class-ppcart-admin-stripe-import.php:52
 msgid "Find it from the Stripe price"
-msgstr "Tìm trong giá Stripe"
+msgstr "Tìm ID từ mức giá Stripe"
 
 #: admin/class-ppcart-admin-stripe-import.php:57
 msgid "Choose a product when no Cart product sells the subscription's Stripe price."
 msgstr ""
-"Chọn một sản phẩm nếu không có sản phẩm Cart nào bán gói đăng ký có giá "
-"Stripe này."
+"Chọn một sản phẩm khi không có sản phẩm Cart nào bán gói đăng ký theo mức "
+"giá Stripe đó."
 
 #: admin/class-ppcart-admin-stripe-import.php:61
 #: admin/class-ppcart-admin-stripe-import.php:72
@@ -200,9 +200,9 @@ msgid ""
 "Add a Stripe payment that has no invoice, such as a charge made in the "
 "Stripe Dashboard. Nothing changes in Stripe, and integrations don't run."
 msgstr ""
-"Thêm khoản thanh toán Stripe không có hóa đơn, chẳng hạn như khoản thu được "
-"tạo trong dashboard Stripe. Không có gì thay đổi trong Stripe và các tích "
-"hợp không chạy."
+"Thêm một khoản thanh toán Stripe không có hóa đơn, chẳng hạn như khoản thu "
+"được tạo trong dashboard Stripe. Không có gì thay đổi trong Stripe và các "
+"tích hợp sẽ không chạy."
 
 #: admin/class-ppcart-admin-stripe-import.php:95
 msgid "Stripe payment ID"
@@ -215,11 +215,11 @@ msgstr "Thêm dưới dạng"
 
 #: admin/class-ppcart-admin-stripe-import.php:107
 msgid "An order of a Cart subscription"
-msgstr "Đơn hàng của gói đăng ký Cart"
+msgstr "Đơn hàng thuộc gói đăng ký Cart"
 
 #: admin/class-ppcart-admin-stripe-import.php:111
 msgid "A one-time order of a product"
-msgstr "Đơn hàng một lần của sản phẩm"
+msgstr "Đơn hàng mua một lần của sản phẩm"
 
 #: admin/class-ppcart-admin-stripe-import.php:117
 msgid "Subscription number"
@@ -250,7 +250,7 @@ msgstr "Chọn một sản phẩm."
 #: admin/class-ppcart-admin-stripe-import.php:144
 #: admin/class-ppcart-admin-stripe-import.php:198
 msgid "Enter the Cart subscription number, for example 1234."
-msgstr "Nhập số đăng ký Cart, ví dụ: 1234."
+msgstr "Nhập số gói đăng ký Cart, ví dụ: 1234."
 
 #: admin/class-ppcart-admin-stripe-import.php:145
 msgid "Importing the payment."
@@ -262,28 +262,28 @@ msgstr "Không thể nhập. Hãy thử lại."
 
 #: admin/class-ppcart-admin-stripe-import.php:187
 msgid "You are not allowed to import payments."
-msgstr "Bạn không được phép nhập các khoản thanh toán."
+msgstr "Bạn không được phép nhập khoản thanh toán."
 
 #: admin/class-ppcart-admin-stripe-import.php:221
 #. translators: %d: subscription ID
 #, php-format
 msgid "Imported as an order of subscription #%d."
-msgstr "Đã nhập dưới dạng đơn hàng đăng ký #%d."
+msgstr "Đã nhập dưới dạng đơn hàng thuộc gói đăng ký #%d."
 
 #: admin/class-ppcart-admin-stripe-import.php:222
 msgid "Imported as a one-time order."
-msgstr "Đã nhập dưới dạng đơn hàng một lần."
+msgstr "Đã nhập dưới dạng đơn hàng mua một lần."
 
 #: admin/class-ppcart-admin-stripe-import.php:254
 msgid "You are not allowed to import subscriptions."
-msgstr "Bạn không được phép nhập các gói đăng ký."
+msgstr "Bạn không được phép nhập gói đăng ký."
 
 #: admin/class-ppcart-admin-stripe-import.php:287
 #. translators: %d: number of orders
 #, php-format
 msgid "Imported with %d order."
 msgid_plural "Imported with %d orders."
-msgstr[0] "Đã nhập cùng với %d đơn hàng."
+msgstr[0] "Đã nhập với %d đơn hàng."
 
 #: admin/class-ppcart-contacts-page.php:80
 #: admin/class-ppcart-contacts-page.php:81
@@ -333,9 +333,9 @@ msgstr "Ngày"
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:207
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:48
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:216
-#: admin/partials/ppcart-admin-page-settings.php:152
+#: admin/partials/ppcart-admin-page-settings.php:153
 #: admin/partials/settings-page/sections/email-notifications.php:10
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:53
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
 #: public/partials/csv-export.php:22
 #: public/partials/csv-export.php:141
 #: public/templates/functions/plan-coupon-fields.php:584
@@ -514,68 +514,21 @@ msgstr "Trạng thái"
 msgid "Active"
 msgstr "Đang hoạt động"
 
-#: admin/class-ppcart-welcome.php:45
-#: admin/class-ppcart-welcome.php:91
+#: admin/class-ppcart-welcome.php:47
 msgid "Welcome to Cart"
 msgstr "Chào mừng đến với Giỏ hàng"
 
-#: admin/class-ppcart-welcome.php:72
-#: admin/reports/templates/admin-reports-page.php:121
-#: includes/templates/post-types-create-custom-post-type.php:12
-msgid "Products"
-msgstr "Sản phẩm"
+#: admin/class-ppcart-welcome.php:76
+msgid "Use the setup form to save this step."
+msgstr "Dùng biểu mẫu thiết lập để lưu bước này."
 
-#: admin/class-ppcart-welcome.php:72
-msgid "Add a digital product and set its price."
-msgstr "Thêm một sản phẩm kỹ thuật số và đặt giá của nó."
+#: admin/class-ppcart-welcome.php:79
+msgid "You cannot manage store setup."
+msgstr "Bạn không thể quản lý thiết lập cửa hàng."
 
-#: admin/class-ppcart-welcome.php:73
-msgid "Payments"
-msgstr "Thanh toán"
-
-#: admin/class-ppcart-welcome.php:73
-msgid "Choose how customers pay at checkout."
-msgstr "Chọn cách khách hàng thanh toán khi thanh toán."
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Getting started guide"
-msgstr "Hướng dẫn bắt đầu"
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Learn how to publish and share a checkout page."
-msgstr "Tìm hiểu cách xuất bản và chia sẻ một trang thanh toán."
-
-#: admin/class-ppcart-welcome.php:83
-#: admin/partials/ppcart-admin-page-settings.php:24
-#: admin/partials/settings-page/tabs/shortcodes.php:37
-#: admin/settings/traits/options/shop-cart-fields.php:18
-#: public/templates/shopping-cart/mini-cart.php:17
-msgid "Cart"
-msgstr "Giỏ hàng"
-
-#: admin/class-ppcart-welcome.php:86
-msgid "Get support"
-msgstr "Nhận hỗ trợ"
-
-#: admin/class-ppcart-welcome.php:92
-msgid "Start selling from your WordPress site"
-msgstr "Bắt đầu bán hàng từ trang web WordPress của bạn"
-
-#: admin/class-ppcart-welcome.php:93
-msgid ""
-"Create a product, set its price, and share its checkout page with your "
-"customers."
-msgstr ""
-"Tạo một sản phẩm, đặt giá của nó và chia sẻ trang thanh toán của nó với "
-"khách hàng của bạn."
-
-#: admin/class-ppcart-welcome.php:95
-msgid "Create your first product"
-msgstr "Tạo sản phẩm đầu tiên của bạn"
-
-#: admin/class-ppcart-welcome.php:110
-msgid "Set up your store"
-msgstr "Thiết lập cửa hàng của bạn"
+#: admin/class-ppcart-welcome.php:85
+msgid "This setup step cannot be saved."
+msgstr "Không thể lưu bước thiết lập này."
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:49
 msgid "Studiocart custom tracking scripts are not available in PublishPress Cart."
@@ -761,21 +714,21 @@ msgstr[0] "Đã đồng bộ %s đơn hàng từ Stripe."
 #, php-format
 msgid "%s failed; see its order log for the reason."
 msgid_plural "%s failed; see their order logs for the reason."
-msgstr[0] "%s không đồng bộ được; hãy xem nhật ký đơn hàng để biết lý do."
+msgstr[0] "%s đơn hàng đồng bộ thất bại; hãy xem nhật ký đơn hàng để biết lý do."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:379
 #. translators: %s: number of orders skipped.
 #, php-format
 msgid "%s skipped because it has no Stripe payment to sync from."
 msgid_plural "%s skipped because they have no Stripe payment to sync from."
-msgstr[0] "%s bị bỏ qua vì không có khoản thanh toán Stripe để đồng bộ."
+msgstr[0] "Đã bỏ qua %s đơn hàng vì chúng không có khoản thanh toán Stripe để đồng bộ."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:389
 msgid ""
 "Each run syncs a limited number of orders. Select the rest and run it again "
 "to continue."
 msgstr ""
-"Mỗi lần chạy sẽ đồng bộ một số lượng đơn hàng giới hạn. Chọn các đơn hàng "
+"Mỗi lần chạy chỉ đồng bộ một số lượng đơn hàng giới hạn. Chọn các đơn hàng "
 "còn lại và chạy lại để tiếp tục."
 
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:44
@@ -942,8 +895,8 @@ msgstr "Nhập lại các mặt hàng đã hoàn tiền"
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:168
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:169
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:87
-#: admin/partials/settings-page/sections/payment-method.php:268
-#: admin/partials/settings-page/tabs/panels.php:457
+#: admin/partials/settings-page/sections/payment-method.php:276
+#: admin/partials/settings-page/tabs/panels.php:458
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:74
 #: public/templates/my-account/subscription-detail.php:56
 #: public/templates/my-account/tabs/user-profile.php:92
@@ -1139,7 +1092,7 @@ msgstr "Địa chỉ thanh toán"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:225
 #: admin/reports/templates/customer-report/page.php:258
 #: admin/traits/trait-ppcart-admin-profile.php:28
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:56
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:55
 #: public/partials/csv-export.php:142
 #: public/templates/my-account/tabs/user-profile.php:32
 #: public/templates/my-account/tabs/user-profile.php:33
@@ -1167,7 +1120,7 @@ msgstr "Số VAT"
 #: admin/controllers/order/templates/product-info-metabox.php:246
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:196
 #: admin/traits/trait-ppcart-admin-profile.php:22
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/templates/functions/payment-address.php:311
 #: public/templates/my-account/order-detail.php:35
 #: public/templates/my-account/tabs/user-profile.php:38
@@ -1188,7 +1141,7 @@ msgstr "Địa chỉ 2"
 #: admin/partials/ppcart-admin-page-settings-tax.php:25
 #: admin/traits/templates/admin-assets-tax-rate-templates.php:39
 #: admin/traits/trait-ppcart-admin-profile.php:24
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:145
 #: public/templates/my-account/tabs/user-profile.php:48
 #: public/templates/my-account/tabs/user-profile.php:49
@@ -1198,7 +1151,7 @@ msgstr "Thành phố"
 #: admin/controllers/order/templates/product-info-metabox.php:258
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:208
 #: admin/traits/trait-ppcart-admin-profile.php:25
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:146
 #: public/templates/my-account/tabs/user-profile.php:53
 #: public/templates/my-account/tabs/user-profile.php:54
@@ -1219,7 +1172,7 @@ msgstr "Mã bưu điện"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:129
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:297
 #: admin/traits/trait-ppcart-admin-profile.php:27
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:148
 #: public/templates/functions/payment-address.php:300
 #: public/templates/my-account/tabs/user-profile.php:63
@@ -1256,14 +1209,14 @@ msgid "Order status"
 msgstr "Trạng thái đơn hàng"
 
 #: admin/controllers/order/templates/product-info-metabox.php:297
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 #: public/templates/shopping-cart/summary.php:58
 msgid "Checkout"
 msgstr "Thanh toán"
 
 #: admin/controllers/order/templates/product-info-metabox.php:298
 msgid "Cart order"
-msgstr "Đơn hàng trong giỏ"
+msgstr "Đơn hàng trong giỏ hàng"
 
 #: admin/controllers/order/templates/product-info-metabox.php:303
 #: public/partials/csv-export.php:158
@@ -1335,7 +1288,10 @@ msgstr "Ghi chú đơn hàng"
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:103
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-render.php:26
 #: admin/partials/ppcart-admin-page-settings.php:37
-#: admin/traits/trait-ppcart-admin-profile.php:32, fuzzy
+#: admin/traits/trait-ppcart-admin-profile.php:32
+#: admin/welcome/shell.php:14
+#: admin/welcome/shell.php:55, fuzzy
+#. translators: %s: plugin name.
 msgid "PublishPress Cart"
 msgstr "PublishPress Cart"
 
@@ -1347,7 +1303,7 @@ msgstr ""
 
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:126
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:164
-#: admin/settings/traits/options/core-settings.php:187
+#: admin/settings/traits/options/core-settings.php:175
 msgid "None"
 msgstr "Không"
 
@@ -1557,7 +1513,7 @@ msgstr "Đăng ký và hóa đơn đã đồng bộ thành công."
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:66
 msgid "Order synced from Stripe by admin. The refund needs a check."
-msgstr "Đơn hàng được admin đồng bộ từ Stripe. Cần kiểm tra khoản hoàn tiền."
+msgstr "Đơn hàng được admin đồng bộ từ Stripe. Khoản hoàn tiền cần được kiểm tra."
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:67
 msgid "Order synced from Stripe by admin"
@@ -1940,7 +1896,7 @@ msgid "Message"
 msgstr "Thông báo"
 
 #: admin/metaboxes/field-groups/message-fields.php:31
-#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:31
+#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:35
 #: public/templates/functions/checkout-core.php:389
 msgid "Thank you. We've received your order."
 msgstr "Cảm ơn bạn. Chúng tôi đã nhận được đơn hàng của bạn."
@@ -2021,12 +1977,12 @@ msgstr "Nhãn thông báo"
 
 #: admin/metaboxes/field-groups/message-fields.php:158
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:30
-#: admin/settings/traits/options/core-settings.php:278
-#: admin/settings/traits/options/core-settings.php:336
-#: admin/settings/traits/options/core-settings.php:394
-#: admin/settings/traits/options/payment-fields.php:21
-#: admin/settings/traits/options/payment-fields.php:33
-#: admin/settings/traits/options/payment-fields.php:145
+#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:324
+#: admin/settings/traits/options/core-settings.php:382
+#: admin/settings/traits/options/payment-fields.php:29
+#: admin/settings/traits/options/payment-fields.php:41
+#: admin/settings/traits/options/payment-fields.php:153
 msgid "Enable"
 msgstr "Bật"
 
@@ -2075,13 +2031,13 @@ msgid "Bcc"
 msgstr "Bcc"
 
 #: admin/metaboxes/field-groups/message-fields.php:266
-#: admin/settings/traits/options/core-settings.php:288
-#: admin/settings/traits/options/core-settings.php:346
-#: admin/settings/traits/options/core-settings.php:414
-#: admin/settings/traits/options/core-settings.php:457
-#: admin/settings/traits/options/core-settings.php:500
-#: admin/settings/traits/options/core-settings.php:543
-#: admin/settings/traits/options/core-settings.php:586
+#: admin/settings/traits/options/core-settings.php:276
+#: admin/settings/traits/options/core-settings.php:334
+#: admin/settings/traits/options/core-settings.php:402
+#: admin/settings/traits/options/core-settings.php:445
+#: admin/settings/traits/options/core-settings.php:488
+#: admin/settings/traits/options/core-settings.php:531
+#: admin/settings/traits/options/core-settings.php:574
 msgid "Subject"
 msgstr "Chủ đề"
 
@@ -2192,7 +2148,7 @@ msgstr "Sử dụng cài đặt mặc định"
 #: admin/partials/ppcart-admin-field-repeater.php:156
 #: admin/partials/settings-page/render-helpers.php:7
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:137
 msgid "Disabled"
 msgstr "Đã tắt"
@@ -2281,6 +2237,18 @@ msgstr "Hiện giá thông thường bị gạch chéo trong thời gian bán."
 msgid "Show original price"
 msgstr "Hiển thị giá gốc"
 
+#: admin/metaboxes/field-groups/sales-payment-fields.php:17
+msgid "Stripe checkout experience"
+msgstr "Trải nghiệm thanh toán Stripe"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:20
+msgid "Use store default"
+msgstr "Dùng mặc định của cửa hàng"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:21
+msgid "Stripe-hosted page:"
+msgstr "Trang do Stripe lưu trữ:"
+
 #: admin/metaboxes/field-groups/sales-plan-fields.php:10
 msgid "Hide the plan list at checkout."
 msgstr "Ẩn danh sách kế hoạch tại thanh toán."
@@ -2343,7 +2311,7 @@ msgid "Sale billing"
 msgstr "Hóa đơn bán hàng"
 
 #: admin/metaboxes/field-groups/sales-plan-fields.php:71
-#: admin/partials/ppcart-admin-page-settings.php:157
+#: admin/partials/ppcart-admin-page-settings.php:158
 #: admin/partials/settings-page/metadata.php:116
 msgid "Advanced"
 msgstr "Nâng cao"
@@ -2897,7 +2865,7 @@ msgstr "Tăng doanh số"
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:9
 #: admin/partials/ppcart-admin-page-settings.php:145
 #: admin/partials/settings-page/tabs/topbar.php:12
-#: admin/settings/traits/options/shop-cart-fields.php:9
+#: admin/settings/traits/options/shop-cart-fields.php:7
 msgid "General"
 msgstr "Chung"
 
@@ -2910,23 +2878,27 @@ msgid "Availability"
 msgstr "Tính khả dụng"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:12
+msgid "Payments"
+msgstr "Thanh toán"
+
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
 #: admin/partials/settings-page/tabs/shortcodes.php:9
-#: admin/settings/traits/options/shop-cart-fields.php:30
+#: admin/settings/traits/options/shop-cart-fields.php:31
 msgid "Checkout form"
 msgstr "Biểu mẫu thanh toán"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Confirmation"
 msgstr "Xác nhận"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
 msgid "Emails"
 msgstr "Email"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
-#: admin/partials/ppcart-admin-page-settings.php:153
-#: admin/partials/settings-page/tabs/panels.php:71
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:16
+#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/settings-page/tabs/panels.php:72
 msgid "Integrations"
 msgstr "Tích hợp"
 
@@ -3010,35 +2982,35 @@ msgstr "Khi thanh toán được đóng"
 msgid "Before it opens, after it ends, or when stock runs out."
 msgstr "Trước khi nó mở, sau khi nó kết thúc, hoặc khi hết hàng."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:60
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:65
 msgid "Form fields"
 msgstr "Các trường biểu mẫu"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:64
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:69
 msgid "Button and checkboxes"
 msgstr "Nút và ô chọn"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:80
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:85
 msgid "Opt-in checkbox"
 msgstr "Ô chọn đồng ý"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:81
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:86
 msgid "Ask for consent before customers join a mailing list."
 msgstr "Yêu cầu sự đồng ý trước khi khách hàng tham gia vào danh sách gửi thư."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:87
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
 msgid "Default emails"
 msgstr "Email mặc định"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:88
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
 msgid "Turn an email off to skip it for this product only."
 msgstr "Tắt email để bỏ qua nó cho sản phẩm này thôi."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:97
 msgid "Custom notifications"
 msgstr "Thông báo tùy chỉnh"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:98
 msgid "Send more emails when someone buys this product."
 msgstr "Gửi thêm email khi ai đó mua sản phẩm này."
 
@@ -3110,7 +3082,7 @@ msgstr "Chọn"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:107
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:156
-#: admin/settings/traits/options/core-settings.php:253
+#: admin/settings/traits/options/core-settings.php:241
 msgid "-- Select --"
 msgstr "-- Chọn --"
 
@@ -3206,8 +3178,8 @@ msgid "Checkbox label"
 msgstr "Nhãn ô kiểm"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:143
-#: admin/settings/traits/options/core-settings.php:309
-#: admin/settings/traits/options/core-settings.php:367
+#: admin/settings/traits/options/core-settings.php:297
+#: admin/settings/traits/options/core-settings.php:355
 msgid "Headline"
 msgstr "Tiêu đề"
 
@@ -3253,7 +3225,7 @@ msgstr "Hiển thị trên trang Cửa hàng"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:46
 msgid "List this product on the Shop page."
-msgstr "Đưa sản phẩm này lên trang Cửa hàng."
+msgstr "Liệt kê sản phẩm này trên trang Cửa hàng."
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:58
 msgid "Header background color"
@@ -3357,10 +3329,10 @@ msgstr "Thay đổi chưa được lưu"
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:88
 #: admin/partials/settings-page/sections/email-notifications.php:121
 #: admin/partials/settings-page/sections/email-notifications.php:122
-#: admin/partials/settings-page/sections/payment-method.php:269
+#: admin/partials/settings-page/sections/payment-method.php:277
 #: admin/partials/settings-page/tabs/form-actions.php:7
 #: admin/partials/settings-page/tabs/form-actions.php:8
-#: admin/partials/settings-page/tabs/panels.php:458
+#: admin/partials/settings-page/tabs/panels.php:459
 #: admin/partials/settings-page/tabs/savebar.php:12
 msgid "Save changes"
 msgstr "Lưu thay đổi"
@@ -3473,6 +3445,14 @@ msgstr "Xuất CSV"
 msgid "Loading&hellip;"
 msgstr "Đang tải&hellip;"
 
+#: admin/partials/ppcart-admin-page-settings.php:24
+#: admin/partials/settings-page/tabs/shortcodes.php:37
+#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/welcome/shell.php:14
+#: public/templates/shopping-cart/mini-cart.php:17
+msgid "Cart"
+msgstr "Giỏ hàng"
+
 #: admin/partials/ppcart-admin-page-settings.php:42
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:176
 #. translators: %s: plugin title.
@@ -3501,7 +3481,7 @@ msgid "Stripe webhook log cleared."
 msgstr "Nhật ký webhook Stripe đã được xóa."
 
 #: admin/partials/ppcart-admin-page-settings.php:146
-#: admin/settings/traits/options/shop-cart-fields.php:15
+#: admin/welcome/class-ppcart-welcome-steps.php:20
 msgid "Pages"
 msgstr "Trang"
 
@@ -3514,30 +3494,34 @@ msgid "Payment Methods"
 msgstr "Phương thức thanh toán"
 
 #: admin/partials/ppcart-admin-page-settings.php:149
+msgid "Taxes"
+msgstr "Thuế"
+
+#: admin/partials/ppcart-admin-page-settings.php:150
 msgid "Shop & Cart"
 msgstr "Cửa hàng & Giỏ hàng"
 
-#: admin/partials/ppcart-admin-page-settings.php:150
+#: admin/partials/ppcart-admin-page-settings.php:151
 msgid "Invoices"
 msgstr "Hóa đơn"
 
-#: admin/partials/ppcart-admin-page-settings.php:151
+#: admin/partials/ppcart-admin-page-settings.php:152
 msgid "Downloads"
 msgstr "Tải xuống"
 
-#: admin/partials/ppcart-admin-page-settings.php:155
+#: admin/partials/ppcart-admin-page-settings.php:156
 msgid "Debug"
 msgstr "Gỡ lỗi"
 
-#: admin/partials/ppcart-admin-page-settings.php:156
+#: admin/partials/ppcart-admin-page-settings.php:157
 msgid "Maintenance"
 msgstr "Bảo trì"
 
-#: admin/partials/ppcart-admin-page-settings.php:158
+#: admin/partials/ppcart-admin-page-settings.php:159
 msgid "Shortcodes"
 msgstr "Shortcode"
 
-#: admin/partials/ppcart-admin-page-settings.php:173
+#: admin/partials/ppcart-admin-page-settings.php:174
 msgid "White Label"
 msgstr "Nhãn Trắng"
 
@@ -3550,20 +3534,22 @@ msgid "Move down"
 msgstr "Di chuyển xuống"
 
 #: admin/partials/settings-page/metadata.php:9
-msgid ""
-"Turn the shopping cart on, choose its pages and set up the cart checkout "
-"form."
+msgid "Turn the shopping cart on and configure checkout and post-payment behavior."
 msgstr ""
-"Bật giỏ hàng, chọn các trang của giỏ hàng và thiết lập biểu mẫu thanh toán "
-"trong giỏ hàng."
+"Bật giỏ hàng và cấu hình quy trình thanh toán cũng như hành vi sau khi "
+"thanh toán."
 
 #: admin/partials/settings-page/metadata.php:14
 msgid "Currency and pricing defaults for your store."
 msgstr "Mặc định về tiền tệ và giá cả cho cửa hàng của bạn."
 
 #: admin/partials/settings-page/metadata.php:19
-msgid "Choose the customer account page and policy links."
-msgstr "Chọn trang tài khoản khách hàng và các liên kết chính sách."
+msgid ""
+"Create or select your store pages and set your policy links. Click Save "
+"changes to assign a selected page."
+msgstr ""
+"Tạo hoặc chọn các trang cửa hàng và đặt liên kết chính sách. Nhấp vào Lưu "
+"thay đổi để chỉ định trang đã chọn."
 
 #: admin/partials/settings-page/metadata.php:24
 msgid "Set the company details and logo used across customer documents."
@@ -3621,7 +3607,7 @@ msgid ""
 "IDs with your own."
 msgstr ""
 "Sao chép shortcode vào khối Shortcode hoặc trình tạo trang. Thay các ID ví "
-"dụ bằng ID của bạn."
+"dụ bằng ID của riêng bạn."
 
 #: admin/partials/settings-page/metadata.php:89
 msgid "Configure plugin branding, menu labels and white-label documentation links."
@@ -4012,7 +3998,7 @@ msgid "Membership"
 msgstr "Thành viên"
 
 #: admin/partials/settings-page/metadata.php:490
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:110
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:116
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:30
 msgid "Security"
 msgstr "Bảo mật"
@@ -4023,7 +4009,7 @@ msgstr "Nhà xây dựng"
 
 #: admin/partials/settings-page/metadata.php:496
 #: admin/reports/templates/admin-reports-page.php:371
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:34
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:40
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:56
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:176
 #: public/templates/functions/payment-address.php:74
@@ -4046,7 +4032,7 @@ msgid "Manage"
 msgstr "Quản lý"
 
 #: admin/partials/settings-page/metadata.php:503
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:35
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:41
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:57, fuzzy
 msgid "Stripe"
 msgstr "Stripe"
@@ -4063,7 +4049,7 @@ msgstr ""
 "Stripe."
 
 #: admin/partials/settings-page/metadata.php:511
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:36
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:42
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:58
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:173
 #: public/paypal/traits/trait-ppcart-paypal-settings.php:48
@@ -4133,7 +4119,7 @@ msgstr "Cấu hình thông báo email tự động này."
 
 #: admin/partials/settings-page/render-helpers.php:8
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:136
 msgid "Enabled"
 msgstr "Đã bật"
@@ -4198,17 +4184,17 @@ msgid "Close payment method settings"
 msgstr "Đóng cài đặt phương thức thanh toán"
 
 #: admin/partials/settings-page/sections/payment-method.php:194
-#: admin/settings/traits/options/payment-fields.php:54
+#: admin/settings/traits/options/payment-fields.php:62
 msgid "Test"
 msgstr "Kiểm tra"
 
 #: admin/partials/settings-page/sections/payment-method.php:201
 #: admin/partials/settings-page/sections/payment-method.php:230
-#: admin/settings/traits/options/payment-fields.php:55
+#: admin/settings/traits/options/payment-fields.php:63
 msgid "Live"
 msgstr "Hoạt động"
 
-#: admin/partials/settings-page/sections/payment-method.php:274
+#: admin/partials/settings-page/sections/payment-method.php:282
 #. translators: %s is the payment method name.
 #, php-format
 msgid "Save %s"
@@ -4222,103 +4208,103 @@ msgstr "Không thể tìm thấy tích hợp bạn cần?"
 msgid "Request an integration."
 msgstr "Yêu cầu một tích hợp."
 
-#: admin/partials/settings-page/tabs/panels.php:51
+#: admin/partials/settings-page/tabs/panels.php:52
 msgid "Payment methods"
 msgstr "Phương thức thanh toán"
 
-#: admin/partials/settings-page/tabs/panels.php:60
 #: admin/partials/settings-page/tabs/panels.php:61
+#: admin/partials/settings-page/tabs/panels.php:62
 msgid "Search integrations"
 msgstr "Tìm kiếm tích hợp"
 
-#: admin/partials/settings-page/tabs/panels.php:63
+#: admin/partials/settings-page/tabs/panels.php:64
 msgid "Integration categories"
 msgstr "Danh mục tích hợp"
 
-#: admin/partials/settings-page/tabs/panels.php:172
+#: admin/partials/settings-page/tabs/panels.php:173
 msgid "Log file:"
 msgstr "Tập tin nhật ký:"
 
-#: admin/partials/settings-page/tabs/panels.php:176
-#: admin/partials/settings-page/tabs/panels.php:190
+#: admin/partials/settings-page/tabs/panels.php:177
+#: admin/partials/settings-page/tabs/panels.php:191
 msgid "Size:"
 msgstr "Kích thước:"
 
-#: admin/partials/settings-page/tabs/panels.php:180
-#: admin/partials/settings-page/tabs/panels.php:194
+#: admin/partials/settings-page/tabs/panels.php:181
+#: admin/partials/settings-page/tabs/panels.php:195
 msgid "Last written:"
 msgstr "Lần ghi cuối:"
 
-#: admin/partials/settings-page/tabs/panels.php:186
+#: admin/partials/settings-page/tabs/panels.php:187
 msgid "Stripe webhook file:"
 msgstr "Tập tin webhook Stripe:"
 
-#: admin/partials/settings-page/tabs/panels.php:202
+#: admin/partials/settings-page/tabs/panels.php:203
 msgid "Debug log"
 msgstr "Nhật ký gỡ lỗi"
 
-#: admin/partials/settings-page/tabs/panels.php:204
-#: admin/partials/settings-page/tabs/panels.php:225
+#: admin/partials/settings-page/tabs/panels.php:205
+#: admin/partials/settings-page/tabs/panels.php:226
 msgid "View log"
 msgstr "Xem nhật ký"
 
-#: admin/partials/settings-page/tabs/panels.php:205
-#: admin/partials/settings-page/tabs/panels.php:226
+#: admin/partials/settings-page/tabs/panels.php:206
+#: admin/partials/settings-page/tabs/panels.php:227
 msgid "Download"
 msgstr "Tải xuống"
 
-#: admin/partials/settings-page/tabs/panels.php:206
-#: admin/partials/settings-page/tabs/panels.php:227
+#: admin/partials/settings-page/tabs/panels.php:207
+#: admin/partials/settings-page/tabs/panels.php:228
 msgid "Clear log"
 msgstr "Xóa nhật ký"
 
-#: admin/partials/settings-page/tabs/panels.php:212
+#: admin/partials/settings-page/tabs/panels.php:213
 msgid "Showing the latest log entries."
 msgstr "Đang hiển thị các mục nhật ký gần đây nhất."
 
-#: admin/partials/settings-page/tabs/panels.php:217
+#: admin/partials/settings-page/tabs/panels.php:218
 msgid "No debug log entries yet."
 msgstr "Chưa có mục nhật ký gỡ lỗi nào."
 
-#: admin/partials/settings-page/tabs/panels.php:223
+#: admin/partials/settings-page/tabs/panels.php:224
 msgid "Stripe webhook log"
 msgstr "Nhật ký webhook Stripe"
 
-#: admin/partials/settings-page/tabs/panels.php:234
+#: admin/partials/settings-page/tabs/panels.php:235
 msgid "No Stripe webhook log entries yet."
 msgstr "Chưa có mục nhật ký webhook Stripe nào."
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Configured"
 msgstr "Đã cấu hình"
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Not configured"
 msgstr "Chưa cấu hình"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin active"
 msgstr "Plugin đang hoạt động"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin inactive"
 msgstr "Plugin không hoạt động"
 
-#: admin/partials/settings-page/tabs/panels.php:397
+#: admin/partials/settings-page/tabs/panels.php:398
 msgid "Configure"
 msgstr "Cấu hình"
 
-#: admin/partials/settings-page/tabs/panels.php:422
+#: admin/partials/settings-page/tabs/panels.php:423
 msgid "Close integration settings"
 msgstr "Đóng cài đặt tích hợp"
 
-#: admin/partials/settings-page/tabs/panels.php:443
+#: admin/partials/settings-page/tabs/panels.php:444
 #. translators: %s is the integration name.
 #, php-format
 msgid "Learn more about %s"
 msgstr "Tìm hiểu thêm về %s"
 
-#: admin/partials/settings-page/tabs/panels.php:451
+#: admin/partials/settings-page/tabs/panels.php:452
 msgid "Configuration"
 msgstr "Cấu hình"
 
@@ -4333,7 +4319,7 @@ msgstr "Bỏ qua"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:11
 msgid "Embed checkout for a product. Replace 123 with the product ID."
-msgstr "Nhúng biểu mẫu thanh toán cho một sản phẩm. Thay 123 bằng ID sản phẩm."
+msgstr "Nhúng quy trình thanh toán cho một sản phẩm. Thay 123 bằng ID sản phẩm."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:16
 msgid "Product form"
@@ -4341,10 +4327,10 @@ msgstr "Biểu mẫu sản phẩm"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:18
 msgid "Display a product checkout using its configured template."
-msgstr "Hiển thị biểu mẫu thanh toán sản phẩm bằng mẫu đã cấu hình."
+msgstr "Hiển thị trang thanh toán sản phẩm bằng mẫu đã cấu hình."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:23
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop"
 msgstr "Cửa hàng"
 
@@ -4353,7 +4339,7 @@ msgid ""
 "Put this on the Shop page. It lists the products that have Show in Shop "
 "Page turned on."
 msgstr ""
-"Đặt mục này trên trang Cửa hàng. Mục này liệt kê các sản phẩm đã bật tùy "
+"Thêm mục này vào trang Cửa hàng. Mục này liệt kê các sản phẩm đã bật tùy "
 "chọn Hiển thị trên trang Cửa hàng."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:30
@@ -4365,16 +4351,16 @@ msgid ""
 "Put this in the site header. It shows a cart icon with the item count and "
 "opens the cart drawer."
 msgstr ""
-"Đặt mục này trong đầu trang của trang web. Mục này hiển thị biểu tượng giỏ "
-"hàng cùng số lượng mặt hàng và mở ngăn giỏ hàng."
+"Thêm mục này vào đầu trang web. Mục này hiển thị biểu tượng giỏ hàng cùng "
+"số lượng mặt hàng và mở ngăn giỏ hàng."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:39
 msgid ""
 "Put this on the Cart page. It shows the items in the cart and the order "
 "summary."
 msgstr ""
-"Đặt mục này trên trang Giỏ hàng. Mục này hiển thị các mặt hàng trong giỏ và "
-"thông tin tóm tắt đơn hàng."
+"Thêm mục này vào trang Giỏ hàng. Mục này hiển thị các mặt hàng trong giỏ "
+"hàng và phần tóm tắt đơn hàng."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:44
 msgid "Cart checkout"
@@ -4390,7 +4376,7 @@ msgstr ""
 
 #: admin/partials/settings-page/tabs/shortcodes.php:53
 msgid "Display the receipt for the current order on the confirmation page."
-msgstr "Hiển thị biên nhận cho đơn hàng hiện tại trên trang xác nhận."
+msgstr "Hiển thị biên nhận của đơn hàng hiện tại trên trang xác nhận."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:58
 msgid "Account"
@@ -4414,7 +4400,7 @@ msgstr "Điều hướng tài khoản"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:74
 msgid "Display tab navigation and its account sections."
-msgstr "Hiển thị điều hướng tab và các mục tài khoản."
+msgstr "Hiển thị điều hướng dạng tab và các mục tài khoản."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:79
 msgid "Account tab"
@@ -4430,27 +4416,27 @@ msgstr ""
 
 #: admin/partials/settings-page/tabs/shortcodes.php:86
 msgid "Account orders"
-msgstr "Đơn hàng của tài khoản"
+msgstr "Đơn hàng trong tài khoản"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:88
 msgid "Display the account orders section."
-msgstr "Hiển thị mục đơn hàng của tài khoản."
+msgstr "Hiển thị mục đơn hàng trong tài khoản."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:93
 msgid "Account subscriptions"
-msgstr "Gói đăng ký của tài khoản"
+msgstr "Gói đăng ký trong tài khoản"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:95
 msgid "Display the account subscriptions section."
-msgstr "Hiển thị mục gói đăng ký của tài khoản."
+msgstr "Hiển thị mục gói đăng ký trong tài khoản."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:100
 msgid "Account payment plans"
-msgstr "Gói thanh toán của tài khoản"
+msgstr "Gói thanh toán trong tài khoản"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:102
 msgid "Display the account payment plans section."
-msgstr "Hiển thị mục gói thanh toán của tài khoản."
+msgstr "Hiển thị mục gói thanh toán trong tài khoản."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:107
 msgid "Account profile"
@@ -4470,11 +4456,11 @@ msgstr "Hiển thị mục đăng nhập tài khoản."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:121
 msgid "Account downloads"
-msgstr "Tệp tải xuống của tài khoản"
+msgstr "Tệp tải xuống trong tài khoản"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:123
 msgid "Display the account downloads section."
-msgstr "Hiển thị mục tệp tải xuống của tài khoản."
+msgstr "Hiển thị mục tệp tải xuống trong tài khoản."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:128
 msgid "Account link"
@@ -4506,11 +4492,11 @@ msgstr "Tệp tải xuống của đơn hàng"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:151
 msgid "Display downloads for an order. Replace 123 with the order ID."
-msgstr "Hiển thị tệp tải xuống của một đơn hàng. Thay 123 bằng ID đơn hàng."
+msgstr "Hiển thị các tệp tải xuống của một đơn hàng. Thay 123 bằng mã đơn hàng."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:156
 msgid "Checkout and receipts"
-msgstr "Thanh toán và biên lai"
+msgstr "Thanh toán và biên nhận"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:157
 msgid "Shop and cart"
@@ -4566,6 +4552,11 @@ msgstr "Tất cả sản phẩm"
 #: admin/reports/templates/admin-reports-page.php:118
 msgid "Filters by the order or subscription's primary product"
 msgstr "Lọc theo sản phẩm chính của đơn hàng hoặc đăng ký"
+
+#: admin/reports/templates/admin-reports-page.php:121
+#: includes/templates/post-types-create-custom-post-type.php:12
+msgid "Products"
+msgstr "Sản phẩm"
 
 #: admin/reports/templates/admin-reports-page.php:124
 #: admin/reports/templates/customer-report/page.php:83
@@ -4629,7 +4620,7 @@ msgstr "Cộng thêm %s phí nền tảng"
 
 #: admin/reports/templates/admin-reports-page.php:423
 msgid "Processing fees on Stripe payments"
-msgstr "Phí xử lý các khoản thanh toán qua Stripe"
+msgstr "Phí xử lý thanh toán qua Stripe"
 
 #: admin/reports/templates/admin-reports-page.php:426
 #: admin/reports/templates/customer-report/page.php:111
@@ -4638,7 +4629,7 @@ msgstr "Doanh thu ròng sau phí"
 
 #: admin/reports/templates/admin-reports-page.php:428
 msgid "Net revenue minus all Stripe fees"
-msgstr "Doanh thu ròng trừ tất cả phí Stripe"
+msgstr "Doanh thu ròng sau khi trừ tất cả phí Stripe"
 
 #: admin/reports/templates/admin-reports-page.php:432
 msgid "Customer Lifetime Value"
@@ -4699,8 +4690,8 @@ msgid_plural ""
 "%s Stripe orders in this period have no fee data yet, so the fee totals are "
 "incomplete."
 msgstr[0] ""
-"%s đơn hàng Stripe trong kỳ này chưa có dữ liệu phí, nên tổng phí chưa đầy "
-"đủ."
+"Trong kỳ này, có %s đơn hàng Stripe chưa có dữ liệu phí, nên tổng phí chưa "
+"đầy đủ."
 
 #: admin/reports/templates/admin-reports-page.php:499
 msgid "Revenue Trend"
@@ -4858,7 +4849,7 @@ msgstr "Khoảng thời gian báo cáo"
 #, php-format
 msgid "%s order not fetched yet"
 msgid_plural "%s orders not fetched yet"
-msgstr[0] "%s đơn hàng chưa được tải về"
+msgstr[0] "Còn %s đơn hàng chưa được tải"
 
 #: admin/reports/templates/customer-report/page.php:124
 msgid "Average Order"
@@ -5116,26 +5107,28 @@ msgstr "Không thể liên hệ với PayPal."
 msgid "HTTP %d"
 msgstr "HTTP %d"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:16
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:15
 msgid "Use the Create missing pages button to create pages."
 msgstr "Dùng nút Tạo các trang còn thiếu để tạo trang."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:19
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:18
 msgid "You cannot create shop pages."
-msgstr "Bạn không thể tạo trang cửa hàng."
+msgstr "Bạn không thể tạo các trang cửa hàng."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:23
-msgid "Shop, Cart and Checkout pages are ready."
-msgstr "Các trang Cửa hàng, Giỏ hàng và Thanh toán đã sẵn sàng."
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:22
+msgid "Shop, Cart, Checkout, My Account, and Confirmation pages are ready."
+msgstr ""
+"Các trang Cửa hàng, Giỏ hàng, Thanh toán, Tài khoản của tôi và Xác nhận đã "
+"sẵn sàng."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:44
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:43
 #. translators: %s: page title.
 #, php-format
-msgid "The page \"%s\" was empty, so its Shop & Cart block was added."
-msgstr "Trang \"%s\" trống, nên khối Cửa hàng & Giỏ hàng đã được thêm vào."
+msgid "The page \"%s\" was empty, so its Cart content was added."
+msgstr "Trang \"%s\" trống, vì vậy nội dung Giỏ hàng đã được thêm vào."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:53
-#: admin/settings/traits/options/shop-cart-fields.php:20
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:52
+#: admin/settings/traits/options/shop-cart-fields.php:21
 msgid "Create missing pages"
 msgstr "Tạo các trang còn thiếu"
 
@@ -5321,153 +5314,149 @@ msgstr ""
 "Vui lòng tạo webhook thủ công trong bảng điều khiển Stripe cho chế độ đang "
 "hoạt động."
 
-#: admin/settings/traits/options/core-settings.php:11
+#: admin/settings/traits/options/core-settings.php:9
 msgid "Currency"
 msgstr "Tiền tệ"
 
-#: admin/settings/traits/options/core-settings.php:21
+#: admin/settings/traits/options/core-settings.php:19
 msgid "Default Country"
 msgstr "Quốc gia Mặc định"
 
-#: admin/settings/traits/options/core-settings.php:31
+#: admin/settings/traits/options/core-settings.php:29
 msgid "Currency Position"
 msgstr "Vị trí Tiền tệ"
 
-#: admin/settings/traits/options/core-settings.php:41
+#: admin/settings/traits/options/core-settings.php:39
 msgid "Thousand Separator"
 msgstr "Ký tự phân tách Nghìn"
 
-#: admin/settings/traits/options/core-settings.php:52
+#: admin/settings/traits/options/core-settings.php:50
 msgid "Decimal Separator"
 msgstr "Ký tự phân tách Thập phân"
 
-#: admin/settings/traits/options/core-settings.php:63
+#: admin/settings/traits/options/core-settings.php:61
 msgid "Number of Decimals"
 msgstr "Số lượng chữ số thập phân"
 
-#: admin/settings/traits/options/core-settings.php:69
+#: admin/settings/traits/options/core-settings.php:67
 msgid "The number of decimal points shown in prices."
 msgstr "Số lượng chữ số thập phân được hiển thị trong giá."
 
-#: admin/settings/traits/options/core-settings.php:74
-msgid "My Account Page"
-msgstr "Trang Tài Khoản Của Tôi"
-
-#: admin/settings/traits/options/core-settings.php:84
+#: admin/settings/traits/options/core-settings.php:72
 msgid "Hide free orders in My Account"
 msgstr "Ẩn đơn hàng miễn phí trong Tài Khoản Của Tôi"
 
-#: admin/settings/traits/options/core-settings.php:89
+#: admin/settings/traits/options/core-settings.php:77
 msgid "Turn on to hide free orders from the \"Orders\" tab in My Account"
 msgstr "Bật để ẩn đơn hàng miễn phí từ tab \"Đơn hàng\" trong Tài Khoản Của Tôi"
 
-#: admin/settings/traits/options/core-settings.php:94
+#: admin/settings/traits/options/core-settings.php:82
 msgid "When the buyer's email already has an account"
 msgstr "Khi email của người mua đã có tài khoản"
 
-#: admin/settings/traits/options/core-settings.php:100
+#: admin/settings/traits/options/core-settings.php:88
 msgid "Do nothing"
 msgstr "Không làm gì"
 
-#: admin/settings/traits/options/core-settings.php:101
+#: admin/settings/traits/options/core-settings.php:89
 msgid "Ask the buyer to log in or reset their password"
 msgstr "Yêu cầu người mua đăng nhập hoặc đặt lại mật khẩu"
 
-#: admin/settings/traits/options/core-settings.php:103
+#: admin/settings/traits/options/core-settings.php:91
 msgid ""
 "Applies to products that create or update a user account. The checkout then "
 "tells visitors whether an email is registered on this site."
 msgstr ""
-"Áp dụng cho các sản phẩm tạo hoặc cập nhật tài khoản người dùng. Sau đó, "
-"trang thanh toán sẽ cho khách truy cập biết email có được đăng ký trên "
-"trang web này hay không."
+"Áp dụng cho các sản phẩm tạo hoặc cập nhật tài khoản người dùng. Khi thanh "
+"toán, khách truy cập sẽ được thông báo liệu email đã đăng ký trên trang web "
+"này hay chưa."
 
-#: admin/settings/traits/options/core-settings.php:108
+#: admin/settings/traits/options/core-settings.php:96
 msgid "Terms and Conditions URL"
 msgstr "URL Điều khoản và Điều kiện"
 
-#: admin/settings/traits/options/core-settings.php:118
+#: admin/settings/traits/options/core-settings.php:106
 msgid "Privacy Policy URL"
 msgstr "URL Chính sách Bảo mật"
 
-#: admin/settings/traits/options/core-settings.php:128
+#: admin/settings/traits/options/core-settings.php:116
 #: public/templates/functions/plan-coupon-fields.php:590
 msgid "Company Name"
 msgstr "Tên Công Ty"
 
-#: admin/settings/traits/options/core-settings.php:138
+#: admin/settings/traits/options/core-settings.php:126
 msgid "Company Address"
 msgstr "Địa Chỉ Công Ty"
 
-#: admin/settings/traits/options/core-settings.php:148
+#: admin/settings/traits/options/core-settings.php:136
 msgid "Logo Image"
 msgstr "Hình Ảnh Logo"
 
-#: admin/settings/traits/options/core-settings.php:155
+#: admin/settings/traits/options/core-settings.php:143
 msgid "Remove Image"
 msgstr "Xóa hình ảnh"
 
-#: admin/settings/traits/options/core-settings.php:156
+#: admin/settings/traits/options/core-settings.php:144
 msgid "Set Image"
 msgstr "Đặt hình ảnh"
 
-#: admin/settings/traits/options/core-settings.php:161
+#: admin/settings/traits/options/core-settings.php:149
 msgid "Enable product duplicate action"
 msgstr "Bật hành động sao chép sản phẩm"
 
-#: admin/settings/traits/options/core-settings.php:165
+#: admin/settings/traits/options/core-settings.php:153
 msgid "Show the Duplicate row action for products in wp-admin."
 msgstr "Hiển thị hành động sao chép hàng cho các sản phẩm trong wp-admin."
 
-#: admin/settings/traits/options/core-settings.php:172
+#: admin/settings/traits/options/core-settings.php:160
 msgid "Email reports and confirmations to"
 msgstr "Gửi báo cáo và xác nhận đến"
 
-#: admin/settings/traits/options/core-settings.php:175, fuzzy
+#: admin/settings/traits/options/core-settings.php:163, fuzzy
 msgid "admin@example.com, another@example.com"
 msgstr "admin@example.com, another@example.com"
 
-#: admin/settings/traits/options/core-settings.php:176
+#: admin/settings/traits/options/core-settings.php:164
 msgid "Recipients for sales reports and order confirmations. Comma-separated."
 msgstr ""
 "Người nhận cho báo cáo bán hàng và xác nhận đơn hàng. Ngăn cách bằng dấu "
 "phẩy."
 
-#: admin/settings/traits/options/core-settings.php:183
+#: admin/settings/traits/options/core-settings.php:171
 msgid "Email Report Schedule"
 msgstr "Lịch Trình Báo Cáo Qua Email"
 
-#: admin/settings/traits/options/core-settings.php:188
+#: admin/settings/traits/options/core-settings.php:176
 #: includes/schedule-event.php:46
 msgid "Daily"
 msgstr "Hàng ngày"
 
-#: admin/settings/traits/options/core-settings.php:189
+#: admin/settings/traits/options/core-settings.php:177
 #: includes/schedule-event.php:47
 msgid "Weekly"
 msgstr "Hàng tuần"
 
-#: admin/settings/traits/options/core-settings.php:190
+#: admin/settings/traits/options/core-settings.php:178
 msgid "Semi monthly"
 msgstr "Nửa tháng"
 
-#: admin/settings/traits/options/core-settings.php:192
+#: admin/settings/traits/options/core-settings.php:180
 msgid "How often summary reports should be emailed."
 msgstr "Tần suất các báo cáo tóm tắt nên được gửi qua email."
 
-#: admin/settings/traits/options/core-settings.php:200
+#: admin/settings/traits/options/core-settings.php:188
 msgid "\"From\" Name"
 msgstr "\"Từ\" Tên"
 
-#: admin/settings/traits/options/core-settings.php:210
+#: admin/settings/traits/options/core-settings.php:198
 msgid "\"From\" Email"
 msgstr "\"Từ\" Email"
 
-#: admin/settings/traits/options/core-settings.php:220
+#: admin/settings/traits/options/core-settings.php:208
 msgid "Reply-To Email"
 msgstr "Email Trả Lời"
 
-#: admin/settings/traits/options/core-settings.php:225
+#: admin/settings/traits/options/core-settings.php:213
 msgid ""
 "Optional reply address used by transactional emails and inherited by "
 "product notifications."
@@ -5475,88 +5464,88 @@ msgstr ""
 "Địa chỉ phản hồi tùy chọn được sử dụng bởi các email giao dịch và được kế "
 "thừa bởi thông báo sản phẩm."
 
-#: admin/settings/traits/options/core-settings.php:231
+#: admin/settings/traits/options/core-settings.php:219
 msgid "Footer text"
 msgstr "Văn bản chân trang"
 
-#: admin/settings/traits/options/core-settings.php:243
+#: admin/settings/traits/options/core-settings.php:231
 msgid "Test email"
 msgstr "Email kiểm tra"
 
-#: admin/settings/traits/options/core-settings.php:254
+#: admin/settings/traits/options/core-settings.php:242
 msgid "Order Received"
 msgstr "Đơn hàng đã nhận"
 
-#: admin/settings/traits/options/core-settings.php:255
+#: admin/settings/traits/options/core-settings.php:243
 msgid "New User Welcome"
 msgstr "Chào mừng Người dùng Mới"
 
-#: admin/settings/traits/options/core-settings.php:256
+#: admin/settings/traits/options/core-settings.php:244
 msgid "Purchase Confirmation"
 msgstr "Xác nhận Mua hàng"
 
-#: admin/settings/traits/options/core-settings.php:257
+#: admin/settings/traits/options/core-settings.php:245
 msgid "Order Refunded"
 msgstr "Đơn hàng Đã hoàn tiền"
 
-#: admin/settings/traits/options/core-settings.php:258
+#: admin/settings/traits/options/core-settings.php:246
 msgid "Trial Ending Reminder"
 msgstr "Nhắc nhở Kết thúc Thử nghiệm"
 
-#: admin/settings/traits/options/core-settings.php:259
+#: admin/settings/traits/options/core-settings.php:247
 msgid "Upcoming Renewal Reminder"
 msgstr "Nhắc nhở Gia hạn Sắp tới"
 
-#: admin/settings/traits/options/core-settings.php:260
+#: admin/settings/traits/options/core-settings.php:248
 msgid "Subscription Renewal Confirmation"
 msgstr "Xác nhận Gia hạn Đăng ký"
 
-#: admin/settings/traits/options/core-settings.php:261
+#: admin/settings/traits/options/core-settings.php:249
 msgid "Failed Renewal Payment"
 msgstr "Thanh toán gia hạn không thành công"
 
-#: admin/settings/traits/options/core-settings.php:262
+#: admin/settings/traits/options/core-settings.php:250
 msgid "Subscription Canceled Confirmation"
 msgstr "Xác nhận Đăng ký Đã hủy"
 
-#: admin/settings/traits/options/core-settings.php:263
+#: admin/settings/traits/options/core-settings.php:251
 msgid "Subscription Paused Confirmation"
 msgstr "Xác nhận Đăng ký Đã tạm dừng"
 
-#: admin/settings/traits/options/core-settings.php:265
+#: admin/settings/traits/options/core-settings.php:253
 msgid "Preview Email"
 msgstr "Xem trước Email"
 
-#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:254
 msgid "Send Test"
 msgstr "Gửi kiểm tra"
 
-#: admin/settings/traits/options/core-settings.php:268
+#: admin/settings/traits/options/core-settings.php:256
 msgid "Preview and test emails use sample order data for personalization tags."
 msgstr ""
 "Xem trước và kiểm tra email sử dụng dữ liệu đơn hàng mẫu cho các thẻ cá "
 "nhân hóa."
 
-#: admin/settings/traits/options/core-settings.php:299
-#: admin/settings/traits/options/core-settings.php:357
-#: admin/settings/traits/options/core-settings.php:424
-#: admin/settings/traits/options/core-settings.php:467
-#: admin/settings/traits/options/core-settings.php:510
-#: admin/settings/traits/options/core-settings.php:553
-#: admin/settings/traits/options/core-settings.php:596
+#: admin/settings/traits/options/core-settings.php:287
+#: admin/settings/traits/options/core-settings.php:345
+#: admin/settings/traits/options/core-settings.php:412
+#: admin/settings/traits/options/core-settings.php:455
+#: admin/settings/traits/options/core-settings.php:498
+#: admin/settings/traits/options/core-settings.php:541
+#: admin/settings/traits/options/core-settings.php:584
 msgid "Send to admin?"
 msgstr "Gửi đến quản trị viên?"
 
-#: admin/settings/traits/options/core-settings.php:320
-#: admin/settings/traits/options/core-settings.php:378
+#: admin/settings/traits/options/core-settings.php:308
+#: admin/settings/traits/options/core-settings.php:366
 msgid "Body Text"
 msgstr "Văn bản nội dung"
 
-#: admin/settings/traits/options/core-settings.php:404
+#: admin/settings/traits/options/core-settings.php:392
 msgid "Use WordPress Default Notification"
 msgstr "Sử dụng thông báo mặc định của WordPress"
 
-#: admin/settings/traits/options/core-settings.php:408
+#: admin/settings/traits/options/core-settings.php:396
 msgid ""
 "If enabled, WordPress default new user notification will be used instead of "
 "custom email template."
@@ -5564,21 +5553,21 @@ msgstr ""
 "Nếu được bật, thông báo người dùng mới mặc định của WordPress sẽ được sử "
 "dụng thay vì mẫu email tùy chỉnh."
 
-#: admin/settings/traits/options/core-settings.php:434
-#: admin/settings/traits/options/core-settings.php:477
-#: admin/settings/traits/options/core-settings.php:520
-#: admin/settings/traits/options/core-settings.php:563
+#: admin/settings/traits/options/core-settings.php:422
+#: admin/settings/traits/options/core-settings.php:465
+#: admin/settings/traits/options/core-settings.php:508
+#: admin/settings/traits/options/core-settings.php:551
 msgid "Body"
 msgstr "Nội dung"
 
-#: admin/settings/traits/options/core-settings.php:447
-#: admin/settings/traits/options/core-settings.php:490
-#: admin/settings/traits/options/core-settings.php:533
-#: admin/settings/traits/options/core-settings.php:576
+#: admin/settings/traits/options/core-settings.php:435
+#: admin/settings/traits/options/core-settings.php:478
+#: admin/settings/traits/options/core-settings.php:521
+#: admin/settings/traits/options/core-settings.php:564
 msgid "Enable/Disable"
 msgstr "Bật/Tắt"
 
-#: admin/settings/traits/options/core-settings.php:606
+#: admin/settings/traits/options/core-settings.php:594
 msgid "Subscription Canceled"
 msgstr "Đăng Ký Đã Bị Hủy"
 
@@ -5631,11 +5620,33 @@ msgstr "Định dạng hóa đơn"
 msgid "Current Invoice Number"
 msgstr "Số hóa đơn hiện tại"
 
-#: admin/settings/traits/options/payment-fields.php:43, fuzzy
+#: admin/settings/traits/options/payment-fields.php:22
+msgid ""
+"Create the Client ID and Secret in the PayPal Developer Dashboard, under "
+"your app. Cart uses them for on-page checkout, refunds and subscription "
+"changes."
+msgstr ""
+"Tạo Client ID và Secret trong PayPal Developer Dashboard, trong ứng dụng "
+"của bạn. Cart sử dụng chúng để thanh toán ngay trên trang, hoàn tiền và "
+"thay đổi gói đăng ký."
+
+#: admin/settings/traits/options/payment-fields.php:23
+msgid ""
+"Optional. With this token, the confirmation page verifies the payment at "
+"once. Without it, PayPal confirms the payment in the background. Find the "
+"token in PayPal under Account Settings, Website payments, Website "
+"preferences."
+msgstr ""
+"Không bắt buộc. Với mã thông báo này, trang xác nhận sẽ xác minh khoản "
+"thanh toán ngay lập tức. Nếu không có mã này, PayPal sẽ xác nhận khoản "
+"thanh toán ở chế độ nền. Tìm mã thông báo trong PayPal tại Cài đặt tài "
+"khoản, Thanh toán trên trang web, Tùy chọn trang web."
+
+#: admin/settings/traits/options/payment-fields.php:51, fuzzy
 msgid "API"
 msgstr "API"
 
-#: admin/settings/traits/options/payment-fields.php:47
+#: admin/settings/traits/options/payment-fields.php:55
 msgid ""
 "GOING LIVE? Click the \"Update\" button on any subscription products "
 "created on the Test API after switching this setting to Live!"
@@ -5643,64 +5654,64 @@ msgstr ""
 "ĐANG TRỰC TIẾP? Nhấp vào nút \"Cập nhật\" trên bất kỳ sản phẩm đăng ký nào "
 "được tạo trên API thử nghiệm sau khi chuyển cài đặt này sang Trực tiếp!"
 
-#: admin/settings/traits/options/payment-fields.php:49
+#: admin/settings/traits/options/payment-fields.php:57
 msgid "More Information"
 msgstr "Thông tin thêm"
 
-#: admin/settings/traits/options/payment-fields.php:62
+#: admin/settings/traits/options/payment-fields.php:70
 msgid "Connection Status"
 msgstr "Trạng thái Kết nối"
 
-#: admin/settings/traits/options/payment-fields.php:71
-#: admin/settings/traits/options/payment-fields.php:182
+#: admin/settings/traits/options/payment-fields.php:79
+#: admin/settings/traits/options/payment-fields.php:190
 msgid "Checkout experience"
 msgstr "Trải nghiệm thanh toán"
 
-#: admin/settings/traits/options/payment-fields.php:80
+#: admin/settings/traits/options/payment-fields.php:88
 msgid "Express Payment"
 msgstr "Thanh toán Nhanh"
 
-#: admin/settings/traits/options/payment-fields.php:90
+#: admin/settings/traits/options/payment-fields.php:98
 msgid "Customer Portal"
 msgstr "Cổng Thông tin Khách hàng"
 
-#: admin/settings/traits/options/payment-fields.php:101
+#: admin/settings/traits/options/payment-fields.php:109
 msgid "Hosted Checkout"
 msgstr "Thanh toán được lưu trữ"
 
-#: admin/settings/traits/options/payment-fields.php:111
+#: admin/settings/traits/options/payment-fields.php:119
 msgid "Payment Element"
 msgstr "Phần tử thanh toán"
 
-#: admin/settings/traits/options/payment-fields.php:121
+#: admin/settings/traits/options/payment-fields.php:129
 msgid "Statement Descriptor"
 msgstr "Mô tả Bảng sao kê"
 
-#: admin/settings/traits/options/payment-fields.php:125
+#: admin/settings/traits/options/payment-fields.php:133
 msgid "Required. 22 character maximum, no special characters"
 msgstr "Bắt buộc. Tối đa 22 ký tự, không có ký tự đặc biệt"
 
-#: admin/settings/traits/options/payment-fields.php:132
+#: admin/settings/traits/options/payment-fields.php:140
 msgid "Update subscription payment status in webhook only"
 msgstr "Cập nhật trạng thái thanh toán đăng ký chỉ trong webhook"
 
-#: admin/settings/traits/options/payment-fields.php:155
+#: admin/settings/traits/options/payment-fields.php:163
 msgid "Enable Sandbox"
 msgstr "Kích hoạt Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:160
+#: admin/settings/traits/options/payment-fields.php:168
 msgid "Yes"
 msgstr "Có"
 
-#: admin/settings/traits/options/payment-fields.php:161
+#: admin/settings/traits/options/payment-fields.php:169
 msgid "No"
 msgstr "Không"
 
-#: admin/settings/traits/options/payment-fields.php:168
+#: admin/settings/traits/options/payment-fields.php:176
 msgid "Verify SSL certificates"
 msgstr "Xác minh chứng chỉ SSL"
 
-#: admin/settings/traits/options/payment-fields.php:172
+#: admin/settings/traits/options/payment-fields.php:180
 msgid ""
 "Verifies PayPal TLS certificates and hostname matches for server-side "
 "PayPal API requests."
@@ -5708,137 +5719,160 @@ msgstr ""
 "Xác minh chứng chỉ PayPal TLS và khớp tên máy chủ cho các yêu cầu API "
 "PayPal phía máy chủ."
 
-#: admin/settings/traits/options/payment-fields.php:187
+#: admin/settings/traits/options/payment-fields.php:195
 msgid "Redirect to PayPal"
 msgstr "Chuyển hướng đến PayPal"
 
-#: admin/settings/traits/options/payment-fields.php:188
+#: admin/settings/traits/options/payment-fields.php:196
 msgid "On this page (PayPal popup)"
 msgstr "Trên trang này (pop-up PayPal)"
 
-#: admin/settings/traits/options/payment-fields.php:190
-msgid ""
-"On-page checkout needs the PayPal Email, Client ID and Secret of the "
-"selected mode. Without the Client ID and Secret the checkout redirects to "
-"PayPal."
-msgstr ""
-"Thanh toán trên trang cần Email PayPal, Client ID và Secret của chế độ đã "
-"chọn. Nếu không có Client ID và Secret, thanh toán sẽ chuyển hướng đến "
-"PayPal."
+#: admin/settings/traits/options/payment-fields.php:201
+msgid "The buyer pays on PayPal, then comes back to your site."
+msgstr "Người mua thanh toán trên PayPal, sau đó quay lại trang web của bạn."
 
-#: admin/settings/traits/options/payment-fields.php:197
+#: admin/settings/traits/options/payment-fields.php:202
+msgid "The buyer pays in a PayPal popup and stays on your site."
+msgstr ""
+"Người mua thanh toán trong cửa sổ bật lên của PayPal và vẫn ở lại trang web "
+"của bạn."
+
+#: admin/settings/traits/options/payment-fields.php:210
 msgid "PayPal Email"
 msgstr "Email PayPal"
 
-#: admin/settings/traits/options/payment-fields.php:207
+#: admin/settings/traits/options/payment-fields.php:220
 msgid "Client ID"
 msgstr "ID Khách hàng"
 
-#: admin/settings/traits/options/payment-fields.php:217
+#: admin/settings/traits/options/payment-fields.php:230
 msgid "Secret"
 msgstr "Mật khẩu"
 
-#: admin/settings/traits/options/payment-fields.php:227
+#: admin/settings/traits/options/payment-fields.php:240
 msgid "PDT Token"
 msgstr "Mã thông báo PDT"
 
-#: admin/settings/traits/options/payment-fields.php:237
+#: admin/settings/traits/options/payment-fields.php:250
 msgid "Sandbox Email"
 msgstr "Email Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:247
+#: admin/settings/traits/options/payment-fields.php:260
 msgid "Sandbox Client ID"
 msgstr "ID Khách hàng Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:257
+#: admin/settings/traits/options/payment-fields.php:270
 msgid "Sandbox Secret"
 msgstr "Mật khẩu Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:267
+#: admin/settings/traits/options/payment-fields.php:280
 msgid "Sandbox PDT Token"
 msgstr "Mã thông báo PDT Sandbox"
 
-#: admin/settings/traits/options/shop-cart-fields.php:11
+#: admin/settings/traits/options/shop-cart-fields.php:9
 msgid "Enable shopping cart"
 msgstr "Bật giỏ hàng"
 
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:13
+msgid "Cart pages"
+msgstr "Các trang giỏ hàng"
+
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop page"
 msgstr "Trang cửa hàng"
 
-#: admin/settings/traits/options/shop-cart-fields.php:18
+#: admin/settings/traits/options/shop-cart-fields.php:17
 msgid "Cart page"
 msgstr "Trang giỏ hàng"
 
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 msgid "Checkout page"
 msgstr "Trang thanh toán"
 
-#: admin/settings/traits/options/shop-cart-fields.php:24
+#: admin/settings/traits/options/shop-cart-fields.php:19
+msgid "My Account Page"
+msgstr "Trang Tài Khoản Của Tôi"
+
+#: admin/settings/traits/options/shop-cart-fields.php:19
+#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
+msgid "My Account"
+msgstr "Tài Khoản Của Tôi"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Confirmation page"
+msgstr "Trang xác nhận"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Used when Confirmation is set to Show a page in Shop & Cart."
+msgstr ""
+"Được dùng khi mục Xác nhận được đặt thành Hiển thị một trang trong Cửa hàng "
+"& Giỏ hàng."
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Order Confirmation"
+msgstr "Xác nhận đơn hàng"
+
+#: admin/settings/traits/options/shop-cart-fields.php:25
 #: includes/shopping-cart/functions-shopping-cart.php:156
 #: public/templates/shopping-cart/shop-card.php:53
 msgid "Add to cart"
 msgstr "Thêm vào giỏ hàng"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "After add to cart"
 msgstr "Sau khi thêm vào giỏ hàng"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Open the mini cart"
 msgstr "Mở giỏ hàng thu nhỏ"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to the Cart page"
 msgstr "Đi đến trang Giỏ hàng"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to checkout"
-msgstr "Đi đến trang thanh toán"
+msgstr "Đi đến thanh toán"
 
-#: admin/settings/traits/options/shop-cart-fields.php:32
+#: admin/settings/traits/options/shop-cart-fields.php:33
 msgid "Show phone field"
 msgstr "Hiển thị trường số điện thoại"
 
-#: admin/settings/traits/options/shop-cart-fields.php:33
+#: admin/settings/traits/options/shop-cart-fields.php:34
 msgid "Show address fields"
 msgstr "Hiển thị các trường địa chỉ"
 
-#: admin/settings/traits/options/shop-cart-fields.php:34
+#: admin/settings/traits/options/shop-cart-fields.php:35
 msgid "Terms checkbox"
 msgstr "Hộp kiểm điều khoản"
 
-#: admin/settings/traits/options/shop-cart-fields.php:35
+#: admin/settings/traits/options/shop-cart-fields.php:36
 msgid "Terms URL"
 msgstr "URL điều khoản"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay button text"
 msgstr "Văn bản nút thanh toán"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay {total}"
 msgstr "Thanh toán {total}"
 
-#: admin/settings/traits/options/shop-cart-fields.php:40
+#: admin/settings/traits/options/shop-cart-fields.php:41
 msgid "After payment"
 msgstr "Sau khi thanh toán"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a message"
 msgstr "Hiển thị thông báo"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a page"
 msgstr "Hiển thị trang"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Redirect to a URL"
 msgstr "Chuyển hướng đến URL"
-
-#: admin/settings/traits/options/shop-cart-fields.php:43
-msgid "Confirmation page"
-msgstr "Trang xác nhận"
 
 #: admin/settings/traits/options/shop-cart-fields.php:44
 msgid "Confirmation URL"
@@ -5850,11 +5884,11 @@ msgstr "Thông báo xác nhận"
 
 #: admin/settings/traits/options/shop-cart-fields.php:45
 msgid "Thank you. Check your email for your receipt."
-msgstr "Cảm ơn bạn. Hãy kiểm tra email để xem biên lai."
+msgstr "Cảm ơn bạn. Hãy kiểm tra email để xem biên nhận."
 
 #: admin/settings/traits/options/shop-cart-fields.php:49
 msgid "Storage"
-msgstr "Lưu trữ"
+msgstr "Dung lượng lưu trữ"
 
 #: admin/settings/traits/options/shop-cart-fields.php:51
 msgid "Keep carts for (days)"
@@ -6210,7 +6244,9 @@ msgid "Tags"
 msgstr "Thẻ"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:289
+#: admin/welcome/shell.php:55
 #. translators: %s: plugin title.
+#. translators: %s: plugin name.
 #, php-format
 msgid "Welcome to %s"
 msgstr "Chào mừng đến với %s"
@@ -6229,23 +6265,23 @@ msgstr ""
 msgid "Get Started!"
 msgstr "Bắt đầu nào!"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:65
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:71
 msgid "Tax Options"
 msgstr "Tùy chọn thuế"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:85
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:91
 msgid "Invoice Options"
 msgstr "Tùy chọn hóa đơn"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:117
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:123
 msgid "Import Stripe subscriptions"
-msgstr "Nhập các gói đăng ký Stripe"
+msgstr "Nhập gói đăng ký Stripe"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:124
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:130
 msgid "Import a Stripe payment"
 msgstr "Nhập khoản thanh toán Stripe"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:131
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:137
 msgid "Stripe fees"
 msgstr "Phí Stripe"
 
@@ -6347,6 +6383,43 @@ msgstr "Kích hoạt Addon Square không thành công."
 msgid "Square Addon deactivation failed."
 msgstr "Tắt Addon Square không thành công."
 
+#: admin/templates/extensions-list.php:14
+msgid ""
+"Run referral, influencer, and affiliate programs effortlessly. Recruit "
+"partners, customize commission plans, and automate payouts. The trusted "
+"plugin to expand reach, boost sales, grow your brand, and maximize ROI."
+msgstr ""
+"Dễ dàng triển khai các chương trình giới thiệu, người có ảnh hưởng và tiếp "
+"thị liên kết. Tuyển đối tác, tùy chỉnh kế hoạch hoa hồng và tự động hóa "
+"thanh toán. Plugin đáng tin cậy giúp mở rộng phạm vi tiếp cận, tăng doanh "
+"số, phát triển thương hiệu và tối đa hóa ROI."
+
+#: admin/templates/extensions-list.php:23
+msgid ""
+"Offer global and local payment methods and get onboarded in minutes, with "
+"support in your language."
+msgstr ""
+"Cung cấp các phương thức thanh toán toàn cầu và địa phương, hoàn tất đăng "
+"ký chỉ trong vài phút với sự hỗ trợ bằng ngôn ngữ của bạn."
+
+#: admin/templates/extensions-list.php:32
+msgid ""
+"Accept payments in your PublishPress Cart store with Razorpay. Integration "
+"and online onboarding included."
+msgstr ""
+"Nhận thanh toán tại cửa hàng PublishPress Cart của bạn bằng Razorpay. Đã "
+"bao gồm tích hợp và đăng ký trực tuyến."
+
+#: admin/templates/extensions-list.php:41
+msgid ""
+"Accepting payments is easy with Square. Clear rates, fast deposits (1-2 "
+"business days). Sell online and in person, and sync all payments, items and "
+"inventory."
+msgstr ""
+"Nhận thanh toán thật dễ dàng với Square. Mức phí rõ ràng, tiền được chuyển "
+"nhanh (1-2 ngày làm việc). Bán hàng trực tuyến và trực tiếp, đồng thời đồng "
+"bộ tất cả khoản thanh toán, mặt hàng và hàng tồn kho."
+
 #: admin/templates/order-admin-save-post-ppcart-order.php:111
 #. translators: %1$s is replaced with "string"
 #, php-format
@@ -6397,7 +6470,7 @@ msgstr "Lỗi: Vui lòng thử lại."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:65
 msgid "Order ID is missing."
-msgstr "Thiếu ID đơn hàng."
+msgstr "Thiếu mã đơn hàng."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:66
 msgid "Sync this order with Stripe?"
@@ -6430,7 +6503,9 @@ msgid "Encryption updated"
 msgstr "Đã cập nhật mã hóa"
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:73
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:203
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:189
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:223
 msgid "Continue"
 msgstr "Tiếp tục"
 
@@ -6630,14 +6705,13 @@ msgstr "Lỗi đồng bộ thẻ Mailchimp: %s"
 #: public/controllers/checkout/traits/templates/checkout-validation-check-purchase-limit.php:16
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:14
 #: public/controllers/order/traits/templates/order-cart-ppcart-update-cart-amount.php:13
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:34
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:109
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:32
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:111
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:35
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:43
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:48
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:64
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:11
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:36
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:59
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:73
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:22
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:19
 #: public/controllers/payment/traits/trait-ppcart-public-payment-intent.php:30
@@ -7019,6 +7093,162 @@ msgstr "Sản phẩm đã được trùng lặp. ID sản phẩm mới: %d."
 msgid "Address Line 2"
 msgstr "Địa chỉ dòng 2"
 
+#: admin/welcome/class-ppcart-welcome-pages.php:10
+msgid "Customers browse your products."
+msgstr "Khách hàng duyệt xem sản phẩm của bạn."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:11
+msgid "Customers review what they selected."
+msgstr "Khách hàng xem lại những gì họ đã chọn."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:12
+msgid "Customers enter their details and pay."
+msgstr "Khách hàng nhập thông tin và thanh toán."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:13
+msgid "Customers find their orders and downloads."
+msgstr "Khách hàng tìm đơn hàng và nội dung tải xuống của họ."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:14
+msgid "Customers see this page after they pay."
+msgstr "Khách hàng sẽ thấy trang này sau khi thanh toán."
+
+#: admin/welcome/class-ppcart-welcome-steps.php:12
+#: admin/welcome/store.php:12
+msgid "Store name"
+msgstr "Tên cửa hàng"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:17
+msgid "Save and continue"
+msgstr "Lưu và tiếp tục"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+msgid "Create pages"
+msgstr "Tạo trang"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:28
+msgid "Finish"
+msgstr "Hoàn tất"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:41
+msgid "Enter a store name to continue."
+msgstr "Nhập tên cửa hàng để tiếp tục."
+
+#: admin/welcome/finish.php:7
+msgid "Set up payments"
+msgstr "Thiết lập thanh toán"
+
+#: admin/welcome/finish.php:7
+msgid "Choose how customers pay at checkout."
+msgstr "Chọn cách khách hàng thanh toán khi thanh toán."
+
+#: admin/welcome/finish.php:8
+msgid "Getting started guide"
+msgstr "Hướng dẫn bắt đầu"
+
+#: admin/welcome/finish.php:8
+msgid "Learn how to publish and share a checkout page."
+msgstr "Tìm hiểu cách xuất bản và chia sẻ một trang thanh toán."
+
+#: admin/welcome/finish.php:9
+msgid "Dashboard"
+msgstr "dashboard"
+
+#: admin/welcome/finish.php:9
+msgid "See your orders and sales."
+msgstr "Xem đơn hàng và doanh số của bạn."
+
+#: admin/welcome/finish.php:12
+msgid "Your store is ready."
+msgstr "Cửa hàng của bạn đã sẵn sàng."
+
+#: admin/welcome/finish.php:13
+msgid ""
+"Add a product and set its price. Then share its checkout page with your "
+"customers."
+msgstr "Thêm sản phẩm và đặt giá. Sau đó chia sẻ trang thanh toán với khách hàng."
+
+#: admin/welcome/finish.php:14
+msgid "Create your first product"
+msgstr "Tạo sản phẩm đầu tiên của bạn"
+
+#: admin/welcome/finish.php:15
+msgid "Next steps"
+msgstr "Các bước tiếp theo"
+
+#: admin/welcome/pages.php:6
+msgid "Create your store pages."
+msgstr "Tạo các trang cửa hàng."
+
+#: admin/welcome/pages.php:7
+msgid ""
+"Customers need these pages. We keep the pages you have and create the "
+"missing ones."
+msgstr ""
+"Khách hàng cần những trang này. Chúng tôi giữ lại các trang hiện có và tạo "
+"những trang còn thiếu."
+
+#: admin/welcome/pages.php:15
+msgid "Ready"
+msgstr "Sẵn sàng"
+
+#: admin/welcome/pages.php:17
+msgid "Will be created"
+msgstr "Sẽ được tạo"
+
+#: admin/welcome/pages.php:22
+msgid "View page"
+msgstr "Xem trang"
+
+#: admin/welcome/shell.php:25
+msgid "Get Support"
+msgstr "Nhận hỗ trợ"
+
+#: admin/welcome/shell.php:29
+msgid "Setup steps"
+msgstr "Các bước thiết lập"
+
+#: admin/welcome/shell.php:38
+msgid "(completed)"
+msgstr "(đã hoàn tất)"
+
+#: admin/welcome/shell.php:44
+msgid "Exit setup"
+msgstr "Thoát phần thiết lập"
+
+#: admin/welcome/shell.php:58
+#. translators: 1: current step number, 2: number of steps.
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Bước %1$d trên tổng số %2$d"
+
+#: admin/welcome/shell.php:69
+#: public/templates/my-account/order-detail.php:13
+#: public/templates/my-account/slm-plan-detail.php:9
+#: public/templates/my-account/subscription-detail.php:9
+msgid "Back"
+msgstr "Quay lại"
+
+#: admin/welcome/shell.php:72
+msgid "Skip this step"
+msgstr "Bỏ qua bước này"
+
+#: admin/welcome/store.php:10
+msgid "Let’s set up your store."
+msgstr "Hãy thiết lập cửa hàng của bạn."
+
+#: admin/welcome/store.php:11
+msgid ""
+"A few short steps and you are ready for your first customer. Start with "
+"your store name."
+msgstr ""
+"Chỉ cần thực hiện vài bước nhanh là bạn đã sẵn sàng đón khách hàng đầu "
+"tiên. Hãy bắt đầu với tên cửa hàng."
+
+#: admin/welcome/store.php:14
+msgid "Shown on invoices and emails. You can change it later in Settings."
+msgstr "Hiển thị trên hóa đơn và email. Bạn có thể thay đổi sau trong Cài đặt."
+
 #: includes/schedule-event.php:28
 #: includes/scheduled-reports/report-email-template.php:25
 #. translators: %s: plugin title.
@@ -7384,7 +7614,7 @@ msgstr "Từ %s"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-checkout-input.php:46
 msgid "Check the highlighted fields, then try again."
-msgstr "Kiểm tra các trường được tô sáng, sau đó thử lại."
+msgstr "Kiểm tra các trường được tô sáng, rồi thử lại."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-priced.php:99
 #: public/templates/email/order-table.php:121
@@ -7403,7 +7633,7 @@ msgstr "Giỏ hàng của bạn đang trống."
 #: includes/shopping-cart/class-ppcart-shopping-cart-priced.php:112
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:92
 msgid "Your cart changed. Review it, then try again."
-msgstr "Giỏ hàng của bạn đã thay đổi. Hãy xem lại, sau đó thử lại."
+msgstr "Giỏ hàng của bạn đã thay đổi. Hãy xem lại rồi thử lại."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-priced.php:127
 #. translators: %s: product name.
@@ -7415,23 +7645,23 @@ msgstr "%s không có đủ hàng trong kho cho giỏ hàng của bạn."
 msgid "Your session expired. Please try again."
 msgstr "Phiên của bạn đã hết hạn. Vui lòng thử lại."
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:50
 msgid "First name"
 msgstr "Tên"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
 msgid "Last name"
 msgstr "Họ"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Address line 2"
-msgstr "Dòng địa chỉ 2"
+msgstr "Địa chỉ dòng 2"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Postal code"
 msgstr "Mã bưu chính"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:65
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:64
 msgid "I agree to the terms and conditions"
 msgstr "Tôi đồng ý với các điều khoản và điều kiện"
 
@@ -7452,11 +7682,11 @@ msgstr[0] "Đơn hàng #%1$d (%2$d mặt hàng)"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:68
 #: public/controllers/checkout/traits/templates/checkout-upsell-ppcart-process-upsell.php:168
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:209
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:220
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:75
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:252
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:152
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:167
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:251
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:159
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:174
 msgid "This checkout could not be started. Please contact the site administrator."
 msgstr ""
 "Không thể bắt đầu thanh toán này. Vui lòng liên hệ với quản trị viên trang "
@@ -7471,11 +7701,11 @@ msgstr "Thanh toán chưa hoàn tất."
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:56
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:40
 msgid "The shopping cart is not available."
-msgstr "Giỏ hàng không khả dụng."
+msgstr "Giỏ hàng hiện không khả dụng."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:65
 msgid "This item is already in your cart."
-msgstr "Mặt hàng này đã có trong giỏ hàng của bạn."
+msgstr "Mặt hàng này đã có trong giỏ hàng."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:69
 msgid "Your cart is full."
@@ -7483,7 +7713,7 @@ msgstr "Giỏ hàng của bạn đã đầy."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:97
 msgid "This item is not in your cart."
-msgstr "Mặt hàng này không có trong giỏ hàng của bạn."
+msgstr "Mặt hàng này không có trong giỏ hàng."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:101
 msgid "This quantity is not available."
@@ -7491,17 +7721,17 @@ msgstr "Số lượng này không khả dụng."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:110
 msgid "This cart meta key is reserved."
-msgstr "Khóa meta giỏ hàng này đã được dành riêng."
+msgstr "Khóa meta này của giỏ hàng đã được dành riêng."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:211
 msgid "An item was removed from your cart because it is no longer available."
-msgstr "Một mặt hàng đã bị xóa khỏi giỏ hàng của bạn vì hiện không còn hàng."
+msgstr "Một mặt hàng đã bị xóa khỏi giỏ hàng vì mặt hàng đó không còn khả dụng."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:214
 #. translators: %s: product name.
 #, php-format
 msgid "%s was removed from your cart because it is no longer available."
-msgstr "%s đã bị xóa khỏi giỏ hàng của bạn vì hiện không còn hàng."
+msgstr "%s đã bị xóa khỏi giỏ hàng vì mặt hàng này không còn khả dụng."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:224
 #. translators: 1: product name, 2: old price, 3: new price.
@@ -7516,11 +7746,11 @@ msgstr "✓ Có trong giỏ hàng"
 
 #: includes/shopping-cart/functions-shopping-cart.php:158
 msgid "Added to your cart."
-msgstr "Đã thêm vào giỏ hàng của bạn."
+msgstr "Đã thêm vào giỏ hàng."
 
 #: includes/shopping-cart/functions-shopping-cart.php:159
 msgid "Removed from your cart."
-msgstr "Đã xóa khỏi giỏ hàng của bạn."
+msgstr "Đã xóa khỏi giỏ hàng."
 
 #: includes/shopping-cart/functions-shopping-cart.php:160
 msgid "Quantity updated."
@@ -7528,7 +7758,7 @@ msgstr "Đã cập nhật số lượng."
 
 #: includes/shopping-cart/functions-shopping-cart.php:161
 msgid "Already in your cart."
-msgstr "Đã có trong giỏ hàng của bạn."
+msgstr "Đã có trong giỏ hàng."
 
 #: includes/shopping-cart/functions-shopping-cart.php:162
 msgid "The cart could not be updated. Please try again."
@@ -7540,7 +7770,7 @@ msgstr "← Tiếp tục mua sắm"
 
 #: includes/stripe-sync/traits/templates/stripe-sync-subscriptions-resume-subscription.php:19
 msgid "Canceled Stripe subscriptions cannot be resumed locally."
-msgstr "Không thể tiếp tục cục bộ các gói đăng ký Stripe đã bị hủy."
+msgstr "Không thể tiếp tục tại đây các gói đăng ký Stripe đã bị hủy."
 
 #: includes/stripe-sync/traits/templates/stripe-sync-subscriptions-sync-subscription-by-local.php:14
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:29
@@ -7556,7 +7786,7 @@ msgstr "Đăng ký Stripe không liên kết với đăng ký PublishPress Cart.
 #. translators: %d: order ID
 #, php-format
 msgid "This payment is already order #%d."
-msgstr "Khoản thanh toán này đã thuộc đơn hàng #%d."
+msgstr "Khoản thanh toán này đã là đơn hàng #%d."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-reconciliation.php:179
 msgid "Missing renewal orders imported from Stripe by the background sync"
@@ -7566,7 +7796,7 @@ msgstr "Thiếu các đơn đặt hàng gia hạn đã được nhập từ Stri
 #. translators: 1: manual refund total, 2: Stripe refund IDs
 #, php-format
 msgid "Manual refund of %1$s matched to Stripe refund %2$s."
-msgstr "Khoản hoàn tiền thủ công %1$s đã được khớp với khoản hoàn tiền Stripe %2$s."
+msgstr "Khoản hoàn tiền thủ công %1$s khớp với khoản hoàn tiền Stripe %2$s."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:68
 #. translators: 1: manual refund total, 2: Stripe refund IDs
@@ -7751,12 +7981,12 @@ msgstr "Bao gồm trong giá"
 msgid "accepted"
 msgstr "đã chấp nhận"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:290
+#: models/order/traits/trait-ppcart-order-invoices.php:329
 #: public/templates/my-account/slm-plan-detail.php:129
 msgid "Download Invoice"
 msgstr "Tải hóa đơn"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:324
+#: models/order/traits/trait-ppcart-order-invoices.php:363
 msgid "Download Receipt"
 msgstr "Tải biên nhận"
 
@@ -7764,15 +7994,13 @@ msgstr "Tải biên nhận"
 #. translators: 1: name of the first product in the order, 2: number of other products.
 #, php-format
 msgid "%1$s + %2$d more"
-msgstr "%1$s + %2$d mặt hàng khác"
+msgstr "%1$s + %2$d sản phẩm khác"
 
 #: models/order/traits/trait-ppcart-order-shopping-cart.php:53
 msgid ""
 "The ppcart_shopping_cart_order_loaded filter must return the order it "
 "received."
-msgstr ""
-"Bộ lọc ppcart_shopping_cart_order_loaded phải trả về đơn hàng mà bộ lọc đã "
-"nhận."
+msgstr "Bộ lọc ppcart_shopping_cart_order_loaded phải trả về đơn hàng đã nhận."
 
 #: models/traits/templates/subscription-storage-store.php:26
 #: public/controllers/traits/templates/subscription-create-update-subscription-db.php:27
@@ -7887,9 +8115,18 @@ msgstr "Số Tiền Cần Thanh Toán"
 msgid "Due Today"
 msgstr "Đến hạn hôm nay"
 
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:129
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:72
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:48
+msgid "This product is unavailable for checkout."
+msgstr "Không thể thanh toán cho sản phẩm này."
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:132
 msgid "No items added"
 msgstr "Không có mục nào được thêm vào"
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:141
+msgid "This Stripe payment could not be matched to the checkout."
+msgstr "Không thể đối chiếu khoản thanh toán Stripe này với đơn thanh toán."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:25
 msgid "Authentication required."
@@ -7929,19 +8166,33 @@ msgstr ""
 msgid "The new card was saved, but the payment failed: "
 msgstr "Thẻ mới đã được lưu, nhưng thanh toán đã thất bại: "
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:201
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:187
+msgid "Waiting for your payment"
+msgstr "Đang chờ bạn thanh toán"
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:188
+msgid ""
+"We received your order. It is waiting for your payment. Follow the payment "
+"instructions you received, and we will email you when the payment is "
+"confirmed."
+msgstr ""
+"Chúng tôi đã nhận được đơn hàng của bạn. Đơn hàng đang chờ thanh toán. Hãy "
+"làm theo hướng dẫn thanh toán bạn đã nhận được; chúng tôi sẽ gửi email cho "
+"bạn khi xác nhận thanh toán."
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
 msgid "Processing payment…"
 msgstr "Đang xử lý thanh toán…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:202
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:222
 msgid "Your payment is being confirmed. This page will refresh automatically…"
 msgstr "Thanh toán của bạn đang được xác nhận. Trang này sẽ tự động làm mới…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:218
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:238
 msgid "Payment processing"
 msgstr "Đang xử lý thanh toán"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:219
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:239
 msgid ""
 "We are still confirming your payment. You can leave this page open and "
 "refresh shortly, or check your email for a confirmation."
@@ -7950,7 +8201,7 @@ msgstr ""
 "và làm mới sau một lúc, hoặc kiểm tra email của bạn để nhận thông báo xác "
 "nhận."
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:241
 msgid "View order status"
 msgstr "Xem trạng thái đơn hàng"
 
@@ -7958,12 +8209,17 @@ msgstr "Xem trạng thái đơn hàng"
 msgid "Invalid request."
 msgstr "Yêu cầu không hợp lệ."
 
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:49
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:15
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:55
 msgid "Payment preparation is unavailable for this checkout."
 msgstr "Chuẩn bị thanh toán không khả dụng cho lần thanh toán này."
 
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:67
+msgid "This payment plan is unavailable for checkout."
+msgstr "Không thể thanh toán cho gói này."
+
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:77
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:119
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:118
 msgid "There was an error, please try again."
 msgstr "Đã xảy ra lỗi, vui lòng thử lại."
 
@@ -7985,7 +8241,7 @@ msgstr "Tiện ích tùy chỉnh"
 msgid "Hosted Checkout is not enabled."
 msgstr "Thanh toán Hosted không được kích hoạt."
 
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:186
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:185
 msgid ""
 "This subscription is not ready for checkout, please contact the site "
 "administrator."
@@ -8003,9 +8259,10 @@ msgstr "Bạn không có quyền truy cập vào đơn hàng này."
 msgid "You do not have permission to access this subscription."
 msgstr "Bạn không có quyền truy cập vào đăng ký này."
 
-#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
-msgid "My Account"
-msgstr "Tài Khoản Của Tôi"
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:106
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:136
+msgid "This plan is not ready for checkout yet. Please contact the store."
+msgstr "Gói này chưa sẵn sàng để thanh toán. Vui lòng liên hệ với cửa hàng."
 
 #: public/partials/csv-export.php:20
 #: public/partials/csv-export.php:139
@@ -8128,7 +8385,7 @@ msgstr "đặt lại mật khẩu"
 #. translators: 1: "Log in" button, 2: "reset your password" link.
 #, php-format
 msgid "You already have an account with this email. %1$s to continue, or %2$s."
-msgstr "Bạn đã có tài khoản bằng email này. %1$s để tiếp tục hoặc %2$s."
+msgstr "Bạn đã có tài khoản với email này. %1$s để tiếp tục hoặc %2$s."
 
 #: public/templates/checkout/existing-account-notice.php:41
 #: public/templates/my-account/forms/login-form.php:111
@@ -8352,12 +8609,6 @@ msgstr "Ghi nhớ tôi"
 msgid "Log In"
 msgstr "Đăng nhập"
 
-#: public/templates/my-account/order-detail.php:13
-#: public/templates/my-account/slm-plan-detail.php:9
-#: public/templates/my-account/subscription-detail.php:9
-msgid "Back"
-msgstr "Quay lại"
-
 #: public/templates/my-account/order-detail.php:46
 #: public/templates/my-account/slm-plan-detail.php:158
 msgid "No orders found."
@@ -8546,7 +8797,7 @@ msgstr "Thêm sản phẩm từ cửa hàng để bắt đầu."
 #: public/templates/shopping-cart/checkout.php:34
 #: public/templates/shopping-cart/drawer.php:32
 msgid "Browse the shop"
-msgstr "Khám phá cửa hàng"
+msgstr "Duyệt cửa hàng"
 
 #: public/templates/shopping-cart/checkout.php:86
 msgid "No payment method is available. Please contact the site administrator."
@@ -8622,7 +8873,7 @@ msgstr "Trang %1$d trên %2$d"
 
 #: public/templates/shopping-cart/shop-pagination.php:36
 msgid "Next"
-msgstr "Tiếp"
+msgstr "Tiếp theo"
 
 #: public/templates/shopping-cart/shop.php:18
 msgid "No products found."

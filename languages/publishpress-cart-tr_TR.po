@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.1\n"
+"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-10-14T16:18:02+00:00\n"
-"PO-Revision-Date: 2026-11-30 09:50+0000\n"
+"PO-Revision-Date: 2026-12-07 09:40+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: publishpress-cart\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -36,9 +36,9 @@ msgstr ""
 "sayfaları ve basitleştirilmiş satış akışı oluşturun."
 
 #: publishpress-cart.php:21
-#: admin/class-ppcart-welcome.php:81
 #: admin/partials/settings-page/tabs/topbar.php:9
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:115
+#: admin/welcome/shell.php:20
 #. Author of the plugin
 msgid "PublishPress"
 msgstr "PublishPress"
@@ -59,7 +59,7 @@ msgstr[1] "İptal Bekleyenler <span class=\"count\">(%s)</span>"
 
 #: admin/class-ppcart-admin-reports.php:89
 #: admin/class-ppcart-admin-reports.php:90
-#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/ppcart-admin-page-settings.php:155
 #: admin/reports/templates/admin-reports-page.php:43
 msgid "Reports"
 msgstr "Raporlar"
@@ -102,9 +102,9 @@ msgid ""
 "have them yet. New orders get their fees automatically. Nothing changes in "
 "Stripe."
 msgstr ""
-"Henüz Stripe işlem ücreti ve net tutar bilgisi bulunmayan Stripe "
-"siparişleri için bu bilgileri alın. Yeni siparişlerin ücretleri otomatik "
-"olarak alınır. Stripe’ta hiçbir şey değişmez."
+"Henüz Stripe işlem ücreti ve net tutar bilgisi bulunmayan Stripe siparişleri "
+"için bu bilgileri alın. Yeni siparişlerin ücretleri otomatik olarak alınır. "
+"Stripe’ta hiçbir şey değişmez."
 
 #: admin/class-ppcart-admin-stripe-fees.php:36
 msgid "Fetch fees"
@@ -133,9 +133,9 @@ msgstr "Stripe ücretlerini alma izniniz yok."
 
 #: admin/class-ppcart-admin-stripe-import.php:33
 msgid ""
-"Add Stripe subscriptions that are missing from Cart. Each one becomes a "
-"Cart subscription, and its paid invoices become orders. Nothing changes in "
-"Stripe, and integrations don't run."
+"Add Stripe subscriptions that are missing from Cart. Each one becomes a Cart "
+"subscription, and its paid invoices become orders. Nothing changes in Stripe, "
+"and integrations don't run."
 msgstr ""
 "Cart’ta eksik olan Stripe aboneliklerini ekleyin. Her biri bir Cart "
 "aboneliğine dönüşür ve ödenmiş faturaları siparişlere dönüşür. Stripe’ta "
@@ -188,8 +188,8 @@ msgstr "En az bir Stripe abonelik kimliği girin."
 #: admin/class-ppcart-admin-stripe-import.php:69
 msgid "Importing. This can take a minute for subscriptions with many payments."
 msgstr ""
-"İçe aktarılıyor. Çok sayıda ödemesi olan abonelikler için bu işlem bir "
-"dakika sürebilir."
+"İçe aktarılıyor. Çok sayıda ödemesi olan abonelikler için bu işlem bir dakika "
+"sürebilir."
 
 #: admin/class-ppcart-admin-stripe-import.php:70
 msgid "The import failed. Try again with fewer subscriptions."
@@ -197,12 +197,11 @@ msgstr "İçe aktarma başarısız oldu. Daha az abonelikle tekrar deneyin."
 
 #: admin/class-ppcart-admin-stripe-import.php:91
 msgid ""
-"Add a Stripe payment that has no invoice, such as a charge made in the "
-"Stripe Dashboard. Nothing changes in Stripe, and integrations don't run."
+"Add a Stripe payment that has no invoice, such as a charge made in the Stripe "
+"Dashboard. Nothing changes in Stripe, and integrations don't run."
 msgstr ""
 "Stripe dashboard'unda yapılan bir ödeme gibi faturası olmayan bir Stripe "
-"ödemesi ekleyin. Stripe'ta hiçbir şey değişmez ve entegrasyonlar "
-"çalıştırılmaz."
+"ödemesi ekleyin. Stripe'ta hiçbir şey değişmez ve entegrasyonlar çalıştırılmaz."
 
 #: admin/class-ppcart-admin-stripe-import.php:95
 msgid "Stripe payment ID"
@@ -334,9 +333,9 @@ msgstr "Tarih"
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:207
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:48
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:216
-#: admin/partials/ppcart-admin-page-settings.php:152
+#: admin/partials/ppcart-admin-page-settings.php:153
 #: admin/partials/settings-page/sections/email-notifications.php:10
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:53
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
 #: public/partials/csv-export.php:22
 #: public/partials/csv-export.php:141
 #: public/templates/functions/plan-coupon-fields.php:584
@@ -437,13 +436,13 @@ msgstr "Koleksiyonlar"
 
 #: admin/class-ppcart-pro-menu-previews.php:11
 msgid ""
-"Collections combine multiple products in a single checkout. Add products to "
-"a collection and choose whether to use their existing prices or set custom "
+"Collections combine multiple products in a single checkout. Add products to a "
+"collection and choose whether to use their existing prices or set custom "
 "prices for the collection."
 msgstr ""
 "Koleksiyonlar, birden fazla ürünü tek bir ödeme işleminde birleştirir. Bir "
-"koleksiyona ürün ekleyin ve mevcut fiyatlarını mı yoksa koleksiyon için "
-"özel fiyatlar mı belirleyeceğinizi seçin."
+"koleksiyona ürün ekleyin ve mevcut fiyatlarını mı yoksa koleksiyon için özel "
+"fiyatlar mı belirleyeceğinizi seçin."
 
 #: admin/class-ppcart-pro-menu-previews.php:12
 msgid "Subscription upgrades"
@@ -451,13 +450,13 @@ msgstr "Abonelik yükseltmeleri"
 
 #: admin/class-ppcart-pro-menu-previews.php:12
 msgid ""
-"Subscription upgrades let customers switch an existing subscription to "
-"another product or payment plan. Choose which products and payment plans "
-"are available for upgrades or downgrades."
+"Subscription upgrades let customers switch an existing subscription to another "
+"product or payment plan. Choose which products and payment plans are available "
+"for upgrades or downgrades."
 msgstr ""
-"Abonelik yükseltmeleri, müşterilerin mevcut bir aboneliği başka bir ürüne "
-"veya ödeme planına geçirmesine olanak tanır. Yükseltme veya düşürme için "
-"hangi ürünlerin ve ödeme planlarının mevcut olduğunu seçin."
+"Abonelik yükseltmeleri, müşterilerin mevcut bir aboneliği başka bir ürüne veya "
+"ödeme planına geçirmesine olanak tanır. Yükseltme veya düşürme için hangi "
+"ürünlerin ve ödeme planlarının mevcut olduğunu seçin."
 
 #: admin/class-ppcart-pro-menu-previews.php:13
 msgid "Coupons"
@@ -465,12 +464,12 @@ msgstr "Kuponlar"
 
 #: admin/class-ppcart-pro-menu-previews.php:13
 msgid ""
-"Offer customers discounts across products using coupon codes. Set the "
-"discount amount or percentage and choose when each coupon can be used."
+"Offer customers discounts across products using coupon codes. Set the discount "
+"amount or percentage and choose when each coupon can be used."
 msgstr ""
 "Müşterilere kupon kodları kullanarak ürünlerde indirimler sunun. İndirim "
-"tutarını veya yüzdesini ayarlayın ve her kuponun ne zaman "
-"kullanılabileceğini seçin."
+"tutarını veya yüzdesini ayarlayın ve her kuponun ne zaman kullanılabileceğini "
+"seçin."
 
 #: admin/class-ppcart-pro-menu-previews.php:14
 #: admin/partials/settings-page/tabs/shortcodes.php:159
@@ -483,8 +482,8 @@ msgid ""
 "Choose whether affiliate sales are enabled and set the commission rules."
 msgstr ""
 "Bağlı kuruluşların ürünlerinize müşteri yönlendirmesi yaparak komisyon "
-"kazanmasını sağlayın. Bağlı kuruluş satışlarının etkin olup olmadığını "
-"seçin ve komisyon kurallarını belirleyin."
+"kazanmasını sağlayın. Bağlı kuruluş satışlarının etkin olup olmadığını seçin "
+"ve komisyon kurallarını belirleyin."
 
 #: admin/class-ppcart-pro-menu-previews.php:62
 msgid "Add new"
@@ -515,68 +514,21 @@ msgstr "Durum"
 msgid "Active"
 msgstr "Aktif"
 
-#: admin/class-ppcart-welcome.php:45
-#: admin/class-ppcart-welcome.php:91
+#: admin/class-ppcart-welcome.php:47
 msgid "Welcome to Cart"
 msgstr "Sepete Hoşgeldiniz"
 
-#: admin/class-ppcart-welcome.php:72
-#: admin/reports/templates/admin-reports-page.php:121
-#: includes/templates/post-types-create-custom-post-type.php:12
-msgid "Products"
-msgstr "Ürünler"
+#: admin/class-ppcart-welcome.php:76
+msgid "Use the setup form to save this step."
+msgstr "Bu adımı kaydetmek için kurulum formunu kullanın."
 
-#: admin/class-ppcart-welcome.php:72
-msgid "Add a digital product and set its price."
-msgstr "Bir dijital ürün ekleyin ve fiyatını belirleyin."
+#: admin/class-ppcart-welcome.php:79
+msgid "You cannot manage store setup."
+msgstr "Mağaza kurulumunu yönetemezsiniz."
 
-#: admin/class-ppcart-welcome.php:73
-msgid "Payments"
-msgstr "Ödemeler"
-
-#: admin/class-ppcart-welcome.php:73
-msgid "Choose how customers pay at checkout."
-msgstr "Müşterilerin ödeme işleminde nasıl ödeme yapacağını seçin."
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Getting started guide"
-msgstr "Başlarken kılavuzu"
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Learn how to publish and share a checkout page."
-msgstr "Bir ödeme sayfasını nasıl yayınlayacağınızı ve paylaşacağınızı öğrenin."
-
-#: admin/class-ppcart-welcome.php:83
-#: admin/partials/ppcart-admin-page-settings.php:24
-#: admin/partials/settings-page/tabs/shortcodes.php:37
-#: admin/settings/traits/options/shop-cart-fields.php:18
-#: public/templates/shopping-cart/mini-cart.php:17
-msgid "Cart"
-msgstr "Sepet"
-
-#: admin/class-ppcart-welcome.php:86
-msgid "Get support"
-msgstr "Destek alın"
-
-#: admin/class-ppcart-welcome.php:92
-msgid "Start selling from your WordPress site"
-msgstr "WordPress sitenizden satış yapmaya başlayın"
-
-#: admin/class-ppcart-welcome.php:93
-msgid ""
-"Create a product, set its price, and share its checkout page with your "
-"customers."
-msgstr ""
-"Bir ürün oluşturun, fiyatını belirleyin ve ödeme sayfasını müşterilerinizle "
-"paylaşın."
-
-#: admin/class-ppcart-welcome.php:95
-msgid "Create your first product"
-msgstr "İlk ürününüzü oluşturun"
-
-#: admin/class-ppcart-welcome.php:110
-msgid "Set up your store"
-msgstr "Mağazanızı kurun"
+#: admin/class-ppcart-welcome.php:85
+msgid "This setup step cannot be saved."
+msgstr "Bu kurulum adımı kaydedilemiyor."
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:49
 msgid "Studiocart custom tracking scripts are not available in PublishPress Cart."
@@ -589,8 +541,8 @@ msgid ""
 "and is not executed."
 msgstr ""
 "Bunlar yapılandırılmış Meta Pixel ve Google Analytics olayları ile "
-"değiştirilmiştir. Bu ürünlerdeki kalıntı izleme kodu referans için yazı "
-"meta verisinde tutulur ve çalıştırılmaz."
+"değiştirilmiştir. Bu ürünlerdeki kalıntı izleme kodu referans için yazı meta "
+"verisinde tutulur ve çalıştırılmaz."
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:51
 msgid "Affected products:"
@@ -744,8 +696,8 @@ msgstr[1] "%s başarısız oldu; sebebini görmek için abonelik günlüklerine 
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:339
 msgid ""
-"Each run syncs a limited number of subscriptions. Select the rest and run "
-"it again to continue."
+"Each run syncs a limited number of subscriptions. Select the rest and run it "
+"again to continue."
 msgstr ""
 "Her çalıştırma sınırlı sayıda aboneliği senkronize eder. Kalanları seçin ve "
 "devam etmek için tekrar çalıştırın."
@@ -755,32 +707,36 @@ msgstr ""
 #, php-format
 msgid "%s order synced from Stripe."
 msgid_plural "%s orders synced from Stripe."
-msgstr[0] "Stripe'tan %s sipariş eşitlendi."
-msgstr[1] "Stripe'tan %s sipariş eşitlendi."
+msgstr[0] "Stripe'tan %s sipariş senkronize edildi."
+msgstr[1] "%s sipariş Stripe'tan senkronize edildi."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:366
 #. translators: %s: number of orders that failed to sync.
 #, php-format
 msgid "%s failed; see its order log for the reason."
 msgid_plural "%s failed; see their order logs for the reason."
-msgstr[0] "%s başarısız oldu; nedeni için sipariş günlüğüne bakın."
-msgstr[1] "%s başarısız oldu; nedenleri için sipariş günlüklerine bakın."
+msgstr[0] "%s sipariş senkronize edilemedi; nedeni için sipariş günlüğüne bakın."
+msgstr[1] "%s sipariş senkronize edilemedi; nedenleri için sipariş günlüklerine bakın."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:379
 #. translators: %s: number of orders skipped.
 #, php-format
 msgid "%s skipped because it has no Stripe payment to sync from."
 msgid_plural "%s skipped because they have no Stripe payment to sync from."
-msgstr[0] "%s, senkronize edilecek Stripe ödemesi olmadığı için atlandı."
-msgstr[1] "%s, senkronize edilecek Stripe ödemeleri olmadığı için atlandı."
+msgstr[0] ""
+"Stripe'tan senkronize edilecek bir Stripe ödemesi olmadığı için %s sipariş "
+"atlandı."
+msgstr[1] ""
+"%s siparişin Stripe'tan senkronize edilecek Stripe ödemesi olmadığı için "
+"siparişler atlandı."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:389
 msgid ""
-"Each run syncs a limited number of orders. Select the rest and run it again "
-"to continue."
+"Each run syncs a limited number of orders. Select the rest and run it again to "
+"continue."
 msgstr ""
-"Her çalıştırmada sınırlı sayıda sipariş senkronize edilir. Kalanları seçin "
-"ve devam etmek için işlemi yeniden çalıştırın."
+"Her çalıştırmada sınırlı sayıda sipariş senkronize edilir. Kalanları seçip "
+"devam etmek için işlemi yeniden çalıştırın."
 
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:44
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:51
@@ -945,8 +901,8 @@ msgstr "İade edilen ürünleri yeniden stokla"
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:168
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:169
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:87
-#: admin/partials/settings-page/sections/payment-method.php:268
-#: admin/partials/settings-page/tabs/panels.php:457
+#: admin/partials/settings-page/sections/payment-method.php:276
+#: admin/partials/settings-page/tabs/panels.php:458
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:74
 #: public/templates/my-account/subscription-detail.php:56
 #: public/templates/my-account/tabs/user-profile.php:92
@@ -1067,7 +1023,7 @@ msgstr "E-postayı yeniden gönder"
 
 #: admin/controllers/order/templates/product-info-metabox.php:169
 msgid "Refresh payment and refund status from Stripe"
-msgstr "Ödeme ve iade durumunu Stripe’tan yenile"
+msgstr "Ödeme ve iade durumunu Stripe'tan yenile"
 
 #: admin/controllers/order/templates/product-info-metabox.php:178
 msgid "Total paid"
@@ -1142,7 +1098,7 @@ msgstr "Fatura Adresi"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:225
 #: admin/reports/templates/customer-report/page.php:258
 #: admin/traits/trait-ppcart-admin-profile.php:28
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:56
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:55
 #: public/partials/csv-export.php:142
 #: public/templates/my-account/tabs/user-profile.php:32
 #: public/templates/my-account/tabs/user-profile.php:33
@@ -1170,7 +1126,7 @@ msgstr "KDV Numarası"
 #: admin/controllers/order/templates/product-info-metabox.php:246
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:196
 #: admin/traits/trait-ppcart-admin-profile.php:22
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/templates/functions/payment-address.php:311
 #: public/templates/my-account/order-detail.php:35
 #: public/templates/my-account/tabs/user-profile.php:38
@@ -1191,7 +1147,7 @@ msgstr "Adres 2"
 #: admin/partials/ppcart-admin-page-settings-tax.php:25
 #: admin/traits/templates/admin-assets-tax-rate-templates.php:39
 #: admin/traits/trait-ppcart-admin-profile.php:24
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:145
 #: public/templates/my-account/tabs/user-profile.php:48
 #: public/templates/my-account/tabs/user-profile.php:49
@@ -1201,7 +1157,7 @@ msgstr "Şehir"
 #: admin/controllers/order/templates/product-info-metabox.php:258
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:208
 #: admin/traits/trait-ppcart-admin-profile.php:25
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:146
 #: public/templates/my-account/tabs/user-profile.php:53
 #: public/templates/my-account/tabs/user-profile.php:54
@@ -1222,7 +1178,7 @@ msgstr "Posta Kodu"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:129
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:297
 #: admin/traits/trait-ppcart-admin-profile.php:27
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:148
 #: public/templates/functions/payment-address.php:300
 #: public/templates/my-account/tabs/user-profile.php:63
@@ -1259,14 +1215,14 @@ msgid "Order status"
 msgstr "Sipariş durumu"
 
 #: admin/controllers/order/templates/product-info-metabox.php:297
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 #: public/templates/shopping-cart/summary.php:58
 msgid "Checkout"
 msgstr "Ödeme"
 
 #: admin/controllers/order/templates/product-info-metabox.php:298
 msgid "Cart order"
-msgstr "Sepet siparişi"
+msgstr "Sepet sırası"
 
 #: admin/controllers/order/templates/product-info-metabox.php:303
 #: public/partials/csv-export.php:158
@@ -1338,7 +1294,10 @@ msgstr "Sipariş Notları"
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:103
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-render.php:26
 #: admin/partials/ppcart-admin-page-settings.php:37
-#: admin/traits/trait-ppcart-admin-profile.php:32, fuzzy
+#: admin/traits/trait-ppcart-admin-profile.php:32
+#: admin/welcome/shell.php:14
+#: admin/welcome/shell.php:55, fuzzy
+#. translators: %s: plugin name.
 msgid "PublishPress Cart"
 msgstr "PublishPress Cart"
 
@@ -1350,7 +1309,7 @@ msgstr ""
 
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:126
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:164
-#: admin/settings/traits/options/core-settings.php:187
+#: admin/settings/traits/options/core-settings.php:175
 msgid "None"
 msgstr "Yok"
 
@@ -1364,7 +1323,7 @@ msgstr "Not bulunamadı"
 msgid "Partially Refunded <span class=\"count\">(%s)</span>"
 msgid_plural "Partially Refunded <span class=\"count\">(%s)</span>"
 msgstr[0] "Kısmen İade Edildi <span class=\"count\">(%s)</span>"
-msgstr[1] "Kısmi İade Edilenler <span class=\"count\">(%s)</span>"
+msgstr[1] "Kısmi İadesi Yapıldı <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:38
 #: public/templates/functions/plan-coupon-fields.php:525
@@ -1417,11 +1376,11 @@ msgstr "%s tarihinde sona eriyor"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:141
 msgid ""
-"Refresh status and next bill date from Stripe, and import any invoices "
-"missing from the order history"
+"Refresh status and next bill date from Stripe, and import any invoices missing "
+"from the order history"
 msgstr ""
-"Stripe'dan durumu ve sonraki fatura tarihini yenileyin ve sipariş "
-"geçmişinden eksik olan faturaları içe aktarın"
+"Stripe'dan durumu ve sonraki fatura tarihini yenileyin ve sipariş geçmişinden "
+"eksik olan faturaları içe aktarın"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:161
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:33
@@ -1560,18 +1519,18 @@ msgstr "Abonelik ve faturalar başarıyla senkronize edildi."
 #: admin/controllers/templates/order-list-bulk-action-handler.php:66
 msgid "Order synced from Stripe by admin. The refund needs a check."
 msgstr ""
-"Sipariş admin tarafından Stripe’tan senkronize edildi. İadenin kontrol "
+"Sipariş Stripe'tan admin tarafından senkronize edildi. İadenin kontrol "
 "edilmesi gerekiyor."
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:67
 msgid "Order synced from Stripe by admin"
-msgstr "Sipariş admin tarafından Stripe’tan senkronize edildi"
+msgstr "Sipariş Stripe'tan admin tarafından senkronize edildi"
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:72
 #. translators: %s: error message.
 #, php-format
 msgid "Error syncing order from Stripe! Message: %s"
-msgstr "Sipariş Stripe’tan senkronize edilirken hata oluştu! İleti: %s"
+msgstr "Sipariş Stripe'tan senkronize edilirken hata oluştu! Mesaj: %s"
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:86
 msgid "Subscription synced from Stripe by admin"
@@ -1606,8 +1565,8 @@ msgid ""
 "Stripe-backed subscription was not marked completed locally. Stripe state "
 "remains authoritative."
 msgstr ""
-"Stripe destekli abonelik yerel olarak tamamlandı olarak işaretlenmedi. "
-"Stripe durumu yetkilidir."
+"Stripe destekli abonelik yerel olarak tamamlandı olarak işaretlenmedi. Stripe "
+"durumu yetkilidir."
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:158
 msgid "Subscription canceled by admin"
@@ -1957,7 +1916,7 @@ msgid "Message"
 msgstr "Mesaj"
 
 #: admin/metaboxes/field-groups/message-fields.php:31
-#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:31
+#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:35
 #: public/templates/functions/checkout-core.php:389
 msgid "Thank you. We've received your order."
 msgstr "Teşekkür ederiz. Siparişinizi aldık."
@@ -2038,12 +1997,12 @@ msgstr "Bildirim etiketi"
 
 #: admin/metaboxes/field-groups/message-fields.php:158
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:30
-#: admin/settings/traits/options/core-settings.php:278
-#: admin/settings/traits/options/core-settings.php:336
-#: admin/settings/traits/options/core-settings.php:394
-#: admin/settings/traits/options/payment-fields.php:21
-#: admin/settings/traits/options/payment-fields.php:33
-#: admin/settings/traits/options/payment-fields.php:145
+#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:324
+#: admin/settings/traits/options/core-settings.php:382
+#: admin/settings/traits/options/payment-fields.php:29
+#: admin/settings/traits/options/payment-fields.php:41
+#: admin/settings/traits/options/payment-fields.php:153
 msgid "Enable"
 msgstr "Etkinleştir"
 
@@ -2092,13 +2051,13 @@ msgid "Bcc"
 msgstr "Gizli Kopya"
 
 #: admin/metaboxes/field-groups/message-fields.php:266
-#: admin/settings/traits/options/core-settings.php:288
-#: admin/settings/traits/options/core-settings.php:346
-#: admin/settings/traits/options/core-settings.php:414
-#: admin/settings/traits/options/core-settings.php:457
-#: admin/settings/traits/options/core-settings.php:500
-#: admin/settings/traits/options/core-settings.php:543
-#: admin/settings/traits/options/core-settings.php:586
+#: admin/settings/traits/options/core-settings.php:276
+#: admin/settings/traits/options/core-settings.php:334
+#: admin/settings/traits/options/core-settings.php:402
+#: admin/settings/traits/options/core-settings.php:445
+#: admin/settings/traits/options/core-settings.php:488
+#: admin/settings/traits/options/core-settings.php:531
+#: admin/settings/traits/options/core-settings.php:574
 msgid "Subject"
 msgstr "Konu"
 
@@ -2209,18 +2168,18 @@ msgstr "Varsayılan ayarı kullan"
 #: admin/partials/ppcart-admin-field-repeater.php:156
 #: admin/partials/settings-page/render-helpers.php:7
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:137
 msgid "Disabled"
 msgstr "Devre dışı"
 
 #: admin/metaboxes/field-groups/sales-checkout-fields.php:55
 msgid ""
-"Default: a required Privacy checkbox shows when a Privacy Policy URL is set "
-"in Cart settings > Pages."
+"Default: a required Privacy checkbox shows when a Privacy Policy URL is set in "
+"Cart settings > Pages."
 msgstr ""
-"Varsayılan: Bir Gizlilik Politikası URL'si Sepet ayarları > Sayfalar "
-"kısmında ayarlandığında zorunlu bir Gizlilik onay kutusu gösterilir."
+"Varsayılan: Bir Gizlilik Politikası URL'si Sepet ayarları > Sayfalar kısmında "
+"ayarlandığında zorunlu bir Gizlilik onay kutusu gösterilir."
 
 #: admin/metaboxes/field-groups/sales-checkout-fields.php:57
 msgid "Show privacy checkbox"
@@ -2298,6 +2257,18 @@ msgstr "Bir indirim sırasında düzenli fiyatın üstü çizili olarak gösteri
 msgid "Show original price"
 msgstr "Orijinal fiyatı göster"
 
+#: admin/metaboxes/field-groups/sales-payment-fields.php:17
+msgid "Stripe checkout experience"
+msgstr "Stripe ödeme deneyimi"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:20
+msgid "Use store default"
+msgstr "Mağaza varsayılanını kullan"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:21
+msgid "Stripe-hosted page:"
+msgstr "Stripe tarafından barındırılan sayfa:"
+
 #: admin/metaboxes/field-groups/sales-plan-fields.php:10
 msgid "Hide the plan list at checkout."
 msgstr "Ödeme sırasında plan listesine gizle."
@@ -2360,7 +2331,7 @@ msgid "Sale billing"
 msgstr "İndirimli faturalama"
 
 #: admin/metaboxes/field-groups/sales-plan-fields.php:71
-#: admin/partials/ppcart-admin-page-settings.php:157
+#: admin/partials/ppcart-admin-page-settings.php:158
 #: admin/partials/settings-page/metadata.php:116
 msgid "Advanced"
 msgstr "Gelişmiş"
@@ -2383,8 +2354,8 @@ msgstr "Kalan miktar"
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:13
 msgid ""
-"Used in links, shortcodes and plan rules. If you change it, existing links "
-"can break."
+"Used in links, shortcodes and plan rules. If you change it, existing links can "
+"break."
 msgstr ""
 "Bağlantılarda, kısa kodlarda ve plan kurallarında kullanılır. Bunu "
 "değiştirirseniz, mevcut bağlantılar bozulabilir."
@@ -2410,18 +2381,18 @@ msgstr "İstediğiniz kadar ödeyin"
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:65
 msgid "Optional. Set a slug to preselect this plan from a checkout link."
 msgstr ""
-"İsteğe bağlı. Bu planı bir ödeme bağlantısından önceden seçmek için bir "
-"slug ayarlayın."
+"İsteğe bağlı. Bu planı bir ödeme bağlantısından önceden seçmek için bir slug "
+"ayarlayın."
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:66
 msgid ""
 "For example, enter annual and add ?ppcart-pay-plan=annual to the checkout "
-"link. Use letters, numbers, dashes or underscores. The slug must be unique "
-"for this product."
+"link. Use letters, numbers, dashes or underscores. The slug must be unique for "
+"this product."
 msgstr ""
-"Örneğin, yıllık girin ve ödeme bağlantısına ?ppcart-pay-plan=annual "
-"ekleyin. Harfler, sayılar, tireler veya alt çizgiler kullanın. Slug, bu "
-"ürün için benzersiz olmalıdır."
+"Örneğin, yıllık girin ve ödeme bağlantısına ?ppcart-pay-plan=annual ekleyin. "
+"Harfler, sayılar, tireler veya alt çizgiler kullanın. Slug, bu ürün için "
+"benzersiz olmalıdır."
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:68
 msgid "Checkout link slug"
@@ -2452,9 +2423,7 @@ msgid "e.g. One payment of $50 (that's 50% off!)"
 msgstr "örn. $50'lık tek ödeme (bu %50 indirimli!)"
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:131
-msgid ""
-"Used while the sale is on. Turn the sale on in the Sale card below the "
-"plans."
+msgid "Used while the sale is on. Turn the sale on in the Sale card below the plans."
 msgstr ""
 "İndirim devam ederken kullanılır. Aşağıdaki planlar kartında indirim "
 "etkinleştirin."
@@ -2660,8 +2629,8 @@ msgstr "Alan haritası"
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-01.php:151
 msgid ""
-"Put each field pair on a separate line and use a colon (\":\") to separate "
-"the field key from the field value. For example: field_key:ppcart_field_id"
+"Put each field pair on a separate line and use a colon (\":\") to separate the "
+"field key from the field value. For example: field_key:ppcart_field_id"
 msgstr ""
 "Her alan çiftini ayrı bir satıra koyun ve alan anahtarını alan değerinden "
 "ayırmak için bir iki nokta üst üste (\":\") kullanın. Örneğin: "
@@ -2711,8 +2680,8 @@ msgstr "ActiveCampaign etiketleri"
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-02.php:73
 msgid ""
-"Put each field pair on a separate line and use a colon (\":\") to separate "
-"the ActiveCampaign personalization tag from the field value. For example: "
+"Put each field pair on a separate line and use a colon (\":\") to separate the "
+"ActiveCampaign personalization tag from the field value. For example: "
 "%TAG%:ppcart_field_id"
 msgstr ""
 "Her alan çiftini ayrı bir satıra koyun ve ActiveCampaign kişiselleştirme "
@@ -2914,7 +2883,7 @@ msgstr "Satışları artır"
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:9
 #: admin/partials/ppcart-admin-page-settings.php:145
 #: admin/partials/settings-page/tabs/topbar.php:12
-#: admin/settings/traits/options/shop-cart-fields.php:9
+#: admin/settings/traits/options/shop-cart-fields.php:7
 msgid "General"
 msgstr "Genel"
 
@@ -2927,23 +2896,27 @@ msgid "Availability"
 msgstr "Mevcudiyet"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:12
+msgid "Payments"
+msgstr "Ödemeler"
+
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
 #: admin/partials/settings-page/tabs/shortcodes.php:9
-#: admin/settings/traits/options/shop-cart-fields.php:30
+#: admin/settings/traits/options/shop-cart-fields.php:31
 msgid "Checkout form"
 msgstr "Ödeme formu"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Confirmation"
 msgstr "Onay"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
 msgid "Emails"
 msgstr "E-postalar"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
-#: admin/partials/ppcart-admin-page-settings.php:153
-#: admin/partials/settings-page/tabs/panels.php:71
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:16
+#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/settings-page/tabs/panels.php:72
 msgid "Integrations"
 msgstr "Entegrasyonlar"
 
@@ -2980,13 +2953,13 @@ msgstr "Sayfa başlığı"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:24
 msgid ""
-"Customize the header on the default Cart product page. For the split "
-"layout, set a featured image on the product to change the background. Edit "
-"custom block templates in the Site Editor."
+"Customize the header on the default Cart product page. For the split layout, "
+"set a featured image on the product to change the background. Edit custom "
+"block templates in the Site Editor."
 msgstr ""
-"Varsayılan Sepet ürün sayfasındaki başlığı özelleştirin. Bölünmüş düzen "
-"için, arka planı değiştirmek üzere ürüne bir öne çıkan resim ayarlayın. "
-"Site Editörü'nde özel blok şablonlarını düzenleyin."
+"Varsayılan Sepet ürün sayfasındaki başlığı özelleştirin. Bölünmüş düzen için, "
+"arka planı değiştirmek üzere ürüne bir öne çıkan resim ayarlayın. Site "
+"Editörü'nde özel blok şablonlarını düzenleyin."
 
 #: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:31
 msgid "Payment plans"
@@ -3025,48 +2998,48 @@ msgstr "Ödeme kapandığında"
 msgid "Before it opens, after it ends, or when stock runs out."
 msgstr "Açılmadan önce, kapandıktan sonra veya stok tükendiğinde."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:60
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:65
 msgid "Form fields"
 msgstr "Form alanları"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:64
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:69
 msgid "Button and checkboxes"
 msgstr "Düğme ve onay kutuları"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:80
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:85
 msgid "Opt-in checkbox"
 msgstr "Onay kutusu"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:81
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:86
 msgid "Ask for consent before customers join a mailing list."
 msgstr "Müşterilerin bir posta listesine katılmadan önce onay istemek."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:87
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
 msgid "Default emails"
 msgstr "Varsayılan e-postalar"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:88
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
 msgid "Turn an email off to skip it for this product only."
 msgstr "Bu ürünü atlamak için bir e-postayı kapatın."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:97
 msgid "Custom notifications"
 msgstr "Özel bildirimler"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:98
 msgid "Send more emails when someone buys this product."
 msgstr "Birisi bu ürünü satın aldığında daha fazla e-posta gönderin."
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:18
 msgid ""
-"Use integrations to add customers to mailing lists or run actions in "
-"connected services when an order or subscription event occurs. Connect your "
-"services in Cart settings, then choose a service and trigger below."
+"Use integrations to add customers to mailing lists or run actions in connected "
+"services when an order or subscription event occurs. Connect your services in "
+"Cart settings, then choose a service and trigger below."
 msgstr ""
 "Bir sipariş veya abonelik olayı gerçekleştiğinde, müşterileri mailing "
 "listelerine eklemek veya bağlı hizmetlerdeki eylemleri yürütmek için "
-"entegrasyonları kullanın. Sepet ayarlarında hizmetlerinizi bağlayın, "
-"ardından aşağıdaki bir hizmeti ve tetikleyiciyi seçin."
+"entegrasyonları kullanın. Sepet ayarlarında hizmetlerinizi bağlayın, ardından "
+"aşağıdaki bir hizmeti ve tetikleyiciyi seçin."
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:24
 msgid "+ Add integration"
@@ -3089,9 +3062,7 @@ msgid "No integrations yet"
 msgstr "Henüz entegrasyon yok"
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:35
-msgid ""
-"Add one to send customers to a mailing list or another service when they "
-"buy."
+msgid "Add one to send customers to a mailing list or another service when they buy."
 msgstr ""
 "Müşterileri bir mailing listesine veya başka bir hizmete göndermek için bir "
 "tane ekleyin."
@@ -3125,7 +3096,7 @@ msgstr "Seçin"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:107
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:156
-#: admin/settings/traits/options/core-settings.php:253
+#: admin/settings/traits/options/core-settings.php:241
 msgid "-- Select --"
 msgstr "-- Seç --"
 
@@ -3221,8 +3192,8 @@ msgid "Checkbox label"
 msgstr "Onay kutusu etiketi"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:143
-#: admin/settings/traits/options/core-settings.php:309
-#: admin/settings/traits/options/core-settings.php:367
+#: admin/settings/traits/options/core-settings.php:297
+#: admin/settings/traits/options/core-settings.php:355
 msgid "Headline"
 msgstr "Başlık"
 
@@ -3244,9 +3215,7 @@ msgstr "Onay gerektir"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:27
 msgid "Shown on the product page, orders, emails and Stripe payments."
-msgstr ""
-"Ürün sayfasında, siparişlerde, e-postalarda ve Stripe ödemelerinde "
-"gösterilir."
+msgstr "Ürün sayfasında, siparişlerde, e-postalarda ve Stripe ödemelerinde gösterilir."
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:29
 msgid "Public product name"
@@ -3266,11 +3235,11 @@ msgstr "Sayfa başlığını gizle"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:45
 msgid "Show in Shop Page"
-msgstr "Mağaza Sayfasında Göster"
+msgstr "Mağaza sayfasında göster"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:46
 msgid "List this product on the Shop page."
-msgstr "Bu ürünü Mağaza sayfasında listeleyin."
+msgstr "Bu ürünü Mağaza sayfasında listele."
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:58
 msgid "Header background color"
@@ -3374,10 +3343,10 @@ msgstr "Kaydedilmemiş değişiklikler"
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:88
 #: admin/partials/settings-page/sections/email-notifications.php:121
 #: admin/partials/settings-page/sections/email-notifications.php:122
-#: admin/partials/settings-page/sections/payment-method.php:269
+#: admin/partials/settings-page/sections/payment-method.php:277
 #: admin/partials/settings-page/tabs/form-actions.php:7
 #: admin/partials/settings-page/tabs/form-actions.php:8
-#: admin/partials/settings-page/tabs/panels.php:458
+#: admin/partials/settings-page/tabs/panels.php:459
 #: admin/partials/settings-page/tabs/savebar.php:12
 msgid "Save changes"
 msgstr "Değişiklikleri Kaydet"
@@ -3421,12 +3390,10 @@ msgid "Custom Tax Rates"
 msgstr "Özel Vergi Oranları"
 
 #: admin/partials/ppcart-admin-page-settings-tax.php:10
-msgid ""
-"Define country, state, postcode, and city-specific rates used during "
-"checkout."
+msgid "Define country, state, postcode, and city-specific rates used during checkout."
 msgstr ""
-"Ödeme sırasında kullanılan ülke, eyalet, posta kodu ve şehir özel "
-"oranlarını tanımlayın."
+"Ödeme sırasında kullanılan ülke, eyalet, posta kodu ve şehir özel oranlarını "
+"tanımlayın."
 
 #: admin/partials/ppcart-admin-page-settings-tax.php:13
 msgid "Search tax rates"
@@ -3490,6 +3457,14 @@ msgstr "CSV Dışa Aktar"
 msgid "Loading&hellip;"
 msgstr "Yükleniyor&hellip;"
 
+#: admin/partials/ppcart-admin-page-settings.php:24
+#: admin/partials/settings-page/tabs/shortcodes.php:37
+#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/welcome/shell.php:14
+#: public/templates/shopping-cart/mini-cart.php:17
+msgid "Cart"
+msgstr "Sepet"
+
 #: admin/partials/ppcart-admin-page-settings.php:42
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:176
 #. translators: %s: plugin title.
@@ -3518,7 +3493,7 @@ msgid "Stripe webhook log cleared."
 msgstr "Stripe webhook kaydı temizlendi."
 
 #: admin/partials/ppcart-admin-page-settings.php:146
-#: admin/settings/traits/options/shop-cart-fields.php:15
+#: admin/welcome/class-ppcart-welcome-steps.php:20
 msgid "Pages"
 msgstr "Sayfalar"
 
@@ -3531,30 +3506,34 @@ msgid "Payment Methods"
 msgstr "Ödeme Yöntemleri"
 
 #: admin/partials/ppcart-admin-page-settings.php:149
+msgid "Taxes"
+msgstr "Vergiler"
+
+#: admin/partials/ppcart-admin-page-settings.php:150
 msgid "Shop & Cart"
 msgstr "Mağaza ve Sepet"
 
-#: admin/partials/ppcart-admin-page-settings.php:150
+#: admin/partials/ppcart-admin-page-settings.php:151
 msgid "Invoices"
 msgstr "Faturalar"
 
-#: admin/partials/ppcart-admin-page-settings.php:151
+#: admin/partials/ppcart-admin-page-settings.php:152
 msgid "Downloads"
 msgstr "İndirmeler"
 
-#: admin/partials/ppcart-admin-page-settings.php:155
+#: admin/partials/ppcart-admin-page-settings.php:156
 msgid "Debug"
 msgstr "Hata Ayıklama"
 
-#: admin/partials/ppcart-admin-page-settings.php:156
+#: admin/partials/ppcart-admin-page-settings.php:157
 msgid "Maintenance"
 msgstr "Bakım"
 
-#: admin/partials/ppcart-admin-page-settings.php:158
+#: admin/partials/ppcart-admin-page-settings.php:159
 msgid "Shortcodes"
-msgstr "Shortcode’lar"
+msgstr "Shortcode'lar"
 
-#: admin/partials/ppcart-admin-page-settings.php:173
+#: admin/partials/ppcart-admin-page-settings.php:174
 msgid "White Label"
 msgstr "Beyaz Etiket"
 
@@ -3567,20 +3546,22 @@ msgid "Move down"
 msgstr "Aşağı taşı"
 
 #: admin/partials/settings-page/metadata.php:9
-msgid ""
-"Turn the shopping cart on, choose its pages and set up the cart checkout "
-"form."
+msgid "Turn the shopping cart on and configure checkout and post-payment behavior."
 msgstr ""
-"Alışveriş sepetini etkinleştirin, sayfalarını seçin ve sepet ödeme formunu "
-"ayarlayın."
+"Alışveriş sepetini etkinleştirin ve ödeme ile ödeme sonrası davranışları "
+"yapılandırın."
 
 #: admin/partials/settings-page/metadata.php:14
 msgid "Currency and pricing defaults for your store."
 msgstr "Mağazanız için para birimi ve fiyatlandırma varsayılanları."
 
 #: admin/partials/settings-page/metadata.php:19
-msgid "Choose the customer account page and policy links."
-msgstr "Müşteri hesap sayfası ve politika bağlantılarını seçin."
+msgid ""
+"Create or select your store pages and set your policy links. Click Save "
+"changes to assign a selected page."
+msgstr ""
+"Mağaza sayfalarınızı oluşturun veya seçin ve politika bağlantılarınızı "
+"ayarlayın. Seçili bir sayfayı atamak için Değişiklikleri Kaydet'e tıklayın."
 
 #: admin/partials/settings-page/metadata.php:24
 msgid "Set the company details and logo used across customer documents."
@@ -3588,9 +3569,7 @@ msgstr "Müşteri belgelerinde kullanılan şirket bilgilerini ve logosunu ayarl
 
 #: admin/partials/settings-page/metadata.php:29
 msgid "Choose which gateways accept payments and configure their keys."
-msgstr ""
-"Hangi geçitlerin ödemeleri kabul edeceğini seçin ve anahtarlarını "
-"yapılandırın."
+msgstr "Hangi geçitlerin ödemeleri kabul edeceğini seçin ve anahtarlarını yapılandırın."
 
 #: admin/partials/settings-page/metadata.php:34
 msgid "Configure tax rules and tax rates that apply at checkout."
@@ -3624,9 +3603,7 @@ msgstr "Satış raporu alıcılarını ve e-posta programlarını yapılandırı
 
 #: admin/partials/settings-page/metadata.php:69
 msgid "Enable diagnostic logging and access debug log tools."
-msgstr ""
-"Tanılayıcı günlüklemesini etkinleştir ve hata ayıklama günlük araçlarına "
-"eriş."
+msgstr "Tanılayıcı günlüklemesini etkinleştir ve hata ayıklama günlük araçlarına eriş."
 
 #: admin/partials/settings-page/metadata.php:74
 msgid "Operational tools including security encryption and credential migration."
@@ -3638,11 +3615,11 @@ msgstr "Ana ayar sekmelerine ait olmayan mağaza seçeneklerini yapılandırın.
 
 #: admin/partials/settings-page/metadata.php:84
 msgid ""
-"Copy a shortcode into a Shortcode block or a page builder. Replace example "
-"IDs with your own."
+"Copy a shortcode into a Shortcode block or a page builder. Replace example IDs "
+"with your own."
 msgstr ""
-"Bir shortcode’u Shortcode bloğuna veya sayfa oluşturucuya kopyalayın. Örnek "
-"kimlikleri kendi kimliklerinizle değiştirin."
+"Bir shortcode'u Shortcode bloğuna veya sayfa oluşturucuya kopyalayın. Örnek "
+"kimlikleri kendinizinkilerle değiştirin."
 
 #: admin/partials/settings-page/metadata.php:89
 msgid "Configure plugin branding, menu labels and white-label documentation links."
@@ -3708,8 +3685,8 @@ msgstr "Facebook Reklam Olayları"
 
 #: admin/partials/settings-page/metadata.php:168
 msgid ""
-"Send Cart events to an existing Meta Pixel or enter a Pixel ID to load it "
-"on checkout and paid confirmation pages."
+"Send Cart events to an existing Meta Pixel or enter a Pixel ID to load it on "
+"checkout and paid confirmation pages."
 msgstr ""
 "Sepet olaylarını mevcut bir Meta Pixel'e gönderin veya ödeme ve onay "
 "sayfalarında yüklemek için bir Pixel ID'si girin."
@@ -4035,7 +4012,7 @@ msgid "Membership"
 msgstr "Üyelik"
 
 #: admin/partials/settings-page/metadata.php:490
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:110
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:116
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:30
 msgid "Security"
 msgstr "Güvenlik"
@@ -4046,7 +4023,7 @@ msgstr "Oluşturucular"
 
 #: admin/partials/settings-page/metadata.php:496
 #: admin/reports/templates/admin-reports-page.php:371
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:34
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:40
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:56
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:176
 #: public/templates/functions/payment-address.php:74
@@ -4069,7 +4046,7 @@ msgid "Manage"
 msgstr "Yönet"
 
 #: admin/partials/settings-page/metadata.php:503
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:35
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:41
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:57, fuzzy
 msgid "Stripe"
 msgstr "Stripe"
@@ -4082,11 +4059,11 @@ msgstr "Stripe'ı Yönet"
 #: admin/partials/settings-page/metadata.php:505
 msgid "Accept credit cards and other payments securely via Stripe."
 msgstr ""
-"Kredi kartlarını ve diğer ödemeleri güvenli bir şekilde Stripe üzerinden "
-"kabul et."
+"Kredi kartlarını ve diğer ödemeleri güvenli bir şekilde Stripe üzerinden kabul "
+"et."
 
 #: admin/partials/settings-page/metadata.php:511
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:36
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:42
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:58
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:173
 #: public/paypal/traits/trait-ppcart-paypal-settings.php:48
@@ -4156,7 +4133,7 @@ msgstr "Bu otomatik e-posta bildirimini yapılandırın."
 
 #: admin/partials/settings-page/render-helpers.php:8
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:136
 msgid "Enabled"
 msgstr "Etkin"
@@ -4221,17 +4198,17 @@ msgid "Close payment method settings"
 msgstr "Ödeme yöntemi ayarlarını kapat"
 
 #: admin/partials/settings-page/sections/payment-method.php:194
-#: admin/settings/traits/options/payment-fields.php:54, fuzzy
+#: admin/settings/traits/options/payment-fields.php:62, fuzzy
 msgid "Test"
 msgstr "Test"
 
 #: admin/partials/settings-page/sections/payment-method.php:201
 #: admin/partials/settings-page/sections/payment-method.php:230
-#: admin/settings/traits/options/payment-fields.php:55
+#: admin/settings/traits/options/payment-fields.php:63
 msgid "Live"
 msgstr "Canlı"
 
-#: admin/partials/settings-page/sections/payment-method.php:274
+#: admin/partials/settings-page/sections/payment-method.php:282
 #. translators: %s is the payment method name.
 #, php-format
 msgid "Save %s"
@@ -4245,103 +4222,103 @@ msgstr "İhtiyacınız olan entegrasyonu bulamıyor musunuz?"
 msgid "Request an integration."
 msgstr "Bir entegrasyon talep edin."
 
-#: admin/partials/settings-page/tabs/panels.php:51
+#: admin/partials/settings-page/tabs/panels.php:52
 msgid "Payment methods"
 msgstr "Ödeme yöntemleri"
 
-#: admin/partials/settings-page/tabs/panels.php:60
 #: admin/partials/settings-page/tabs/panels.php:61
+#: admin/partials/settings-page/tabs/panels.php:62
 msgid "Search integrations"
 msgstr "Entegrasyonları ara"
 
-#: admin/partials/settings-page/tabs/panels.php:63
+#: admin/partials/settings-page/tabs/panels.php:64
 msgid "Integration categories"
 msgstr "Entegrasyon kategorileri"
 
-#: admin/partials/settings-page/tabs/panels.php:172
+#: admin/partials/settings-page/tabs/panels.php:173
 msgid "Log file:"
 msgstr "Günlük dosyası:"
 
-#: admin/partials/settings-page/tabs/panels.php:176
-#: admin/partials/settings-page/tabs/panels.php:190
+#: admin/partials/settings-page/tabs/panels.php:177
+#: admin/partials/settings-page/tabs/panels.php:191
 msgid "Size:"
 msgstr "Boyut:"
 
-#: admin/partials/settings-page/tabs/panels.php:180
-#: admin/partials/settings-page/tabs/panels.php:194
+#: admin/partials/settings-page/tabs/panels.php:181
+#: admin/partials/settings-page/tabs/panels.php:195
 msgid "Last written:"
 msgstr "Son yazılan:"
 
-#: admin/partials/settings-page/tabs/panels.php:186
+#: admin/partials/settings-page/tabs/panels.php:187
 msgid "Stripe webhook file:"
 msgstr "Stripe webhook dosyası:"
 
-#: admin/partials/settings-page/tabs/panels.php:202
+#: admin/partials/settings-page/tabs/panels.php:203
 msgid "Debug log"
 msgstr "Hata ayıklama günlüğü"
 
-#: admin/partials/settings-page/tabs/panels.php:204
-#: admin/partials/settings-page/tabs/panels.php:225
+#: admin/partials/settings-page/tabs/panels.php:205
+#: admin/partials/settings-page/tabs/panels.php:226
 msgid "View log"
 msgstr "Günlüğü görüntüle"
 
-#: admin/partials/settings-page/tabs/panels.php:205
-#: admin/partials/settings-page/tabs/panels.php:226
+#: admin/partials/settings-page/tabs/panels.php:206
+#: admin/partials/settings-page/tabs/panels.php:227
 msgid "Download"
 msgstr "İndir"
 
-#: admin/partials/settings-page/tabs/panels.php:206
-#: admin/partials/settings-page/tabs/panels.php:227
+#: admin/partials/settings-page/tabs/panels.php:207
+#: admin/partials/settings-page/tabs/panels.php:228
 msgid "Clear log"
 msgstr "Günlüğü temizle"
 
-#: admin/partials/settings-page/tabs/panels.php:212
+#: admin/partials/settings-page/tabs/panels.php:213
 msgid "Showing the latest log entries."
 msgstr "En son günlük girişleri gösteriliyor."
 
-#: admin/partials/settings-page/tabs/panels.php:217
+#: admin/partials/settings-page/tabs/panels.php:218
 msgid "No debug log entries yet."
 msgstr "Henüz hata ayıklama günlüğü girişi yok."
 
-#: admin/partials/settings-page/tabs/panels.php:223
+#: admin/partials/settings-page/tabs/panels.php:224
 msgid "Stripe webhook log"
 msgstr "Stripe webhook günlüğü"
 
-#: admin/partials/settings-page/tabs/panels.php:234
+#: admin/partials/settings-page/tabs/panels.php:235
 msgid "No Stripe webhook log entries yet."
 msgstr "Henüz Stripe webhook günlüğü girişi yok."
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Configured"
 msgstr "Yapılandırıldı"
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Not configured"
 msgstr "Yapılandırılmadı"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin active"
 msgstr "Eklenti etkin"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin inactive"
 msgstr "Eklenti devre dışı"
 
-#: admin/partials/settings-page/tabs/panels.php:397
+#: admin/partials/settings-page/tabs/panels.php:398
 msgid "Configure"
 msgstr "Yapılandır"
 
-#: admin/partials/settings-page/tabs/panels.php:422
+#: admin/partials/settings-page/tabs/panels.php:423
 msgid "Close integration settings"
 msgstr "Entegrasyon ayarlarını kapat"
 
-#: admin/partials/settings-page/tabs/panels.php:443
+#: admin/partials/settings-page/tabs/panels.php:444
 #. translators: %s is the integration name.
 #, php-format
 msgid "Learn more about %s"
 msgstr "%s hakkında daha fazla bilgi edinin"
 
-#: admin/partials/settings-page/tabs/panels.php:451
+#: admin/partials/settings-page/tabs/panels.php:452
 msgid "Configuration"
 msgstr "Yapılandırma"
 
@@ -4356,7 +4333,9 @@ msgstr "İptal et"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:11
 msgid "Embed checkout for a product. Replace 123 with the product ID."
-msgstr "Bir ürün için ödeme formu ekleyin. 123 değerini ürün kimliğiyle değiştirin."
+msgstr ""
+"Bir ürün için ödeme adımını yerleştirin. 123 değerini ürün kimliğiyle "
+"değiştirin."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:16
 msgid "Product form"
@@ -4364,19 +4343,19 @@ msgstr "Ürün formu"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:18
 msgid "Display a product checkout using its configured template."
-msgstr "Yapılandırılmış şablonunu kullanarak ürün ödeme formunu görüntüleyin."
+msgstr "Yapılandırılmış şablonunu kullanarak ürün ödeme adımını görüntüleyin."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:23
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop"
 msgstr "Mağaza"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:25
 msgid ""
-"Put this on the Shop page. It lists the products that have Show in Shop "
-"Page turned on."
+"Put this on the Shop page. It lists the products that have Show in Shop Page "
+"turned on."
 msgstr ""
-"Bunu Mağaza sayfasına ekleyin. Mağaza Sayfasında Göster seçeneği etkin olan "
+"Bunu Mağaza sayfasına ekleyin. Mağaza sayfasında göster seçeneği etkin olan "
 "ürünleri listeler."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:30
@@ -4389,31 +4368,29 @@ msgid ""
 "opens the cart drawer."
 msgstr ""
 "Bunu site başlığına ekleyin. Ürün sayısını gösteren bir sepet simgesi "
-"görüntüler ve sepet çekmecesini açar."
+"görüntüler ve sepet panelini açar."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:39
 msgid ""
 "Put this on the Cart page. It shows the items in the cart and the order "
 "summary."
-msgstr ""
-"Bunu Sepet sayfasına ekleyin. Sepetteki ürünleri ve sipariş özetini "
-"gösterir."
+msgstr "Bunu Sepet sayfasına ekleyin. Sepetteki ürünleri ve sipariş özetini gösterir."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:44
 msgid "Cart checkout"
-msgstr "Sepet ödemesi"
+msgstr "Sepet ödeme sayfası"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:46
 msgid ""
 "Put this on the Checkout page. It shows the checkout form that pays for the "
 "whole cart."
 msgstr ""
-"Bunu Ödeme sayfasına ekleyin. Sepetin tamamının ödemesini yapan ödeme "
-"formunu gösterir."
+"Bunu Ödeme sayfasına ekleyin. Tüm sepetin ödemesini yapan ödeme formunu "
+"gösterir."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:53
 msgid "Display the receipt for the current order on the confirmation page."
-msgstr "Onay sayfasında geçerli siparişin makbuzunu görüntüleyin."
+msgstr "Onay sayfasında mevcut siparişin makbuzunu gösterin."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:58
 msgid "Account"
@@ -4421,7 +4398,7 @@ msgstr "Hesap"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:60
 msgid "Display the standard customer account page."
-msgstr "Standart müşteri hesabı sayfasını görüntüleyin."
+msgstr "Standart müşteri hesabı sayfasını gösterin."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:65
 msgid "Account page builder"
@@ -4429,15 +4406,15 @@ msgstr "Hesap sayfası oluşturucu"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:67
 msgid "Display the account layout with navigation and its sections."
-msgstr "Gezinme menüsü ve bölümleriyle hesap düzenini görüntüleyin."
+msgstr "Gezinme menüsü ve bölümleriyle birlikte hesap düzenini gösterin."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:72
 msgid "Account navigation"
-msgstr "Hesap gezinme menüsü"
+msgstr "Hesap navigasyonu"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:74
 msgid "Display tab navigation and its account sections."
-msgstr "Sekme gezinmesini ve hesap bölümlerini görüntüleyin."
+msgstr "Sekmeli navigasyonu ve hesap bölümlerini gösterin."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:79
 msgid "Account tab"
@@ -4448,7 +4425,7 @@ msgid ""
 "Display one account section. Use account-orders, account-subscriptions, "
 "account-payment-plans, account-profile, or account-downloads."
 msgstr ""
-"Bir hesap bölümünü görüntüleyin. account-orders, account-subscriptions, "
+"Tek bir hesap bölümünü gösterin. account-orders, account-subscriptions, "
 "account-payment-plans, account-profile veya account-downloads kullanın."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:86
@@ -4457,7 +4434,7 @@ msgstr "Hesap siparişleri"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:88
 msgid "Display the account orders section."
-msgstr "Hesap siparişleri bölümünü görüntüleyin."
+msgstr "Hesap siparişleri bölümünü gösterin."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:93
 msgid "Account subscriptions"
@@ -4465,7 +4442,7 @@ msgstr "Hesap abonelikleri"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:95
 msgid "Display the account subscriptions section."
-msgstr "Hesap abonelikleri bölümünü görüntüleyin."
+msgstr "Hesap abonelikleri bölümünü gösterin."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:100
 msgid "Account payment plans"
@@ -4473,7 +4450,7 @@ msgstr "Hesap ödeme planları"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:102
 msgid "Display the account payment plans section."
-msgstr "Hesap ödeme planları bölümünü görüntüleyin."
+msgstr "Hesap ödeme planları bölümünü gösterin."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:107
 msgid "Account profile"
@@ -4481,7 +4458,7 @@ msgstr "Hesap profili"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:109
 msgid "Display the account profile section."
-msgstr "Hesap profili bölümünü görüntüleyin."
+msgstr "Hesap profili bölümünü gösterin."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:114
 msgid "Account login"
@@ -4489,7 +4466,7 @@ msgstr "Hesap girişi"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:116
 msgid "Display the account login section."
-msgstr "Hesap girişi bölümünü görüntüleyin."
+msgstr "Hesap girişi bölümünü gösterin."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:121
 msgid "Account downloads"
@@ -4497,7 +4474,7 @@ msgstr "Hesap indirmeleri"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:123
 msgid "Display the account downloads section."
-msgstr "Hesap indirmeleri bölümünü görüntüleyin."
+msgstr "Hesap indirmeleri bölümünü gösterin."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:128
 msgid "Account link"
@@ -4513,7 +4490,7 @@ msgstr "Sipariş ayrıntıları"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:137
 msgid "Display order details on the account page."
-msgstr "Hesap sayfasında sipariş ayrıntılarını görüntüleyin."
+msgstr "Hesap sayfasında sipariş ayrıntılarını gösterin."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:142
 msgid "Subscription details"
@@ -4521,7 +4498,7 @@ msgstr "Abonelik ayrıntıları"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:144
 msgid "Display subscription details on the account page."
-msgstr "Hesap sayfasında abonelik ayrıntılarını görüntüleyin."
+msgstr "Hesap sayfasında abonelik ayrıntılarını gösterin."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:149
 msgid "Order downloads"
@@ -4530,8 +4507,8 @@ msgstr "Sipariş indirmeleri"
 #: admin/partials/settings-page/tabs/shortcodes.php:151
 msgid "Display downloads for an order. Replace 123 with the order ID."
 msgstr ""
-"Bir siparişin indirmelerini görüntüleyin. 123 yerine sipariş kimliğini "
-"yazın."
+"Bir siparişin indirilebilir dosyalarını gösterin. 123'ü sipariş kimliğiyle "
+"değiştirin."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:156
 msgid "Checkout and receipts"
@@ -4592,6 +4569,11 @@ msgstr "Tüm ürünler"
 msgid "Filters by the order or subscription's primary product"
 msgstr "Aboneliğin veya siparişin birincil ürününe göre filtreler"
 
+#: admin/reports/templates/admin-reports-page.php:121
+#: includes/templates/post-types-create-custom-post-type.php:12
+msgid "Products"
+msgstr "Ürünler"
+
 #: admin/reports/templates/admin-reports-page.php:124
 #: admin/reports/templates/customer-report/page.php:83
 msgid "Apply"
@@ -4608,8 +4590,8 @@ msgstr "Siparişleri Dışa Aktar"
 
 #: admin/reports/templates/admin-reports-page.php:130
 msgid ""
-"The product filter matches the primary product on each order or "
-"subscription, not bump or upsell line items."
+"The product filter matches the primary product on each order or subscription, "
+"not bump or upsell line items."
 msgstr ""
 "Ürün filtresi, her siparişte veya abonelikte birincil ürünle eşleşir, bump "
 "veya upsell satır öğeleriyle değil."
@@ -4724,11 +4706,11 @@ msgid_plural ""
 "%s Stripe orders in this period have no fee data yet, so the fee totals are "
 "incomplete."
 msgstr[0] ""
-"Bu dönemdeki %s Stripe siparişinin ücret verileri henüz alınmadığından "
-"ücret toplamları eksik."
+"Bu dönemde %s Stripe siparişi için henüz ücret verisi yok; bu nedenle toplam "
+"ücretler eksik."
 msgstr[1] ""
-"Bu dönemdeki %s Stripe siparişinin ücret verileri henüz alınmadığından "
-"ücret toplamları eksik."
+"Bu dönemde %s Stripe siparişi için henüz ücret verisi yok; bu nedenle toplam "
+"ücretler eksik."
 
 #: admin/reports/templates/admin-reports-page.php:499
 msgid "Revenue Trend"
@@ -4833,8 +4815,8 @@ msgstr "Bu dönemde geçit işlemleri yok"
 
 #: admin/reports/templates/admin-reports-page.php:649
 msgid ""
-"Paid transactions will be grouped by gateway here after checkout activity "
-"is recorded."
+"Paid transactions will be grouped by gateway here after checkout activity is "
+"recorded."
 msgstr ""
 "Ödenmiş işlemler, ödeme geçidi etkinliği kaydedildikten sonra burada "
 "gruplandırılacaktır."
@@ -4909,9 +4891,7 @@ msgstr "Sipariş Zaman Çizelgesi"
 
 #: admin/reports/templates/customer-report/page.php:155
 msgid "Paid, refunded, upsell, downsell, and bump activity for the selected period."
-msgstr ""
-"Seçilen dönem için ödenen, iade edilen, yükseltme, düşürme ve bump "
-"etkinliği."
+msgstr "Seçilen dönem için ödenen, iade edilen, yükseltme, düşürme ve bump etkinliği."
 
 #: admin/reports/templates/customer-report/page.php:157
 msgid "Open Orders List"
@@ -4967,9 +4947,7 @@ msgid "No subscriptions in this date range"
 msgstr "Bu tarih aralığında abonelik yok"
 
 #: admin/reports/templates/customer-report/page.php:239
-msgid ""
-"Try a broader date range or open the full subscriptions list for this "
-"customer."
+msgid "Try a broader date range or open the full subscriptions list for this customer."
 msgstr ""
 "Daha geniş bir tarih aralığı deneyin veya bu müşteri için tam abonelikler "
 "listesini açın."
@@ -5062,19 +5040,15 @@ msgstr "Bu dönemde gelir yok"
 
 #: admin/reports/traits/templates/reports-render-render-revenue-chart.php:18
 msgid ""
-"Paid orders will appear in this chart after checkout activity is recorded "
-"for the selected date range."
+"Paid orders will appear in this chart after checkout activity is recorded for "
+"the selected date range."
 msgstr ""
 "Ödenmiş siparişler, seçilen tarih aralığı için ödeme işlemi kaydedildikten "
 "sonra bu grafikte görünecektir."
 
 #: admin/reports/traits/templates/reports-render-render-revenue-chart.php:58
-msgid ""
-"Revenue trend chart. The revenue data table after the chart lists each "
-"period."
-msgstr ""
-"Gelir eğilim grafiği. Grafikten sonraki gelir veri tablosu her dönemi "
-"listeler."
+msgid "Revenue trend chart. The revenue data table after the chart lists each period."
+msgstr "Gelir eğilim grafiği. Grafikten sonraki gelir veri tablosu her dönemi listeler."
 
 #: admin/reports/traits/templates/reports-render-render-revenue-chart.php:84
 msgid "Show data table"
@@ -5114,9 +5088,9 @@ msgstr "%1$s modunda %2$s adresinde PayPal webhook kaydedildi."
 #. translators: 1: live or sandbox, 2: PayPal error, 3: webhook URL, 4: event names.
 #, php-format
 msgid ""
-"PayPal refused the webhook for %1$s mode: %2$s. Add it yourself in your "
-"PayPal app (Developer Dashboard, your app, Webhooks) with the URL %3$s and "
-"these events: %4$s. Until then, the hourly check completes payments."
+"PayPal refused the webhook for %1$s mode: %2$s. Add it yourself in your PayPal "
+"app (Developer Dashboard, your app, Webhooks) with the URL %3$s and these "
+"events: %4$s. Until then, the hourly check completes payments."
 msgstr ""
 "PayPal, %1$s modunda webhook'u reddetti: %2$s. Bunu, %3$s URL'si ile PayPal "
 "uygulamanıza (Geliştirici Kontrol Paneli, uygulamanız, Webhooklar) kendiniz "
@@ -5127,8 +5101,8 @@ msgstr ""
 #. translators: %s: webhook URL.
 #, php-format
 msgid ""
-"The PayPal webhook is registered when you save with Client ID and Secret "
-"set. URL: %s"
+"The PayPal webhook is registered when you save with Client ID and Secret set. "
+"URL: %s"
 msgstr "PayPal webhook'u, Client ID ve Secret ayarlandığında kaydedilir. URL: %s"
 
 #: admin/settings/class-ppcart-admin-paypal-webhook.php:190
@@ -5141,26 +5115,26 @@ msgstr "PayPal'a ulaşılamadı."
 msgid "HTTP %d"
 msgstr "HTTP %d"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:16
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:15
 msgid "Use the Create missing pages button to create pages."
 msgstr "Sayfaları oluşturmak için Eksik sayfaları oluştur düğmesini kullanın."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:19
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:18
 msgid "You cannot create shop pages."
 msgstr "Mağaza sayfalarını oluşturamazsınız."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:23
-msgid "Shop, Cart and Checkout pages are ready."
-msgstr "Mağaza, Sepet ve Ödeme sayfaları hazır."
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:22
+msgid "Shop, Cart, Checkout, My Account, and Confirmation pages are ready."
+msgstr "Mağaza, Sepet, Ödeme, Hesabım ve Onay sayfaları hazır."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:44
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:43
 #. translators: %s: page title.
 #, php-format
-msgid "The page \"%s\" was empty, so its Shop & Cart block was added."
-msgstr "\"%s\" sayfası boş olduğundan Mağaza ve Sepet bloğu eklendi."
+msgid "The page \"%s\" was empty, so its Cart content was added."
+msgstr "“%s” sayfası boştu, bu nedenle Sepet içeriği eklendi."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:53
-#: admin/settings/traits/options/shop-cart-fields.php:20
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:52
+#: admin/settings/traits/options/shop-cart-fields.php:21
 msgid "Create missing pages"
 msgstr "Eksik sayfaları oluştur"
 
@@ -5168,8 +5142,8 @@ msgstr "Eksik sayfaları oluştur"
 #. translators: %s: the Stripe permission name, wrapped in strong tags.
 #, php-format
 msgid ""
-"Stripe needs a temporary restricted key with %s. We use it once, install "
-"the endpoint, and never store it."
+"Stripe needs a temporary restricted key with %s. We use it once, install the "
+"endpoint, and never store it."
 msgstr ""
 "Stripe, %s ile geçici bir kısıtlı anahtara ihtiyaç duyar. Bir kez "
 "kullanıyoruz, uç noktayı kuruyoruz ve asla saklamıyoruz."
@@ -5232,12 +5206,10 @@ msgid "Some events are missing, so parts of your store will not update."
 msgstr "Bazı olaylar eksik, bu nedenle mağazanızın bazı kısımları güncellenmeyecek."
 
 #: admin/settings/templates/stripe-webhook-settings-get-webhook-state.php:103
-msgid ""
-"This account does not let us re-check the endpoint, so no live status is "
-"shown."
+msgid "This account does not let us re-check the endpoint, so no live status is shown."
 msgstr ""
-"Bu hesap, uç noktayı yeniden kontrol etmemize izin vermiyor, bu nedenle "
-"canlı durum gösterilmiyor."
+"Bu hesap, uç noktayı yeniden kontrol etmemize izin vermiyor, bu nedenle canlı "
+"durum gösterilmiyor."
 
 #: admin/settings/templates/stripe-webhook-settings-get-webhook-state.php:115
 #. translators: %s: error message from Stripe.
@@ -5260,8 +5232,8 @@ msgstr ""
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:44
 msgid ""
-"Webhook is active and the signing secret is saved. The key you pasted was "
-"not stored, so you can delete it in Stripe now."
+"Webhook is active and the signing secret is saved. The key you pasted was not "
+"stored, so you can delete it in Stripe now."
 msgstr ""
 "Webhook aktiftir ve imzalama sırrı kaydedilmiştir. Yapıştırdığınız anahtar "
 "saklanmadı, bu nedenle şimdi onu Stripe'da silebilirsiniz."
@@ -5271,15 +5243,15 @@ msgid ""
 "Webhook events were updated. The key you pasted was not stored, so you can "
 "delete it in Stripe now."
 msgstr ""
-"Webhook olayları güncellendi. Yapıştırdığınız anahtar saklanmadı, bu "
-"nedenle şimdi onu Stripe'da silebilirsiniz."
+"Webhook olayları güncellendi. Yapıştırdığınız anahtar saklanmadı, bu nedenle "
+"şimdi onu Stripe'da silebilirsiniz."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:56
 #: admin/settings/templates/stripe-webhook-settings-maybe-handle-stripe-webhook-setup.php:47
 msgid ""
 "That webhook endpoint already existed, so Stripe did not return a signing "
-"secret. Open the endpoint in your Stripe Dashboard, copy the signing "
-"secret, and paste it below."
+"secret. Open the endpoint in your Stripe Dashboard, copy the signing secret, "
+"and paste it below."
 msgstr ""
 "O webhook uç noktası zaten vardı, bu nedenle Stripe bir imzalama sırrı "
 "döndürmedi. Uç noktayı Stripe Dashboard'unuzda açın, imzalama sırrını "
@@ -5295,8 +5267,8 @@ msgstr ""
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:77
 msgid ""
-"Signing secret saved. Send a test event from Stripe to confirm that your "
-"site accepts it."
+"Signing secret saved. Send a test event from Stripe to confirm that your site "
+"accepts it."
 msgstr ""
 "İmzalama sırrı kaydedildi. Sitenizin bunu kabul ettiğini doğrulamak için "
 "Stripe'dan bir test olayı gönderin."
@@ -5308,12 +5280,12 @@ msgstr "Kaydetmeden önce bir Stripe anahtarı veya bir imzalama sırrı yapış
 #: admin/settings/templates/stripe-webhook-settings-maybe-handle-stripe-webhook-setup.php:30
 msgid ""
 "This connected account cannot update webhooks automatically. Paste a "
-"restricted key with Webhook endpoints: Write, or create the endpoint in "
-"Stripe yourself."
+"restricted key with Webhook endpoints: Write, or create the endpoint in Stripe "
+"yourself."
 msgstr ""
-"Bu bağlı hesap webhooks'u otomatik olarak güncelleyemez. Webhook uç "
-"noktaları: Yaz ile bir kısıtlı anahtar yapıştırın veya uç noktayı kendiniz "
-"Stripe'da oluşturun."
+"Bu bağlı hesap webhooks'u otomatik olarak güncelleyemez. Webhook uç noktaları: "
+"Yaz ile bir kısıtlı anahtar yapıştırın veya uç noktayı kendiniz Stripe'da "
+"oluşturun."
 
 #: admin/settings/templates/stripe-webhook-settings-maybe-handle-stripe-webhook-setup.php:41
 msgid "Stripe webhook is configured for the selected mode."
@@ -5325,289 +5297,285 @@ msgstr "Aktif mod için Stripe gizli anahtarı olmadan webhooks yapılandırıla
 
 #: admin/settings/templates/stripe-webhook-settings-sync-stripe-webhook-for-mode.php:14
 msgid ""
-"Stripe cannot reach local-only webhook URLs (like .test/.local). Use a "
-"public tunnel URL for webhook testing, or use Stripe CLI forwarding while "
-"testing locally."
+"Stripe cannot reach local-only webhook URLs (like .test/.local). Use a public "
+"tunnel URL for webhook testing, or use Stripe CLI forwarding while testing "
+"locally."
 msgstr ""
 "Stripe, yalnızca yerel webhook URL'lerine (örneğin .test/.local) ulaşamaz. "
-"Webhook testi için genel bir tünel URL'si kullanın veya yerel test "
-"sırasında Stripe CLI yönlendirmesini kullanın."
+"Webhook testi için genel bir tünel URL'si kullanın veya yerel test sırasında "
+"Stripe CLI yönlendirmesini kullanın."
 
 #: admin/settings/templates/stripe-webhook-settings-sync-stripe-webhook-for-mode.php:83
 msgid ""
 "This connected account token cannot manage webhooks automatically. Please "
 "create the webhook manually in Stripe dashboard for the active mode."
 msgstr ""
-"Bu bağlı hesap token'ı webhooks'u otomatik olarak yönetemez. Lütfen aktif "
-"mod için Stripe dashboard'unda webhook'u manuel olarak oluşturun."
+"Bu bağlı hesap token'ı webhooks'u otomatik olarak yönetemez. Lütfen aktif mod "
+"için Stripe dashboard'unda webhook'u manuel olarak oluşturun."
 
-#: admin/settings/traits/options/core-settings.php:11
+#: admin/settings/traits/options/core-settings.php:9
 msgid "Currency"
 msgstr "Para Birimi"
 
-#: admin/settings/traits/options/core-settings.php:21
+#: admin/settings/traits/options/core-settings.php:19
 msgid "Default Country"
 msgstr "Varsayılan Ülke"
 
-#: admin/settings/traits/options/core-settings.php:31
+#: admin/settings/traits/options/core-settings.php:29
 msgid "Currency Position"
 msgstr "Para Birimi Pozisyonu"
 
-#: admin/settings/traits/options/core-settings.php:41
+#: admin/settings/traits/options/core-settings.php:39
 msgid "Thousand Separator"
 msgstr "Bin Ayracı"
 
-#: admin/settings/traits/options/core-settings.php:52
+#: admin/settings/traits/options/core-settings.php:50
 msgid "Decimal Separator"
 msgstr "Ondalık Ayracı"
 
-#: admin/settings/traits/options/core-settings.php:63
+#: admin/settings/traits/options/core-settings.php:61
 msgid "Number of Decimals"
 msgstr "Ondalık Sayısı"
 
-#: admin/settings/traits/options/core-settings.php:69
+#: admin/settings/traits/options/core-settings.php:67
 msgid "The number of decimal points shown in prices."
 msgstr "Fiyatlarda gösterilen ondalık noktaların sayısı."
 
-#: admin/settings/traits/options/core-settings.php:74
-msgid "My Account Page"
-msgstr "Hesabım Sayfası"
-
-#: admin/settings/traits/options/core-settings.php:84
+#: admin/settings/traits/options/core-settings.php:72
 msgid "Hide free orders in My Account"
 msgstr "Hesabımda ücretsiz siparişleri gizle"
 
-#: admin/settings/traits/options/core-settings.php:89
+#: admin/settings/traits/options/core-settings.php:77
 msgid "Turn on to hide free orders from the \"Orders\" tab in My Account"
 msgstr "Hesabımda \"Siparişler\" sekmesinden ücretsiz siparişleri gizlemek için açın"
 
-#: admin/settings/traits/options/core-settings.php:94
+#: admin/settings/traits/options/core-settings.php:82
 msgid "When the buyer's email already has an account"
 msgstr "Alıcının e-posta adresinde zaten bir hesap varsa"
 
-#: admin/settings/traits/options/core-settings.php:100
+#: admin/settings/traits/options/core-settings.php:88
 msgid "Do nothing"
 msgstr "Hiçbir şey yapma"
 
-#: admin/settings/traits/options/core-settings.php:101
+#: admin/settings/traits/options/core-settings.php:89
 msgid "Ask the buyer to log in or reset their password"
 msgstr "Alıcıdan giriş yapmasını veya parolasını sıfırlamasını isteyin"
 
-#: admin/settings/traits/options/core-settings.php:103
+#: admin/settings/traits/options/core-settings.php:91
 msgid ""
 "Applies to products that create or update a user account. The checkout then "
 "tells visitors whether an email is registered on this site."
 msgstr ""
 "Kullanıcı hesabı oluşturan veya güncelleyen ürünler için geçerlidir. Ödeme "
-"sayfası, ziyaretçilere bu sitede bir e-posta adresinin kayıtlı olup "
-"olmadığını bildirir."
+"sayfası, ziyaretçilere bu sitede bir e-posta adresinin kayıtlı olup olmadığını "
+"bildirir."
 
-#: admin/settings/traits/options/core-settings.php:108
+#: admin/settings/traits/options/core-settings.php:96
 msgid "Terms and Conditions URL"
 msgstr "Şartlar ve Koşullar URL'si"
 
-#: admin/settings/traits/options/core-settings.php:118
+#: admin/settings/traits/options/core-settings.php:106
 msgid "Privacy Policy URL"
 msgstr "Gizlilik Politikası URL'si"
 
-#: admin/settings/traits/options/core-settings.php:128
+#: admin/settings/traits/options/core-settings.php:116
 #: public/templates/functions/plan-coupon-fields.php:590
 msgid "Company Name"
 msgstr "Şirket Adı"
 
-#: admin/settings/traits/options/core-settings.php:138
+#: admin/settings/traits/options/core-settings.php:126
 msgid "Company Address"
 msgstr "Şirket Adresi"
 
-#: admin/settings/traits/options/core-settings.php:148
+#: admin/settings/traits/options/core-settings.php:136
 msgid "Logo Image"
 msgstr "Logo Görseli"
 
-#: admin/settings/traits/options/core-settings.php:155
+#: admin/settings/traits/options/core-settings.php:143
 msgid "Remove Image"
 msgstr "Resmi Kaldır"
 
-#: admin/settings/traits/options/core-settings.php:156
+#: admin/settings/traits/options/core-settings.php:144
 msgid "Set Image"
 msgstr "Resmi Ayarla"
 
-#: admin/settings/traits/options/core-settings.php:161
+#: admin/settings/traits/options/core-settings.php:149
 msgid "Enable product duplicate action"
 msgstr "Ürün kopyalama işlemini etkinleştir"
 
-#: admin/settings/traits/options/core-settings.php:165
+#: admin/settings/traits/options/core-settings.php:153
 msgid "Show the Duplicate row action for products in wp-admin."
 msgstr "wp-admin'de ürünler için Kopyala satır eylemini göster."
 
-#: admin/settings/traits/options/core-settings.php:172
+#: admin/settings/traits/options/core-settings.php:160
 msgid "Email reports and confirmations to"
 msgstr "E-posta raporları ve onaylar için"
 
-#: admin/settings/traits/options/core-settings.php:175, fuzzy
+#: admin/settings/traits/options/core-settings.php:163, fuzzy
 msgid "admin@example.com, another@example.com"
 msgstr "admin@example.com, another@example.com"
 
-#: admin/settings/traits/options/core-settings.php:176
+#: admin/settings/traits/options/core-settings.php:164
 msgid "Recipients for sales reports and order confirmations. Comma-separated."
 msgstr "Satış raporları ve sipariş onayları için alıcılar. Virgülle ayrılmış."
 
-#: admin/settings/traits/options/core-settings.php:183
+#: admin/settings/traits/options/core-settings.php:171
 msgid "Email Report Schedule"
 msgstr "E-posta Rapor Programı"
 
-#: admin/settings/traits/options/core-settings.php:188
+#: admin/settings/traits/options/core-settings.php:176
 #: includes/schedule-event.php:46
 msgid "Daily"
 msgstr "Günlük"
 
-#: admin/settings/traits/options/core-settings.php:189
+#: admin/settings/traits/options/core-settings.php:177
 #: includes/schedule-event.php:47
 msgid "Weekly"
 msgstr "Haftalık"
 
-#: admin/settings/traits/options/core-settings.php:190
+#: admin/settings/traits/options/core-settings.php:178
 msgid "Semi monthly"
 msgstr "Yarı aylık"
 
-#: admin/settings/traits/options/core-settings.php:192
+#: admin/settings/traits/options/core-settings.php:180
 msgid "How often summary reports should be emailed."
 msgstr "Özet raporların ne sıklıkla e-posta ile gönderileceği."
 
-#: admin/settings/traits/options/core-settings.php:200
+#: admin/settings/traits/options/core-settings.php:188
 msgid "\"From\" Name"
 msgstr "\"Kimden\" Adı"
 
-#: admin/settings/traits/options/core-settings.php:210
+#: admin/settings/traits/options/core-settings.php:198
 msgid "\"From\" Email"
 msgstr "\"Kimden\" E-postası"
 
-#: admin/settings/traits/options/core-settings.php:220
+#: admin/settings/traits/options/core-settings.php:208
 msgid "Reply-To Email"
 msgstr "Cevapla- için E-posta"
 
-#: admin/settings/traits/options/core-settings.php:225
+#: admin/settings/traits/options/core-settings.php:213
 msgid ""
-"Optional reply address used by transactional emails and inherited by "
-"product notifications."
+"Optional reply address used by transactional emails and inherited by product "
+"notifications."
 msgstr ""
-"İşlemel e-postalar tarafından kullanılan ve ürün bildirimleri tarafından "
-"miras alınan isteğe bağlı yanıt adresi."
+"İşlemel e-postalar tarafından kullanılan ve ürün bildirimleri tarafından miras "
+"alınan isteğe bağlı yanıt adresi."
 
-#: admin/settings/traits/options/core-settings.php:231
+#: admin/settings/traits/options/core-settings.php:219
 msgid "Footer text"
 msgstr "Alt bilgi metni"
 
-#: admin/settings/traits/options/core-settings.php:243
+#: admin/settings/traits/options/core-settings.php:231
 msgid "Test email"
 msgstr "Test e-postası"
 
-#: admin/settings/traits/options/core-settings.php:254
+#: admin/settings/traits/options/core-settings.php:242
 msgid "Order Received"
 msgstr "Sipariş Alındı"
 
-#: admin/settings/traits/options/core-settings.php:255
+#: admin/settings/traits/options/core-settings.php:243
 msgid "New User Welcome"
 msgstr "Yeni Kullanıcı Karşılama"
 
-#: admin/settings/traits/options/core-settings.php:256
+#: admin/settings/traits/options/core-settings.php:244
 msgid "Purchase Confirmation"
 msgstr "Satın Alma Onayı"
 
-#: admin/settings/traits/options/core-settings.php:257
+#: admin/settings/traits/options/core-settings.php:245
 msgid "Order Refunded"
 msgstr "Sipariş İade Edildi"
 
-#: admin/settings/traits/options/core-settings.php:258
+#: admin/settings/traits/options/core-settings.php:246
 msgid "Trial Ending Reminder"
 msgstr "Deneme Süresi Bitiyor Hatırlatması"
 
-#: admin/settings/traits/options/core-settings.php:259
+#: admin/settings/traits/options/core-settings.php:247
 msgid "Upcoming Renewal Reminder"
 msgstr "Yaklaşan Yenileme Hatırlatması"
 
-#: admin/settings/traits/options/core-settings.php:260
+#: admin/settings/traits/options/core-settings.php:248
 msgid "Subscription Renewal Confirmation"
 msgstr "Abonelik Yenileme Onayı"
 
-#: admin/settings/traits/options/core-settings.php:261
+#: admin/settings/traits/options/core-settings.php:249
 msgid "Failed Renewal Payment"
 msgstr "Yenileme Ödemesi Başarısız"
 
-#: admin/settings/traits/options/core-settings.php:262
+#: admin/settings/traits/options/core-settings.php:250
 msgid "Subscription Canceled Confirmation"
 msgstr "Abonelik İptal Edildi Onayı"
 
-#: admin/settings/traits/options/core-settings.php:263
+#: admin/settings/traits/options/core-settings.php:251
 msgid "Subscription Paused Confirmation"
 msgstr "Abonelik Durduruldu Onayı"
 
-#: admin/settings/traits/options/core-settings.php:265
+#: admin/settings/traits/options/core-settings.php:253
 msgid "Preview Email"
 msgstr "E-postayı Önizle"
 
-#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:254
 msgid "Send Test"
 msgstr "Test Gönder"
 
-#: admin/settings/traits/options/core-settings.php:268
+#: admin/settings/traits/options/core-settings.php:256
 msgid "Preview and test emails use sample order data for personalization tags."
 msgstr ""
 "Önizleme ve test e-postaları kişiselleştirme etiketleri için örnek sipariş "
 "verilerini kullanır."
 
-#: admin/settings/traits/options/core-settings.php:299
-#: admin/settings/traits/options/core-settings.php:357
-#: admin/settings/traits/options/core-settings.php:424
-#: admin/settings/traits/options/core-settings.php:467
-#: admin/settings/traits/options/core-settings.php:510
-#: admin/settings/traits/options/core-settings.php:553
-#: admin/settings/traits/options/core-settings.php:596
+#: admin/settings/traits/options/core-settings.php:287
+#: admin/settings/traits/options/core-settings.php:345
+#: admin/settings/traits/options/core-settings.php:412
+#: admin/settings/traits/options/core-settings.php:455
+#: admin/settings/traits/options/core-settings.php:498
+#: admin/settings/traits/options/core-settings.php:541
+#: admin/settings/traits/options/core-settings.php:584
 msgid "Send to admin?"
 msgstr "Yöneticiye gönderilsin mi?"
 
-#: admin/settings/traits/options/core-settings.php:320
-#: admin/settings/traits/options/core-settings.php:378
+#: admin/settings/traits/options/core-settings.php:308
+#: admin/settings/traits/options/core-settings.php:366
 msgid "Body Text"
 msgstr "Gövde Metni"
 
-#: admin/settings/traits/options/core-settings.php:404
+#: admin/settings/traits/options/core-settings.php:392
 msgid "Use WordPress Default Notification"
 msgstr "WordPress Varsayılan Bildirimini Kullan"
 
-#: admin/settings/traits/options/core-settings.php:408
+#: admin/settings/traits/options/core-settings.php:396
 msgid ""
 "If enabled, WordPress default new user notification will be used instead of "
 "custom email template."
 msgstr ""
-"Eğer etkinleştirilirse, özel e-posta şablonu yerine WordPress varsayılan "
-"yeni kullanıcı bildirimleri kullanılacaktır."
+"Eğer etkinleştirilirse, özel e-posta şablonu yerine WordPress varsayılan yeni "
+"kullanıcı bildirimleri kullanılacaktır."
 
-#: admin/settings/traits/options/core-settings.php:434
-#: admin/settings/traits/options/core-settings.php:477
-#: admin/settings/traits/options/core-settings.php:520
-#: admin/settings/traits/options/core-settings.php:563
+#: admin/settings/traits/options/core-settings.php:422
+#: admin/settings/traits/options/core-settings.php:465
+#: admin/settings/traits/options/core-settings.php:508
+#: admin/settings/traits/options/core-settings.php:551
 msgid "Body"
 msgstr "Gövde"
 
-#: admin/settings/traits/options/core-settings.php:447
-#: admin/settings/traits/options/core-settings.php:490
-#: admin/settings/traits/options/core-settings.php:533
-#: admin/settings/traits/options/core-settings.php:576
+#: admin/settings/traits/options/core-settings.php:435
+#: admin/settings/traits/options/core-settings.php:478
+#: admin/settings/traits/options/core-settings.php:521
+#: admin/settings/traits/options/core-settings.php:564
 msgid "Enable/Disable"
 msgstr "Etkinleştir / Devre Dışı Bırak"
 
-#: admin/settings/traits/options/core-settings.php:606
+#: admin/settings/traits/options/core-settings.php:594
 msgid "Subscription Canceled"
 msgstr "Abonelik İptal Edildi"
 
 #: admin/settings/traits/options/invoice-fields.php:10
 #. translators: Invoice prefix/suffix help: date tokens. Do not translate {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, or the example INV-{YYYY}{MM}{DD}.
 msgid ""
-"Use date tokens {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, "
-"and custom alphanumeric characters. Example: INV-{YYYY}{MM}{DD}."
+"Use date tokens {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, and "
+"custom alphanumeric characters. Example: INV-{YYYY}{MM}{DD}."
 msgstr ""
-"Tarih belirteçlerini {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, "
-"{S} ve özel alfanümerik karakterleri kullanın. Örnek: INV-{YYYY}{MM}{DD}."
+"Tarih belirteçlerini {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S} "
+"ve özel alfanümerik karakterleri kullanın. Örnek: INV-{YYYY}{MM}{DD}."
 
 #: admin/settings/traits/options/invoice-fields.php:19
 msgid "Learn more"
@@ -5649,213 +5617,254 @@ msgstr "Fatura Formatı"
 msgid "Current Invoice Number"
 msgstr "Geçerli Fatura Numarası"
 
-#: admin/settings/traits/options/payment-fields.php:43, fuzzy
+#: admin/settings/traits/options/payment-fields.php:22
+msgid ""
+"Create the Client ID and Secret in the PayPal Developer Dashboard, under your "
+"app. Cart uses them for on-page checkout, refunds and subscription changes."
+msgstr ""
+"PayPal Geliştirici dashboard'unda, uygulamanızın altında İstemci Kimliğini ve "
+"Gizli Anahtarı oluşturun. Sepet, bunları sayfada ödeme, iadeler ve abonelik "
+"değişiklikleri için kullanır."
+
+#: admin/settings/traits/options/payment-fields.php:23
+msgid ""
+"Optional. With this token, the confirmation page verifies the payment at once. "
+"Without it, PayPal confirms the payment in the background. Find the token in "
+"PayPal under Account Settings, Website payments, Website preferences."
+msgstr ""
+"İsteğe bağlı. Bu jetonla onay sayfası ödemeyi hemen doğrular. Jeton olmadan "
+"PayPal ödemeyi arka planda onaylar. Jetonu PayPal'da Hesap Ayarları, Web "
+"sitesi ödemeleri, Web sitesi tercihleri bölümünde bulabilirsiniz."
+
+#: admin/settings/traits/options/payment-fields.php:51, fuzzy
 msgid "API"
 msgstr "API"
 
-#: admin/settings/traits/options/payment-fields.php:47
+#: admin/settings/traits/options/payment-fields.php:55
 msgid ""
-"GOING LIVE? Click the \"Update\" button on any subscription products "
-"created on the Test API after switching this setting to Live!"
+"GOING LIVE? Click the \"Update\" button on any subscription products created "
+"on the Test API after switching this setting to Live!"
 msgstr ""
 "CANLIYA GEÇİYOR MUSUNUZ? Bu ayarı Canlı'ya geçirdikten sonra Test API'sinde "
 "oluşturulan herhangi bir abonelik ürününde \"Güncelle\" butonuna tıklayın!"
 
-#: admin/settings/traits/options/payment-fields.php:49
+#: admin/settings/traits/options/payment-fields.php:57
 msgid "More Information"
 msgstr "Daha Fazla Bilgi"
 
-#: admin/settings/traits/options/payment-fields.php:62
+#: admin/settings/traits/options/payment-fields.php:70
 msgid "Connection Status"
 msgstr "Bağlantı Durumu"
 
-#: admin/settings/traits/options/payment-fields.php:71
-#: admin/settings/traits/options/payment-fields.php:182
+#: admin/settings/traits/options/payment-fields.php:79
+#: admin/settings/traits/options/payment-fields.php:190
 msgid "Checkout experience"
 msgstr "Ödeme deneyimi"
 
-#: admin/settings/traits/options/payment-fields.php:80
+#: admin/settings/traits/options/payment-fields.php:88
 msgid "Express Payment"
 msgstr "Hızlı Ödeme"
 
-#: admin/settings/traits/options/payment-fields.php:90
+#: admin/settings/traits/options/payment-fields.php:98
 msgid "Customer Portal"
 msgstr "Müşteri Portalı"
 
-#: admin/settings/traits/options/payment-fields.php:101
+#: admin/settings/traits/options/payment-fields.php:109
 msgid "Hosted Checkout"
 msgstr "Barındırılan Ödeme"
 
-#: admin/settings/traits/options/payment-fields.php:111
+#: admin/settings/traits/options/payment-fields.php:119
 msgid "Payment Element"
 msgstr "Ödeme Elemanı"
 
-#: admin/settings/traits/options/payment-fields.php:121
+#: admin/settings/traits/options/payment-fields.php:129
 msgid "Statement Descriptor"
 msgstr "Açıklama Tanımlayıcı"
 
-#: admin/settings/traits/options/payment-fields.php:125
+#: admin/settings/traits/options/payment-fields.php:133
 msgid "Required. 22 character maximum, no special characters"
 msgstr "Gerekli. 22 karakter maksimum, özel karakter yok"
 
-#: admin/settings/traits/options/payment-fields.php:132
+#: admin/settings/traits/options/payment-fields.php:140
 msgid "Update subscription payment status in webhook only"
 msgstr "Abonelik ödeme durumunu yalnızca webhook'ta güncelle"
 
-#: admin/settings/traits/options/payment-fields.php:155
+#: admin/settings/traits/options/payment-fields.php:163
 msgid "Enable Sandbox"
 msgstr "Sandbox'ı Etkinleştir"
 
-#: admin/settings/traits/options/payment-fields.php:160
+#: admin/settings/traits/options/payment-fields.php:168
 msgid "Yes"
 msgstr "Evet"
 
-#: admin/settings/traits/options/payment-fields.php:161
+#: admin/settings/traits/options/payment-fields.php:169
 msgid "No"
 msgstr "Hayır"
 
-#: admin/settings/traits/options/payment-fields.php:168
+#: admin/settings/traits/options/payment-fields.php:176
 msgid "Verify SSL certificates"
 msgstr "SSL sertifikalarını doğrula"
 
-#: admin/settings/traits/options/payment-fields.php:172
+#: admin/settings/traits/options/payment-fields.php:180
 msgid ""
-"Verifies PayPal TLS certificates and hostname matches for server-side "
-"PayPal API requests."
+"Verifies PayPal TLS certificates and hostname matches for server-side PayPal "
+"API requests."
 msgstr ""
-"Sunucu tarafındaki PayPal API istekleri için PayPal TLS sertifikalarını ve "
-"ana bilgisayar adının eşleşmesini doğrular."
+"Sunucu tarafındaki PayPal API istekleri için PayPal TLS sertifikalarını ve ana "
+"bilgisayar adının eşleşmesini doğrular."
 
-#: admin/settings/traits/options/payment-fields.php:187
+#: admin/settings/traits/options/payment-fields.php:195
 msgid "Redirect to PayPal"
 msgstr "PayPal'a yönlendir"
 
-#: admin/settings/traits/options/payment-fields.php:188
+#: admin/settings/traits/options/payment-fields.php:196
 msgid "On this page (PayPal popup)"
 msgstr "Bu sayfada (PayPal açılır penceresi)"
 
-#: admin/settings/traits/options/payment-fields.php:190
-msgid ""
-"On-page checkout needs the PayPal Email, Client ID and Secret of the "
-"selected mode. Without the Client ID and Secret the checkout redirects to "
-"PayPal."
-msgstr ""
-"Sayfa içi ödeme, seçilen modun PayPal E-posta, Client ID ve Secret'ını "
-"gerektirir. Client ID ve Secret olmadan ödeme PayPal'a yönlendirilir."
+#: admin/settings/traits/options/payment-fields.php:201
+msgid "The buyer pays on PayPal, then comes back to your site."
+msgstr "Alıcı PayPal'da ödeme yapar ve ardından sitenize geri döner."
 
-#: admin/settings/traits/options/payment-fields.php:197
+#: admin/settings/traits/options/payment-fields.php:202
+msgid "The buyer pays in a PayPal popup and stays on your site."
+msgstr "Alıcı PayPal açılır penceresinde ödeme yapar ve sitenizde kalır."
+
+#: admin/settings/traits/options/payment-fields.php:210
 msgid "PayPal Email"
 msgstr "PayPal E-postası"
 
-#: admin/settings/traits/options/payment-fields.php:207
+#: admin/settings/traits/options/payment-fields.php:220
 msgid "Client ID"
 msgstr "Müşteri ID'si"
 
-#: admin/settings/traits/options/payment-fields.php:217
+#: admin/settings/traits/options/payment-fields.php:230
 msgid "Secret"
 msgstr "Gizli"
 
-#: admin/settings/traits/options/payment-fields.php:227
+#: admin/settings/traits/options/payment-fields.php:240
 msgid "PDT Token"
 msgstr "PDT Token'ı"
 
-#: admin/settings/traits/options/payment-fields.php:237
+#: admin/settings/traits/options/payment-fields.php:250
 msgid "Sandbox Email"
 msgstr "Sandbox E-postası"
 
-#: admin/settings/traits/options/payment-fields.php:247
+#: admin/settings/traits/options/payment-fields.php:260
 msgid "Sandbox Client ID"
 msgstr "Sandbox Müşteri ID'si"
 
-#: admin/settings/traits/options/payment-fields.php:257
+#: admin/settings/traits/options/payment-fields.php:270
 msgid "Sandbox Secret"
 msgstr "Sandbox Gizli"
 
-#: admin/settings/traits/options/payment-fields.php:267
+#: admin/settings/traits/options/payment-fields.php:280
 msgid "Sandbox PDT Token"
 msgstr "Sandbox PDT Token'ı"
 
-#: admin/settings/traits/options/shop-cart-fields.php:11
+#: admin/settings/traits/options/shop-cart-fields.php:9
 msgid "Enable shopping cart"
 msgstr "Alışveriş sepetini etkinleştir"
 
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:13
+msgid "Cart pages"
+msgstr "Sepet sayfaları"
+
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop page"
 msgstr "Mağaza sayfası"
 
-#: admin/settings/traits/options/shop-cart-fields.php:18
+#: admin/settings/traits/options/shop-cart-fields.php:17
 msgid "Cart page"
 msgstr "Sepet sayfası"
 
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 msgid "Checkout page"
 msgstr "Ödeme sayfası"
 
-#: admin/settings/traits/options/shop-cart-fields.php:24
+#: admin/settings/traits/options/shop-cart-fields.php:19
+msgid "My Account Page"
+msgstr "Hesabım Sayfası"
+
+#: admin/settings/traits/options/shop-cart-fields.php:19
+#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
+msgid "My Account"
+msgstr "Hesabım"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Confirmation page"
+msgstr "Onay sayfası"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Used when Confirmation is set to Show a page in Shop & Cart."
+msgstr ""
+"Mağaza ve Sepet bölümünde Onay ayarı Bir sayfa göster olarak belirlendiğinde "
+"kullanılır."
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Order Confirmation"
+msgstr "Sipariş Onayı"
+
+#: admin/settings/traits/options/shop-cart-fields.php:25
 #: includes/shopping-cart/functions-shopping-cart.php:156
 #: public/templates/shopping-cart/shop-card.php:53
 msgid "Add to cart"
 msgstr "Sepete ekle"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "After add to cart"
 msgstr "Sepete ekledikten sonra"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Open the mini cart"
 msgstr "Mini sepeti aç"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to the Cart page"
 msgstr "Sepet sayfasına git"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to checkout"
 msgstr "Ödemeye geç"
 
-#: admin/settings/traits/options/shop-cart-fields.php:32
+#: admin/settings/traits/options/shop-cart-fields.php:33
 msgid "Show phone field"
 msgstr "Telefon alanını göster"
 
-#: admin/settings/traits/options/shop-cart-fields.php:33
+#: admin/settings/traits/options/shop-cart-fields.php:34
 msgid "Show address fields"
 msgstr "Adres alanlarını göster"
 
-#: admin/settings/traits/options/shop-cart-fields.php:34
+#: admin/settings/traits/options/shop-cart-fields.php:35
 msgid "Terms checkbox"
 msgstr "Şartlar onay kutusu"
 
-#: admin/settings/traits/options/shop-cart-fields.php:35
+#: admin/settings/traits/options/shop-cart-fields.php:36
 msgid "Terms URL"
 msgstr "Şartlar URL'si"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay button text"
 msgstr "Ödeme düğmesi metni"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay {total}"
 msgstr "Öde {total}"
 
-#: admin/settings/traits/options/shop-cart-fields.php:40
+#: admin/settings/traits/options/shop-cart-fields.php:41
 msgid "After payment"
 msgstr "Ödeme sonrasında"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a message"
 msgstr "Bir mesaj göster"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a page"
 msgstr "Bir sayfa göster"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Redirect to a URL"
 msgstr "Bir URL'ye yönlendir"
-
-#: admin/settings/traits/options/shop-cart-fields.php:43
-msgid "Confirmation page"
-msgstr "Onay sayfası"
 
 #: admin/settings/traits/options/shop-cart-fields.php:44
 msgid "Confirmation URL"
@@ -5875,7 +5884,7 @@ msgstr "Depolama"
 
 #: admin/settings/traits/options/shop-cart-fields.php:51
 msgid "Keep carts for (days)"
-msgstr "Sepetleri şu süre boyunca sakla (gün)"
+msgstr "Sepetleri şu kadar gün sakla"
 
 #: admin/settings/traits/options/tax-fields.php:10
 msgid "Enable Tax"
@@ -5927,9 +5936,7 @@ msgstr "Bağlantı sunucusu yapılandırılmamış"
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:47
 msgid "Set PPCART_STRIPE_CONNECT_SERVER_URL to your PublishPress intermediary URL."
-msgstr ""
-"PPCART_STRIPE_CONNECT_SERVER_URL'yi PublishPress aracılık URL'nize "
-"ayarlayın."
+msgstr "PPCART_STRIPE_CONNECT_SERVER_URL'yi PublishPress aracılık URL'nize ayarlayın."
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:54
 msgid "1. Connect your Stripe account"
@@ -5938,13 +5945,11 @@ msgstr "1. Stripe hesabınızı bağlayın"
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:55
 msgid "We sync your API keys automatically, then walk you through the webhook."
 msgstr ""
-"API anahtarlarınızı otomatik olarak senkronize ediyoruz, ardından sizi "
-"webhook üzerinden yönlendiriyoruz."
+"API anahtarlarınızı otomatik olarak senkronize ediyoruz, ardından sizi webhook "
+"üzerinden yönlendiriyoruz."
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:58
-msgid ""
-"Your saved keys are not direct Stripe keys, so reconnect before you "
-"continue."
+msgid "Your saved keys are not direct Stripe keys, so reconnect before you continue."
 msgstr ""
 "Kaydedilen anahtarlar doğrudan Stripe anahtarları değildir, bu yüzden devam "
 "etmeden önce yeniden bağlanın."
@@ -5992,8 +5997,8 @@ msgstr "Webhook imza gizli anahtarını değiştir"
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:119
 msgid ""
 "Stripe rejects events with \"Invalid Stripe webhook signature\" when this "
-"secret does not match your endpoint. Paste the current signing secret from "
-"the endpoint in your Stripe Dashboard."
+"secret does not match your endpoint. Paste the current signing secret from the "
+"endpoint in your Stripe Dashboard."
 msgstr ""
 "Stripe, bu gizli anahtar, uç noktanızla eşleşmediğinde \"Geçersiz Stripe "
 "webhook imzası\" ile olayları reddeder. Stripe Kontrol Panelinizdeki uç "
@@ -6057,8 +6062,8 @@ msgstr "SendFox API Anahtarı"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:174
 msgid ""
-"MailPoet is active. Assign lists on each product’s Integrations settings — "
-"no API key is required."
+"MailPoet is active. Assign lists on each product’s Integrations settings — no "
+"API key is required."
 msgstr ""
 "MailPoet etkin. Her ürünün Entegrasyon ayarlarında listeleri atayın — API "
 "anahtarı gerekmiyor."
@@ -6068,8 +6073,8 @@ msgid ""
 "Install and activate the MailPoet plugin to sync customers to lists. No API "
 "key is required."
 msgstr ""
-"Müşterileri listelere senkronize etmek için MailPoet eklentisini yükleyin "
-"ve etkinleştirin. API anahtarı gerekmiyor."
+"Müşterileri listelere senkronize etmek için MailPoet eklentisini yükleyin ve "
+"etkinleştirin. API anahtarı gerekmiyor."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:183, fuzzy
 msgid "Meta Pixel ID"
@@ -6107,9 +6112,7 @@ msgstr "Mevcut bir Meta Pixel kurulumuna bir AddPaymentInfo etkinliği gönderir
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:219
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:230
 msgid "Requires a Meta Pixel ID above or an existing Meta Pixel installation."
-msgstr ""
-"Yukarıda bir Meta Pixel ID'si veya mevcut bir Meta Pixel kurulumu "
-"gerektirir."
+msgstr "Yukarıda bir Meta Pixel ID'si veya mevcut bir Meta Pixel kurulumu gerektirir."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:214
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:238
@@ -6128,8 +6131,8 @@ msgstr "Potansiyel Müşteri Yakalandı"
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:229
 msgid "Sends a Lead event when a two-step checkout captures customer details."
 msgstr ""
-"İki aşamalı ödeme işlemi müşteri bilgilerini yakaladığında bir Lead "
-"etkinliği gönderir."
+"İki aşamalı ödeme işlemi müşteri bilgilerini yakaladığında bir Lead etkinliği "
+"gönderir."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:242
 msgid ""
@@ -6142,19 +6145,17 @@ msgstr ""
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:243
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:254
 msgid ""
-"Requires Google Analytics, Google Tag Manager, or another plugin/theme to "
-"load ga, gtag, or dataLayer on the checkout page."
+"Requires Google Analytics, Google Tag Manager, or another plugin/theme to load "
+"ga, gtag, or dataLayer on the checkout page."
 msgstr ""
 "Ödeme sayfasında ga, gtag veya dataLayer yüklemek için Google Analytics, "
 "Google Tag Manager veya başka bir eklenti/tema gereklidir."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:253
-msgid ""
-"Sends a generate_lead event when a two-step checkout captures customer "
-"details."
+msgid "Sends a generate_lead event when a two-step checkout captures customer details."
 msgstr ""
-"İki aşamalı ödeme işlemi müşteri bilgilerini yakaladığında bir "
-"generate_lead etkinliği gönderir."
+"İki aşamalı ödeme işlemi müşteri bilgilerini yakaladığında bir generate_lead "
+"etkinliği gönderir."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:260
 msgid "Type"
@@ -6162,8 +6163,8 @@ msgstr "Tür"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:265
 msgid ""
-"Choose the event format that matches the analytics script already installed "
-"on this site."
+"Choose the event format that matches the analytics script already installed on "
+"this site."
 msgstr "Bu sitede zaten kurulu olan analiz scriptine uyan etkinlik formatını seçin."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:267, fuzzy
@@ -6191,8 +6192,8 @@ msgstr "Gelişmiş E-Ticaret (UA) ile DataLayer"
 #, php-format
 msgid "If you like %1$s, please leave us a %2$s rating. Thank you!"
 msgstr ""
-"Eğer %1$s'yi seviyorsanız, lütfen bize %2$s derecelendirmesi bırakın. "
-"Teşekkür ederiz!"
+"Eğer %1$s'yi seviyorsanız, lütfen bize %2$s derecelendirmesi bırakın. Teşekkür "
+"ederiz!"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:94
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:95
@@ -6227,42 +6228,44 @@ msgid "Tags"
 msgstr "Etiketler"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:289
+#: admin/welcome/shell.php:55
 #. translators: %s: plugin title.
+#. translators: %s: plugin name.
 #, php-format
 msgid "Welcome to %s"
 msgstr "%s'ye Hoş Geldiniz"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:290
 msgid ""
-"To get started, head over to the settings page to connect your Stripe "
-"account and select your currency. Once that's done, you'll be ready to "
-"create your first product!"
+"To get started, head over to the settings page to connect your Stripe account "
+"and select your currency. Once that's done, you'll be ready to create your "
+"first product!"
 msgstr ""
 "Başlamak için, Stripe hesabınızı bağlamak ve para biriminizi seçmek için "
-"ayarlar sayfasına gidin. Bunu yaptıktan sonra, ilk ürününüzü oluşturmak "
-"için hazır olacaksınız!"
+"ayarlar sayfasına gidin. Bunu yaptıktan sonra, ilk ürününüzü oluşturmak için "
+"hazır olacaksınız!"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:294
 msgid "Get Started!"
 msgstr "Başlayın!"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:65
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:71
 msgid "Tax Options"
 msgstr "Vergi Seçenekleri"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:85
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:91
 msgid "Invoice Options"
 msgstr "Fatura Seçenekleri"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:117
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:123
 msgid "Import Stripe subscriptions"
 msgstr "Stripe aboneliklerini içe aktar"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:124
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:130
 msgid "Import a Stripe payment"
 msgstr "Bir Stripe ödemesini içe aktar"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:131
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:137
 msgid "Stripe fees"
 msgstr "Stripe ücretleri"
 
@@ -6362,6 +6365,43 @@ msgstr "Square Eklentisi etkinleştirilemedi."
 msgid "Square Addon deactivation failed."
 msgstr "Square Eklentisi devre dışı bırakılamadı."
 
+#: admin/templates/extensions-list.php:14
+msgid ""
+"Run referral, influencer, and affiliate programs effortlessly. Recruit "
+"partners, customize commission plans, and automate payouts. The trusted plugin "
+"to expand reach, boost sales, grow your brand, and maximize ROI."
+msgstr ""
+"Yönlendirme, influencer ve satış ortaklığı programlarını zahmetsizce yürütün. "
+"İş ortakları bulun, komisyon planlarını özelleştirin ve ödemeleri "
+"otomatikleştirin. Erişiminizi genişletmek, satışları artırmak, markanızı "
+"büyütmek ve yatırım getirinizi en üst düzeye çıkarmak için güvenilir eklenti."
+
+#: admin/templates/extensions-list.php:23
+msgid ""
+"Offer global and local payment methods and get onboarded in minutes, with "
+"support in your language."
+msgstr ""
+"Global ve yerel ödeme yöntemleri sunun, dilinizde destek alarak birkaç dakika "
+"içinde sisteme katılın."
+
+#: admin/templates/extensions-list.php:32
+msgid ""
+"Accept payments in your PublishPress Cart store with Razorpay. Integration and "
+"online onboarding included."
+msgstr ""
+"Razorpay ile PublishPress Cart mağazanızda ödeme kabul edin. Entegrasyon ve "
+"çevrimiçi kayıt dahildir."
+
+#: admin/templates/extensions-list.php:41
+msgid ""
+"Accepting payments is easy with Square. Clear rates, fast deposits (1-2 "
+"business days). Sell online and in person, and sync all payments, items and "
+"inventory."
+msgstr ""
+"Square ile ödeme kabul etmek kolaydır. Şeffaf ücretler, hızlı para yatırma "
+"(1-2 iş günü). Çevrimiçi ve yüz yüze satış yapın; tüm ödemeleri, ürünleri ve "
+"envanteri senkronize edin."
+
 #: admin/templates/order-admin-save-post-ppcart-order.php:111
 #. translators: %1$s is replaced with "string"
 #, php-format
@@ -6445,7 +6485,9 @@ msgid "Encryption updated"
 msgstr "Şifreleme güncellendi"
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:73
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:203
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:189
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:223
 msgid "Continue"
 msgstr "Devam et"
 
@@ -6514,9 +6556,7 @@ msgstr "Önizleme oluşturuluyor..."
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:133
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:169
 msgid "Email preview could not be generated. Please refresh the page and try again."
-msgstr ""
-"E-posta önizlemesi oluşturulamadı. Lütfen sayfayı yenileyin ve tekrar "
-"deneyin."
+msgstr "E-posta önizlemesi oluşturulamadı. Lütfen sayfayı yenileyin ve tekrar deneyin."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:135
 msgid "Close Preview"
@@ -6542,11 +6582,11 @@ msgstr ""
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:141
 msgid ""
-"Scan stored credentials and encrypt any plaintext values? Take a backup "
-"first and run this during a maintenance window."
+"Scan stored credentials and encrypt any plaintext values? Take a backup first "
+"and run this during a maintenance window."
 msgstr ""
-"Saklanan kimlikleri tarayıp düz metin değerlerini şifrele? Önce bir yedek "
-"alın ve bunu bakım penceresinde çalıştırın."
+"Saklanan kimlikleri tarayıp düz metin değerlerini şifrele? Önce bir yedek alın "
+"ve bunu bakım penceresinde çalıştırın."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:152
 msgid "Uploading file…"
@@ -6648,14 +6688,13 @@ msgstr "Mailchimp etiket senkronizasyon hatası: %s"
 #: public/controllers/checkout/traits/templates/checkout-validation-check-purchase-limit.php:16
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:14
 #: public/controllers/order/traits/templates/order-cart-ppcart-update-cart-amount.php:13
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:34
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:109
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:32
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:111
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:35
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:43
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:48
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:64
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:11
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:36
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:59
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:73
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:22
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:19
 #: public/controllers/payment/traits/trait-ppcart-public-payment-intent.php:30
@@ -6685,13 +6724,13 @@ msgstr "%s entegrasyon hatası."
 msgid ""
 "Unable to connect to the integration(s) listed below. Go to the %1$s <a "
 "href=\"%2$s\" rel=\"noreferrer noopener\" "
-"data-testid=\"ppcart-admin-notice-integration-settings\">settings page</a> "
-"to check your integration settings.</p>"
+"data-testid=\"ppcart-admin-notice-integration-settings\">settings page</a> to "
+"check your integration settings.</p>"
 msgstr ""
-"Aşağıda listelenen entegrasyon(lar)a bağlanılamadı. Entegrasyon "
-"ayarlarınızı kontrol etmek için %1$s <a href=\"%2$s\" rel=\"noreferrer "
-"noopener\" data-testid=\"ppcart-admin-notice-integration-settings\">ayarlar "
-"sayfasına</a> gidin.</p>"
+"Aşağıda listelenen entegrasyon(lar)a bağlanılamadı. Entegrasyon ayarlarınızı "
+"kontrol etmek için %1$s <a href=\"%2$s\" rel=\"noreferrer noopener\" "
+"data-testid=\"ppcart-admin-notice-integration-settings\">ayarlar sayfasına</a> "
+"gidin.</p>"
 
 #: admin/traits/templates/notices-admin-notices.php:70
 msgid ""
@@ -6716,8 +6755,8 @@ msgid ""
 "Use a connected account ID that starts with acct_. Values like ca_ are not "
 "valid destinations."
 msgstr ""
-"acct_ ile başlayan bir bağlı hesap kimliği kullanın. ca_ gibi değerler "
-"geçerli hedefler değildir."
+"acct_ ile başlayan bir bağlı hesap kimliği kullanın. ca_ gibi değerler geçerli "
+"hedefler değildir."
 
 #: admin/traits/templates/notices-admin-notices.php:78
 #: admin/traits/templates/notices-admin-notices.php:82
@@ -6734,12 +6773,12 @@ msgstr ""
 
 #: admin/traits/templates/notices-admin-notices.php:83
 msgid ""
-"Stripe is using legacy credentials that are not stored as direct Stripe "
-"keys. Use Connect with Stripe before removing payment decryptor support."
+"Stripe is using legacy credentials that are not stored as direct Stripe keys. "
+"Use Connect with Stripe before removing payment decryptor support."
 msgstr ""
-"Stripe, doğrudan Stripe anahtarları olarak saklanmayan eski kimlik "
-"bilgilerini kullanıyor. Ödeme şifre çözücü desteğini kaldırmadan önce "
-"Stripe ile Bağlan'ı kullanın."
+"Stripe, doğrudan Stripe anahtarları olarak saklanmayan eski kimlik bilgilerini "
+"kullanıyor. Ödeme şifre çözücü desteğini kaldırmadan önce Stripe ile Bağlan'ı "
+"kullanın."
 
 #: admin/traits/templates/notices-admin-notices.php:86
 msgid "Stripe secret key is missing for the active API mode."
@@ -6765,8 +6804,8 @@ msgstr "Stripe Bağlantı durumu dikkat gerektiriyor."
 #. translators: 1: charges enabled status, 2: payouts enabled status, 3: currently due count, 4: past due count.
 #, php-format
 msgid ""
-"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, "
-"past_due: %4$d."
+"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, past_due: "
+"%4$d."
 msgstr ""
 "ücretler_etkin: %1$s, ödemeler_etkin: %2$s, şu_an_tahsil_edilecek: %3$d, "
 "geçmiş_tahsil: %4$d."
@@ -6831,13 +6870,13 @@ msgstr "Sipariş #%2$d'den %1$s'nizi kaldırırken bir sorun oluştu."
 
 #: admin/traits/trait-ppcart-admin-privacy.php:193
 msgid ""
-"<p class=\"privacy-policy-tutorial\">This sample language includes the "
-"basics around what personal data your PublishPress Cart installation may be "
-"collecting, storing and sharing, as well as who may have access to that "
-"data. Depending on what settings are enabled and which additional plugins "
-"are used, the specific information shared by your site will vary. We "
-"recommend consulting with a lawyer when deciding what information to "
-"disclose on your privacy policy.</p>\n"
+"<p class=\"privacy-policy-tutorial\">This sample language includes the basics "
+"around what personal data your PublishPress Cart installation may be "
+"collecting, storing and sharing, as well as who may have access to that data. "
+"Depending on what settings are enabled and which additional plugins are used, "
+"the specific information shared by your site will vary. We recommend "
+"consulting with a lawyer when deciding what information to disclose on your "
+"privacy policy.</p>\n"
 "<h2>What we collect and store</h2>\n"
 "<p>We collect information about you during the checkout process as well as "
 "some basic activities such as the dates you make purchases, or cancel your "
@@ -6846,16 +6885,15 @@ msgid ""
 "<ul>\n"
 "   <li>— Products you’ve viewed:  we’ll use this to, for example, send you "
 "reminders about products you’ve recently viewed</li>\n"
-"   <li>— IP address: we’ll use this for purposes like tracking which "
-"products you've purchased and what discounts you’re eligible for</li>\n"
-"   <li>— Name, email and physical address: we’ll ask you to enter this so "
-"we can communicate with you about your order and deliver your order to "
-"you!</li>\n"
+"   <li>— IP address: we’ll use this for purposes like tracking which products "
+"you've purchased and what discounts you’re eligible for</li>\n"
+"   <li>— Name, email and physical address: we’ll ask you to enter this so we "
+"can communicate with you about your order and deliver your order to you!</li>\n"
 "</ul>\n"
-"<p>When you purchase from us, we’ll ask you to provide information "
-"including your name, billing/shipping address, email address, phone number, "
-"credit card/payment details and optional account information like username "
-"and password. We’ll use this information for purposes, such as, to:</p>\n"
+"<p>When you purchase from us, we’ll ask you to provide information including "
+"your name, billing/shipping address, email address, phone number, credit "
+"card/payment details and optional account information like username and "
+"password. We’ll use this information for purposes, such as, to:</p>\n"
 "<ul>\n"
 "   <li>— Send you information about your account and order</li>\n"
 "   <li>— Respond to your requests, including refunds and complaints</li>\n"
@@ -6864,20 +6902,19 @@ msgid ""
 "   <li>— Improve our store offerings</li>\n"
 "   <li>— Send you marketing messages, if you choose to receive them</li>\n"
 "</ul>\n"
-"<p>If you create an account, we will store your name, address, email and "
-"phone number, which will be used to populate the checkout for future "
-"orders.</p>\n"
+"<p>If you create an account, we will store your name, address, email and phone "
+"number, which will be used to populate the checkout for future orders.</p>\n"
 "<p>We generally store information about you for as long as we need the "
-"information for the purposes for which we collect and use it, and we are "
-"not legally required to continue to keep it. For example, we will store "
-"order information for XXX years for tax and accounting purposes. This "
-"includes your name, email address and billing/shipping address.</p>\n"
+"information for the purposes for which we collect and use it, and we are not "
+"legally required to continue to keep it. For example, we will store order "
+"information for XXX years for tax and accounting purposes. This includes your "
+"name, email address and billing/shipping address.</p>\n"
 "<h2>Who on our team has access</h2>\n"
 "<p>Members of our team have access to the information you provide us. For "
 "example, site Owner/Administrators can access:</p>\n"
 "<ul>\n"
-"   <li>— Order information like what was purchased, subscription "
-"information, payment dates and amounts, and</li>\n"
+"   <li>— Order information like what was purchased, subscription information, "
+"payment dates and amounts, and</li>\n"
 "   <li>— Customer information like your name, username / email address, and "
 "address information.</li>\n"
 "</ul>\n"
@@ -6885,58 +6922,53 @@ msgid ""
 "process refunds and support you.</p>\n"
 "<h2>What we share with others</h2>\n"
 "<p><em>\n"
-"  In this section you should list who you’re sharing data with, and for "
-"what purpose. This could include, but may not be limited to, "
-"analytics/reporting tools, marketing services (such as email services like "
-"MailChimp, ActiveCampaign or Kit), payment gateways, and third party "
-"embeds.\n"
+"  In this section you should list who you’re sharing data with, and for what "
+"purpose. This could include, but may not be limited to, analytics/reporting "
+"tools, marketing services (such as email services like MailChimp, "
+"ActiveCampaign or Kit), payment gateways, and third party embeds.\n"
 "</em></p>\n"
 "<p><em>\n"
-"We share information with third parties who help us provide additional "
-"contact services to you; for example – [enter your third party platforms "
-"such as Analytics, Email Marketing, or any others and short description of "
-"their purpose. If you have a DPA from that service, this would be a good "
-"place to include that also.]\n"
+"We share information with third parties who help us provide additional contact "
+"services to you; for example – [enter your third party platforms such as "
+"Analytics, Email Marketing, or any others and short description of their "
+"purpose. If you have a DPA from that service, this would be a good place to "
+"include that also.]\n"
 "</em></p>\n"
 "<h3>Payments</h3>\n"
-"<p class=\"privacy-policy-tutorial\">In this subsection you should list "
-"which third party payment processors you’re using to take payments on your "
-"store since these may handle customer data. We’ve included Stripe as an "
-"example, but you should remove this if you’re not using Stripe.</p>\n"
-"<p>We accept payments through Stripe. When processing payments, some of "
-"your data will be passed to Stripe, including information required to "
-"process or support the payment, such as the purchase total and billing "
-"information.</p>\n"
+"<p class=\"privacy-policy-tutorial\">In this subsection you should list which "
+"third party payment processors you’re using to take payments on your store "
+"since these may handle customer data. We’ve included Stripe as an example, but "
+"you should remove this if you’re not using Stripe.</p>\n"
+"<p>We accept payments through Stripe. When processing payments, some of your "
+"data will be passed to Stripe, including information required to process or "
+"support the payment, such as the purchase total and billing information.</p>\n"
 "<p>Please see the <a href=\"https://stripe.com/privacy\">Stripe Privacy "
 "Policy</a> for more details.</p>"
 msgstr ""
 "<p class=\"privacy-policy-tutorial\">Bu örnek dil, PublishPress Cart "
-"kurulumunuzun topladığı, sakladığı ve paylaştığı kişisel verilerin "
-"temellerini içermektedir, ayrıca bu verilere kimin erişebileceği hakkında "
-"bilgi vermektedir. Hangi ayarların etkinleştirildiğine ve hangi ek "
-"eklentilerin kullanıldığına bağlı olarak, siteniz tarafından paylaşılan "
-"belirli bilgiler değişiklik gösterecektir. Gizlilik politikanızda hangi "
-"bilgileri ifşa edeceğinize karar verirken bir avukata danışmanızı "
-"öneririz.</p>\r\n"
+"kurulumunuzun topladığı, sakladığı ve paylaştığı kişisel verilerin temellerini "
+"içermektedir, ayrıca bu verilere kimin erişebileceği hakkında bilgi "
+"vermektedir. Hangi ayarların etkinleştirildiğine ve hangi ek eklentilerin "
+"kullanıldığına bağlı olarak, siteniz tarafından paylaşılan belirli bilgiler "
+"değişiklik gösterecektir. Gizlilik politikanızda hangi bilgileri ifşa "
+"edeceğinize karar verirken bir avukata danışmanızı öneririz.</p>\r\n"
 "<h2>Neleri topluyor ve saklıyoruz</h2>\r\n"
-"<p>Ödeme sürecinde ve bazı temel etkinlikler sırasında, satın alma "
-"tarihleri gibi bilgiler topluyoruz veya bize aboneliklerinizi iptal "
-"ettiğinizde.</p>\r\n"
+"<p>Ödeme sürecinde ve bazı temel etkinlikler sırasında, satın alma tarihleri "
+"gibi bilgiler topluyoruz veya bize aboneliklerinizi iptal ettiğinizde.</p>\r\n"
 "<p>Sitemizi ziyaret ederken, şunları takip edeceğiz:</p>\r\n"
 "<ul>\r\n"
 "   <li>— Gördüğünüz ürünler: bunu, örneğin, son zamanlarda görüntülediğiniz "
 "ürünler hakkında size hatırlatmalar göndermek için kullanacağız</li>\r\n"
-"   <li>— IP adresi: bunu, hangi ürünleri satın aldığınızı ve hangi "
-"indirimlere uygun olduğunuzu takip etmek gibi amaçlarla kullanacağız</li>\r\n"
+"   <li>— IP adresi: bunu, hangi ürünleri satın aldığınızı ve hangi indirimlere "
+"uygun olduğunuzu takip etmek gibi amaçlarla kullanacağız</li>\r\n"
 "   <li>— İsim, e-posta ve fiziksel adres: siparişiniz hakkında sizinle "
 "iletişim kurabilmemiz ve siparişinizi size ulaştırabilmemiz için bunu "
 "girmenizi isteyeceğiz!</li>\r\n"
 "</ul>\r\n"
 "<p>Bizden satın aldığınızda, adınız, fatura/teslimat adresiniz, e-posta "
-"adresiniz, telefon numaranız, kredi kartı/ödeme bilgileri ve kullanıcı adı "
-"ve şifre gibi isteğe bağlı hesap bilgileri de dahil olmak üzere bilgi "
-"sağlamanızı isteyeceğiz. Bu bilgileri, örneğin şunlar için "
-"kullanacağız:</p>\r\n"
+"adresiniz, telefon numaranız, kredi kartı/ödeme bilgileri ve kullanıcı adı ve "
+"şifre gibi isteğe bağlı hesap bilgileri de dahil olmak üzere bilgi sağlamanızı "
+"isteyeceğiz. Bu bilgileri, örneğin şunlar için kullanacağız:</p>\r\n"
 "<ul>\r\n"
 "   <li>— Hesabınız ve siparişinizle ilgili bilgi göndermek</li>\r\n"
 "   <li>— İade ve şikayetler de dahil olmak üzere taleplerinize cevap "
@@ -6951,34 +6983,33 @@ msgstr ""
 "sayfasını doldurmakta kullanılacaktır.</p>\r\n"
 "<p>Genellikle, bilgilerinizi toplama ve kullanma amaçları için ihtiyaç "
 "duyduğumuz süre boyunca saklarız ve bunu devam ettirmek için yasal olarak "
-"zorunlu değiliz. Örneğin, vergi ve muhasebe amaçları için sipariş "
-"bilgilerini XXX yıl boyunca saklayacağız. Bu bilgiler adınızı, e-posta "
-"adresinizi ve fatura/teslimat adresinizi içerir.</p>\r\n"
+"zorunlu değiliz. Örneğin, vergi ve muhasebe amaçları için sipariş bilgilerini "
+"XXX yıl boyunca saklayacağız. Bu bilgiler adınızı, e-posta adresinizi ve "
+"fatura/teslimat adresinizi içerir.</p>\r\n"
 "<h2>Ekibimizden kimin erişimi var</h2>\r\n"
 "<p>Ekibimizin üyeleri, bize sağladığınız bilgilere erişim hakkına sahiptir. "
 "Örneğin, site sahibi/yönetici erişebilir:</p>\r\n"
 "<ul>\r\n"
 "   <li>— Satın alınan ürünler, abonelik bilgileri, ödeme tarihleri ve "
 "miktarları gibi sipariş bilgilerine ve</li>\r\n"
-"   <li>— Adınız, kullanıcı adınız/e-posta adresiniz ve adres bilgileriniz "
-"gibi müşteri bilgilerine.</li>\r\n"
+"   <li>— Adınız, kullanıcı adınız/e-posta adresiniz ve adres bilgileriniz gibi "
+"müşteri bilgilerine.</li>\r\n"
 "</ul>\r\n"
-"<p>Ekibimiz bu bilgilere siparişleri yerine getirmek, iadeleri işlemek ve "
-"size destek sağlamak amacıyla erişim sağlar.</p>\r\n"
+"<p>Ekibimiz bu bilgilere siparişleri yerine getirmek, iadeleri işlemek ve size "
+"destek sağlamak amacıyla erişim sağlar.</p>\r\n"
 "<h2>Başka insanlarla neleri paylaşıyoruz</h2>\r\n"
 "<p><em>\r\n"
 "  Bu bölümde, verileri kiminle paylaştığınızı ve ne amaçla paylaştığınızı "
-"listelemelisiniz. Bu, ancak bunlarla sınırlı olmamak üzere, "
-"analiz/raporlama araçları, pazarlama hizmetleri (MailChimp, ActiveCampaign "
-"veya Kit gibi e-posta hizmetleri), ödeme geçitleri ve üçüncü taraf "
-"yerleştirmeleri içerebilir.\r\n"
+"listelemelisiniz. Bu, ancak bunlarla sınırlı olmamak üzere, analiz/raporlama "
+"araçları, pazarlama hizmetleri (MailChimp, ActiveCampaign veya Kit gibi "
+"e-posta hizmetleri), ödeme geçitleri ve üçüncü taraf yerleştirmeleri "
+"içerebilir.\r\n"
 "</em></p>\r\n"
 "<p><em>\r\n"
 "Verileri size ek iletişim hizmetleri sağlamak için yardımcı olan üçüncü "
-"taraflarla paylaşıyoruz; örneğin – [Analiz, E-posta Pazarlama veya "
-"diğerleri gibi üçüncü taraf platformlarınızı ve amaçlarının kısa bir "
-"tanımını girin. Eğer bu hizmetten bir DPA'nız varsa, bunu da eklemek iyi "
-"bir yer olacaktır.]\r\n"
+"taraflarla paylaşıyoruz; örneğin – [Analiz, E-posta Pazarlama veya diğerleri "
+"gibi üçüncü taraf platformlarınızı ve amaçlarının kısa bir tanımını girin. "
+"Eğer bu hizmetten bir DPA'nız varsa, bunu da eklemek iyi bir yer olacaktır.]\r\n"
 "</em></p>\r\n"
 "<h3>Ödemeler</h3>\r\n"
 "<p class=\"privacy-policy-tutorial\">Bu alt bölümde, mağazanızda ödemeleri "
@@ -6990,8 +7021,8 @@ msgstr ""
 "işlemek veya desteklemek için gerekli bilgiler dahil olmak üzere Stripe'a "
 "iletilecektir.</p>\r\n"
 "<p>Daha fazla ayrıntı için lütfen <a "
-"href=\"https://stripe.com/privacy\">Stripe Gizlilik Politikasını</a> "
-"kontrol edin.</p></source>\n"
+"href=\"https://stripe.com/privacy\">Stripe Gizlilik Politikasını</a> kontrol "
+"edin.</p></source>\n"
 "<t i=\"3\">Kapıda Ödeme"
 
 #: admin/traits/trait-ppcart-admin-product-duplicate.php:51
@@ -7031,6 +7062,166 @@ msgstr "Ürün kopyalandı. Yeni ürün ID'si: %d."
 #: public/templates/functions/payment-address.php:321
 msgid "Address Line 2"
 msgstr "Adres Satırı 2"
+
+#: admin/welcome/class-ppcart-welcome-pages.php:10
+msgid "Customers browse your products."
+msgstr "Müşteriler ürünlerinize göz atar."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:11
+msgid "Customers review what they selected."
+msgstr "Müşteriler seçtiklerini inceler."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:12
+msgid "Customers enter their details and pay."
+msgstr "Müşteriler bilgilerini girer ve ödeme yapar."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:13
+msgid "Customers find their orders and downloads."
+msgstr "Müşteriler siparişlerini ve indirmelerini bulur."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:14
+msgid "Customers see this page after they pay."
+msgstr "Müşteriler ödeme yaptıktan sonra bu sayfayı görür."
+
+#: admin/welcome/class-ppcart-welcome-steps.php:12
+#: admin/welcome/store.php:12
+msgid "Store name"
+msgstr "Mağaza adı"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:17
+msgid "Save and continue"
+msgstr "Kaydet ve devam et"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+msgid "Create pages"
+msgstr "Sayfalar oluştur"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:28
+msgid "Finish"
+msgstr "Bitir"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:41
+msgid "Enter a store name to continue."
+msgstr "Devam etmek için bir mağaza adı girin."
+
+#: admin/welcome/finish.php:7
+msgid "Set up payments"
+msgstr "Ödemeleri ayarla"
+
+#: admin/welcome/finish.php:7
+msgid "Choose how customers pay at checkout."
+msgstr "Müşterilerin ödeme işleminde nasıl ödeme yapacağını seçin."
+
+#: admin/welcome/finish.php:8
+msgid "Getting started guide"
+msgstr "Başlarken kılavuzu"
+
+#: admin/welcome/finish.php:8
+msgid "Learn how to publish and share a checkout page."
+msgstr "Bir ödeme sayfasını nasıl yayınlayacağınızı ve paylaşacağınızı öğrenin."
+
+#: admin/welcome/finish.php:9
+msgid "Dashboard"
+msgstr "dashboard"
+
+#: admin/welcome/finish.php:9
+msgid "See your orders and sales."
+msgstr "Siparişlerinizi ve satışlarınızı görün."
+
+#: admin/welcome/finish.php:12
+msgid "Your store is ready."
+msgstr "Mağazanız hazır."
+
+#: admin/welcome/finish.php:13
+msgid ""
+"Add a product and set its price. Then share its checkout page with your "
+"customers."
+msgstr ""
+"Bir ürün ekleyin ve fiyatını belirleyin. Ardından ödeme sayfasını "
+"müşterilerinizle paylaşın."
+
+#: admin/welcome/finish.php:14
+msgid "Create your first product"
+msgstr "İlk ürününüzü oluşturun"
+
+#: admin/welcome/finish.php:15
+msgid "Next steps"
+msgstr "Sonraki adımlar"
+
+#: admin/welcome/pages.php:6
+msgid "Create your store pages."
+msgstr "Mağaza sayfalarınızı oluşturun."
+
+#: admin/welcome/pages.php:7
+msgid ""
+"Customers need these pages. We keep the pages you have and create the missing "
+"ones."
+msgstr ""
+"Müşterilerin bu sayfalara ihtiyacı var. Mevcut sayfalarınızı koruyor, eksik "
+"olanları oluşturuyoruz."
+
+#: admin/welcome/pages.php:15
+msgid "Ready"
+msgstr "Hazır"
+
+#: admin/welcome/pages.php:17
+msgid "Will be created"
+msgstr "Oluşturulacak"
+
+#: admin/welcome/pages.php:22
+msgid "View page"
+msgstr "Sayfayı görüntüle"
+
+#: admin/welcome/shell.php:25
+msgid "Get Support"
+msgstr "Destek alın"
+
+#: admin/welcome/shell.php:29
+msgid "Setup steps"
+msgstr "Kurulum adımları"
+
+#: admin/welcome/shell.php:38
+msgid "(completed)"
+msgstr "(tamamlandı)"
+
+#: admin/welcome/shell.php:44
+msgid "Exit setup"
+msgstr "Kurulumdan çık"
+
+#: admin/welcome/shell.php:58
+#. translators: 1: current step number, 2: number of steps.
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "%1$d / %2$d. adım"
+
+#: admin/welcome/shell.php:69
+#: public/templates/my-account/order-detail.php:13
+#: public/templates/my-account/slm-plan-detail.php:9
+#: public/templates/my-account/subscription-detail.php:9
+msgid "Back"
+msgstr "Geri"
+
+#: admin/welcome/shell.php:72
+msgid "Skip this step"
+msgstr "Bu adımı atla"
+
+#: admin/welcome/store.php:10
+msgid "Let’s set up your store."
+msgstr "Mağazanızı kuralım."
+
+#: admin/welcome/store.php:11
+msgid ""
+"A few short steps and you are ready for your first customer. Start with your "
+"store name."
+msgstr ""
+"Birkaç kısa adımın ardından ilk müşterinizi ağırlamaya hazır olacaksınız. "
+"Mağaza adınızla başlayın."
+
+#: admin/welcome/store.php:14
+msgid "Shown on invoices and emails. You can change it later in Settings."
+msgstr ""
+"Faturalarda ve e-postalarda gösterilir. Bunu daha sonra Ayarlar'dan "
+"değiştirebilirsiniz."
 
 #: includes/schedule-event.php:28
 #: includes/scheduled-reports/report-email-template.php:25
@@ -7138,9 +7329,8 @@ msgid ""
 "Payment and integration keys are stored in plaintext by default. Enable "
 "encryption to reduce risk if your database is exposed."
 msgstr ""
-"Ödeme ve entegrasyon anahtarları varsayılan olarak düz metin olarak "
-"saklanır. Veritabanınız açığa çıkarsa riski azaltmak için şifrelemeyi "
-"etkinleştirin."
+"Ödeme ve entegrasyon anahtarları varsayılan olarak düz metin olarak saklanır. "
+"Veritabanınız açığa çıkarsa riski azaltmak için şifrelemeyi etkinleştirin."
 
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:58
 msgid "Enable encryption"
@@ -7173,11 +7363,11 @@ msgstr "Şifreleme"
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:31
 msgid ""
-"Controlled by PPCART_ENCRYPT_SECRETS in wp-config.php. The database setting "
-"is ignored."
+"Controlled by PPCART_ENCRYPT_SECRETS in wp-config.php. The database setting is "
+"ignored."
 msgstr ""
-"wp-config.php'daki PPCART_ENCRYPT_SECRETS ile kontrol edilir. Veritabanı "
-"ayarı dikkate alınmaz."
+"wp-config.php'daki PPCART_ENCRYPT_SECRETS ile kontrol edilir. Veritabanı ayarı "
+"dikkate alınmaz."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:44
 msgid "Encrypt payment and integration credentials in the database"
@@ -7204,8 +7394,8 @@ msgid ""
 "Encryption cannot run until AUTH_KEY or PPCART_SECRETS_KEY is configured in "
 "wp-config.php."
 msgstr ""
-"Şifreleme, wp-config.php'da AUTH_KEY veya PPCART_SECRETS_KEY "
-"yapılandırılana kadar çalışamaz."
+"Şifreleme, wp-config.php'da AUTH_KEY veya PPCART_SECRETS_KEY yapılandırılana "
+"kadar çalışamaz."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:83
 msgid "Stored credentials"
@@ -7230,15 +7420,15 @@ msgid ""
 "continues to read them normally."
 msgstr ""
 "Şifreleme devre dışıyken, yeni ve güncellenmiş kimlik bilgileri düz metin "
-"olarak saklanır. Mevcut şifrelenmiş değerler otomatik olarak yeniden "
-"yazılmaz; Sepet bunları normal şekilde okumaya devam eder."
+"olarak saklanır. Mevcut şifrelenmiş değerler otomatik olarak yeniden yazılmaz; "
+"Sepet bunları normal şekilde okumaya devam eder."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:99
 #. translators: %d: number of encrypted credentials.
 #, php-format
 msgid ""
-"%d credential remains encrypted in the database until you re-save it or "
-"enable encryption again."
+"%d credential remains encrypted in the database until you re-save it or enable "
+"encryption again."
 msgid_plural ""
 "%d credentials remain encrypted in the database until you re-save them or "
 "enable encryption again."
@@ -7246,6 +7436,8 @@ msgstr[0] ""
 "%d kimlik verisi veritabanında şifrelenmiş olarak kalır, tekrar kaydedene "
 "kadar veya şifrelemeyi tekrar etkinleştirene kadar."
 msgstr[1] ""
+"Kimlik bilgileri, yeniden kaydedilene veya şifreleme yeniden etkinleştirilene "
+"kadar veritabanında şifreli kalır. Sayı: %d."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:112
 msgid ""
@@ -7285,16 +7477,16 @@ msgstr "Şifrelenmiş %1$d saklanan kimlik bilgisi (%2$d atlandı, %3$d başarı
 
 #: includes/secrets/traits/templates/secrets-render-render-migration-admin-notice.php:48
 msgid ""
-"Do not change AUTH_KEY or PPCART_SECRETS_KEY without re-entering payment "
-"and integration keys in Cart settings."
+"Do not change AUTH_KEY or PPCART_SECRETS_KEY without re-entering payment and "
+"integration keys in Cart settings."
 msgstr ""
-"AUTH_KEY veya PPCART_SECRETS_KEY'i değiştirmeyin, Sepet ayarlarında ödeme "
-"ve entegrasyon anahtarlarını yeniden girmeden."
+"AUTH_KEY veya PPCART_SECRETS_KEY'i değiştirmeyin, Sepet ayarlarında ödeme ve "
+"entegrasyon anahtarlarını yeniden girmeden."
 
 #: includes/secrets/traits/templates/secrets-render-render-migration-admin-notice.php:52
 msgid ""
-"Some credentials could not be encrypted. Re-run migration from Cart → "
-"Settings → Maintenance or re-save keys manually."
+"Some credentials could not be encrypted. Re-run migration from Cart → Settings "
+"→ Maintenance or re-save keys manually."
 msgstr ""
 "Bazı kimlik bilgileri şifrelenecek şekilde yapılamadı. Sepet → Ayarlar → "
 "Bakım'dan göçü yeniden çalıştırın veya anahtarları manuel olarak yeniden "
@@ -7354,32 +7546,36 @@ msgid_plural ""
 "Encrypt stored credentials to retry."
 msgstr[0] ""
 "Şifreleme etkin ancak %d kaydedilmiş kimlik verisi hala düz metin olarak "
-"bulunmaktadır. Yeniden denemek için Kaydedilmiş kimlik verilerini "
-"Şifrele'yi kullanın."
+"bulunmaktadır. Yeniden denemek için Kaydedilmiş kimlik verilerini Şifrele'yi "
+"kullanın."
 msgstr[1] ""
+"Şifreleme etkin. Düz metin olarak saklanan kimlik bilgisi sayısı: %d. Yeniden "
+"denemek için Saklanan kimlik bilgilerini şifrele seçeneğini kullanın."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:94
 #. translators: %d: number of plaintext credentials.
 #, php-format
 msgid ""
-"You have %d stored credential in plaintext. Enabling encryption will "
-"encrypt it automatically."
+"You have %d stored credential in plaintext. Enabling encryption will encrypt "
+"it automatically."
 msgid_plural ""
-"You have %d stored credentials in plaintext. Enabling encryption will "
-"encrypt them automatically."
+"You have %d stored credentials in plaintext. Enabling encryption will encrypt "
+"them automatically."
 msgstr[0] ""
 "Sizde %d kaydedilmiş kimlik verisi düz metin olarak bulunmaktadır. "
 "Şifrelemenin etkinleştirilmesi otomatik olarak şifreleyecektir."
 msgstr[1] ""
+"Düz metin olarak saklanan kimlik bilgisi sayısı: %d. Şifreleme "
+"etkinleştirildiğinde bu bilgiler otomatik olarak şifrelenir."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:115
 msgid ""
-"Encryption is not enabled. Enable it in Cart → Settings → Maintenance or "
-"add define( 'PPCART_ENCRYPT_SECRETS', true ); to wp-config.php."
+"Encryption is not enabled. Enable it in Cart → Settings → Maintenance or add "
+"define( 'PPCART_ENCRYPT_SECRETS', true ); to wp-config.php."
 msgstr ""
 "Şifreleme etkinleştirilmemiştir. Bunu Sepet → Ayarlar → Bakım bölümünde "
-"etkinleştirin veya wp-config.php dosyasına define( "
-"'PPCART_ENCRYPT_SECRETS', true ); ekleyin."
+"etkinleştirin veya wp-config.php dosyasına define( 'PPCART_ENCRYPT_SECRETS', "
+"true ); ekleyin."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:122
 msgid "Encryption requires AUTH_KEY or PPCART_SECRETS_KEY in wp-config.php."
@@ -7389,17 +7585,17 @@ msgstr ""
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:35
 msgid "This product cannot be added to the cart."
-msgstr "Bu ürün sepete eklenemez."
+msgstr "Bu ürün sepete eklenemiyor."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:39
 msgid "This plan cannot be added to the cart."
-msgstr "Bu plan sepete eklenemez."
+msgstr "Bu plan sepete eklenemiyor."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:87
 #. translators: %s: lowest plan price.
 #, php-format
 msgid "From %s"
-msgstr "%s'dan başlayan fiyatlarla"
+msgstr "%s fiyatından başlayan"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-checkout-input.php:46
 msgid "Check the highlighted fields, then try again."
@@ -7428,31 +7624,31 @@ msgstr "Sepetiniz değişti. Sepetinizi gözden geçirip tekrar deneyin."
 #. translators: %s: product name.
 #, php-format
 msgid "%s does not have enough stock for your cart."
-msgstr "%s ürününden sepetiniz için yeterli stok yok."
+msgstr "%s, sepetiniz için yeterli stokta değil."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-rest.php:110
 msgid "Your session expired. Please try again."
 msgstr "Oturumunuzun süresi doldu. Lütfen tekrar deneyin."
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:50
 msgid "First name"
 msgstr "Ad"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
 msgid "Last name"
 msgstr "Soyadı"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Address line 2"
 msgstr "Adres satırı 2"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Postal code"
 msgstr "Posta kodu"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:65
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:64
 msgid "I agree to the terms and conditions"
-msgstr "Şartları ve koşulları kabul ediyorum"
+msgstr "Şartlar ve koşulları kabul ediyorum"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:147
 msgid "The cart could not be saved. Please try again."
@@ -7468,15 +7664,15 @@ msgstr "Sepetiniz aynı anda değişti. Lütfen tekrar deneyin."
 msgid "Order #%1$d (%2$d item)"
 msgid_plural "Order #%1$d (%2$d items)"
 msgstr[0] "Sipariş #%1$d (%2$d ürün)"
-msgstr[1] "Sipariş #%1$d (%2$d ürünler)"
+msgstr[1] "Sipariş #%1$d (%2$d ürün)"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:68
 #: public/controllers/checkout/traits/templates/checkout-upsell-ppcart-process-upsell.php:168
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:209
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:220
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:75
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:252
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:152
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:167
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:251
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:159
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:174
 msgid "This checkout could not be started. Please contact the site administrator."
 msgstr "Bu ödeme işlemi başlatılamadı. Lütfen site yöneticisiyle iletişime geçin."
 
@@ -7509,7 +7705,7 @@ msgstr "Bu miktar mevcut değil."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:110
 msgid "This cart meta key is reserved."
-msgstr "Bu sepet meta anahtarı ayrılmıştır."
+msgstr "Bu sepet meta anahtarı rezerve edilmiştir."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:211
 msgid "An item was removed from your cart because it is no longer available."
@@ -7525,7 +7721,7 @@ msgstr "Artık mevcut olmadığı için %s sepetinizden kaldırıldı."
 #. translators: 1: product name, 2: old price, 3: new price.
 #, php-format
 msgid "The price of %1$s changed from %2$s to %3$s."
-msgstr "%1$s fiyatı %2$s değerinden %3$s değerine değişti."
+msgstr "%1$s fiyatı %2$s iken %3$s olarak değişti."
 
 #: includes/shopping-cart/functions-shopping-cart.php:157
 #: public/templates/shopping-cart/shop-card.php:53
@@ -7574,7 +7770,7 @@ msgstr "Stripe aboneliği, PublishPress Cart aboneliğine bağlı değildir."
 #. translators: %d: order ID
 #, php-format
 msgid "This payment is already order #%d."
-msgstr "Bu ödeme zaten #%d numaralı sipariş."
+msgstr "Bu ödeme zaten #%d numaralı siparişe ait."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-reconciliation.php:179
 msgid "Missing renewal orders imported from Stripe by the background sync"
@@ -7586,9 +7782,7 @@ msgstr ""
 #. translators: 1: manual refund total, 2: Stripe refund IDs
 #, php-format
 msgid "Manual refund of %1$s matched to Stripe refund %2$s."
-msgstr ""
-"%1$s tutarındaki manuel geri ödeme, Stripe geri ödemesi %2$s ile "
-"eşleştirildi."
+msgstr "%1$s tutarındaki manuel geri ödeme, Stripe geri ödemesi %2$s ile eşleştirildi."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:68
 #. translators: 1: manual refund total, 2: Stripe refund IDs
@@ -7607,23 +7801,21 @@ msgid ""
 "Stripe refund %1$s (%2$s) was not recorded because the manual refund total "
 "(%3$s) is different. Check the refunds in Stripe and update this order."
 msgstr ""
-"Stripe geri ödemesi %1$s (%2$s), manuel geri ödeme toplamı (%3$s) farklı "
-"olduğu için kaydedilmedi. Stripe'daki geri ödemeleri kontrol edin ve bu "
-"siparişi güncelleyin."
+"Manuel geri ödeme toplamı (%3$s) farklı olduğu için Stripe geri ödemesi %1$s "
+"(%2$s) kaydedilmedi. Stripe'daki geri ödemeleri kontrol edip bu siparişi "
+"güncelleyin."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:121
 #. translators: 1: manual refund total, 2: Stripe refund IDs
 #, php-format
-msgid ""
-"Manual refund of %1$s removed, because Stripe refund %2$s already records "
-"it."
+msgid "Manual refund of %1$s removed, because Stripe refund %2$s already records it."
 msgstr ""
-"Stripe geri ödemesi %2$s zaten kaydettiği için %1$s tutarındaki manuel geri "
-"ödeme kaldırıldı."
+"Stripe geri ödemesi %2$s bunu zaten kaydettiği için %1$s tutarındaki manuel "
+"geri ödeme kaldırıldı."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refunds.php:206
 msgid "Payment method set to Stripe by Stripe sync."
-msgstr "Stripe senkronizasyonu ödeme yöntemini Stripe olarak ayarladı."
+msgstr "Ödeme yöntemi, Stripe senkronizasyonu tarafından Stripe olarak ayarlandı."
 
 #: includes/stripe/class-ppcart-stripe-checkout-customer.php:472
 #: public/controllers/traits/templates/subscription-create-create-subscription.php:73
@@ -7632,7 +7824,7 @@ msgstr "Bu ödeme doğrulanamadı. Lütfen sayfayı yeniden yükleyin ve tekrar 
 
 #: includes/stripe/class-ppcart-stripe-fees.php:149
 msgid "This order has no Stripe payment."
-msgstr "Bu siparişin Stripe ödemesi yok."
+msgstr "Bu siparişte Stripe ödemesi yok."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:166
 msgid "The Stripe payment has not succeeded."
@@ -7640,7 +7832,7 @@ msgstr "Stripe ödemesi başarılı olmadı."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:170
 msgid "Stripe has no balance transaction for this payment yet."
-msgstr "Stripe'da bu ödeme için henüz bakiye işlemi yok."
+msgstr "Stripe'ta bu ödeme için henüz bakiye hareketi yok."
 
 #: includes/stripe/templates/order-save.php:109
 #. translators: %s: order status.
@@ -7771,12 +7963,12 @@ msgstr "Fiyata dahil"
 msgid "accepted"
 msgstr "kabul edildi"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:290
+#: models/order/traits/trait-ppcart-order-invoices.php:329
 #: public/templates/my-account/slm-plan-detail.php:129
 msgid "Download Invoice"
 msgstr "Faturayı İndir"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:324
+#: models/order/traits/trait-ppcart-order-invoices.php:363
 msgid "Download Receipt"
 msgstr "Makbuzu İndir"
 
@@ -7787,9 +7979,7 @@ msgid "%1$s + %2$d more"
 msgstr "%1$s + %2$d ürün daha"
 
 #: models/order/traits/trait-ppcart-order-shopping-cart.php:53
-msgid ""
-"The ppcart_shopping_cart_order_loaded filter must return the order it "
-"received."
+msgid "The ppcart_shopping_cart_order_loaded filter must return the order it received."
 msgstr "ppcart_shopping_cart_order_loaded filtresi, aldığı siparişi döndürmelidir."
 
 #: models/traits/templates/subscription-storage-store.php:26
@@ -7841,12 +8031,10 @@ msgid "Enter a valid email"
 msgstr "Geçerli bir e-posta girin"
 
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:180
-msgid ""
-"There was a problem with your submission, please check your info and try "
-"again:"
+msgid "There was a problem with your submission, please check your info and try again:"
 msgstr ""
-"Gönderiminizle ilgili bir sorun oluştu, lütfen bilgilerinizi kontrol edin "
-"ve tekrar deneyin:"
+"Gönderiminizle ilgili bir sorun oluştu, lütfen bilgilerinizi kontrol edin ve "
+"tekrar deneyin:"
 
 #: public/controllers/checkout/traits/trait-ppcart-public-checkout-connect.php:110
 #: public/controllers/class-ppcart-public-hosted-checkout-controller.php:56
@@ -7856,8 +8044,8 @@ msgid ""
 "Stripe Connect is required but not configured correctly. Please contact the "
 "site administrator."
 msgstr ""
-"Stripe Connect gereklidir ancak doğru şekilde yapılandırılmamış. Lütfen "
-"site yöneticisi ile iletişime geçin."
+"Stripe Connect gereklidir ancak doğru şekilde yapılandırılmamış. Lütfen site "
+"yöneticisi ile iletişime geçin."
 
 #: public/controllers/class-ppcart-public-account-controller.php:125
 msgid "Forgot your password?"
@@ -7907,9 +8095,18 @@ msgstr "Ödenecek Tutar"
 msgid "Due Today"
 msgstr "Bugün Vade"
 
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:129
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:72
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:48
+msgid "This product is unavailable for checkout."
+msgstr "Bu ürün ödeme sırasında kullanılamaz."
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:132
 msgid "No items added"
 msgstr "Hiçbir öğe eklenmedi"
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:141
+msgid "This Stripe payment could not be matched to the checkout."
+msgstr "Bu Stripe ödemesi ödeme işlemiyle eşleştirilemedi."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:25
 msgid "Authentication required."
@@ -7930,9 +8127,7 @@ msgid "Payment processor is unavailable. Please try again later."
 msgstr "Hız limiti aşıldı. Lütfen daha sonra tekrar deneyin."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:68
-msgid ""
-"Unable to save the new card. Please check your payment details and try "
-"again."
+msgid "Unable to save the new card. Please check your payment details and try again."
 msgstr ""
 "Yeni kartı kaydedemedim. Lütfen ödeme bilgilerinizi kontrol edin ve tekrar "
 "deneyin."
@@ -7949,28 +8144,39 @@ msgstr ""
 msgid "The new card was saved, but the payment failed: "
 msgstr "Yeni kart kaydedildi, ancak ödeme başarısız oldu: "
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:201
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:187
+msgid "Waiting for your payment"
+msgstr "Ödemeniz bekleniyor"
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:188
+msgid ""
+"We received your order. It is waiting for your payment. Follow the payment "
+"instructions you received, and we will email you when the payment is confirmed."
+msgstr ""
+"Siparişinizi aldık. Ödemeniz bekleniyor. Aldığınız ödeme talimatlarını "
+"izleyin. Ödeme onaylandığında size e-posta göndereceğiz."
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
 msgid "Processing payment…"
 msgstr "Ödeme işleniyor…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:202
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:222
 msgid "Your payment is being confirmed. This page will refresh automatically…"
 msgstr "Ödemeniz onaylanıyor. Bu sayfa otomatik olarak yenilenecektir…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:218
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:238
 msgid "Payment processing"
 msgstr "Ödeme işleme"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:219
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:239
 msgid ""
-"We are still confirming your payment. You can leave this page open and "
-"refresh shortly, or check your email for a confirmation."
+"We are still confirming your payment. You can leave this page open and refresh "
+"shortly, or check your email for a confirmation."
 msgstr ""
 "Ödemenizi hâlâ onaylıyoruz. Bu sayfayı açık bırakabilirsiniz ve kısa süre "
-"içinde yenileyebilirsiniz veya bir onay için e-postanızı kontrol "
-"edebilirsiniz."
+"içinde yenileyebilirsiniz veya bir onay için e-postanızı kontrol edebilirsiniz."
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:241
 msgid "View order status"
 msgstr "Sipariş durumunu görüntüle"
 
@@ -7978,12 +8184,17 @@ msgstr "Sipariş durumunu görüntüle"
 msgid "Invalid request."
 msgstr "Geçersiz istek."
 
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:49
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:15
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:55
 msgid "Payment preparation is unavailable for this checkout."
 msgstr "Bu ödeme işlemi için ödeme hazırlığı mevcut değil."
 
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:67
+msgid "This payment plan is unavailable for checkout."
+msgstr "Bu ödeme planı ödeme sırasında kullanılamaz."
+
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:77
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:119
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:118
 msgid "There was an error, please try again."
 msgstr "Bir hata oluştu, lütfen tekrar deneyin."
 
@@ -8005,13 +8216,13 @@ msgstr "Özel eklenti"
 msgid "Hosted Checkout is not enabled."
 msgstr "Hosted Checkout etkin değil."
 
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:186
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:185
 msgid ""
 "This subscription is not ready for checkout, please contact the site "
 "administrator."
 msgstr ""
-"Bu abonelik ödeme işlemi için hazır değil, lütfen site yöneticisiyle "
-"iletişime geçin."
+"Bu abonelik ödeme işlemi için hazır değil, lütfen site yöneticisiyle iletişime "
+"geçin."
 
 #: public/controllers/traits/templates/account-shortcodes-my-account-page-shortcode.php:37
 #: public/controllers/traits/templates/account-shortcodes-my-account-page-shortcode.php:96
@@ -8023,9 +8234,10 @@ msgstr "Bu siparişe erişim izniniz yok."
 msgid "You do not have permission to access this subscription."
 msgstr "Bu aboneliğe erişim izniniz yok."
 
-#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
-msgid "My Account"
-msgstr "Hesabım"
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:106
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:136
+msgid "This plan is not ready for checkout yet. Please contact the store."
+msgstr "Bu plan henüz ödeme işlemine hazır değil. Lütfen mağazayla iletişime geçin."
 
 #: public/partials/csv-export.php:20
 #: public/partials/csv-export.php:139
@@ -8088,8 +8300,8 @@ msgstr "Yetkisiz"
 
 #: public/paypal/class-ppcart-paypal-onpage.php:182
 msgid ""
-"Your PayPal payment is being processed. You will receive a confirmation "
-"email when it completes."
+"Your PayPal payment is being processed. You will receive a confirmation email "
+"when it completes."
 msgstr "PayPal ödemeniz işleniyor. Tamamlandığında bir onay e-postası alacaksınız."
 
 #: public/paypal/class-ppcart-paypal-onpage.php:183
@@ -8146,9 +8358,7 @@ msgstr "şifrenizi sıfırlayın"
 #. translators: 1: "Log in" button, 2: "reset your password" link.
 #, php-format
 msgid "You already have an account with this email. %1$s to continue, or %2$s."
-msgstr ""
-"Bu e-posta adresiyle zaten bir hesabınız var. Devam etmek için %1$s veya "
-"%2$s."
+msgstr "Bu e-posta adresiyle zaten bir hesabınız var. Devam etmek için %1$s veya %2$s."
 
 #: public/templates/checkout/existing-account-notice.php:41
 #: public/templates/my-account/forms/login-form.php:111
@@ -8157,7 +8367,7 @@ msgstr "Şifre"
 
 #: public/templates/checkout/existing-account-notice.php:46
 msgid "Log in on the account page instead"
-msgstr "Bunun yerine hesap sayfasında giriş yapın"
+msgstr "Bunun yerine hesap sayfasından giriş yapın"
 
 #: public/templates/checkout1.php:218
 #: public/templates/checkout1.php:260
@@ -8186,16 +8396,16 @@ msgstr "Müşteri Bilgileri"
 #, php-format
 msgid ""
 "TEST MODE ENABLED: To make a test (US) purchase, use Credit Card Number "
-"\"4242424242424242\" with any CVC and a valid expiration date. <a "
-"href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\" "
+"\"4242424242424242\" with any CVC and a valid expiration date. <a href=\"%s\" "
+"target=\"_blank\" rel=\"noopener noreferrer\" "
 "data-testid=\"ppcart-checkout-stripe-test-card-link\">Find a test card for "
 "another country</a>."
 msgstr ""
 "TEST MODU ETKİN: Test (ABD) satın alımı yapmak için, \"4242424242424242\" "
-"kredi kartı numarasını herhangi bir CVC ve geçerli bir son kullanım tarihi "
-"ile kullanın. <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\" "
-"data-testid=\"ppcart-checkout-stripe-test-card-link\">Başka bir ülke için "
-"test kartı bulun</a>."
+"kredi kartı numarasını herhangi bir CVC ve geçerli bir son kullanım tarihi ile "
+"kullanın. <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\" "
+"data-testid=\"ppcart-checkout-stripe-test-card-link\">Başka bir ülke için test "
+"kartı bulun</a>."
 
 #: public/templates/functions/payment-address.php:86
 #: public/templates/shopping-cart/checkout.php:84
@@ -8204,11 +8414,11 @@ msgstr "Ödeme Bilgileri"
 
 #: public/templates/functions/payment-address.php:106
 msgid ""
-"Sorry, it seems that there are no payment methods available. Please contact "
-"us for assistance."
+"Sorry, it seems that there are no payment methods available. Please contact us "
+"for assistance."
 msgstr ""
-"Üzgünüz, görünüşe göre mevcut ödeme yöntemleri yok. Lütfen yardım için "
-"bizimle iletişime geçin."
+"Üzgünüz, görünüşe göre mevcut ödeme yöntemleri yok. Lütfen yardım için bizimle "
+"iletişime geçin."
 
 #: public/templates/functions/payment-address.php:148
 msgid "Enter VAT number"
@@ -8346,11 +8556,11 @@ msgstr "Giriş Ekranına Dön"
 
 #: public/templates/my-account/forms/login-form.php:64
 msgid ""
-"Please enter your username or email address. You will receive an email "
-"message with instructions on how to reset your password."
+"Please enter your username or email address. You will receive an email message "
+"with instructions on how to reset your password."
 msgstr ""
-"Lütfen kullanıcı adınızı veya e-posta adresinizi girin. Şifrenizi "
-"sıfırlamak için talimatların yer aldığı bir e-posta alacaksınız."
+"Lütfen kullanıcı adınızı veya e-posta adresinizi girin. Şifrenizi sıfırlamak "
+"için talimatların yer aldığı bir e-posta alacaksınız."
 
 #: public/templates/my-account/forms/login-form.php:77
 msgid "Username or Email Address"
@@ -8371,12 +8581,6 @@ msgstr "Beni Hatırla"
 #: public/templates/my-account/forms/login-form.php:113
 msgid "Log In"
 msgstr "Giriş Yap"
-
-#: public/templates/my-account/order-detail.php:13
-#: public/templates/my-account/slm-plan-detail.php:9
-#: public/templates/my-account/subscription-detail.php:9
-msgid "Back"
-msgstr "Geri"
 
 #: public/templates/my-account/order-detail.php:46
 #: public/templates/my-account/slm-plan-detail.php:158
@@ -8588,15 +8792,15 @@ msgstr "PayPal ile güvenli bir şekilde ödeme yapın."
 
 #: public/templates/shopping-cart/checkout.php:135
 msgid "Turn on JavaScript in your browser to pay for your cart."
-msgstr "Sepetiniz için ödeme yapmak üzere tarayıcınızda JavaScript'i etkinleştirin."
+msgstr "Sepetinizin ödemesini yapmak için tarayıcınızda JavaScript'i etkinleştirin."
 
 #: public/templates/shopping-cart/confirmation.php:21
 msgid ""
-"We are waiting for your payment. This page shows your order when the "
-"payment is complete."
+"We are waiting for your payment. This page shows your order when the payment "
+"is complete."
 msgstr ""
-"Ödemenizi bekliyoruz. Ödeme tamamlandığında siparişiniz bu sayfada "
-"görüntülenir."
+"Ödemenizi bekliyoruz. Ödeme tamamlandığında bu sayfada siparişiniz "
+"görüntülenecek."
 
 #: public/templates/shopping-cart/drawer.php:10
 msgid "Close cart"
@@ -8638,7 +8842,7 @@ msgstr "Önceki"
 #. translators: 1: current page number, 2: number of pages.
 #, php-format
 msgid "Page %1$d of %2$d"
-msgstr "%2$d sayfanın %1$d. sayfası"
+msgstr "%1$d / %2$d. sayfa"
 
 #: public/templates/shopping-cart/shop-pagination.php:36
 msgid "Next"
@@ -8659,7 +8863,7 @@ msgstr "Sepeti düzenle"
 
 #: public/templates/shopping-cart/summary.php:26
 msgid "The items in the cart show here."
-msgstr "Sepetteki ürünler burada görüntülenir."
+msgstr "Sepetteki ürünler burada gösterilir."
 
 #: admin/reports/templates/customer-reports-page.php:48
 #. translators: 1: start date, 2: end date.
