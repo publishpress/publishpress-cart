@@ -428,6 +428,7 @@ function ppcart_temporary_invoice_file($release = null)
     static $files = [];
     if (null !== $release) {
         if (isset($files[$release])) {
+            // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_fclose -- Closing a tmpfile resource deletes it; WP_Filesystem cannot close PHP stream handles.
             fclose($files[$release]);
             unset($files[$release]);
         }
@@ -440,14 +441,17 @@ function ppcart_temporary_invoice_file($release = null)
     $path = stream_get_meta_data($handle)['uri'];
     $resolved = realpath($path);
     $uploads = wp_upload_dir();
+    // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.MissingUnslash,WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Server filesystem path must retain exact bytes for realpath containment checks; it is never rendered.
     foreach ([ABSPATH, $uploads['basedir'], $_SERVER['DOCUMENT_ROOT'] ?? ''] as $root) {
         $root = $root ? realpath($root) : false;
         if ($root && $resolved && 0 === stripos(wp_normalize_path($resolved), trailingslashit(wp_normalize_path($root)))) {
+            // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_fclose -- Release and delete the rejected tmpfile resource.
             fclose($handle);
             return false;
         }
     }
     if (! $resolved) {
+        // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_fclose -- Release and delete the unresolved tmpfile resource.
         fclose($handle);
         return false;
     }
