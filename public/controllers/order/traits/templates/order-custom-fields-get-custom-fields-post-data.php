@@ -6,23 +6,11 @@ if (! defined('ABSPATH')) {
 
 
 $custom_fields = false;
-$post_data = ppcart_filter_input_array(
-    INPUT_POST,
-    [
-        'ppcart_custom_fields' => [
-            'filter' => FILTER_SANITIZE_FULL_SPECIAL_CHARS,
-            'flags'  => FILTER_REQUIRE_ARRAY,
-        ],
-    ]
-);
-$posted_custom_fields = ppcart_sanitize_request_group(isset($post_data['ppcart_custom_fields']) ? $post_data['ppcart_custom_fields'] : [], 'text', 'text');
+$product = ppcart_setup_product($pid);
+$persisted_fields = $product ? PPCart_Public_Order_Controller::get_custom_fields_from_post($product) : [];
 
-if (! empty($posted_custom_fields)) {
-    $custom_fields['ppcart_custom_fields'] = [];
-    foreach ($posted_custom_fields as $key => $value) {
-        $value = sanitize_text_field($value);
-        $custom_fields['ppcart_custom_fields'][$key] = $value;
-    }
+if (! empty($persisted_fields)) {
+    $custom_fields['ppcart_custom_fields'] = $persisted_fields;
     $custom_fields['ppcart_product_id'] = $pid;
 }
 return $custom_fields;
