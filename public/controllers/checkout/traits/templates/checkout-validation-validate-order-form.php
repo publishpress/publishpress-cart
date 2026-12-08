@@ -51,8 +51,10 @@ foreach ((array) ($ppcart_product->custom_fields ?? []) as $custom_field) {
 
     $field_id = $custom_field['field_id'] ?? '';
     $quantity = $posted_values['ppcart_custom_fields'][ $field_id ] ?? null;
-    if (null !== $quantity && ('' !== (string) $quantity)
-        && (filter_var($quantity, FILTER_VALIDATE_INT) === false || (int) $quantity < 0)) {
+    if (
+        null !== $quantity && ('' !== (string) $quantity)
+        && (filter_var($quantity, FILTER_VALIDATE_INT) === false || (int) $quantity < 0)
+    ) {
         $validation_errors[] = [
             'field' => 'ppcart_custom_fields[' . $field_id . ']',
             'message' => __('Enter a whole number of zero or more.', 'publishpress-cart'),
