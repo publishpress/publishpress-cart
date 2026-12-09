@@ -29,6 +29,7 @@ if (empty($atts['aria']) && ! empty($atts['description'])) {
 
 $is_page_select = ! empty($atts['page_select']);
 if ($is_page_select) {
+    $atts['defer_description'] = true;
     $page_url_base = home_url('/');
     $page_id = absint($atts['value']);
     $page_url = $page_id && isset($atts['selections'][$page_id])
@@ -54,5 +55,8 @@ if ($is_page_select) {
         <?php esc_html_e('View page', 'publishpress-cart'); ?>
     </a>
     </div>
+    <?php if (! empty($atts['description'])) : ?>
+        <p class="description ppcart-field-help" id="<?php echo esc_attr($help_id); ?>"><?php echo wp_kses_post(wp_specialchars_decode($atts['description'], ENT_QUOTES)); ?></p>
+    <?php endif; ?>
     <?php
 }
