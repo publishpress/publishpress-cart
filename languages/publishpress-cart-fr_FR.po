@@ -2,7 +2,8 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.1\n"
+"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products "
+"1.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: French "
@@ -12,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-10-14T16:18:02+00:00\n"
-"PO-Revision-Date: 2026-11-30 09:45+0000\n"
+"PO-Revision-Date: 2026-12-07 09:38+0000\n"
 "X-Generator: Weblate 2026.6.1\n"
 "X-Domain: publishpress-cart\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
@@ -38,9 +39,9 @@ msgstr ""
 "vendre des produits, programmes et services numériques."
 
 #: publishpress-cart.php:21
-#: admin/class-ppcart-welcome.php:81
 #: admin/partials/settings-page/tabs/topbar.php:9
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:115
+#: admin/welcome/shell.php:20
 #. Author of the plugin
 msgid "PublishPress"
 msgstr "PublishPress"
@@ -60,7 +61,7 @@ msgstr[1] "Annulations en attente <span class=\"count\">(%s)</span>"
 
 #: admin/class-ppcart-admin-reports.php:89
 #: admin/class-ppcart-admin-reports.php:90
-#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/ppcart-admin-page-settings.php:155
 #: admin/reports/templates/admin-reports-page.php:43
 msgid "Reports"
 msgstr "Rapports"
@@ -93,13 +94,13 @@ msgstr "Voir la base de connaissances"
 #. translators: 1: number of orders done, 2: number of orders that failed.
 #, php-format
 msgid "Fetching fees: %1$s done, %2$s failed."
-msgstr "Récupération des frais : %1$s terminées, %2$s en échec."
+msgstr "Récupération des frais : %1$s traité(s), %2$s en échec."
 
 #: admin/class-ppcart-admin-stripe-fees.php:30
 #. translators: 1: number of orders done, 2: number of orders that failed.
 #, php-format
 msgid "Finished: %1$s done, %2$s failed."
-msgstr "Terminé : %1$s terminées, %2$s en échec."
+msgstr "Terminé : %1$s traité(s), %2$s en échec."
 
 #: admin/class-ppcart-admin-stripe-fees.php:32
 msgid ""
@@ -107,9 +108,9 @@ msgid ""
 "have them yet. New orders get their fees automatically. Nothing changes in "
 "Stripe."
 msgstr ""
-"Récupérer les frais de traitement Stripe et le montant net des commandes "
-"Stripe qui ne les ont pas encore. Les nouvelles commandes reçoivent "
-"automatiquement leurs frais. Rien ne change dans Stripe."
+"Récupérez les frais de traitement Stripe et le montant net des commandes "
+"Stripe qui n’en disposent pas encore. Les frais des nouvelles commandes "
+"sont ajoutés automatiquement. Rien ne change dans Stripe."
 
 #: admin/class-ppcart-admin-stripe-fees.php:36
 msgid "Fetch fees"
@@ -117,7 +118,7 @@ msgstr "Récupérer les frais"
 
 #: admin/class-ppcart-admin-stripe-fees.php:45
 msgid "The request failed. Click the button again to continue."
-msgstr "La requête a échoué. Cliquez à nouveau sur le bouton pour continuer."
+msgstr "La requête a échoué. Cliquez de nouveau sur le bouton pour continuer."
 
 #: admin/class-ppcart-admin-stripe-fees.php:48
 #: admin/reports/templates/admin-reports-page.php:491
@@ -148,7 +149,7 @@ msgstr ""
 
 #: admin/class-ppcart-admin-stripe-import.php:37
 msgid "Stripe subscription IDs"
-msgstr "Identifiants d’abonnement Stripe"
+msgstr "Identifiants des abonnements Stripe"
 
 #: admin/class-ppcart-admin-stripe-import.php:43
 #. translators: %d: maximum number of subscriptions
@@ -174,7 +175,7 @@ msgstr "Produit"
 
 #: admin/class-ppcart-admin-stripe-import.php:52
 msgid "Find it from the Stripe price"
-msgstr "Trouvez-le à partir du tarif Stripe"
+msgstr "Le trouver à partir du tarif Stripe"
 
 #: admin/class-ppcart-admin-stripe-import.php:57
 msgid "Choose a product when no Cart product sells the subscription's Stripe price."
@@ -190,13 +191,13 @@ msgstr "Importer des abonnements"
 #: admin/class-ppcart-admin-stripe-import.php:68
 #: admin/class-ppcart-admin-stripe-import.php:263
 msgid "Enter at least one Stripe subscription ID."
-msgstr "Saisissez au moins un ID d’abonnement Stripe."
+msgstr "Saisissez au moins un identifiant d’abonnement Stripe."
 
 #: admin/class-ppcart-admin-stripe-import.php:69
 msgid "Importing. This can take a minute for subscriptions with many payments."
 msgstr ""
-"Importation en cours. Cette opération peut prendre une minute pour les "
-"abonnements avec de nombreux paiements."
+"Importation en cours. Cela peut prendre une minute pour les abonnements "
+"comportant de nombreux paiements."
 
 #: admin/class-ppcart-admin-stripe-import.php:70
 msgid "The import failed. Try again with fewer subscriptions."
@@ -207,26 +208,26 @@ msgid ""
 "Add a Stripe payment that has no invoice, such as a charge made in the "
 "Stripe Dashboard. Nothing changes in Stripe, and integrations don't run."
 msgstr ""
-"Ajoutez un paiement Stripe sans facture, par exemple un débit effectué "
-"depuis le dashboard Stripe. Aucune modification n’est apportée à Stripe et "
-"les intégrations ne sont pas exécutées."
+"Ajoutez un paiement Stripe sans facture, comme un prélèvement effectué "
+"depuis le tableau de bord Stripe. Rien ne change dans Stripe et les "
+"intégrations ne s’exécutent pas."
 
 #: admin/class-ppcart-admin-stripe-import.php:95
 msgid "Stripe payment ID"
-msgstr "ID de paiement Stripe"
+msgstr "Identifiant du paiement Stripe"
 
 #: admin/class-ppcart-admin-stripe-import.php:101
 #: admin/class-ppcart-admin-stripe-import.php:104
 msgid "Add it as"
-msgstr "Ajouter en tant que"
+msgstr "L’ajouter en tant que"
 
 #: admin/class-ppcart-admin-stripe-import.php:107
 msgid "An order of a Cart subscription"
-msgstr "Une commande d’un abonnement Cart"
+msgstr "Commande d’un abonnement Cart"
 
 #: admin/class-ppcart-admin-stripe-import.php:111
 msgid "A one-time order of a product"
-msgstr "Une commande ponctuelle d’un produit"
+msgstr "Commande ponctuelle d’un produit"
 
 #: admin/class-ppcart-admin-stripe-import.php:117
 msgid "Subscription number"
@@ -248,7 +249,7 @@ msgstr "Importer le paiement"
 #: admin/class-ppcart-admin-stripe-import.php:142
 #: admin/class-ppcart-admin-stripe-import.php:195
 msgid "Enter a Stripe payment ID."
-msgstr "Saisissez un ID de paiement Stripe."
+msgstr "Saisissez un identifiant de paiement Stripe."
 
 #: admin/class-ppcart-admin-stripe-import.php:143
 msgid "Choose a product."
@@ -275,7 +276,7 @@ msgstr "Vous n’êtes pas autorisé à importer des paiements."
 #. translators: %d: subscription ID
 #, php-format
 msgid "Imported as an order of subscription #%d."
-msgstr "Importé en tant que commande d’abonnement n°%d."
+msgstr "Importé en tant que commande de l’abonnement nº %d."
 
 #: admin/class-ppcart-admin-stripe-import.php:222
 msgid "Imported as a one-time order."
@@ -341,9 +342,9 @@ msgstr "Date"
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:207
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:48
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:216
-#: admin/partials/ppcart-admin-page-settings.php:152
+#: admin/partials/ppcart-admin-page-settings.php:153
 #: admin/partials/settings-page/sections/email-notifications.php:10
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:53
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
 #: public/partials/csv-export.php:22
 #: public/partials/csv-export.php:141
 #: public/templates/functions/plan-coupon-fields.php:584
@@ -524,68 +525,21 @@ msgstr "État"
 msgid "Active"
 msgstr "Actif"
 
-#: admin/class-ppcart-welcome.php:45
-#: admin/class-ppcart-welcome.php:91
+#: admin/class-ppcart-welcome.php:47
 msgid "Welcome to Cart"
 msgstr "Bienvenue dans le panier"
 
-#: admin/class-ppcart-welcome.php:72
-#: admin/reports/templates/admin-reports-page.php:121
-#: includes/templates/post-types-create-custom-post-type.php:12
-msgid "Products"
-msgstr "Produits"
+#: admin/class-ppcart-welcome.php:76
+msgid "Use the setup form to save this step."
+msgstr "Utilisez le formulaire de configuration pour enregistrer cette étape."
 
-#: admin/class-ppcart-welcome.php:72
-msgid "Add a digital product and set its price."
-msgstr "Ajoutez un produit numérique et définissez son prix."
+#: admin/class-ppcart-welcome.php:79
+msgid "You cannot manage store setup."
+msgstr "Vous ne pouvez pas gérer la configuration de la boutique."
 
-#: admin/class-ppcart-welcome.php:73
-msgid "Payments"
-msgstr "Paiements"
-
-#: admin/class-ppcart-welcome.php:73
-msgid "Choose how customers pay at checkout."
-msgstr "Choisissez comment les clients paient lors du passage à la caisse."
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Getting started guide"
-msgstr "Guide de démarrage"
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Learn how to publish and share a checkout page."
-msgstr "Découvrez comment publier et partager une page de passage à la caisse."
-
-#: admin/class-ppcart-welcome.php:83
-#: admin/partials/ppcart-admin-page-settings.php:24
-#: admin/partials/settings-page/tabs/shortcodes.php:37
-#: admin/settings/traits/options/shop-cart-fields.php:18
-#: public/templates/shopping-cart/mini-cart.php:17
-msgid "Cart"
-msgstr "Panier"
-
-#: admin/class-ppcart-welcome.php:86
-msgid "Get support"
-msgstr "Obtenir de l'aide"
-
-#: admin/class-ppcart-welcome.php:92
-msgid "Start selling from your WordPress site"
-msgstr "Commencez à vendre depuis votre site WordPress"
-
-#: admin/class-ppcart-welcome.php:93
-msgid ""
-"Create a product, set its price, and share its checkout page with your "
-"customers."
-msgstr ""
-"Créez un produit, définissez son prix et partagez sa page de passage à la "
-"caisse avec vos clients."
-
-#: admin/class-ppcart-welcome.php:95
-msgid "Create your first product"
-msgstr "Créer votre premier produit"
-
-#: admin/class-ppcart-welcome.php:110
-msgid "Set up your store"
-msgstr "Configurer votre magasin"
+#: admin/class-ppcart-welcome.php:85
+msgid "This setup step cannot be saved."
+msgstr "Cette étape de configuration ne peut pas être enregistrée."
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:49
 msgid "Studiocart custom tracking scripts are not available in PublishPress Cart."
@@ -774,20 +728,18 @@ msgstr[1] "%s commandes synchronisées depuis Stripe."
 #, php-format
 msgid "%s failed; see its order log for the reason."
 msgid_plural "%s failed; see their order logs for the reason."
-msgstr[0] ""
-"%s a échoué ; consultez le journal de sa commande pour en connaître la "
-"raison."
+msgstr[0] "%s a échoué ; consultez le journal de sa commande pour connaître la raison."
 msgstr[1] ""
-"%s ont échoué ; consultez les journaux de leurs commandes pour en connaître "
-"la raison."
+"%s ont échoué ; consultez les journaux de leurs commandes pour connaître la "
+"raison."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:379
 #. translators: %s: number of orders skipped.
 #, php-format
 msgid "%s skipped because it has no Stripe payment to sync from."
 msgid_plural "%s skipped because they have no Stripe payment to sync from."
-msgstr[0] "%s ignorée, car aucun paiement Stripe ne permet de la synchroniser."
-msgstr[1] "%s ignorées, car aucun paiement Stripe ne permet de les synchroniser."
+msgstr[0] "%s ignorée, car aucun paiement Stripe ne peut être synchronisé."
+msgstr[1] "%s ignorées, car aucun paiement Stripe ne peut être synchronisé."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:389
 msgid ""
@@ -795,7 +747,7 @@ msgid ""
 "to continue."
 msgstr ""
 "Chaque exécution synchronise un nombre limité de commandes. Sélectionnez "
-"les commandes restantes et relancez l’opération pour continuer."
+"les autres et relancez l’opération pour continuer."
 
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:44
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:51
@@ -962,8 +914,8 @@ msgstr "Réapprovisionner les articles remboursés"
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:168
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:169
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:87
-#: admin/partials/settings-page/sections/payment-method.php:268
-#: admin/partials/settings-page/tabs/panels.php:457
+#: admin/partials/settings-page/sections/payment-method.php:276
+#: admin/partials/settings-page/tabs/panels.php:458
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:74
 #: public/templates/my-account/subscription-detail.php:56
 #: public/templates/my-account/tabs/user-profile.php:92
@@ -1159,7 +1111,7 @@ msgstr "Adresse de facturation"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:225
 #: admin/reports/templates/customer-report/page.php:258
 #: admin/traits/trait-ppcart-admin-profile.php:28
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:56
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:55
 #: public/partials/csv-export.php:142
 #: public/templates/my-account/tabs/user-profile.php:32
 #: public/templates/my-account/tabs/user-profile.php:33
@@ -1187,7 +1139,7 @@ msgstr "Numéro de TVA"
 #: admin/controllers/order/templates/product-info-metabox.php:246
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:196
 #: admin/traits/trait-ppcart-admin-profile.php:22
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/templates/functions/payment-address.php:311
 #: public/templates/my-account/order-detail.php:35
 #: public/templates/my-account/tabs/user-profile.php:38
@@ -1208,7 +1160,7 @@ msgstr "Adresse 2"
 #: admin/partials/ppcart-admin-page-settings-tax.php:25
 #: admin/traits/templates/admin-assets-tax-rate-templates.php:39
 #: admin/traits/trait-ppcart-admin-profile.php:24
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:145
 #: public/templates/my-account/tabs/user-profile.php:48
 #: public/templates/my-account/tabs/user-profile.php:49
@@ -1218,7 +1170,7 @@ msgstr "Ville"
 #: admin/controllers/order/templates/product-info-metabox.php:258
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:208
 #: admin/traits/trait-ppcart-admin-profile.php:25
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:146
 #: public/templates/my-account/tabs/user-profile.php:53
 #: public/templates/my-account/tabs/user-profile.php:54
@@ -1239,7 +1191,7 @@ msgstr "Code postal"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:129
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:297
 #: admin/traits/trait-ppcart-admin-profile.php:27
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:148
 #: public/templates/functions/payment-address.php:300
 #: public/templates/my-account/tabs/user-profile.php:63
@@ -1276,10 +1228,10 @@ msgid "Order status"
 msgstr "État de la commande"
 
 #: admin/controllers/order/templates/product-info-metabox.php:297
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 #: public/templates/shopping-cart/summary.php:58
 msgid "Checkout"
-msgstr "Passer à la caisse"
+msgstr "Paiement"
 
 #: admin/controllers/order/templates/product-info-metabox.php:298
 msgid "Cart order"
@@ -1355,7 +1307,10 @@ msgstr "Notes de commande"
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:103
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-render.php:26
 #: admin/partials/ppcart-admin-page-settings.php:37
-#: admin/traits/trait-ppcart-admin-profile.php:32, fuzzy
+#: admin/traits/trait-ppcart-admin-profile.php:32
+#: admin/welcome/shell.php:14
+#: admin/welcome/shell.php:55, fuzzy
+#. translators: %s: plugin name.
 msgid "PublishPress Cart"
 msgstr "PublishPress Cart"
 
@@ -1367,7 +1322,7 @@ msgstr ""
 
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:126
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:164
-#: admin/settings/traits/options/core-settings.php:187
+#: admin/settings/traits/options/core-settings.php:175
 msgid "None"
 msgstr "Aucun"
 
@@ -1380,8 +1335,8 @@ msgstr "Aucune note n’a été trouvée"
 #, php-format
 msgid "Partially Refunded <span class=\"count\">(%s)</span>"
 msgid_plural "Partially Refunded <span class=\"count\">(%s)</span>"
-msgstr[0] "Partiellement remboursée <span class=\"count\">(%s)</span>"
-msgstr[1] "Partiellement remboursées <span class=\"count\">(%s)</span>"
+msgstr[0] "Remboursée partiellement <span class=\"count\">(%s)</span>"
+msgstr[1] "Remboursées partiellement <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:38
 #: public/templates/functions/plan-coupon-fields.php:525
@@ -1430,7 +1385,7 @@ msgstr "Annulation en attente"
 #. translators: %s: date the subscription ends.
 #, php-format
 msgid "Ends on %s"
-msgstr "Se termine le %s"
+msgstr "Prend fin le %s"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:141
 msgid ""
@@ -1579,12 +1534,12 @@ msgstr "L’abonnement et les factures ont bien été synchronisés."
 #: admin/controllers/templates/order-list-bulk-action-handler.php:66
 msgid "Order synced from Stripe by admin. The refund needs a check."
 msgstr ""
-"Commande synchronisée depuis Stripe par admin. Le remboursement doit être "
-"vérifié."
+"Commande synchronisée depuis Stripe par un admin. Le remboursement doit "
+"être vérifié."
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:67
 msgid "Order synced from Stripe by admin"
-msgstr "Commande synchronisée depuis Stripe par admin"
+msgstr "Commande synchronisée depuis Stripe par un admin"
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:72
 #. translators: %s: error message.
@@ -1980,7 +1935,7 @@ msgid "Message"
 msgstr "Message"
 
 #: admin/metaboxes/field-groups/message-fields.php:31
-#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:31
+#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:35
 #: public/templates/functions/checkout-core.php:389
 msgid "Thank you. We've received your order."
 msgstr "Merci. Nous avons bien reçu votre commande."
@@ -2061,12 +2016,12 @@ msgstr "Étiquette de notification"
 
 #: admin/metaboxes/field-groups/message-fields.php:158
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:30
-#: admin/settings/traits/options/core-settings.php:278
-#: admin/settings/traits/options/core-settings.php:336
-#: admin/settings/traits/options/core-settings.php:394
-#: admin/settings/traits/options/payment-fields.php:21
-#: admin/settings/traits/options/payment-fields.php:33
-#: admin/settings/traits/options/payment-fields.php:145
+#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:324
+#: admin/settings/traits/options/core-settings.php:382
+#: admin/settings/traits/options/payment-fields.php:29
+#: admin/settings/traits/options/payment-fields.php:41
+#: admin/settings/traits/options/payment-fields.php:153
 msgid "Enable"
 msgstr "Activer"
 
@@ -2115,13 +2070,13 @@ msgid "Bcc"
 msgstr "Cci"
 
 #: admin/metaboxes/field-groups/message-fields.php:266
-#: admin/settings/traits/options/core-settings.php:288
-#: admin/settings/traits/options/core-settings.php:346
-#: admin/settings/traits/options/core-settings.php:414
-#: admin/settings/traits/options/core-settings.php:457
-#: admin/settings/traits/options/core-settings.php:500
-#: admin/settings/traits/options/core-settings.php:543
-#: admin/settings/traits/options/core-settings.php:586
+#: admin/settings/traits/options/core-settings.php:276
+#: admin/settings/traits/options/core-settings.php:334
+#: admin/settings/traits/options/core-settings.php:402
+#: admin/settings/traits/options/core-settings.php:445
+#: admin/settings/traits/options/core-settings.php:488
+#: admin/settings/traits/options/core-settings.php:531
+#: admin/settings/traits/options/core-settings.php:574
 msgid "Subject"
 msgstr "Objet"
 
@@ -2235,7 +2190,7 @@ msgstr "Utiliser les réglages par défaut"
 #: admin/partials/ppcart-admin-field-repeater.php:156
 #: admin/partials/settings-page/render-helpers.php:7
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:137
 msgid "Disabled"
 msgstr "Désactivé"
@@ -2325,6 +2280,18 @@ msgstr "Afficher le prix régulier barré pendant une vente."
 msgid "Show original price"
 msgstr "Afficher le prix original"
 
+#: admin/metaboxes/field-groups/sales-payment-fields.php:17
+msgid "Stripe checkout experience"
+msgstr "Expérience de paiement Stripe"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:20
+msgid "Use store default"
+msgstr "Utiliser la valeur par défaut de la boutique"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:21
+msgid "Stripe-hosted page:"
+msgstr "Page hébergée par Stripe :"
+
 #: admin/metaboxes/field-groups/sales-plan-fields.php:10
 msgid "Hide the plan list at checkout."
 msgstr "Masquer la liste des plans lors du paiement."
@@ -2387,7 +2354,7 @@ msgid "Sale billing"
 msgstr "Facturation de vente"
 
 #: admin/metaboxes/field-groups/sales-plan-fields.php:71
-#: admin/partials/ppcart-admin-page-settings.php:157
+#: admin/partials/ppcart-admin-page-settings.php:158
 #: admin/partials/settings-page/metadata.php:116
 msgid "Advanced"
 msgstr "Avancé"
@@ -2943,7 +2910,7 @@ msgstr "Augmenter les ventes"
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:9
 #: admin/partials/ppcart-admin-page-settings.php:145
 #: admin/partials/settings-page/tabs/topbar.php:12
-#: admin/settings/traits/options/shop-cart-fields.php:9
+#: admin/settings/traits/options/shop-cart-fields.php:7
 msgid "General"
 msgstr "Général"
 
@@ -2956,23 +2923,27 @@ msgid "Availability"
 msgstr "Disponibilité"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:12
+msgid "Payments"
+msgstr "Paiements"
+
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
 #: admin/partials/settings-page/tabs/shortcodes.php:9
-#: admin/settings/traits/options/shop-cart-fields.php:30
+#: admin/settings/traits/options/shop-cart-fields.php:31
 msgid "Checkout form"
 msgstr "Formulaire de commande"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
-#: admin/settings/traits/options/shop-cart-fields.php:42, fuzzy
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/settings/traits/options/shop-cart-fields.php:43, fuzzy
 msgid "Confirmation"
 msgstr "Confirmation"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
 msgid "Emails"
 msgstr "E-mails"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
-#: admin/partials/ppcart-admin-page-settings.php:153
-#: admin/partials/settings-page/tabs/panels.php:71
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:16
+#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/settings-page/tabs/panels.php:72
 msgid "Integrations"
 msgstr "Intégrations"
 
@@ -3061,37 +3032,37 @@ msgstr ""
 "Avant qu'elle n'ouvre, après qu'elle se termine, ou lorsque le stock est "
 "épuisé."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:60
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:65
 msgid "Form fields"
 msgstr "Champs du formulaire"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:64
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:69
 msgid "Button and checkboxes"
 msgstr "Bouton et cases à cocher"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:80
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:85
 msgid "Opt-in checkbox"
 msgstr "Case à cocher d'opt-in"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:81
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:86
 msgid "Ask for consent before customers join a mailing list."
 msgstr ""
 "Demander le consentement avant que les clients rejoignent une liste de "
 "diffusion."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:87
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
 msgid "Default emails"
 msgstr "Emails par défaut"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:88
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
 msgid "Turn an email off to skip it for this product only."
 msgstr "Désactivez un email pour le sauter uniquement pour ce produit."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:97
 msgid "Custom notifications"
 msgstr "Notifications personnalisées"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:98
 msgid "Send more emails when someone buys this product."
 msgstr "Envoyez plus d'emails quand quelqu'un achète ce produit."
 
@@ -3166,7 +3137,7 @@ msgstr "Sélectionner"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:107
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:156
-#: admin/settings/traits/options/core-settings.php:253
+#: admin/settings/traits/options/core-settings.php:241
 msgid "-- Select --"
 msgstr "-- Sélectionner --"
 
@@ -3262,8 +3233,8 @@ msgid "Checkbox label"
 msgstr "Étiquette de la case à cocher"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:143
-#: admin/settings/traits/options/core-settings.php:309
-#: admin/settings/traits/options/core-settings.php:367
+#: admin/settings/traits/options/core-settings.php:297
+#: admin/settings/traits/options/core-settings.php:355
 msgid "Headline"
 msgstr "Titre"
 
@@ -3311,7 +3282,7 @@ msgstr "Afficher sur la page Boutique"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:46
 msgid "List this product on the Shop page."
-msgstr "Répertorier ce produit sur la page Boutique."
+msgstr "Afficher ce produit sur la page Boutique."
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:58
 msgid "Header background color"
@@ -3397,7 +3368,7 @@ msgstr "Frais de plateforme"
 
 #: admin/order-metaboxes/traits/templates/order-metabox-render-edit-section-before-fields.php:41
 msgid "Net after fees"
-msgstr "Montant net après frais"
+msgstr "Montant net après déduction des frais"
 
 #: admin/order-metaboxes/traits/templates/order-metabox-render-edit-section-before-fields.php:47
 msgid "Not fetched yet"
@@ -3415,10 +3386,10 @@ msgstr "Modification non enregistrées"
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:88
 #: admin/partials/settings-page/sections/email-notifications.php:121
 #: admin/partials/settings-page/sections/email-notifications.php:122
-#: admin/partials/settings-page/sections/payment-method.php:269
+#: admin/partials/settings-page/sections/payment-method.php:277
 #: admin/partials/settings-page/tabs/form-actions.php:7
 #: admin/partials/settings-page/tabs/form-actions.php:8
-#: admin/partials/settings-page/tabs/panels.php:458
+#: admin/partials/settings-page/tabs/panels.php:459
 #: admin/partials/settings-page/tabs/savebar.php:12
 msgid "Save changes"
 msgstr "Enregistrer les modifications"
@@ -3531,6 +3502,14 @@ msgstr "Exporter CSV"
 msgid "Loading&hellip;"
 msgstr "Chargement&hellip;"
 
+#: admin/partials/ppcart-admin-page-settings.php:24
+#: admin/partials/settings-page/tabs/shortcodes.php:37
+#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/welcome/shell.php:14
+#: public/templates/shopping-cart/mini-cart.php:17
+msgid "Cart"
+msgstr "Panier"
+
 #: admin/partials/ppcart-admin-page-settings.php:42
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:176
 #. translators: %s: plugin title.
@@ -3559,7 +3538,7 @@ msgid "Stripe webhook log cleared."
 msgstr "Journal de webhook Stripe effacé."
 
 #: admin/partials/ppcart-admin-page-settings.php:146
-#: admin/settings/traits/options/shop-cart-fields.php:15, fuzzy
+#: admin/welcome/class-ppcart-welcome-steps.php:20, fuzzy
 msgid "Pages"
 msgstr "Pages"
 
@@ -3571,31 +3550,35 @@ msgstr "Marque"
 msgid "Payment Methods"
 msgstr "Moyens de paiement"
 
-#: admin/partials/ppcart-admin-page-settings.php:149
+#: admin/partials/ppcart-admin-page-settings.php:149, fuzzy
+msgid "Taxes"
+msgstr "Taxes"
+
+#: admin/partials/ppcart-admin-page-settings.php:150
 msgid "Shop & Cart"
 msgstr "Boutique et panier"
 
-#: admin/partials/ppcart-admin-page-settings.php:150
+#: admin/partials/ppcart-admin-page-settings.php:151
 msgid "Invoices"
 msgstr "Factures"
 
-#: admin/partials/ppcart-admin-page-settings.php:151
+#: admin/partials/ppcart-admin-page-settings.php:152
 msgid "Downloads"
 msgstr "Téléchargements"
 
-#: admin/partials/ppcart-admin-page-settings.php:155
+#: admin/partials/ppcart-admin-page-settings.php:156
 msgid "Debug"
 msgstr "Débogage"
 
-#: admin/partials/ppcart-admin-page-settings.php:156, fuzzy
+#: admin/partials/ppcart-admin-page-settings.php:157, fuzzy
 msgid "Maintenance"
 msgstr "Maintenance"
 
-#: admin/partials/ppcart-admin-page-settings.php:158, fuzzy
+#: admin/partials/ppcart-admin-page-settings.php:159, fuzzy
 msgid "Shortcodes"
 msgstr "Shortcodes"
 
-#: admin/partials/ppcart-admin-page-settings.php:173
+#: admin/partials/ppcart-admin-page-settings.php:174
 msgid "White Label"
 msgstr "Marque blanche"
 
@@ -3608,22 +3591,23 @@ msgid "Move down"
 msgstr "Descendre"
 
 #: admin/partials/settings-page/metadata.php:9
-msgid ""
-"Turn the shopping cart on, choose its pages and set up the cart checkout "
-"form."
+msgid "Turn the shopping cart on and configure checkout and post-payment behavior."
 msgstr ""
-"Activez le panier, choisissez ses pages et configurez le formulaire de "
-"validation de commande."
+"Activez le panier et configurez le paiement ainsi que le comportement après "
+"paiement."
 
 #: admin/partials/settings-page/metadata.php:14
 msgid "Currency and pricing defaults for your store."
 msgstr "Devises et tarifs par défaut pour votre boutique."
 
 #: admin/partials/settings-page/metadata.php:19
-msgid "Choose the customer account page and policy links."
+msgid ""
+"Create or select your store pages and set your policy links. Click Save "
+"changes to assign a selected page."
 msgstr ""
-"Choisir la page du compte client/cliente et les liens vers les conditions "
-"générales."
+"Créez ou sélectionnez les pages de votre boutique et définissez les liens "
+"vers vos politiques. Cliquez sur « Enregistrer les modifications » pour "
+"attribuer une page sélectionnée."
 
 #: admin/partials/settings-page/metadata.php:24
 msgid "Set the company details and logo used across customer documents."
@@ -3700,8 +3684,8 @@ msgid ""
 "Copy a shortcode into a Shortcode block or a page builder. Replace example "
 "IDs with your own."
 msgstr ""
-"Copiez un shortcode dans un bloc Shortcode ou dans un constructeur de "
-"pages. Remplacez les ID d’exemple par les vôtres."
+"Copiez un shortcode dans un bloc Shortcode ou un constructeur de pages. "
+"Remplacez les identifiants d’exemple par les vôtres."
 
 #: admin/partials/settings-page/metadata.php:89
 msgid "Configure plugin branding, menu labels and white-label documentation links."
@@ -4113,7 +4097,7 @@ msgid "Membership"
 msgstr "Adhésion"
 
 #: admin/partials/settings-page/metadata.php:490
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:110
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:116
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:30
 msgid "Security"
 msgstr "Sécurité"
@@ -4124,7 +4108,7 @@ msgstr "Constructeurs"
 
 #: admin/partials/settings-page/metadata.php:496
 #: admin/reports/templates/admin-reports-page.php:371
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:34
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:40
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:56
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:176
 #: public/templates/functions/payment-address.php:74
@@ -4149,7 +4133,7 @@ msgid "Manage"
 msgstr "Gérer"
 
 #: admin/partials/settings-page/metadata.php:503
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:35
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:41
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:57, fuzzy
 msgid "Stripe"
 msgstr "Stripe"
@@ -4166,7 +4150,7 @@ msgstr ""
 "sécurité via Stripe."
 
 #: admin/partials/settings-page/metadata.php:511
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:36
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:42
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:58
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:173
 #: public/paypal/traits/trait-ppcart-paypal-settings.php:48
@@ -4236,7 +4220,7 @@ msgstr "Configurer cette notification automatique par e-mail."
 
 #: admin/partials/settings-page/render-helpers.php:8
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:136
 msgid "Enabled"
 msgstr "Activé"
@@ -4301,17 +4285,17 @@ msgid "Close payment method settings"
 msgstr "Fermer les réglages de moyen de paiement"
 
 #: admin/partials/settings-page/sections/payment-method.php:194
-#: admin/settings/traits/options/payment-fields.php:54, fuzzy
+#: admin/settings/traits/options/payment-fields.php:62, fuzzy
 msgid "Test"
 msgstr "Test"
 
 #: admin/partials/settings-page/sections/payment-method.php:201
 #: admin/partials/settings-page/sections/payment-method.php:230
-#: admin/settings/traits/options/payment-fields.php:55
+#: admin/settings/traits/options/payment-fields.php:63
 msgid "Live"
 msgstr "En direct"
 
-#: admin/partials/settings-page/sections/payment-method.php:274
+#: admin/partials/settings-page/sections/payment-method.php:282
 #. translators: %s is the payment method name.
 #, php-format
 msgid "Save %s"
@@ -4325,103 +4309,103 @@ msgstr "Vous ne trouvez pas l’intégration dont vous avez besoin ?"
 msgid "Request an integration."
 msgstr "Demander une intégration."
 
-#: admin/partials/settings-page/tabs/panels.php:51
+#: admin/partials/settings-page/tabs/panels.php:52
 msgid "Payment methods"
 msgstr "Moyens de paiement"
 
-#: admin/partials/settings-page/tabs/panels.php:60
 #: admin/partials/settings-page/tabs/panels.php:61
+#: admin/partials/settings-page/tabs/panels.php:62
 msgid "Search integrations"
 msgstr "Rechercher des intégrations"
 
-#: admin/partials/settings-page/tabs/panels.php:63
+#: admin/partials/settings-page/tabs/panels.php:64
 msgid "Integration categories"
 msgstr "Catégories d’intégration"
 
-#: admin/partials/settings-page/tabs/panels.php:172
+#: admin/partials/settings-page/tabs/panels.php:173
 msgid "Log file:"
 msgstr "Fichier de journal :"
 
-#: admin/partials/settings-page/tabs/panels.php:176
-#: admin/partials/settings-page/tabs/panels.php:190
+#: admin/partials/settings-page/tabs/panels.php:177
+#: admin/partials/settings-page/tabs/panels.php:191
 msgid "Size:"
 msgstr "Taille :"
 
-#: admin/partials/settings-page/tabs/panels.php:180
-#: admin/partials/settings-page/tabs/panels.php:194
+#: admin/partials/settings-page/tabs/panels.php:181
+#: admin/partials/settings-page/tabs/panels.php:195
 msgid "Last written:"
 msgstr "Dernière écriture :"
 
-#: admin/partials/settings-page/tabs/panels.php:186
+#: admin/partials/settings-page/tabs/panels.php:187
 msgid "Stripe webhook file:"
 msgstr "Fichier du webhook Stripe :"
 
-#: admin/partials/settings-page/tabs/panels.php:202
+#: admin/partials/settings-page/tabs/panels.php:203
 msgid "Debug log"
 msgstr "Journal de débogage"
 
-#: admin/partials/settings-page/tabs/panels.php:204
-#: admin/partials/settings-page/tabs/panels.php:225
+#: admin/partials/settings-page/tabs/panels.php:205
+#: admin/partials/settings-page/tabs/panels.php:226
 msgid "View log"
 msgstr "Afficher le journal"
 
-#: admin/partials/settings-page/tabs/panels.php:205
-#: admin/partials/settings-page/tabs/panels.php:226
+#: admin/partials/settings-page/tabs/panels.php:206
+#: admin/partials/settings-page/tabs/panels.php:227
 msgid "Download"
 msgstr "Télécharger"
 
-#: admin/partials/settings-page/tabs/panels.php:206
-#: admin/partials/settings-page/tabs/panels.php:227
+#: admin/partials/settings-page/tabs/panels.php:207
+#: admin/partials/settings-page/tabs/panels.php:228
 msgid "Clear log"
 msgstr "Effacer le journal"
 
-#: admin/partials/settings-page/tabs/panels.php:212
+#: admin/partials/settings-page/tabs/panels.php:213
 msgid "Showing the latest log entries."
 msgstr "Affichage des dernières entrées du journal."
 
-#: admin/partials/settings-page/tabs/panels.php:217
+#: admin/partials/settings-page/tabs/panels.php:218
 msgid "No debug log entries yet."
 msgstr "Il n’y a pas encore d’entrées dans le journal de débogage."
 
-#: admin/partials/settings-page/tabs/panels.php:223
+#: admin/partials/settings-page/tabs/panels.php:224
 msgid "Stripe webhook log"
 msgstr "Journal des webhooks Stripe"
 
-#: admin/partials/settings-page/tabs/panels.php:234
+#: admin/partials/settings-page/tabs/panels.php:235
 msgid "No Stripe webhook log entries yet."
 msgstr "Il n’y a pas encore d’entrées de journal pour les webhooks Stripe."
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Configured"
 msgstr "Configuré"
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Not configured"
 msgstr "Non configuré"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin active"
 msgstr "Extension active"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin inactive"
 msgstr "Extension inactive"
 
-#: admin/partials/settings-page/tabs/panels.php:397
+#: admin/partials/settings-page/tabs/panels.php:398
 msgid "Configure"
 msgstr "Configurer"
 
-#: admin/partials/settings-page/tabs/panels.php:422
+#: admin/partials/settings-page/tabs/panels.php:423
 msgid "Close integration settings"
 msgstr "Fermer les réglages de l’intégration"
 
-#: admin/partials/settings-page/tabs/panels.php:443
+#: admin/partials/settings-page/tabs/panels.php:444
 #. translators: %s is the integration name.
 #, php-format
 msgid "Learn more about %s"
 msgstr "En savoir plus sur %s"
 
-#: admin/partials/settings-page/tabs/panels.php:451, fuzzy
+#: admin/partials/settings-page/tabs/panels.php:452, fuzzy
 msgid "Configuration"
 msgstr "Configuration"
 
@@ -4437,21 +4421,21 @@ msgstr "Abandonner"
 #: admin/partials/settings-page/tabs/shortcodes.php:11
 msgid "Embed checkout for a product. Replace 123 with the product ID."
 msgstr ""
-"Intégrez le formulaire de validation de commande d’un produit. Remplacez "
-"123 par l’ID du produit."
+"Intégrez le paiement d’un produit. Remplacez 123 par l’identifiant du "
+"produit."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:16
 msgid "Product form"
-msgstr "Formulaire produit"
+msgstr "Formulaire du produit"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:18
 msgid "Display a product checkout using its configured template."
 msgstr ""
-"Affichez le formulaire de validation de commande d’un produit à l’aide de "
-"son modèle configuré."
+"Affichez le paiement d’un produit à l’aide du modèle configuré pour "
+"celui-ci."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:23
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop"
 msgstr "Boutique"
 
@@ -4460,8 +4444,8 @@ msgid ""
 "Put this on the Shop page. It lists the products that have Show in Shop "
 "Page turned on."
 msgstr ""
-"Ajoutez ceci à la page Boutique. Elle répertorie les produits pour lesquels "
-"l’option « Afficher sur la page Boutique » est activée."
+"Ajoutez ceci à la page Boutique. La liste affiche les produits pour "
+"lesquels l’option « Afficher sur la page Boutique » est activée."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:30
 msgid "Mini cart"
@@ -4472,16 +4456,16 @@ msgid ""
 "Put this in the site header. It shows a cart icon with the item count and "
 "opens the cart drawer."
 msgstr ""
-"Placez cet élément dans l’en-tête du site. Il affiche une icône de panier "
-"avec le nombre d’articles et ouvre le panneau du panier."
+"Ajoutez ceci à l’en-tête du site. L’icône de panier affiche le nombre "
+"d’articles et ouvre le tiroir du panier."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:39
 msgid ""
 "Put this on the Cart page. It shows the items in the cart and the order "
 "summary."
 msgstr ""
-"Placez cet élément sur la page Panier. Il affiche les articles du panier et "
-"le récapitulatif de la commande."
+"Ajoutez ceci à la page Panier. La page affiche les articles du panier et le "
+"récapitulatif de la commande."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:44
 msgid "Cart checkout"
@@ -4492,12 +4476,12 @@ msgid ""
 "Put this on the Checkout page. It shows the checkout form that pays for the "
 "whole cart."
 msgstr ""
-"Placez cet élément sur la page de paiement. Il affiche le formulaire "
-"permettant de payer l’ensemble du panier."
+"Ajoutez cet élément à la page de paiement. Il affiche le formulaire de "
+"paiement permettant de régler l’ensemble du panier."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:53
 msgid "Display the receipt for the current order on the confirmation page."
-msgstr "Affichez le reçu de la commande en cours sur la page de confirmation."
+msgstr "Afficher le reçu de la commande en cours sur la page de confirmation."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:58
 msgid "Account"
@@ -4505,15 +4489,15 @@ msgstr "Compte"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:60
 msgid "Display the standard customer account page."
-msgstr "Affichez la page standard du compte client."
+msgstr "Afficher la page de compte client standard."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:65
 msgid "Account page builder"
-msgstr "Créateur de page de compte"
+msgstr "Constructeur de page de compte"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:67
 msgid "Display the account layout with navigation and its sections."
-msgstr "Affichez la mise en page du compte avec la navigation et ses sections."
+msgstr "Afficher la mise en page du compte avec sa navigation et ses sections."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:72
 msgid "Account navigation"
@@ -4521,7 +4505,7 @@ msgstr "Navigation du compte"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:74
 msgid "Display tab navigation and its account sections."
-msgstr "Affichez la navigation par onglets et les sections du compte."
+msgstr "Afficher la navigation par onglets et les sections du compte."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:79
 msgid "Account tab"
@@ -4532,7 +4516,7 @@ msgid ""
 "Display one account section. Use account-orders, account-subscriptions, "
 "account-payment-plans, account-profile, or account-downloads."
 msgstr ""
-"Affichez une section du compte. Utilisez account-orders, "
+"Afficher une section du compte. Utilisez account-orders, "
 "account-subscriptions, account-payment-plans, account-profile ou "
 "account-downloads."
 
@@ -4590,7 +4574,7 @@ msgstr "Lien vers le compte"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:130
 msgid "Link to the customer account page."
-msgstr "Lien vers la page du compte client."
+msgstr "Lien vers la page de compte client."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:135
 msgid "Order details"
@@ -4615,8 +4599,8 @@ msgstr "Téléchargements de la commande"
 #: admin/partials/settings-page/tabs/shortcodes.php:151
 msgid "Display downloads for an order. Replace 123 with the order ID."
 msgstr ""
-"Afficher les téléchargements d’une commande. Remplacez 123 par l’ID de la "
-"commande."
+"Afficher les téléchargements d’une commande. Remplacez 123 par "
+"l’identifiant de la commande."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:156
 msgid "Checkout and receipts"
@@ -4676,6 +4660,11 @@ msgstr "Tous les produits"
 #: admin/reports/templates/admin-reports-page.php:118
 msgid "Filters by the order or subscription's primary product"
 msgstr "Filtres par le produit principal de la commande ou de l'abonnement"
+
+#: admin/reports/templates/admin-reports-page.php:121
+#: includes/templates/post-types-create-custom-post-type.php:12
+msgid "Products"
+msgstr "Produits"
 
 #: admin/reports/templates/admin-reports-page.php:124
 #: admin/reports/templates/customer-report/page.php:83
@@ -4748,7 +4737,7 @@ msgstr "Revenu net après frais"
 
 #: admin/reports/templates/admin-reports-page.php:428
 msgid "Net revenue minus all Stripe fees"
-msgstr "Revenu net moins tous les frais Stripe"
+msgstr "Revenu net après déduction de tous les frais Stripe"
 
 #: admin/reports/templates/admin-reports-page.php:432
 msgid "Customer Lifetime Value"
@@ -5233,26 +5222,28 @@ msgstr "PayPal n'a pas pu être atteint."
 msgid "HTTP %d"
 msgstr "HTTP %d"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:16
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:15
 msgid "Use the Create missing pages button to create pages."
 msgstr "Utilisez le bouton « Créer les pages manquantes » pour créer des pages."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:19
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:18
 msgid "You cannot create shop pages."
 msgstr "Vous ne pouvez pas créer de pages de boutique."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:23
-msgid "Shop, Cart and Checkout pages are ready."
-msgstr "Les pages Boutique, Panier et Commande sont prêtes."
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:22
+msgid "Shop, Cart, Checkout, My Account, and Confirmation pages are ready."
+msgstr ""
+"Les pages Boutique, Panier, Paiement, Mon compte et Confirmation sont "
+"prêtes."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:44
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:43
 #. translators: %s: page title.
 #, php-format
-msgid "The page \"%s\" was empty, so its Shop & Cart block was added."
-msgstr "La page « %s » était vide. Son bloc Boutique et Panier a donc été ajouté."
+msgid "The page \"%s\" was empty, so its Cart content was added."
+msgstr "La page \"%s\" était vide ; le contenu du panier y a donc été ajouté."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:53
-#: admin/settings/traits/options/shop-cart-fields.php:20
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:52
+#: admin/settings/traits/options/shop-cart-fields.php:21
 msgid "Create missing pages"
 msgstr "Créer les pages manquantes"
 
@@ -5442,61 +5433,57 @@ msgstr ""
 "webhooks. Veuillez créer le webhook manuellement dans le tableau de bord "
 "Stripe pour le mode actif."
 
-#: admin/settings/traits/options/core-settings.php:11
+#: admin/settings/traits/options/core-settings.php:9
 msgid "Currency"
 msgstr "Devise"
 
-#: admin/settings/traits/options/core-settings.php:21
+#: admin/settings/traits/options/core-settings.php:19
 msgid "Default Country"
 msgstr "Pays par défaut"
 
-#: admin/settings/traits/options/core-settings.php:31
+#: admin/settings/traits/options/core-settings.php:29
 msgid "Currency Position"
 msgstr "Position de la devise"
 
-#: admin/settings/traits/options/core-settings.php:41
+#: admin/settings/traits/options/core-settings.php:39
 msgid "Thousand Separator"
 msgstr "Séparateur de milliers"
 
-#: admin/settings/traits/options/core-settings.php:52
+#: admin/settings/traits/options/core-settings.php:50
 msgid "Decimal Separator"
 msgstr "Séparateur décimal"
 
-#: admin/settings/traits/options/core-settings.php:63
+#: admin/settings/traits/options/core-settings.php:61
 msgid "Number of Decimals"
 msgstr "Nombre de décimales"
 
-#: admin/settings/traits/options/core-settings.php:69
+#: admin/settings/traits/options/core-settings.php:67
 msgid "The number of decimal points shown in prices."
 msgstr "Le nombre de décimales affichées dans les prix."
 
-#: admin/settings/traits/options/core-settings.php:74
-msgid "My Account Page"
-msgstr "Page de « Mon compte »"
-
-#: admin/settings/traits/options/core-settings.php:84
+#: admin/settings/traits/options/core-settings.php:72
 msgid "Hide free orders in My Account"
 msgstr "Masquer les commandes gratuites dans « Mon compte »"
 
-#: admin/settings/traits/options/core-settings.php:89
+#: admin/settings/traits/options/core-settings.php:77
 msgid "Turn on to hide free orders from the \"Orders\" tab in My Account"
 msgstr ""
 "Activer cette option pour masquer les commandes gratuites dans l’onglet « "
 "Commandes » de « Mon compte »"
 
-#: admin/settings/traits/options/core-settings.php:94
+#: admin/settings/traits/options/core-settings.php:82
 msgid "When the buyer's email already has an account"
 msgstr "Lorsque l’adresse e-mail de l’acheteur est déjà associée à un compte"
 
-#: admin/settings/traits/options/core-settings.php:100
+#: admin/settings/traits/options/core-settings.php:88
 msgid "Do nothing"
 msgstr "Ne rien faire"
 
-#: admin/settings/traits/options/core-settings.php:101
+#: admin/settings/traits/options/core-settings.php:89
 msgid "Ask the buyer to log in or reset their password"
 msgstr "Demander à l’acheteur de se connecter ou de réinitialiser son mot de passe"
 
-#: admin/settings/traits/options/core-settings.php:103
+#: admin/settings/traits/options/core-settings.php:91
 msgid ""
 "Applies to products that create or update a user account. The checkout then "
 "tells visitors whether an email is registered on this site."
@@ -5505,94 +5492,94 @@ msgstr ""
 "Lors du paiement, les visiteurs sont alors informés si une adresse e-mail "
 "est déjà enregistrée sur ce site."
 
-#: admin/settings/traits/options/core-settings.php:108
+#: admin/settings/traits/options/core-settings.php:96
 msgid "Terms and Conditions URL"
 msgstr "URL des conditions générales et du consentement"
 
-#: admin/settings/traits/options/core-settings.php:118
+#: admin/settings/traits/options/core-settings.php:106
 msgid "Privacy Policy URL"
 msgstr "URL de la politique de confidentialité"
 
-#: admin/settings/traits/options/core-settings.php:128
+#: admin/settings/traits/options/core-settings.php:116
 #: public/templates/functions/plan-coupon-fields.php:590
 msgid "Company Name"
 msgstr "Nom de l’entreprise"
 
-#: admin/settings/traits/options/core-settings.php:138
+#: admin/settings/traits/options/core-settings.php:126
 msgid "Company Address"
 msgstr "Adresse de l’entreprise"
 
-#: admin/settings/traits/options/core-settings.php:148
+#: admin/settings/traits/options/core-settings.php:136
 msgid "Logo Image"
 msgstr "Image du logo"
 
-#: admin/settings/traits/options/core-settings.php:155
+#: admin/settings/traits/options/core-settings.php:143
 msgid "Remove Image"
 msgstr "Supprimer l’image"
 
-#: admin/settings/traits/options/core-settings.php:156
+#: admin/settings/traits/options/core-settings.php:144
 msgid "Set Image"
 msgstr "Définir l’image"
 
-#: admin/settings/traits/options/core-settings.php:161
+#: admin/settings/traits/options/core-settings.php:149
 msgid "Enable product duplicate action"
 msgstr "Activer l’action de duplication des produits"
 
-#: admin/settings/traits/options/core-settings.php:165
+#: admin/settings/traits/options/core-settings.php:153
 msgid "Show the Duplicate row action for products in wp-admin."
 msgstr "Afficher l’action « Dupliquer la ligne » pour les produits dans wp-admin."
 
-#: admin/settings/traits/options/core-settings.php:172
+#: admin/settings/traits/options/core-settings.php:160
 msgid "Email reports and confirmations to"
 msgstr "Rapports et confirmations par e-mail à"
 
-#: admin/settings/traits/options/core-settings.php:175, fuzzy
+#: admin/settings/traits/options/core-settings.php:163, fuzzy
 msgid "admin@example.com, another@example.com"
 msgstr "admin@example.com, another@example.com"
 
-#: admin/settings/traits/options/core-settings.php:176
+#: admin/settings/traits/options/core-settings.php:164
 msgid "Recipients for sales reports and order confirmations. Comma-separated."
 msgstr ""
 "Destinataires des rapports de vente et des confirmations de commande. "
 "Séparés par des virgules."
 
-#: admin/settings/traits/options/core-settings.php:183
+#: admin/settings/traits/options/core-settings.php:171
 msgid "Email Report Schedule"
 msgstr "Planifier les rapports par e-mail"
 
-#: admin/settings/traits/options/core-settings.php:188
+#: admin/settings/traits/options/core-settings.php:176
 #: includes/schedule-event.php:46
 msgid "Daily"
 msgstr "Quotidien"
 
-#: admin/settings/traits/options/core-settings.php:189
+#: admin/settings/traits/options/core-settings.php:177
 #: includes/schedule-event.php:47
 msgid "Weekly"
 msgstr "Hebdomadaire"
 
-#: admin/settings/traits/options/core-settings.php:190
+#: admin/settings/traits/options/core-settings.php:178
 msgid "Semi monthly"
 msgstr "Semi mensuel"
 
-#: admin/settings/traits/options/core-settings.php:192
+#: admin/settings/traits/options/core-settings.php:180
 msgid "How often summary reports should be emailed."
 msgstr ""
 "À quelle fréquence les rapports récapitulatifs doivent-ils être envoyés par "
 "e-mail."
 
-#: admin/settings/traits/options/core-settings.php:200
+#: admin/settings/traits/options/core-settings.php:188
 msgid "\"From\" Name"
 msgstr "Nom de l’expéditeur/expéditrice (De)"
 
-#: admin/settings/traits/options/core-settings.php:210
+#: admin/settings/traits/options/core-settings.php:198
 msgid "\"From\" Email"
 msgstr "E-mail de l’expéditeur/expéditrice (De)"
 
-#: admin/settings/traits/options/core-settings.php:220
+#: admin/settings/traits/options/core-settings.php:208
 msgid "Reply-To Email"
 msgstr "E-mail de réponse"
 
-#: admin/settings/traits/options/core-settings.php:225
+#: admin/settings/traits/options/core-settings.php:213
 msgid ""
 "Optional reply address used by transactional emails and inherited by "
 "product notifications."
@@ -5600,88 +5587,88 @@ msgstr ""
 "Adresse de réponse facultative utilisée pour les e-mails transactionnels et "
 "héritée par les notifications de produits."
 
-#: admin/settings/traits/options/core-settings.php:231
+#: admin/settings/traits/options/core-settings.php:219
 msgid "Footer text"
 msgstr "Texte du pied de page"
 
-#: admin/settings/traits/options/core-settings.php:243
+#: admin/settings/traits/options/core-settings.php:231
 msgid "Test email"
 msgstr "Email de test"
 
-#: admin/settings/traits/options/core-settings.php:254
+#: admin/settings/traits/options/core-settings.php:242
 msgid "Order Received"
 msgstr "Commande reçue"
 
-#: admin/settings/traits/options/core-settings.php:255
+#: admin/settings/traits/options/core-settings.php:243
 msgid "New User Welcome"
 msgstr "Bienvenue aux nouveaux utilisateurs/utilisatrices"
 
-#: admin/settings/traits/options/core-settings.php:256
+#: admin/settings/traits/options/core-settings.php:244
 msgid "Purchase Confirmation"
 msgstr "Confirmation d’achat"
 
-#: admin/settings/traits/options/core-settings.php:257
+#: admin/settings/traits/options/core-settings.php:245
 msgid "Order Refunded"
 msgstr "Commande remboursée"
 
-#: admin/settings/traits/options/core-settings.php:258
+#: admin/settings/traits/options/core-settings.php:246
 msgid "Trial Ending Reminder"
 msgstr "Rappel de fin de période d’essai"
 
-#: admin/settings/traits/options/core-settings.php:259
+#: admin/settings/traits/options/core-settings.php:247
 msgid "Upcoming Renewal Reminder"
 msgstr "Rappel pour le prochain renouvellement"
 
-#: admin/settings/traits/options/core-settings.php:260
+#: admin/settings/traits/options/core-settings.php:248
 msgid "Subscription Renewal Confirmation"
 msgstr "Confirmation du renouvellement de l’abonnement"
 
-#: admin/settings/traits/options/core-settings.php:261
+#: admin/settings/traits/options/core-settings.php:249
 msgid "Failed Renewal Payment"
 msgstr "Échec du paiement du renouvellement"
 
-#: admin/settings/traits/options/core-settings.php:262
+#: admin/settings/traits/options/core-settings.php:250
 msgid "Subscription Canceled Confirmation"
 msgstr "Confirmation de l’annulation de l’abonnement"
 
-#: admin/settings/traits/options/core-settings.php:263
+#: admin/settings/traits/options/core-settings.php:251
 msgid "Subscription Paused Confirmation"
 msgstr "Confirmation de la suspension de l’abonnement"
 
-#: admin/settings/traits/options/core-settings.php:265
+#: admin/settings/traits/options/core-settings.php:253
 msgid "Preview Email"
 msgstr "Aperçu de l’e-mail"
 
-#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:254
 msgid "Send Test"
 msgstr "Envoyer un test"
 
-#: admin/settings/traits/options/core-settings.php:268
+#: admin/settings/traits/options/core-settings.php:256
 msgid "Preview and test emails use sample order data for personalization tags."
 msgstr ""
 "Les e-mails de prévisualisation et de test utilisent des données de "
 "commande fictives pour les étiquettes de personnalisation."
 
-#: admin/settings/traits/options/core-settings.php:299
-#: admin/settings/traits/options/core-settings.php:357
-#: admin/settings/traits/options/core-settings.php:424
-#: admin/settings/traits/options/core-settings.php:467
-#: admin/settings/traits/options/core-settings.php:510
-#: admin/settings/traits/options/core-settings.php:553
-#: admin/settings/traits/options/core-settings.php:596
+#: admin/settings/traits/options/core-settings.php:287
+#: admin/settings/traits/options/core-settings.php:345
+#: admin/settings/traits/options/core-settings.php:412
+#: admin/settings/traits/options/core-settings.php:455
+#: admin/settings/traits/options/core-settings.php:498
+#: admin/settings/traits/options/core-settings.php:541
+#: admin/settings/traits/options/core-settings.php:584
 msgid "Send to admin?"
 msgstr "Envoyer à l’administrateur/administratrice ?"
 
-#: admin/settings/traits/options/core-settings.php:320
-#: admin/settings/traits/options/core-settings.php:378
+#: admin/settings/traits/options/core-settings.php:308
+#: admin/settings/traits/options/core-settings.php:366
 msgid "Body Text"
 msgstr "Texte du corps"
 
-#: admin/settings/traits/options/core-settings.php:404
+#: admin/settings/traits/options/core-settings.php:392
 msgid "Use WordPress Default Notification"
 msgstr "Utiliser la notification par défaut de WordPress"
 
-#: admin/settings/traits/options/core-settings.php:408
+#: admin/settings/traits/options/core-settings.php:396
 msgid ""
 "If enabled, WordPress default new user notification will be used instead of "
 "custom email template."
@@ -5690,21 +5677,21 @@ msgstr ""
 "concernant les nouveaux compte sera utilisée à la place du modèle d’e-mail "
 "personnalisé."
 
-#: admin/settings/traits/options/core-settings.php:434
-#: admin/settings/traits/options/core-settings.php:477
-#: admin/settings/traits/options/core-settings.php:520
-#: admin/settings/traits/options/core-settings.php:563
+#: admin/settings/traits/options/core-settings.php:422
+#: admin/settings/traits/options/core-settings.php:465
+#: admin/settings/traits/options/core-settings.php:508
+#: admin/settings/traits/options/core-settings.php:551
 msgid "Body"
 msgstr "Corps"
 
-#: admin/settings/traits/options/core-settings.php:447
-#: admin/settings/traits/options/core-settings.php:490
-#: admin/settings/traits/options/core-settings.php:533
-#: admin/settings/traits/options/core-settings.php:576
+#: admin/settings/traits/options/core-settings.php:435
+#: admin/settings/traits/options/core-settings.php:478
+#: admin/settings/traits/options/core-settings.php:521
+#: admin/settings/traits/options/core-settings.php:564
 msgid "Enable/Disable"
 msgstr "Activer/désactiver"
 
-#: admin/settings/traits/options/core-settings.php:606
+#: admin/settings/traits/options/core-settings.php:594
 msgid "Subscription Canceled"
 msgstr "Abonnement annulé"
 
@@ -5758,11 +5745,33 @@ msgstr "Format de la facture"
 msgid "Current Invoice Number"
 msgstr "Numéro de facture actuel"
 
-#: admin/settings/traits/options/payment-fields.php:43, fuzzy
+#: admin/settings/traits/options/payment-fields.php:22
+msgid ""
+"Create the Client ID and Secret in the PayPal Developer Dashboard, under "
+"your app. Cart uses them for on-page checkout, refunds and subscription "
+"changes."
+msgstr ""
+"Créez l’identifiant client et le secret dans le dashboard développeur "
+"PayPal, sous votre application. Le panier les utilise pour le paiement sur "
+"la page, les remboursements et les modifications d’abonnement."
+
+#: admin/settings/traits/options/payment-fields.php:23
+msgid ""
+"Optional. With this token, the confirmation page verifies the payment at "
+"once. Without it, PayPal confirms the payment in the background. Find the "
+"token in PayPal under Account Settings, Website payments, Website "
+"preferences."
+msgstr ""
+"Facultatif. Avec ce jeton, la page de confirmation vérifie immédiatement le "
+"paiement. Sans lui, PayPal confirme le paiement en arrière-plan. Vous "
+"trouverez le jeton dans PayPal, sous Paramètres du compte, Paiements sur le "
+"site Web, Préférences du site Web."
+
+#: admin/settings/traits/options/payment-fields.php:51, fuzzy
 msgid "API"
 msgstr "API"
 
-#: admin/settings/traits/options/payment-fields.php:47
+#: admin/settings/traits/options/payment-fields.php:55
 msgid ""
 "GOING LIVE? Click the \"Update\" button on any subscription products "
 "created on the Test API after switching this setting to Live!"
@@ -5771,64 +5780,64 @@ msgstr ""
 "d'abonnement créés sur l'API de test après avoir changé ce paramètre en "
 "Direct !"
 
-#: admin/settings/traits/options/payment-fields.php:49
+#: admin/settings/traits/options/payment-fields.php:57
 msgid "More Information"
 msgstr "Plus d'informations"
 
-#: admin/settings/traits/options/payment-fields.php:62
+#: admin/settings/traits/options/payment-fields.php:70
 msgid "Connection Status"
 msgstr "État de la connexion"
 
-#: admin/settings/traits/options/payment-fields.php:71
-#: admin/settings/traits/options/payment-fields.php:182
+#: admin/settings/traits/options/payment-fields.php:79
+#: admin/settings/traits/options/payment-fields.php:190
 msgid "Checkout experience"
 msgstr "Expérience de paiement"
 
-#: admin/settings/traits/options/payment-fields.php:80
+#: admin/settings/traits/options/payment-fields.php:88
 msgid "Express Payment"
 msgstr "Exporter les paiements"
 
-#: admin/settings/traits/options/payment-fields.php:90
+#: admin/settings/traits/options/payment-fields.php:98
 msgid "Customer Portal"
 msgstr "Portail client/cliente"
 
-#: admin/settings/traits/options/payment-fields.php:101
+#: admin/settings/traits/options/payment-fields.php:109
 msgid "Hosted Checkout"
 msgstr "Paiement hébergé"
 
-#: admin/settings/traits/options/payment-fields.php:111
+#: admin/settings/traits/options/payment-fields.php:119
 msgid "Payment Element"
 msgstr "Élément de paiement"
 
-#: admin/settings/traits/options/payment-fields.php:121
+#: admin/settings/traits/options/payment-fields.php:129
 msgid "Statement Descriptor"
 msgstr "Descripteur d’instruction"
 
-#: admin/settings/traits/options/payment-fields.php:125
+#: admin/settings/traits/options/payment-fields.php:133
 msgid "Required. 22 character maximum, no special characters"
 msgstr "Obligatoire. 22 caractères maximum, pas de caractères spéciaux"
 
-#: admin/settings/traits/options/payment-fields.php:132
+#: admin/settings/traits/options/payment-fields.php:140
 msgid "Update subscription payment status in webhook only"
 msgstr "Mettre à jour l’état de paiement de l’abonnement via le webhook uniquement"
 
-#: admin/settings/traits/options/payment-fields.php:155
+#: admin/settings/traits/options/payment-fields.php:163
 msgid "Enable Sandbox"
 msgstr "Activer Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:160
+#: admin/settings/traits/options/payment-fields.php:168
 msgid "Yes"
 msgstr "Oui"
 
-#: admin/settings/traits/options/payment-fields.php:161
+#: admin/settings/traits/options/payment-fields.php:169
 msgid "No"
 msgstr "Non"
 
-#: admin/settings/traits/options/payment-fields.php:168
+#: admin/settings/traits/options/payment-fields.php:176
 msgid "Verify SSL certificates"
 msgstr "Vérifier les certificats SSL"
 
-#: admin/settings/traits/options/payment-fields.php:172
+#: admin/settings/traits/options/payment-fields.php:180
 msgid ""
 "Verifies PayPal TLS certificates and hostname matches for server-side "
 "PayPal API requests."
@@ -5836,137 +5845,160 @@ msgstr ""
 "Vérifie les certificats TLS de PayPal et la correspondance du nom d'hôte "
 "pour les requêtes API PayPal côté serveur."
 
-#: admin/settings/traits/options/payment-fields.php:187
+#: admin/settings/traits/options/payment-fields.php:195
 msgid "Redirect to PayPal"
 msgstr "Rediriger vers PayPal"
 
-#: admin/settings/traits/options/payment-fields.php:188
+#: admin/settings/traits/options/payment-fields.php:196
 msgid "On this page (PayPal popup)"
 msgstr "Sur cette page (popup PayPal)"
 
-#: admin/settings/traits/options/payment-fields.php:190
-msgid ""
-"On-page checkout needs the PayPal Email, Client ID and Secret of the "
-"selected mode. Without the Client ID and Secret the checkout redirects to "
-"PayPal."
-msgstr ""
-"Le paiement sur la page nécessite l'email PayPal, l'ID client et le secret "
-"du mode sélectionné. Sans l'ID client et le secret, le paiement redirige "
-"vers PayPal."
+#: admin/settings/traits/options/payment-fields.php:201
+msgid "The buyer pays on PayPal, then comes back to your site."
+msgstr "L’acheteur paie sur PayPal, puis revient sur votre site."
 
-#: admin/settings/traits/options/payment-fields.php:197
+#: admin/settings/traits/options/payment-fields.php:202
+msgid "The buyer pays in a PayPal popup and stays on your site."
+msgstr ""
+"L’acheteur paie dans une fenêtre contextuelle PayPal et reste sur votre "
+"site."
+
+#: admin/settings/traits/options/payment-fields.php:210
 msgid "PayPal Email"
 msgstr "E-mail PayPal"
 
-#: admin/settings/traits/options/payment-fields.php:207
+#: admin/settings/traits/options/payment-fields.php:220
 msgid "Client ID"
 msgstr "ID client/cliente"
 
-#: admin/settings/traits/options/payment-fields.php:217, fuzzy
+#: admin/settings/traits/options/payment-fields.php:230, fuzzy
 msgid "Secret"
 msgstr "Secret"
 
-#: admin/settings/traits/options/payment-fields.php:227
+#: admin/settings/traits/options/payment-fields.php:240
 msgid "PDT Token"
 msgstr "Token PDT"
 
-#: admin/settings/traits/options/payment-fields.php:237
+#: admin/settings/traits/options/payment-fields.php:250
 msgid "Sandbox Email"
 msgstr "E-mail Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:247
+#: admin/settings/traits/options/payment-fields.php:260
 msgid "Sandbox Client ID"
 msgstr "ID de client/cliente Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:257
+#: admin/settings/traits/options/payment-fields.php:270
 msgid "Sandbox Secret"
 msgstr "Le secret de Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:267
+#: admin/settings/traits/options/payment-fields.php:280
 msgid "Sandbox PDT Token"
 msgstr "Token de PDT Sandbox"
 
-#: admin/settings/traits/options/shop-cart-fields.php:11
+#: admin/settings/traits/options/shop-cart-fields.php:9
 msgid "Enable shopping cart"
 msgstr "Activer le panier"
 
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:13
+msgid "Cart pages"
+msgstr "Pages du panier"
+
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop page"
 msgstr "Page Boutique"
 
-#: admin/settings/traits/options/shop-cart-fields.php:18
+#: admin/settings/traits/options/shop-cart-fields.php:17
 msgid "Cart page"
 msgstr "Page Panier"
 
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 msgid "Checkout page"
 msgstr "Page Commande"
 
-#: admin/settings/traits/options/shop-cart-fields.php:24
+#: admin/settings/traits/options/shop-cart-fields.php:19
+msgid "My Account Page"
+msgstr "Page de « Mon compte »"
+
+#: admin/settings/traits/options/shop-cart-fields.php:19
+#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
+msgid "My Account"
+msgstr "Mon compte"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Confirmation page"
+msgstr "Page de confirmation"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Used when Confirmation is set to Show a page in Shop & Cart."
+msgstr ""
+"Utilisé lorsque Confirmation est défini sur Afficher une page dans Boutique "
+"et Panier."
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Order Confirmation"
+msgstr "Confirmation de commande"
+
+#: admin/settings/traits/options/shop-cart-fields.php:25
 #: includes/shopping-cart/functions-shopping-cart.php:156
 #: public/templates/shopping-cart/shop-card.php:53
 msgid "Add to cart"
 msgstr "Ajouter au panier"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "After add to cart"
 msgstr "Après l’ajout au panier"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Open the mini cart"
 msgstr "Ouvrir le mini-panier"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to the Cart page"
 msgstr "Accéder à la page du panier"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to checkout"
 msgstr "Passer au paiement"
 
-#: admin/settings/traits/options/shop-cart-fields.php:32
+#: admin/settings/traits/options/shop-cart-fields.php:33
 msgid "Show phone field"
 msgstr "Afficher le champ du téléphone"
 
-#: admin/settings/traits/options/shop-cart-fields.php:33
+#: admin/settings/traits/options/shop-cart-fields.php:34
 msgid "Show address fields"
 msgstr "Afficher les champs d’adresse"
 
-#: admin/settings/traits/options/shop-cart-fields.php:34
+#: admin/settings/traits/options/shop-cart-fields.php:35
 msgid "Terms checkbox"
 msgstr "Case à cocher des conditions"
 
-#: admin/settings/traits/options/shop-cart-fields.php:35
+#: admin/settings/traits/options/shop-cart-fields.php:36
 msgid "Terms URL"
 msgstr "URL des conditions"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay button text"
 msgstr "Texte du bouton de paiement"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay {total}"
 msgstr "Payer {total}"
 
-#: admin/settings/traits/options/shop-cart-fields.php:40
+#: admin/settings/traits/options/shop-cart-fields.php:41
 msgid "After payment"
 msgstr "Après le paiement"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a message"
 msgstr "Afficher un message"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a page"
 msgstr "Afficher une page"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Redirect to a URL"
 msgstr "Rediriger vers une URL"
-
-#: admin/settings/traits/options/shop-cart-fields.php:43
-msgid "Confirmation page"
-msgstr "Page de confirmation"
 
 #: admin/settings/traits/options/shop-cart-fields.php:44
 msgid "Confirmation URL"
@@ -6342,7 +6374,9 @@ msgid "Tags"
 msgstr "Étiquettes"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:289
+#: admin/welcome/shell.php:55
 #. translators: %s: plugin title.
+#. translators: %s: plugin name.
 #, php-format
 msgid "Welcome to %s"
 msgstr "Bienvenue sur %s"
@@ -6361,23 +6395,23 @@ msgstr ""
 msgid "Get Started!"
 msgstr "Premiers pas !"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:65
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:71
 msgid "Tax Options"
 msgstr "Options fiscales"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:85
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:91
 msgid "Invoice Options"
 msgstr "Options de facturation"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:117
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:123
 msgid "Import Stripe subscriptions"
 msgstr "Importer les abonnements Stripe"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:124
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:130
 msgid "Import a Stripe payment"
 msgstr "Importer un paiement Stripe"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:131
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:137
 msgid "Stripe fees"
 msgstr "Frais Stripe"
 
@@ -6487,6 +6521,45 @@ msgstr "Échec de l’activation du module Square."
 msgid "Square Addon deactivation failed."
 msgstr "Échec de la désactivation du module Square."
 
+#: admin/templates/extensions-list.php:14
+msgid ""
+"Run referral, influencer, and affiliate programs effortlessly. Recruit "
+"partners, customize commission plans, and automate payouts. The trusted "
+"plugin to expand reach, boost sales, grow your brand, and maximize ROI."
+msgstr ""
+"Lancez facilement des programmes de parrainage, d’influence et "
+"d’affiliation. Recrutez des partenaires, personnalisez les plans de "
+"commission et automatisez les paiements. Le plugin de confiance pour "
+"étendre votre portée, augmenter vos ventes, développer votre marque et "
+"maximiser votre retour sur investissement."
+
+#: admin/templates/extensions-list.php:23
+msgid ""
+"Offer global and local payment methods and get onboarded in minutes, with "
+"support in your language."
+msgstr ""
+"Proposez des moyens de paiement internationaux et locaux et commencez à "
+"utiliser le service en quelques minutes, avec une assistance dans votre "
+"langue."
+
+#: admin/templates/extensions-list.php:32
+msgid ""
+"Accept payments in your PublishPress Cart store with Razorpay. Integration "
+"and online onboarding included."
+msgstr ""
+"Acceptez les paiements dans votre boutique PublishPress Cart avec Razorpay. "
+"Intégration et inscription en ligne incluses."
+
+#: admin/templates/extensions-list.php:41
+msgid ""
+"Accepting payments is easy with Square. Clear rates, fast deposits (1-2 "
+"business days). Sell online and in person, and sync all payments, items and "
+"inventory."
+msgstr ""
+"Accepter les paiements est facile avec Square. Des tarifs clairs, des "
+"virements rapides (1 à 2 jours ouvrés). Vendez en ligne et en personne, et "
+"synchronisez tous les paiements, articles et stocks."
+
 #: admin/templates/order-admin-save-post-ppcart-order.php:111
 #. translators: %1$s is replaced with "string"
 #, php-format
@@ -6539,7 +6612,7 @@ msgstr "Erreur : veuillez reessayer."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:65
 msgid "Order ID is missing."
-msgstr "L’identifiant de commande est manquant."
+msgstr "L’identifiant de la commande est manquant."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:66
 msgid "Sync this order with Stripe?"
@@ -6574,7 +6647,9 @@ msgid "Encryption updated"
 msgstr "Chiffrement mis à jour"
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:73
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:203
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:189
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:223
 msgid "Continue"
 msgstr "Continuer"
 
@@ -6781,14 +6856,13 @@ msgstr "Erreur de synchronisation des étiquettes Mailchimp : %s"
 #: public/controllers/checkout/traits/templates/checkout-validation-check-purchase-limit.php:16
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:14
 #: public/controllers/order/traits/templates/order-cart-ppcart-update-cart-amount.php:13
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:34
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:109
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:32
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:111
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:35
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:43
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:48
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:64
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:11
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:36
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:59
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:73
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:22
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:19
 #: public/controllers/payment/traits/trait-ppcart-public-payment-intent.php:30
@@ -7185,6 +7259,166 @@ msgstr "Produit dupliqué. Nouveau ID de produit : %d."
 msgid "Address Line 2"
 msgstr "Adresse - ligne 2"
 
+#: admin/welcome/class-ppcart-welcome-pages.php:10
+msgid "Customers browse your products."
+msgstr "Les clients parcourent vos produits."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:11
+msgid "Customers review what they selected."
+msgstr "Les clients vérifient leur sélection."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:12
+msgid "Customers enter their details and pay."
+msgstr "Les clients saisissent leurs informations et paient."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:13
+msgid "Customers find their orders and downloads."
+msgstr "Les clients retrouvent leurs commandes et téléchargements."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:14
+msgid "Customers see this page after they pay."
+msgstr "Les clients voient cette page après avoir payé."
+
+#: admin/welcome/class-ppcart-welcome-steps.php:12
+#: admin/welcome/store.php:12
+msgid "Store name"
+msgstr "Nom de la boutique"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:17
+msgid "Save and continue"
+msgstr "Enregistrer et continuer"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+msgid "Create pages"
+msgstr "Créer les pages"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:28
+msgid "Finish"
+msgstr "Terminer"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:41
+msgid "Enter a store name to continue."
+msgstr "Saisissez un nom de boutique pour continuer."
+
+#: admin/welcome/finish.php:7
+msgid "Set up payments"
+msgstr "Configurer les paiements"
+
+#: admin/welcome/finish.php:7
+msgid "Choose how customers pay at checkout."
+msgstr "Choisissez comment les clients paient lors du passage à la caisse."
+
+#: admin/welcome/finish.php:8
+msgid "Getting started guide"
+msgstr "Guide de démarrage"
+
+#: admin/welcome/finish.php:8
+msgid "Learn how to publish and share a checkout page."
+msgstr "Découvrez comment publier et partager une page de passage à la caisse."
+
+#: admin/welcome/finish.php:9
+msgid "Dashboard"
+msgstr "dashboard"
+
+#: admin/welcome/finish.php:9
+msgid "See your orders and sales."
+msgstr "Consultez vos commandes et vos ventes."
+
+#: admin/welcome/finish.php:12
+msgid "Your store is ready."
+msgstr "Votre boutique est prête."
+
+#: admin/welcome/finish.php:13
+msgid ""
+"Add a product and set its price. Then share its checkout page with your "
+"customers."
+msgstr ""
+"Ajoutez un produit et définissez son prix. Partagez ensuite sa page de "
+"paiement avec vos clients."
+
+#: admin/welcome/finish.php:14
+msgid "Create your first product"
+msgstr "Créer votre premier produit"
+
+#: admin/welcome/finish.php:15
+msgid "Next steps"
+msgstr "Étapes suivantes"
+
+#: admin/welcome/pages.php:6
+msgid "Create your store pages."
+msgstr "Créez les pages de votre boutique."
+
+#: admin/welcome/pages.php:7
+msgid ""
+"Customers need these pages. We keep the pages you have and create the "
+"missing ones."
+msgstr ""
+"Vos clients ont besoin de ces pages. Nous conservons celles que vous avez "
+"et créons celles qui manquent."
+
+#: admin/welcome/pages.php:15
+msgid "Ready"
+msgstr "Prêt"
+
+#: admin/welcome/pages.php:17
+msgid "Will be created"
+msgstr "Sera créé"
+
+#: admin/welcome/pages.php:22
+msgid "View page"
+msgstr "Voir la page"
+
+#: admin/welcome/shell.php:25
+msgid "Get Support"
+msgstr "Obtenir de l’aide"
+
+#: admin/welcome/shell.php:29
+msgid "Setup steps"
+msgstr "Étapes de configuration"
+
+#: admin/welcome/shell.php:38
+msgid "(completed)"
+msgstr "(terminé)"
+
+#: admin/welcome/shell.php:44
+msgid "Exit setup"
+msgstr "Quitter la configuration"
+
+#: admin/welcome/shell.php:58
+#. translators: 1: current step number, 2: number of steps.
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Étape %1$d sur %2$d"
+
+#: admin/welcome/shell.php:69
+#: public/templates/my-account/order-detail.php:13
+#: public/templates/my-account/slm-plan-detail.php:9
+#: public/templates/my-account/subscription-detail.php:9
+msgid "Back"
+msgstr "Retour"
+
+#: admin/welcome/shell.php:72
+msgid "Skip this step"
+msgstr "Ignorer cette étape"
+
+#: admin/welcome/store.php:10
+msgid "Let’s set up your store."
+msgstr "Configurons votre boutique."
+
+#: admin/welcome/store.php:11
+msgid ""
+"A few short steps and you are ready for your first customer. Start with "
+"your store name."
+msgstr ""
+"Quelques étapes rapides et vous serez prêt à accueillir votre premier "
+"client. Commencez par donner un nom à votre boutique."
+
+#: admin/welcome/store.php:14
+msgid "Shown on invoices and emails. You can change it later in Settings."
+msgstr ""
+"Affiché sur les factures et dans les e-mails. Vous pourrez le modifier plus "
+"tard dans les paramètres."
+
 #: includes/schedule-event.php:28
 #: includes/scheduled-reports/report-email-template.php:25
 #. translators: %s: plugin title.
@@ -7194,7 +7428,7 @@ msgstr "Votre rapport de synthèse %s"
 
 #: includes/schedule-event.php:48
 msgid "Semi Monthly"
-msgstr "Bimensuel"
+msgstr "Deux fois par mois"
 
 #: includes/scheduled-reports/report-email-template.php:58
 msgid "Ending Trials"
@@ -7528,12 +7762,12 @@ msgid_plural ""
 "Encryption is enabled but %d stored credentials are still in plaintext. Use "
 "Encrypt stored credentials to retry."
 msgstr[0] ""
-"Le chiffrement est activé, mais %d identifiant enregistré est encore en "
+"Le chiffrement est activé, mais %d identifiant enregistré est toujours en "
 "texte brut. Utilisez « Chiffrer les identifiants enregistrés » pour "
 "réessayer."
 msgstr[1] ""
-"Le chiffrement est activé, mais %d identifiants enregistrés sont encore en "
-"texte brut. Utilisez « Chiffrer les identifiants enregistrés » pour "
+"Le chiffrement est activé, mais %d identifiants enregistrés sont toujours "
+"en texte brut. Utilisez « Chiffrer les identifiants enregistrés » pour "
 "réessayer."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:94
@@ -7600,35 +7834,35 @@ msgstr "Votre panier est vide."
 #: includes/shopping-cart/class-ppcart-shopping-cart-priced.php:112
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:92
 msgid "Your cart changed. Review it, then try again."
-msgstr "Votre panier a changé. Vérifiez-le, puis réessayez."
+msgstr "Votre panier a été modifié. Vérifiez-le, puis réessayez."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-priced.php:127
 #. translators: %s: product name.
 #, php-format
 msgid "%s does not have enough stock for your cart."
-msgstr "%s n’est pas disponible en quantité suffisante pour votre panier."
+msgstr "%s n’a pas suffisamment de stock pour votre panier."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-rest.php:110
 msgid "Your session expired. Please try again."
 msgstr "Votre session a expiré. Veuillez réessayer."
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:50
 msgid "First name"
 msgstr "Prénom"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
 msgid "Last name"
 msgstr "Nom"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Address line 2"
 msgstr "Complément d’adresse"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Postal code"
 msgstr "Code postal"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:65
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:64
 msgid "I agree to the terms and conditions"
 msgstr "J’accepte les conditions générales"
 
@@ -7645,16 +7879,16 @@ msgstr "Votre panier a été modifié au même moment. Veuillez réessayer."
 #, php-format
 msgid "Order #%1$d (%2$d item)"
 msgid_plural "Order #%1$d (%2$d items)"
-msgstr[0] "Commande n° %1$d (%2$d article)"
-msgstr[1] "Commande n° %1$d (%2$d articles)"
+msgstr[0] "Commande nº %1$d (%2$d article)"
+msgstr[1] "Commande nº %1$d (%2$d articles)"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:68
 #: public/controllers/checkout/traits/templates/checkout-upsell-ppcart-process-upsell.php:168
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:209
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:220
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:75
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:252
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:152
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:167
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:251
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:159
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:174
 msgid "This checkout could not be started. Please contact the site administrator."
 msgstr ""
 "Ce processus de paiement n'a pas pu être lancé. Veuillez contacter "
@@ -7681,7 +7915,7 @@ msgstr "Votre panier est plein."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:97
 msgid "This item is not in your cart."
-msgstr "Cet article ne figure pas dans votre panier."
+msgstr "Cet article ne se trouve pas dans votre panier."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:101
 msgid "This quantity is not available."
@@ -7689,7 +7923,7 @@ msgstr "Cette quantité n’est pas disponible."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:110
 msgid "This cart meta key is reserved."
-msgstr "Cette clé méta du panier est réservée."
+msgstr "Cette clé de métadonnées du panier est réservée."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:211
 msgid "An item was removed from your cart because it is no longer available."
@@ -7730,7 +7964,7 @@ msgstr "Déjà dans votre panier."
 
 #: includes/shopping-cart/functions-shopping-cart.php:162
 msgid "The cart could not be updated. Please try again."
-msgstr "Le panier n’a pas pu être mis à jour. Veuillez réessayer."
+msgstr "Impossible de mettre à jour le panier. Veuillez réessayer."
 
 #: includes/shopping-cart/functions-shopping-cart.php:244
 msgid "← Continue shopping"
@@ -7738,7 +7972,7 @@ msgstr "← Continuer les achats"
 
 #: includes/stripe-sync/traits/templates/stripe-sync-subscriptions-resume-subscription.php:19
 msgid "Canceled Stripe subscriptions cannot be resumed locally."
-msgstr "Les abonnements Stripe résiliés ne peuvent pas être réactivés localement."
+msgstr "Les abonnements Stripe annulés ne peuvent pas être réactivés localement."
 
 #: includes/stripe-sync/traits/templates/stripe-sync-subscriptions-sync-subscription-by-local.php:14
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:29
@@ -7754,7 +7988,7 @@ msgstr "L'abonnement Stripe n'est pas lié à un abonnement PublishPress Cart."
 #. translators: %d: order ID
 #, php-format
 msgid "This payment is already order #%d."
-msgstr "Ce paiement correspond déjà à la commande n°%d."
+msgstr "Ce paiement correspond déjà à la commande nº %d."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-reconciliation.php:179
 msgid "Missing renewal orders imported from Stripe by the background sync"
@@ -7776,7 +8010,7 @@ msgid ""
 "refunded this payment."
 msgstr ""
 "Le remboursement manuel de %1$s a été remplacé par le remboursement Stripe "
-"%2$s, car Stripe a intégralement remboursé ce paiement."
+"%2$s, car Stripe a entièrement remboursé ce paiement."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:75
 #. translators: 1: Stripe refund IDs, 2: Stripe refund total, 3: manual refund total
@@ -7801,9 +8035,7 @@ msgstr ""
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refunds.php:206
 msgid "Payment method set to Stripe by Stripe sync."
-msgstr ""
-"Le moyen de paiement a été défini sur Stripe lors de la synchronisation "
-"avec Stripe."
+msgstr "Le mode de paiement a été défini sur Stripe par la synchronisation Stripe."
 
 #: includes/stripe/class-ppcart-stripe-checkout-customer.php:472
 #: public/controllers/traits/templates/subscription-create-create-subscription.php:73
@@ -7814,7 +8046,7 @@ msgstr ""
 
 #: includes/stripe/class-ppcart-stripe-fees.php:149
 msgid "This order has no Stripe payment."
-msgstr "Cette commande ne comporte aucun paiement Stripe."
+msgstr "Cette commande n’a aucun paiement Stripe."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:166
 msgid "The Stripe payment has not succeeded."
@@ -7822,7 +8054,7 @@ msgstr "Le paiement Stripe a échoué."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:170
 msgid "Stripe has no balance transaction for this payment yet."
-msgstr "Stripe n’a pas encore de transaction de solde pour ce paiement."
+msgstr "Stripe ne dispose pas encore de transaction de solde pour ce paiement."
 
 #: includes/stripe/templates/order-save.php:109
 #. translators: %s: order status.
@@ -7953,12 +8185,12 @@ msgstr "Inclus dans le prix"
 msgid "accepted"
 msgstr "accepté"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:290
+#: models/order/traits/trait-ppcart-order-invoices.php:329
 #: public/templates/my-account/slm-plan-detail.php:129
 msgid "Download Invoice"
 msgstr "Télécharger la facture"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:324
+#: models/order/traits/trait-ppcart-order-invoices.php:363
 msgid "Download Receipt"
 msgstr "Télécharger le reçu"
 
@@ -7966,7 +8198,7 @@ msgstr "Télécharger le reçu"
 #. translators: 1: name of the first product in the order, 2: number of other products.
 #, php-format
 msgid "%1$s + %2$d more"
-msgstr "%1$s + %2$d de plus"
+msgstr "%1$s + %2$d autres"
 
 #: models/order/traits/trait-ppcart-order-shopping-cart.php:53
 msgid ""
@@ -8058,7 +8290,7 @@ msgstr "Carte de crédit"
 
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:243
 msgid "Choose a payment method."
-msgstr "Choisissez un moyen de paiement."
+msgstr "Choisissez un mode de paiement."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:45
 msgid "Your session expired. Reload the page and try again."
@@ -8091,9 +8323,18 @@ msgstr "Montant dû"
 msgid "Due Today"
 msgstr "Dû aujourd’hui"
 
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:129
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:72
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:48
+msgid "This product is unavailable for checkout."
+msgstr "Ce produit n’est pas disponible pour le paiement."
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:132
 msgid "No items added"
 msgstr "Acun élément ajouté"
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:141
+msgid "This Stripe payment could not be matched to the checkout."
+msgstr "Ce paiement Stripe n’a pas pu être associé à la commande."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:25
 msgid "Authentication required."
@@ -8131,21 +8372,35 @@ msgstr ""
 msgid "The new card was saved, but the payment failed: "
 msgstr "La nouvelle carte a été enregistrée, mais le paiement a échoué : "
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:201
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:187
+msgid "Waiting for your payment"
+msgstr "En attente de votre paiement"
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:188
+msgid ""
+"We received your order. It is waiting for your payment. Follow the payment "
+"instructions you received, and we will email you when the payment is "
+"confirmed."
+msgstr ""
+"Nous avons reçu votre commande. Elle est en attente de votre paiement. "
+"Suivez les instructions de paiement que vous avez reçues ; nous vous "
+"enverrons un e-mail lorsque le paiement sera confirmé."
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
 msgid "Processing payment…"
 msgstr "Traitement du paiement…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:202
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:222
 msgid "Your payment is being confirmed. This page will refresh automatically…"
 msgstr ""
 "Votre paiement est en cours de confirmation. Cette page se rafraîchira "
 "automatiquement…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:218
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:238
 msgid "Payment processing"
 msgstr "Traitement du paiement"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:219
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:239
 msgid ""
 "We are still confirming your payment. You can leave this page open and "
 "refresh shortly, or check your email for a confirmation."
@@ -8154,7 +8409,7 @@ msgstr ""
 "ouverte et rafraîchir sous peu, ou vérifier votre e-mail pour une "
 "confirmation."
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:241
 msgid "View order status"
 msgstr "Voir le statut de la commande"
 
@@ -8162,12 +8417,17 @@ msgstr "Voir le statut de la commande"
 msgid "Invalid request."
 msgstr "Requête invalide."
 
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:49
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:15
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:55
 msgid "Payment preparation is unavailable for this checkout."
 msgstr "La préparation du paiement n’est pas disponible pour cette commande."
 
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:67
+msgid "This payment plan is unavailable for checkout."
+msgstr "Cet échéancier de paiement n’est pas disponible pour le paiement."
+
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:77
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:119
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:118
 msgid "There was an error, please try again."
 msgstr "Il y a eu une erreur, veuillez réessayer."
 
@@ -8189,7 +8449,7 @@ msgstr "Module personnalisé"
 msgid "Hosted Checkout is not enabled."
 msgstr "Le paiement par hébergement n'est pas activé."
 
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:186
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:185
 msgid ""
 "This subscription is not ready for checkout, please contact the site "
 "administrator."
@@ -8207,9 +8467,12 @@ msgstr "Vous n’avez pas le droit d’acceder à cette commande."
 msgid "You do not have permission to access this subscription."
 msgstr "Vous n’avez pas le droit d’acceder à cet abonnement."
 
-#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
-msgid "My Account"
-msgstr "Mon compte"
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:106
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:136
+msgid "This plan is not ready for checkout yet. Please contact the store."
+msgstr ""
+"Cet échéancier n’est pas encore disponible pour le paiement. Veuillez "
+"contacter la boutique."
 
 #: public/partials/csv-export.php:20
 #: public/partials/csv-export.php:139
@@ -8562,12 +8825,6 @@ msgstr "Se souvenir de moi"
 msgid "Log In"
 msgstr "Se connecter"
 
-#: public/templates/my-account/order-detail.php:13
-#: public/templates/my-account/slm-plan-detail.php:9
-#: public/templates/my-account/subscription-detail.php:9
-msgid "Back"
-msgstr "Retour"
-
 #: public/templates/my-account/order-detail.php:46
 #: public/templates/my-account/slm-plan-detail.php:158
 msgid "No orders found."
@@ -8761,12 +9018,12 @@ msgstr "Parcourir la boutique"
 #: public/templates/shopping-cart/checkout.php:86
 msgid "No payment method is available. Please contact the site administrator."
 msgstr ""
-"Aucun moyen de paiement n’est disponible. Veuillez contacter "
+"Aucun mode de paiement n’est disponible. Veuillez contacter "
 "l’administrateur du site."
 
 #: public/templates/shopping-cart/checkout.php:90
 msgid "Payment method"
-msgstr "Moyen de paiement"
+msgstr "Mode de paiement"
 
 #: public/templates/shopping-cart/checkout.php:105
 msgid "You pay when you receive your order."

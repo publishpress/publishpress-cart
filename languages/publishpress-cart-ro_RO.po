@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.1\n"
+"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-11-19T14:02:15+00:00\n"
-"PO-Revision-Date: 2026-11-30 09:50+0000\n"
+"PO-Revision-Date: 2026-12-07 09:40+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: publishpress-cart\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
@@ -33,13 +33,13 @@ msgid ""
 "Create order pages and simplified sales flow creation that helps you sell "
 "digital products, programs, and services."
 msgstr ""
-"Creează pagini de comandă și un flux de vânzări simplificat care te ajută "
-"să vinzi produse digitale, programe și servicii."
+"Creează pagini de comandă și un flux de vânzări simplificat care te ajută să "
+"vinzi produse digitale, programe și servicii."
 
 #: publishpress-cart.php:21
-#: admin/class-ppcart-welcome.php:81
 #: admin/partials/settings-page/tabs/topbar.php:9
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:115
+#: admin/welcome/shell.php:20
 #. Author of the plugin
 msgid "PublishPress"
 msgstr "PublishPress"
@@ -61,7 +61,7 @@ msgstr[2] "Anulări programate <span class=\"count\">(%s)</span>"
 
 #: admin/class-ppcart-admin-reports.php:89
 #: admin/class-ppcart-admin-reports.php:90
-#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/ppcart-admin-page-settings.php:155
 #: admin/reports/templates/admin-reports-page.php:43
 msgid "Reports"
 msgstr "Rapoarte"
@@ -107,8 +107,8 @@ msgid ""
 "Stripe."
 msgstr ""
 "Obține comisionul de procesare Stripe și suma netă pentru comenzile Stripe "
-"care nu le au încă. Comenzile noi primesc automat comisioanele. Nu se "
-"modifică nimic în Stripe."
+"care nu le au încă. Comenzile noi primesc automat comisioanele. Nu se modifică "
+"nimic în Stripe."
 
 #: admin/class-ppcart-admin-stripe-fees.php:36
 msgid "Fetch fees"
@@ -138,13 +138,13 @@ msgstr "Nu ai permisiunea de a prelua comisioanele Stripe."
 
 #: admin/class-ppcart-admin-stripe-import.php:33
 msgid ""
-"Add Stripe subscriptions that are missing from Cart. Each one becomes a "
-"Cart subscription, and its paid invoices become orders. Nothing changes in "
-"Stripe, and integrations don't run."
+"Add Stripe subscriptions that are missing from Cart. Each one becomes a Cart "
+"subscription, and its paid invoices become orders. Nothing changes in Stripe, "
+"and integrations don't run."
 msgstr ""
-"Adaugă abonamentele Stripe care lipsesc din Cart. Fiecare devine un "
-"abonament Cart, iar facturile plătite devin comenzi. Nu se modifică nimic "
-"în Stripe și integrările nu se execută."
+"Adaugă abonamentele Stripe care lipsesc din Cart. Fiecare devine un abonament "
+"Cart, iar facturile plătite devin comenzi. Nu se modifică nimic în Stripe și "
+"integrările nu se execută."
 
 #: admin/class-ppcart-admin-stripe-import.php:37
 msgid "Stripe subscription IDs"
@@ -194,9 +194,7 @@ msgstr "Introdu cel puțin un ID de abonament Stripe."
 
 #: admin/class-ppcart-admin-stripe-import.php:69
 msgid "Importing. This can take a minute for subscriptions with many payments."
-msgstr ""
-"Se importă. Pentru abonamentele cu multe plăți, procesul poate dura un "
-"minut."
+msgstr "Se importă. Pentru abonamentele cu multe plăți, procesul poate dura un minut."
 
 #: admin/class-ppcart-admin-stripe-import.php:70
 msgid "The import failed. Try again with fewer subscriptions."
@@ -204,11 +202,11 @@ msgstr "Importul a eșuat. Încearcă din nou cu mai puține abonamente."
 
 #: admin/class-ppcart-admin-stripe-import.php:91
 msgid ""
-"Add a Stripe payment that has no invoice, such as a charge made in the "
-"Stripe Dashboard. Nothing changes in Stripe, and integrations don't run."
+"Add a Stripe payment that has no invoice, such as a charge made in the Stripe "
+"Dashboard. Nothing changes in Stripe, and integrations don't run."
 msgstr ""
-"Adaugă o plată Stripe care nu are factură, cum ar fi o debitare efectuată "
-"din dashboard-ul Stripe. Nu se modifică nimic în Stripe, iar integrările nu "
+"Adaugă o plată Stripe care nu are factură, cum ar fi o debitare efectuată din "
+"dashboard-ul Stripe. Nu se modifică nimic în Stripe, iar integrările nu "
 "rulează."
 
 #: admin/class-ppcart-admin-stripe-import.php:95
@@ -342,9 +340,9 @@ msgstr "Data"
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:207
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:48
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:216
-#: admin/partials/ppcart-admin-page-settings.php:152
+#: admin/partials/ppcart-admin-page-settings.php:153
 #: admin/partials/settings-page/sections/email-notifications.php:10
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:53
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
 #: public/partials/csv-export.php:22
 #: public/partials/csv-export.php:141
 #: public/templates/functions/plan-coupon-fields.php:584
@@ -445,8 +443,8 @@ msgstr "Colecții"
 
 #: admin/class-ppcart-pro-menu-previews.php:11
 msgid ""
-"Collections combine multiple products in a single checkout. Add products to "
-"a collection and choose whether to use their existing prices or set custom "
+"Collections combine multiple products in a single checkout. Add products to a "
+"collection and choose whether to use their existing prices or set custom "
 "prices for the collection."
 msgstr ""
 "Colecțiile combină multiple produse într-o singură finalizare a comenzii. "
@@ -459,13 +457,13 @@ msgstr "Upgrade-uri de abonament"
 
 #: admin/class-ppcart-pro-menu-previews.php:12
 msgid ""
-"Subscription upgrades let customers switch an existing subscription to "
-"another product or payment plan. Choose which products and payment plans "
-"are available for upgrades or downgrades."
+"Subscription upgrades let customers switch an existing subscription to another "
+"product or payment plan. Choose which products and payment plans are available "
+"for upgrades or downgrades."
 msgstr ""
-"Upgrade-urile de abonament permit clienților să schimbe un abonament "
-"existent cu un alt produs sau plan de plată. Alegeți ce produse și planuri "
-"de plată sunt disponibile pentru upgrade-uri sau downgrade-uri."
+"Upgrade-urile de abonament permit clienților să schimbe un abonament existent "
+"cu un alt produs sau plan de plată. Alegeți ce produse și planuri de plată "
+"sunt disponibile pentru upgrade-uri sau downgrade-uri."
 
 #: admin/class-ppcart-pro-menu-previews.php:13
 msgid "Coupons"
@@ -473,12 +471,11 @@ msgstr "Cupoane"
 
 #: admin/class-ppcart-pro-menu-previews.php:13
 msgid ""
-"Offer customers discounts across products using coupon codes. Set the "
-"discount amount or percentage and choose when each coupon can be used."
+"Offer customers discounts across products using coupon codes. Set the discount "
+"amount or percentage and choose when each coupon can be used."
 msgstr ""
-"Oferiți clienților reduceri pentru produse folosind coduri de cupon. "
-"Stabiliți suma sau procentul reducerii și alegeți când poate fi utilizat "
-"fiecare cupon."
+"Oferiți clienților reduceri pentru produse folosind coduri de cupon. Stabiliți "
+"suma sau procentul reducerii și alegeți când poate fi utilizat fiecare cupon."
 
 #: admin/class-ppcart-pro-menu-previews.php:14
 #: admin/partials/settings-page/tabs/shortcodes.php:159
@@ -491,8 +488,8 @@ msgid ""
 "Choose whether affiliate sales are enabled and set the commission rules."
 msgstr ""
 "Permiteți afiliaților să câștige comisioane pentru referirea clienților la "
-"produsele dumneavoastră. Alegeți dacă vânzările de afiliere sunt activate "
-"și stabiliți regulile de comision."
+"produsele dumneavoastră. Alegeți dacă vânzările de afiliere sunt activate și "
+"stabiliți regulile de comision."
 
 #: admin/class-ppcart-pro-menu-previews.php:62
 msgid "Add new"
@@ -523,68 +520,21 @@ msgstr "Stare"
 msgid "Active"
 msgstr "Activ"
 
-#: admin/class-ppcart-welcome.php:45
-#: admin/class-ppcart-welcome.php:91
+#: admin/class-ppcart-welcome.php:47
 msgid "Welcome to Cart"
 msgstr "Bine ați venit în Cart"
 
-#: admin/class-ppcart-welcome.php:72
-#: admin/reports/templates/admin-reports-page.php:121
-#: includes/templates/post-types-create-custom-post-type.php:12
-msgid "Products"
-msgstr "Produse"
+#: admin/class-ppcart-welcome.php:76
+msgid "Use the setup form to save this step."
+msgstr "Folosiți formularul de configurare pentru a salva acest pas."
 
-#: admin/class-ppcart-welcome.php:72
-msgid "Add a digital product and set its price."
-msgstr "Adăugați un produs digital și stabiliți prețul acestuia."
+#: admin/class-ppcart-welcome.php:79
+msgid "You cannot manage store setup."
+msgstr "Nu puteți gestiona configurarea magazinului."
 
-#: admin/class-ppcart-welcome.php:73
-msgid "Payments"
-msgstr "Plăți"
-
-#: admin/class-ppcart-welcome.php:73
-msgid "Choose how customers pay at checkout."
-msgstr "Alegeți cum plătesc clienții la finalizarea comenzii."
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Getting started guide"
-msgstr "Ghid de început"
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Learn how to publish and share a checkout page."
-msgstr "Învățați cum să publicați și să partajați o pagină de finalizare a comenzii."
-
-#: admin/class-ppcart-welcome.php:83
-#: admin/partials/ppcart-admin-page-settings.php:24
-#: admin/partials/settings-page/tabs/shortcodes.php:37
-#: admin/settings/traits/options/shop-cart-fields.php:18
-#: public/templates/shopping-cart/mini-cart.php:17
-msgid "Cart"
-msgstr "Coș"
-
-#: admin/class-ppcart-welcome.php:86
-msgid "Get support"
-msgstr "Obțineți suport"
-
-#: admin/class-ppcart-welcome.php:92
-msgid "Start selling from your WordPress site"
-msgstr "Începeți să vindeți de pe site-ul dumneavoastră WordPress"
-
-#: admin/class-ppcart-welcome.php:93
-msgid ""
-"Create a product, set its price, and share its checkout page with your "
-"customers."
-msgstr ""
-"Creați un produs, stabiliți prețul acestuia și partajați pagina de "
-"finalizare a comenzii cu clienții dumneavoastră."
-
-#: admin/class-ppcart-welcome.php:95
-msgid "Create your first product"
-msgstr "Creați primul dumneavoastră produs"
-
-#: admin/class-ppcart-welcome.php:110
-msgid "Set up your store"
-msgstr "Configurați magazinul dumneavoastră"
+#: admin/class-ppcart-welcome.php:85
+msgid "This setup step cannot be saved."
+msgstr "Acest pas de configurare nu poate fi salvat."
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:49
 msgid "Studiocart custom tracking scripts are not available in PublishPress Cart."
@@ -599,8 +549,8 @@ msgid ""
 "and is not executed."
 msgstr ""
 "Acestea sunt înlocuite de evenimente structurale Meta Pixel și Google "
-"Analytics. Codul de urmărire rămas pe aceste produse este păstrat în meta "
-"post pentru referință și nu este executat."
+"Analytics. Codul de urmărire rămas pe aceste produse este păstrat în meta post "
+"pentru referință și nu este executat."
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:51
 msgid "Affected products:"
@@ -743,7 +693,7 @@ msgid "%s subscription synced from Stripe."
 msgid_plural "%s subscriptions synced from Stripe."
 msgstr[0] "%s abonament sincronizat din Stripe."
 msgstr[1] "%s abonamente sincronizate din Stripe."
-msgstr[2] ""
+msgstr[2] "Număr de abonamente sincronizate din Stripe: %s."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:329
 #. translators: %s: number of subscriptions that failed to sync.
@@ -752,50 +702,56 @@ msgid "%s failed; see its subscription log for the reason."
 msgid_plural "%s failed; see their subscription logs for the reason."
 msgstr[0] "%s a eșuat; vezi jurnalul de abonamente pentru motiv."
 msgstr[1] "%s au eșuat; vezi jurnalele lor de abonamente pentru motiv."
-msgstr[2] ""
+msgstr[2] "Număr de eșecuri: %s. Consultă jurnalele abonamentelor pentru a afla cauza."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:339
 msgid ""
-"Each run syncs a limited number of subscriptions. Select the rest and run "
-"it again to continue."
+"Each run syncs a limited number of subscriptions. Select the rest and run it "
+"again to continue."
 msgstr ""
-"Fiecare rulare sincronizează un număr limitat de abonamente. Selectează "
-"restul și rulează din nou pentru a continua."
+"Fiecare rulare sincronizează un număr limitat de abonamente. Selectează restul "
+"și rulează din nou pentru a continua."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:354
 #. translators: %s: number of orders synced.
 #, php-format
 msgid "%s order synced from Stripe."
 msgid_plural "%s orders synced from Stripe."
-msgstr[0] "%s comandă sincronizată din Stripe."
-msgstr[1] "%s comenzi sincronizate din Stripe."
-msgstr[2] "%s de comenzi sincronizate din Stripe."
+msgstr[0] "S-a sincronizat %s comandă cu Stripe."
+msgstr[1] "S-au sincronizat %s comenzi cu Stripe."
+msgstr[2] "S-au sincronizat %s de comenzi cu Stripe."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:366
 #. translators: %s: number of orders that failed to sync.
 #, php-format
 msgid "%s failed; see its order log for the reason."
 msgid_plural "%s failed; see their order logs for the reason."
-msgstr[0] "%s a eșuat; consultați jurnalul comenzii pentru detalii."
-msgstr[1] "%s au eșuat; consultați jurnalele comenzilor pentru detalii."
-msgstr[2] "%s au eșuat; consultați jurnalele comenzilor pentru detalii."
+msgstr[0] ""
+"%s comandă nu s-a sincronizat; consultă jurnalul comenzii pentru a afla "
+"motivul."
+msgstr[1] ""
+"%s comenzi nu s-au sincronizat; consultă jurnalele comenzilor pentru a afla "
+"motivul."
+msgstr[2] ""
+"%s de comenzi nu s-au sincronizat; consultă jurnalele comenzilor pentru a afla "
+"motivul."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:379
 #. translators: %s: number of orders skipped.
 #, php-format
 msgid "%s skipped because it has no Stripe payment to sync from."
 msgid_plural "%s skipped because they have no Stripe payment to sync from."
-msgstr[0] "%s comandă omisă deoarece nu are nicio plată Stripe de sincronizat."
-msgstr[1] "%s comenzi omise deoarece nu au nicio plată Stripe de sincronizat."
-msgstr[2] "%s de comenzi omise deoarece nu au nicio plată Stripe de sincronizat."
+msgstr[0] "%s comandă a fost omisă deoarece nu are nicio plată Stripe de sincronizat."
+msgstr[1] "%s comenzi au fost omise deoarece nu au nicio plată Stripe de sincronizat."
+msgstr[2] "%s de comenzi au fost omise deoarece nu au nicio plată Stripe de sincronizat."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:389
 msgid ""
-"Each run syncs a limited number of orders. Select the rest and run it again "
-"to continue."
+"Each run syncs a limited number of orders. Select the rest and run it again to "
+"continue."
 msgstr ""
-"Fiecare rulare sincronizează un număr limitat de comenzi. Selectați restul "
-"și rulați din nou pentru a continua."
+"Fiecare rulare sincronizează un număr limitat de comenzi. Selectează restul și "
+"rulează din nou pentru a continua."
 
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:44
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:51
@@ -963,8 +919,8 @@ msgstr "Revenirea articolelor rambursate"
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:168
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:169
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:87
-#: admin/partials/settings-page/sections/payment-method.php:268
-#: admin/partials/settings-page/tabs/panels.php:457
+#: admin/partials/settings-page/sections/payment-method.php:276
+#: admin/partials/settings-page/tabs/panels.php:458
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:74
 #: public/templates/my-account/subscription-detail.php:56
 #: public/templates/my-account/tabs/user-profile.php:92
@@ -1085,7 +1041,7 @@ msgstr "Retrimite e-mail"
 
 #: admin/controllers/order/templates/product-info-metabox.php:169
 msgid "Refresh payment and refund status from Stripe"
-msgstr "Actualizați starea plăților și a rambursărilor din Stripe"
+msgstr "Reîmprospătează starea plăților și a rambursărilor din Stripe"
 
 #: admin/controllers/order/templates/product-info-metabox.php:178
 msgid "Total paid"
@@ -1160,7 +1116,7 @@ msgstr "Adresă de facturare"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:225
 #: admin/reports/templates/customer-report/page.php:258
 #: admin/traits/trait-ppcart-admin-profile.php:28
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:56
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:55
 #: public/partials/csv-export.php:142
 #: public/templates/my-account/tabs/user-profile.php:32
 #: public/templates/my-account/tabs/user-profile.php:33
@@ -1188,7 +1144,7 @@ msgstr "Număr TVA"
 #: admin/controllers/order/templates/product-info-metabox.php:246
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:196
 #: admin/traits/trait-ppcart-admin-profile.php:22
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/templates/functions/payment-address.php:311
 #: public/templates/my-account/order-detail.php:35
 #: public/templates/my-account/tabs/user-profile.php:38
@@ -1209,7 +1165,7 @@ msgstr "Adresă 2"
 #: admin/partials/ppcart-admin-page-settings-tax.php:25
 #: admin/traits/templates/admin-assets-tax-rate-templates.php:39
 #: admin/traits/trait-ppcart-admin-profile.php:24
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:145
 #: public/templates/my-account/tabs/user-profile.php:48
 #: public/templates/my-account/tabs/user-profile.php:49
@@ -1219,7 +1175,7 @@ msgstr "Oraș"
 #: admin/controllers/order/templates/product-info-metabox.php:258
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:208
 #: admin/traits/trait-ppcart-admin-profile.php:25
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:146
 #: public/templates/my-account/tabs/user-profile.php:53
 #: public/templates/my-account/tabs/user-profile.php:54
@@ -1240,7 +1196,7 @@ msgstr "Cod poștal"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:129
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:297
 #: admin/traits/trait-ppcart-admin-profile.php:27
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:148
 #: public/templates/functions/payment-address.php:300
 #: public/templates/my-account/tabs/user-profile.php:63
@@ -1277,7 +1233,7 @@ msgid "Order status"
 msgstr "Stare comandă"
 
 #: admin/controllers/order/templates/product-info-metabox.php:297
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 #: public/templates/shopping-cart/summary.php:58
 msgid "Checkout"
 msgstr "Finalizarea comenzii"
@@ -1358,19 +1314,22 @@ msgstr "Note comenzi"
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:103
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-render.php:26
 #: admin/partials/ppcart-admin-page-settings.php:37
-#: admin/traits/trait-ppcart-admin-profile.php:32, fuzzy
+#: admin/traits/trait-ppcart-admin-profile.php:32
+#: admin/welcome/shell.php:14
+#: admin/welcome/shell.php:55, fuzzy
+#. translators: %s: plugin name.
 msgid "PublishPress Cart"
 msgstr "PublishPress Cart"
 
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:120
 msgid "When this product's checkout closes, visitors to this page are redirected."
 msgstr ""
-"Când închiderea acestui produs se finalizează, vizitatorii acestei pagini "
-"sunt redirecționați."
+"Când închiderea acestui produs se finalizează, vizitatorii acestei pagini sunt "
+"redirecționați."
 
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:126
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:164
-#: admin/settings/traits/options/core-settings.php:187
+#: admin/settings/traits/options/core-settings.php:175
 msgid "None"
 msgstr "Niciunul"
 
@@ -1384,7 +1343,7 @@ msgstr "Nu au fost găsite note"
 msgid "Partially Refunded <span class=\"count\">(%s)</span>"
 msgid_plural "Partially Refunded <span class=\"count\">(%s)</span>"
 msgstr[0] "Rambursată parțial <span class=\"count\">(%s)</span>"
-msgstr[1] "Rambursate parțial <span class=\"count\">(%s)</span>"
+msgstr[1] "Comandă rambursată parțial <span class=\"count\">(%s)</span>"
 msgstr[2] "Comenzi rambursate parțial <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:38
@@ -1434,15 +1393,15 @@ msgstr "Anulare în așteptare"
 #. translators: %s: date the subscription ends.
 #, php-format
 msgid "Ends on %s"
-msgstr "Se încheie la %s"
+msgstr "Se încheie pe %s"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:141
 msgid ""
-"Refresh status and next bill date from Stripe, and import any invoices "
-"missing from the order history"
+"Refresh status and next bill date from Stripe, and import any invoices missing "
+"from the order history"
 msgstr ""
-"Reîmprospătează starea și data următoarei facturi din Stripe și importă "
-"orice facturi lipsă din istoricul comenzilor"
+"Reîmprospătează starea și data următoarei facturi din Stripe și importă orice "
+"facturi lipsă din istoricul comenzilor"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:161
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:33
@@ -1473,8 +1432,8 @@ msgstr "Rambursează ultima factură plătită"
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:193
 msgid "Stripe records this refund as a credit note on the latest paid invoice."
 msgstr ""
-"Stripe înregistrează această rambursare ca o notă de credit pe ultima "
-"factură plătită."
+"Stripe înregistrează această rambursare ca o notă de credit pe ultima factură "
+"plătită."
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:198
 msgid "Don't cancel"
@@ -1609,8 +1568,8 @@ msgid ""
 "Stripe-backed order status was not changed locally. Sync from Stripe or "
 "perform the action in Stripe."
 msgstr ""
-"Statusul comenzii susținut de Stripe nu a fost modificat local. "
-"Sincronizează din Stripe sau efectuează acțiunea în Stripe."
+"Statusul comenzii susținut de Stripe nu a fost modificat local. Sincronizează "
+"din Stripe sau efectuează acțiunea în Stripe."
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:131
 msgid "Subscription resumed from Stripe by admin"
@@ -1652,7 +1611,7 @@ msgid "Pending <span class=\"count\">(%s)</span>"
 msgid_plural "Pending <span class=\"count\">(%s)</span>"
 msgstr[0] "În așteptare <span class=\"count\">(%s)</span>"
 msgstr[1] "În așteptare <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "În așteptare <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:20
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:158
@@ -1666,7 +1625,7 @@ msgid "Paid <span class=\"count\">(%s)</span>"
 msgid_plural "Paid <span class=\"count\">(%s)</span>"
 msgstr[0] "Plătit <span class=\"count\">(%s)</span>"
 msgstr[1] "Plătit <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Plătit <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:38
 #. translators: %s: number of posts.
@@ -1675,7 +1634,7 @@ msgid "Refunded <span class=\"count\">(%s)</span>"
 msgid_plural "Refunded <span class=\"count\">(%s)</span>"
 msgstr[0] "Returnat <span class=\"count\">(%s)</span>"
 msgstr[1] "Returnat <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Returnat <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:42
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:160
@@ -1689,7 +1648,7 @@ msgid "Failed <span class=\"count\">(%s)</span>"
 msgid_plural "Failed <span class=\"count\">(%s)</span>"
 msgstr[0] "Eșuat <span class=\"count\">(%s)</span>"
 msgstr[1] "Eșuat <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Eșuat <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:53
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:26
@@ -1703,7 +1662,7 @@ msgid "Past Due <span class=\"count\">(%s)</span>"
 msgid_plural "Past Due <span class=\"count\">(%s)</span>"
 msgstr[0] "Expirat <span class=\"count\">(%s)</span>"
 msgstr[1] "Expirat <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Expirat <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:64
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:162
@@ -1717,7 +1676,7 @@ msgid "Uncollectible <span class=\"count\">(%s)</span>"
 msgid_plural "Uncollectible <span class=\"count\">(%s)</span>"
 msgstr[0] "Incolectabil <span class=\"count\">(%s)</span>"
 msgstr[1] "Incolectabil <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Incolectabil <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:82
 #. translators: %s: number of posts.
@@ -1726,7 +1685,7 @@ msgid "Active <span class=\"count\">(%s)</span>"
 msgid_plural "Active <span class=\"count\">(%s)</span>"
 msgstr[0] "Activ <span class=\"count\">(%s)</span>"
 msgstr[1] "Activ <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Activ <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:86
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:27
@@ -1740,7 +1699,7 @@ msgid "Unpaid <span class=\"count\">(%s)</span>"
 msgid_plural "Unpaid <span class=\"count\">(%s)</span>"
 msgstr[0] "Neplătit <span class=\"count\">(%s)</span>"
 msgstr[1] "Neplătit <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Neplătit <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:97
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:28
@@ -1755,7 +1714,7 @@ msgid "Paused <span class=\"count\">(%s)</span>"
 msgid_plural "Paused <span class=\"count\">(%s)</span>"
 msgstr[0] "Pauză <span class=\"count\">(%s)</span>"
 msgstr[1] "Pauză <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Pauză <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:115
 #. translators: %s: number of posts.
@@ -1764,7 +1723,7 @@ msgid "Canceled <span class=\"count\">(%s)</span>"
 msgid_plural "Canceled <span class=\"count\">(%s)</span>"
 msgstr[0] "Anulat <span class=\"count\">(%s)</span>"
 msgstr[1] "Anulat <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Anulat <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:119
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:159
@@ -1779,7 +1738,7 @@ msgid "Completed <span class=\"count\">(%s)</span>"
 msgid_plural "Completed <span class=\"count\">(%s)</span>"
 msgstr[0] "Finalizat <span class=\"count\">(%s)</span>"
 msgstr[1] "Finalizat <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Finalizat <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:130
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:23
@@ -1793,7 +1752,7 @@ msgid "Incomplete <span class=\"count\">(%s)</span>"
 msgid_plural "Incomplete <span class=\"count\">(%s)</span>"
 msgstr[0] "Incomplet <span class=\"count\">(%s)</span>"
 msgstr[1] "Incomplet <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Incomplet <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:141
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:24
@@ -1807,7 +1766,7 @@ msgid "Trialing <span class=\"count\">(%s)</span>"
 msgid_plural "Trialing <span class=\"count\">(%s)</span>"
 msgstr[0] "În perioada de probă <span class=\"count\">(%s)</span>"
 msgstr[1] "În perioada de probă <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "În perioada de probă <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-subscription-column.php:36
 #: public/templates/my-account/slm-plan-detail.php:74
@@ -1991,7 +1950,7 @@ msgid "Message"
 msgstr "Mesaj"
 
 #: admin/metaboxes/field-groups/message-fields.php:31
-#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:31
+#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:35
 #: public/templates/functions/checkout-core.php:389
 msgid "Thank you. We've received your order."
 msgstr "Mulțumim. Am primit comanda ta."
@@ -2072,12 +2031,12 @@ msgstr "Etichetă notificare"
 
 #: admin/metaboxes/field-groups/message-fields.php:158
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:30
-#: admin/settings/traits/options/core-settings.php:278
-#: admin/settings/traits/options/core-settings.php:336
-#: admin/settings/traits/options/core-settings.php:394
-#: admin/settings/traits/options/payment-fields.php:21
-#: admin/settings/traits/options/payment-fields.php:33
-#: admin/settings/traits/options/payment-fields.php:145
+#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:324
+#: admin/settings/traits/options/core-settings.php:382
+#: admin/settings/traits/options/payment-fields.php:29
+#: admin/settings/traits/options/payment-fields.php:41
+#: admin/settings/traits/options/payment-fields.php:153
 msgid "Enable"
 msgstr "Activare"
 
@@ -2126,13 +2085,13 @@ msgid "Bcc"
 msgstr "Bcc"
 
 #: admin/metaboxes/field-groups/message-fields.php:266
-#: admin/settings/traits/options/core-settings.php:288
-#: admin/settings/traits/options/core-settings.php:346
-#: admin/settings/traits/options/core-settings.php:414
-#: admin/settings/traits/options/core-settings.php:457
-#: admin/settings/traits/options/core-settings.php:500
-#: admin/settings/traits/options/core-settings.php:543
-#: admin/settings/traits/options/core-settings.php:586
+#: admin/settings/traits/options/core-settings.php:276
+#: admin/settings/traits/options/core-settings.php:334
+#: admin/settings/traits/options/core-settings.php:402
+#: admin/settings/traits/options/core-settings.php:445
+#: admin/settings/traits/options/core-settings.php:488
+#: admin/settings/traits/options/core-settings.php:531
+#: admin/settings/traits/options/core-settings.php:574
 msgid "Subject"
 msgstr "Subiect"
 
@@ -2230,8 +2189,8 @@ msgid ""
 "Default: a required Terms checkbox shows when a Terms URL is set in Cart "
 "settings > Pages."
 msgstr ""
-"Implicit: o casetă de verificare pentru Termeni obligatorie apare când un "
-"URL pentru Termeni este setat în Setările coșului > Pagini."
+"Implicit: o casetă de verificare pentru Termeni obligatorie apare când un URL "
+"pentru Termeni este setat în Setările coșului > Pagini."
 
 #: admin/metaboxes/field-groups/sales-checkout-fields.php:42
 msgid "Show terms checkbox"
@@ -2247,15 +2206,15 @@ msgstr "Folosește setarea implicită"
 #: admin/partials/ppcart-admin-field-repeater.php:156
 #: admin/partials/settings-page/render-helpers.php:7
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:137
 msgid "Disabled"
 msgstr "Dezactivat"
 
 #: admin/metaboxes/field-groups/sales-checkout-fields.php:55
 msgid ""
-"Default: a required Privacy checkbox shows when a Privacy Policy URL is set "
-"in Cart settings > Pages."
+"Default: a required Privacy checkbox shows when a Privacy Policy URL is set in "
+"Cart settings > Pages."
 msgstr ""
 "Implicit: o casetă de verificare pentru Confidențialitate obligatorie apare "
 "când un URL pentru Politica de Confidențialitate este setat în Setările "
@@ -2337,6 +2296,18 @@ msgstr "Afișați prețul normal tăiat în timpul unei vânzări."
 msgid "Show original price"
 msgstr "Arată prețul original"
 
+#: admin/metaboxes/field-groups/sales-payment-fields.php:17
+msgid "Stripe checkout experience"
+msgstr "Experiența de finalizare a comenzii Stripe"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:20
+msgid "Use store default"
+msgstr "Folosește setarea implicită a magazinului"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:21
+msgid "Stripe-hosted page:"
+msgstr "Pagină găzduită de Stripe:"
+
 #: admin/metaboxes/field-groups/sales-plan-fields.php:10
 msgid "Hide the plan list at checkout."
 msgstr "Ascundeți lista de planuri la finalizarea comenzii."
@@ -2401,7 +2372,7 @@ msgid "Sale billing"
 msgstr "Facturare vânzare"
 
 #: admin/metaboxes/field-groups/sales-plan-fields.php:71
-#: admin/partials/ppcart-admin-page-settings.php:157
+#: admin/partials/ppcart-admin-page-settings.php:158
 #: admin/partials/settings-page/metadata.php:116
 msgid "Advanced"
 msgstr "Avansat"
@@ -2424,8 +2395,8 @@ msgstr "Suma rămasă"
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:13
 msgid ""
-"Used in links, shortcodes and plan rules. If you change it, existing links "
-"can break."
+"Used in links, shortcodes and plan rules. If you change it, existing links can "
+"break."
 msgstr ""
 "Utilizat în linkuri, shortcode-uri și reguli de plan. Dacă îl schimbați, "
 "linkurile existente pot fi afectate."
@@ -2457,12 +2428,12 @@ msgstr ""
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:66
 msgid ""
 "For example, enter annual and add ?ppcart-pay-plan=annual to the checkout "
-"link. Use letters, numbers, dashes or underscores. The slug must be unique "
-"for this product."
+"link. Use letters, numbers, dashes or underscores. The slug must be unique for "
+"this product."
 msgstr ""
-"De exemplu, introduceți anual și adăugați ?ppcart-pay-plan=anual la linkul "
-"de plată. Folosiți litere, cifre, cratime sau liniuțe de subliniere. "
-"Slug-ul trebuie să fie unic pentru acest produs."
+"De exemplu, introduceți anual și adăugați ?ppcart-pay-plan=anual la linkul de "
+"plată. Folosiți litere, cifre, cratime sau liniuțe de subliniere. Slug-ul "
+"trebuie să fie unic pentru acest produs."
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:68
 msgid "Checkout link slug"
@@ -2482,9 +2453,7 @@ msgstr "de exemplu. O plată de $100"
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:90
 msgid "Plan name on the checkout form during a sale."
-msgstr ""
-"Numele planului pe formularul de finalizare a comenzii în timpul unei "
-"vânzări."
+msgstr "Numele planului pe formularul de finalizare a comenzii în timpul unei vânzări."
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:92
 msgid "Sale checkout label"
@@ -2495,9 +2464,7 @@ msgid "e.g. One payment of $50 (that's 50% off!)"
 msgstr "de exemplu. O plată de 50 $ (asta înseamnă 50% reducere!)"
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:131
-msgid ""
-"Used while the sale is on. Turn the sale on in the Sale card below the "
-"plans."
+msgid "Used while the sale is on. Turn the sale on in the Sale card below the plans."
 msgstr ""
 "Utilizat în timp ce vânzarea este activă. Activați vânzarea în cardul de "
 "Vânzare de sub planuri."
@@ -2665,8 +2632,8 @@ msgstr "Lăsați liber pentru a funcționa pentru fiecare plan."
 #: admin/metaboxes/traits/templates/integration-fields/fields-01.php:47
 msgid "Run only when the order uses this payment plan or purchase type."
 msgstr ""
-"Funcționează doar atunci când comanda folosește acest plan de plată sau tip "
-"de achiziție."
+"Funcționează doar atunci când comanda folosește acest plan de plată sau tip de "
+"achiziție."
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-01.php:49
 msgid "Restrict by payment plan / purchase type"
@@ -2705,8 +2672,8 @@ msgstr "Hartă de câmp"
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-01.php:151
 msgid ""
-"Put each field pair on a separate line and use a colon (\":\") to separate "
-"the field key from the field value. For example: field_key:ppcart_field_id"
+"Put each field pair on a separate line and use a colon (\":\") to separate the "
+"field key from the field value. For example: field_key:ppcart_field_id"
 msgstr ""
 "Pune fiecare pereche de câmpuri pe o linie separată și folosește un două "
 "puncte (\":\") pentru a separa cheia câmpului de valoarea câmpului. De "
@@ -2756,8 +2723,8 @@ msgstr "Etichete ActiveCampaign"
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-02.php:73
 msgid ""
-"Put each field pair on a separate line and use a colon (\":\") to separate "
-"the ActiveCampaign personalization tag from the field value. For example: "
+"Put each field pair on a separate line and use a colon (\":\") to separate the "
+"ActiveCampaign personalization tag from the field value. For example: "
 "%TAG%:ppcart_field_id"
 msgstr ""
 "Pune fiecare pereche de câmpuri pe o linie separată și folosește un două "
@@ -2959,7 +2926,7 @@ msgstr "Creșteți vânzările"
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:9
 #: admin/partials/ppcart-admin-page-settings.php:145
 #: admin/partials/settings-page/tabs/topbar.php:12
-#: admin/settings/traits/options/shop-cart-fields.php:9, fuzzy
+#: admin/settings/traits/options/shop-cart-fields.php:7, fuzzy
 msgid "General"
 msgstr "General"
 
@@ -2972,23 +2939,27 @@ msgid "Availability"
 msgstr "Disponibilitate"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:12
+msgid "Payments"
+msgstr "Plăți"
+
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
 #: admin/partials/settings-page/tabs/shortcodes.php:9
-#: admin/settings/traits/options/shop-cart-fields.php:30
+#: admin/settings/traits/options/shop-cart-fields.php:31
 msgid "Checkout form"
 msgstr "Formular de finalizare a comenzii"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Confirmation"
 msgstr "Confirmare"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
 msgid "Emails"
 msgstr "Emailuri"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
-#: admin/partials/ppcart-admin-page-settings.php:153
-#: admin/partials/settings-page/tabs/panels.php:71
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:16
+#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/settings-page/tabs/panels.php:72
 msgid "Integrations"
 msgstr "Integrări"
 
@@ -3027,14 +2998,13 @@ msgstr "Antetul paginii"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:24
 msgid ""
-"Customize the header on the default Cart product page. For the split "
-"layout, set a featured image on the product to change the background. Edit "
-"custom block templates in the Site Editor."
+"Customize the header on the default Cart product page. For the split layout, "
+"set a featured image on the product to change the background. Edit custom "
+"block templates in the Site Editor."
 msgstr ""
 "Personalizați antetul de pe pagina implicită a produsului din Cart. Pentru "
 "layout-ul împărțit, stabiliți o imagine reprezentativă pe produs pentru a "
-"schimba fundalul. Editați șabloanele de blocuri personalizate în Site "
-"Editor."
+"schimba fundalul. Editați șabloanele de blocuri personalizate în Site Editor."
 
 #: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:31
 msgid "Payment plans"
@@ -3065,9 +3035,7 @@ msgstr "Fereastra de finalizare a comenzii"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:48
 msgid "Open and close the checkout form on set dates."
-msgstr ""
-"Deschideți și închideți formularul de finalizare a comenzii în date "
-"stabilite."
+msgstr "Deschideți și închideți formularul de finalizare a comenzii în date stabilite."
 
 #: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:53
 msgid "When checkout is closed"
@@ -3077,50 +3045,50 @@ msgstr "Când este închis formularul de finalizare a comenzii"
 msgid "Before it opens, after it ends, or when stock runs out."
 msgstr "Înainte de a se deschide, după ce se închide sau când stocul se epuizează."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:60
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:65
 msgid "Form fields"
 msgstr "Câmpuri de formular"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:64
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:69
 msgid "Button and checkboxes"
 msgstr "Buton și casete de selectare"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:80
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:85
 msgid "Opt-in checkbox"
 msgstr "Caseta de selectare pentru acceptare"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:81
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:86
 msgid "Ask for consent before customers join a mailing list."
 msgstr ""
 "Cereți consimțământul înainte ca clienții să se alăture unei liste de "
 "corespondență."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:87
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
 msgid "Default emails"
 msgstr "Emailuri implicite"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:88
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
 msgid "Turn an email off to skip it for this product only."
 msgstr "Dezactivează un email pentru a-l sări doar pentru acest produs."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:97
 msgid "Custom notifications"
 msgstr "Notificări personalizate"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:98
 msgid "Send more emails when someone buys this product."
 msgstr "Trimite mai multe emailuri atunci când cineva cumpără acest produs."
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:18
 msgid ""
-"Use integrations to add customers to mailing lists or run actions in "
-"connected services when an order or subscription event occurs. Connect your "
-"services in Cart settings, then choose a service and trigger below."
+"Use integrations to add customers to mailing lists or run actions in connected "
+"services when an order or subscription event occurs. Connect your services in "
+"Cart settings, then choose a service and trigger below."
 msgstr ""
-"Utilizează integrarea pentru a adăuga clienți la listele de corespondență "
-"sau pentru a rula acțiuni în serviciile conectate atunci când apare un "
-"eveniment de comandă sau de abonament. Conectează-ți serviciile în setările "
-"Coșului, apoi alege un serviciu și declanșatorul de mai jos."
+"Utilizează integrarea pentru a adăuga clienți la listele de corespondență sau "
+"pentru a rula acțiuni în serviciile conectate atunci când apare un eveniment "
+"de comandă sau de abonament. Conectează-ți serviciile în setările Coșului, "
+"apoi alege un serviciu și declanșatorul de mai jos."
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:24
 msgid "+ Add integration"
@@ -3143,9 +3111,7 @@ msgid "No integrations yet"
 msgstr "Încă nu există integrații"
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:35
-msgid ""
-"Add one to send customers to a mailing list or another service when they "
-"buy."
+msgid "Add one to send customers to a mailing list or another service when they buy."
 msgstr ""
 "Adaugă una pentru a trimite clienții la o listă de corespondență sau alt "
 "serviciu atunci când cumpără."
@@ -3179,7 +3145,7 @@ msgstr "Selectați"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:107
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:156
-#: admin/settings/traits/options/core-settings.php:253
+#: admin/settings/traits/options/core-settings.php:241
 msgid "-- Select --"
 msgstr "-- Selectați --"
 
@@ -3275,8 +3241,8 @@ msgid "Checkbox label"
 msgstr "Eticheta casetei de selectare"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:143
-#: admin/settings/traits/options/core-settings.php:309
-#: admin/settings/traits/options/core-settings.php:367
+#: admin/settings/traits/options/core-settings.php:297
+#: admin/settings/traits/options/core-settings.php:355
 msgid "Headline"
 msgstr "Titlu"
 
@@ -3322,7 +3288,7 @@ msgstr "Afișează în pagina Magazin"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:46
 msgid "List this product on the Shop page."
-msgstr "Afișați acest produs în pagina Magazin."
+msgstr "Listează acest produs în pagina Magazin."
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:58
 msgid "Header background color"
@@ -3412,7 +3378,7 @@ msgstr "Net după comisioane"
 
 #: admin/order-metaboxes/traits/templates/order-metabox-render-edit-section-before-fields.php:47
 msgid "Not fetched yet"
-msgstr "Nu a fost preluat încă"
+msgstr "Încă nu a fost preluat"
 
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:60
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:63
@@ -3426,10 +3392,10 @@ msgstr "Modificări nesalvate"
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:88
 #: admin/partials/settings-page/sections/email-notifications.php:121
 #: admin/partials/settings-page/sections/email-notifications.php:122
-#: admin/partials/settings-page/sections/payment-method.php:269
+#: admin/partials/settings-page/sections/payment-method.php:277
 #: admin/partials/settings-page/tabs/form-actions.php:7
 #: admin/partials/settings-page/tabs/form-actions.php:8
-#: admin/partials/settings-page/tabs/panels.php:458
+#: admin/partials/settings-page/tabs/panels.php:459
 #: admin/partials/settings-page/tabs/savebar.php:12
 msgid "Save changes"
 msgstr "Salvați modificările"
@@ -3473,9 +3439,7 @@ msgid "Custom Tax Rates"
 msgstr "Rate fiscale personalizate"
 
 #: admin/partials/ppcart-admin-page-settings-tax.php:10
-msgid ""
-"Define country, state, postcode, and city-specific rates used during "
-"checkout."
+msgid "Define country, state, postcode, and city-specific rates used during checkout."
 msgstr ""
 "Definiți ratele specifice pentru țară, județ, cod poștal și localitate "
 "utilizate în timpul finalizării comenzii."
@@ -3542,6 +3506,14 @@ msgstr "Exportă CSV"
 msgid "Loading&hellip;"
 msgstr "Se încarcă&hellip;"
 
+#: admin/partials/ppcart-admin-page-settings.php:24
+#: admin/partials/settings-page/tabs/shortcodes.php:37
+#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/welcome/shell.php:14
+#: public/templates/shopping-cart/mini-cart.php:17
+msgid "Cart"
+msgstr "Coș"
+
 #: admin/partials/ppcart-admin-page-settings.php:42
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:176
 #. translators: %s: plugin title.
@@ -3570,7 +3542,7 @@ msgid "Stripe webhook log cleared."
 msgstr "Jurnalul webhook-ului Stripe a fost șters."
 
 #: admin/partials/ppcart-admin-page-settings.php:146
-#: admin/settings/traits/options/shop-cart-fields.php:15
+#: admin/welcome/class-ppcart-welcome-steps.php:20
 msgid "Pages"
 msgstr "Pagini"
 
@@ -3583,30 +3555,34 @@ msgid "Payment Methods"
 msgstr "Metode de plată"
 
 #: admin/partials/ppcart-admin-page-settings.php:149
+msgid "Taxes"
+msgstr "Taxe"
+
+#: admin/partials/ppcart-admin-page-settings.php:150
 msgid "Shop & Cart"
 msgstr "Magazin și coș"
 
-#: admin/partials/ppcart-admin-page-settings.php:150
+#: admin/partials/ppcart-admin-page-settings.php:151
 msgid "Invoices"
 msgstr "Facturi"
 
-#: admin/partials/ppcart-admin-page-settings.php:151
+#: admin/partials/ppcart-admin-page-settings.php:152
 msgid "Downloads"
 msgstr "Descărcări"
 
-#: admin/partials/ppcart-admin-page-settings.php:155, fuzzy
+#: admin/partials/ppcart-admin-page-settings.php:156, fuzzy
 msgid "Debug"
 msgstr "Debug"
 
-#: admin/partials/ppcart-admin-page-settings.php:156
+#: admin/partials/ppcart-admin-page-settings.php:157
 msgid "Maintenance"
 msgstr "Întreținere"
 
-#: admin/partials/ppcart-admin-page-settings.php:158
+#: admin/partials/ppcart-admin-page-settings.php:159
 msgid "Shortcodes"
 msgstr "Shortcode-uri"
 
-#: admin/partials/ppcart-admin-page-settings.php:173
+#: admin/partials/ppcart-admin-page-settings.php:174
 msgid "White Label"
 msgstr "Marcă Albă"
 
@@ -3619,26 +3595,26 @@ msgid "Move down"
 msgstr "Mută jos"
 
 #: admin/partials/settings-page/metadata.php:9
-msgid ""
-"Turn the shopping cart on, choose its pages and set up the cart checkout "
-"form."
+msgid "Turn the shopping cart on and configure checkout and post-payment behavior."
 msgstr ""
-"Activați coșul de cumpărături, alegeți paginile acestuia și configurați "
-"formularul de finalizare a comenzii din coș."
+"Activează coșul de cumpărături și configurează finalizarea comenzii și "
+"comportamentul de după plată."
 
 #: admin/partials/settings-page/metadata.php:14
 msgid "Currency and pricing defaults for your store."
 msgstr "Valuta și prețurile implicite pentru magazinul dumneavoastră."
 
 #: admin/partials/settings-page/metadata.php:19
-msgid "Choose the customer account page and policy links."
-msgstr "Alegeți pagina contului client și linkurile politicii."
+msgid ""
+"Create or select your store pages and set your policy links. Click Save "
+"changes to assign a selected page."
+msgstr ""
+"Creează sau selectează paginile magazinului și setează linkurile către "
+"politici. Dă clic pe Salvează modificările pentru a atribui o pagină selectată."
 
 #: admin/partials/settings-page/metadata.php:24
 msgid "Set the company details and logo used across customer documents."
-msgstr ""
-"Configurați detaliile companiei și logo-ul folosit în documentele "
-"clienților."
+msgstr "Configurați detaliile companiei și logo-ul folosit în documentele clienților."
 
 #: admin/partials/settings-page/metadata.php:29
 msgid "Choose which gateways accept payments and configure their keys."
@@ -3702,11 +3678,11 @@ msgstr ""
 
 #: admin/partials/settings-page/metadata.php:84
 msgid ""
-"Copy a shortcode into a Shortcode block or a page builder. Replace example "
-"IDs with your own."
+"Copy a shortcode into a Shortcode block or a page builder. Replace example IDs "
+"with your own."
 msgstr ""
-"Copiați un shortcode într-un bloc Shortcode sau într-un constructor de "
-"pagini. Înlocuiți ID-urile exemplu cu ale dvs."
+"Copiază un shortcode într-un bloc Shortcode sau într-un constructor de pagini. "
+"Înlocuiește ID-urile exemplu cu ale tale."
 
 #: admin/partials/settings-page/metadata.php:89
 msgid "Configure plugin branding, menu labels and white-label documentation links."
@@ -3772,8 +3748,8 @@ msgstr "Evenimente publicitare Facebook"
 
 #: admin/partials/settings-page/metadata.php:168
 msgid ""
-"Send Cart events to an existing Meta Pixel or enter a Pixel ID to load it "
-"on checkout and paid confirmation pages."
+"Send Cart events to an existing Meta Pixel or enter a Pixel ID to load it on "
+"checkout and paid confirmation pages."
 msgstr ""
 "Trimiteți evenimentele Cart către o instalare Meta Pixel existentă sau "
 "introduceți un ID Pixel pentru a-l încărca pe paginile de finalizare a "
@@ -3823,9 +3799,7 @@ msgstr "Drip"
 
 #: admin/partials/settings-page/metadata.php:212
 msgid "Sync customers, tags and ecommerce activity to Drip."
-msgstr ""
-"Sincronizați clienții, etichetele și activitatea de comerț electronic cu "
-"Drip."
+msgstr "Sincronizați clienții, etichetele și activitatea de comerț electronic cu Drip."
 
 #: admin/partials/settings-page/metadata.php:220, fuzzy
 msgid "Brevo"
@@ -4102,7 +4076,7 @@ msgid "Membership"
 msgstr "Membru"
 
 #: admin/partials/settings-page/metadata.php:490
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:110
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:116
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:30
 msgid "Security"
 msgstr "Securitate"
@@ -4113,7 +4087,7 @@ msgstr "Constructoare"
 
 #: admin/partials/settings-page/metadata.php:496
 #: admin/reports/templates/admin-reports-page.php:371
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:34
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:40
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:56
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:176
 #: public/templates/functions/payment-address.php:74
@@ -4138,7 +4112,7 @@ msgid "Manage"
 msgstr "Gestionați"
 
 #: admin/partials/settings-page/metadata.php:503
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:35
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:41
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:57, fuzzy
 msgid "Stripe"
 msgstr "Stripe"
@@ -4153,7 +4127,7 @@ msgid "Accept credit cards and other payments securely via Stripe."
 msgstr "Acceptați carduri de credit și alte plăți în siguranță prin Stripe."
 
 #: admin/partials/settings-page/metadata.php:511
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:36
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:42
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:58
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:173
 #: public/paypal/traits/trait-ppcart-paypal-settings.php:48
@@ -4223,7 +4197,7 @@ msgstr "Configurează această notificare prin email automatizată."
 
 #: admin/partials/settings-page/render-helpers.php:8
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:136
 msgid "Enabled"
 msgstr "Activat"
@@ -4288,17 +4262,17 @@ msgid "Close payment method settings"
 msgstr "Închideți setările metodei de plată"
 
 #: admin/partials/settings-page/sections/payment-method.php:194
-#: admin/settings/traits/options/payment-fields.php:54, fuzzy
+#: admin/settings/traits/options/payment-fields.php:62, fuzzy
 msgid "Test"
 msgstr "Test"
 
 #: admin/partials/settings-page/sections/payment-method.php:201
 #: admin/partials/settings-page/sections/payment-method.php:230
-#: admin/settings/traits/options/payment-fields.php:55, fuzzy
+#: admin/settings/traits/options/payment-fields.php:63, fuzzy
 msgid "Live"
 msgstr "Live"
 
-#: admin/partials/settings-page/sections/payment-method.php:274
+#: admin/partials/settings-page/sections/payment-method.php:282
 #. translators: %s is the payment method name.
 #, php-format
 msgid "Save %s"
@@ -4312,103 +4286,103 @@ msgstr "Nu poți găsi integrarea de care ai nevoie?"
 msgid "Request an integration."
 msgstr "Solicită o integrare."
 
-#: admin/partials/settings-page/tabs/panels.php:51
+#: admin/partials/settings-page/tabs/panels.php:52
 msgid "Payment methods"
 msgstr "Metode de plată"
 
-#: admin/partials/settings-page/tabs/panels.php:60
 #: admin/partials/settings-page/tabs/panels.php:61
+#: admin/partials/settings-page/tabs/panels.php:62
 msgid "Search integrations"
 msgstr "Căutare integrări"
 
-#: admin/partials/settings-page/tabs/panels.php:63
+#: admin/partials/settings-page/tabs/panels.php:64
 msgid "Integration categories"
 msgstr "Categorii de integrare"
 
-#: admin/partials/settings-page/tabs/panels.php:172
+#: admin/partials/settings-page/tabs/panels.php:173
 msgid "Log file:"
 msgstr "Fișier jurnal:"
 
-#: admin/partials/settings-page/tabs/panels.php:176
-#: admin/partials/settings-page/tabs/panels.php:190
+#: admin/partials/settings-page/tabs/panels.php:177
+#: admin/partials/settings-page/tabs/panels.php:191
 msgid "Size:"
 msgstr "Dimensiune:"
 
-#: admin/partials/settings-page/tabs/panels.php:180
-#: admin/partials/settings-page/tabs/panels.php:194
+#: admin/partials/settings-page/tabs/panels.php:181
+#: admin/partials/settings-page/tabs/panels.php:195
 msgid "Last written:"
 msgstr "Ultima scriere:"
 
-#: admin/partials/settings-page/tabs/panels.php:186
+#: admin/partials/settings-page/tabs/panels.php:187
 msgid "Stripe webhook file:"
 msgstr "Fișier webhook Stripe:"
 
-#: admin/partials/settings-page/tabs/panels.php:202
+#: admin/partials/settings-page/tabs/panels.php:203
 msgid "Debug log"
 msgstr "Jurnal de depanare"
 
-#: admin/partials/settings-page/tabs/panels.php:204
-#: admin/partials/settings-page/tabs/panels.php:225
+#: admin/partials/settings-page/tabs/panels.php:205
+#: admin/partials/settings-page/tabs/panels.php:226
 msgid "View log"
 msgstr "Vizualizați jurnalul"
 
-#: admin/partials/settings-page/tabs/panels.php:205
-#: admin/partials/settings-page/tabs/panels.php:226
+#: admin/partials/settings-page/tabs/panels.php:206
+#: admin/partials/settings-page/tabs/panels.php:227
 msgid "Download"
 msgstr "Descarcă"
 
-#: admin/partials/settings-page/tabs/panels.php:206
-#: admin/partials/settings-page/tabs/panels.php:227
+#: admin/partials/settings-page/tabs/panels.php:207
+#: admin/partials/settings-page/tabs/panels.php:228
 msgid "Clear log"
 msgstr "Șterge jurnalul"
 
-#: admin/partials/settings-page/tabs/panels.php:212
+#: admin/partials/settings-page/tabs/panels.php:213
 msgid "Showing the latest log entries."
 msgstr "Afișare cele mai recente intrări în jurnal."
 
-#: admin/partials/settings-page/tabs/panels.php:217
+#: admin/partials/settings-page/tabs/panels.php:218
 msgid "No debug log entries yet."
 msgstr "Încă nu sunt intrări în jurnalul de depanare."
 
-#: admin/partials/settings-page/tabs/panels.php:223
+#: admin/partials/settings-page/tabs/panels.php:224
 msgid "Stripe webhook log"
 msgstr "Jurnal webhook Stripe"
 
-#: admin/partials/settings-page/tabs/panels.php:234
+#: admin/partials/settings-page/tabs/panels.php:235
 msgid "No Stripe webhook log entries yet."
 msgstr "Încă nu sunt intrări în jurnalul webhook Stripe."
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Configured"
 msgstr "Configurat"
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Not configured"
 msgstr "Neconfigurat"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin active"
 msgstr "Plugin activ"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin inactive"
 msgstr "Plugin inactiv"
 
-#: admin/partials/settings-page/tabs/panels.php:397
+#: admin/partials/settings-page/tabs/panels.php:398
 msgid "Configure"
 msgstr "Configurează"
 
-#: admin/partials/settings-page/tabs/panels.php:422
+#: admin/partials/settings-page/tabs/panels.php:423
 msgid "Close integration settings"
 msgstr "Închide setările de integrare"
 
-#: admin/partials/settings-page/tabs/panels.php:443
+#: admin/partials/settings-page/tabs/panels.php:444
 #. translators: %s is the integration name.
 #, php-format
 msgid "Learn more about %s"
 msgstr "Află mai multe despre %s"
 
-#: admin/partials/settings-page/tabs/panels.php:451
+#: admin/partials/settings-page/tabs/panels.php:452
 msgid "Configuration"
 msgstr "Configurație"
 
@@ -4424,8 +4398,8 @@ msgstr "Anulează"
 #: admin/partials/settings-page/tabs/shortcodes.php:11
 msgid "Embed checkout for a product. Replace 123 with the product ID."
 msgstr ""
-"Încorporați formularul de finalizare a comenzii pentru un produs. Înlocuiți "
-"123 cu ID-ul produsului."
+"Încorporează finalizarea comenzii pentru un produs. Înlocuiește 123 cu ID-ul "
+"produsului."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:16
 msgid "Product form"
@@ -4434,21 +4408,21 @@ msgstr "Formularul produsului"
 #: admin/partials/settings-page/tabs/shortcodes.php:18
 msgid "Display a product checkout using its configured template."
 msgstr ""
-"Afișați formularul de finalizare a comenzii pentru un produs folosind "
-"șablonul configurat."
+"Afișează pagina de finalizare a comenzii pentru un produs folosind șablonul "
+"configurat."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:23
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop"
 msgstr "Magazin"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:25
 msgid ""
-"Put this on the Shop page. It lists the products that have Show in Shop "
-"Page turned on."
+"Put this on the Shop page. It lists the products that have Show in Shop Page "
+"turned on."
 msgstr ""
-"Adăugați acest shortcode în pagina Magazin. Acesta listează produsele "
-"pentru care este activată opțiunea „Afișează în pagina Magazin”."
+"Adaugă acest element în pagina Magazin. Listează produsele pentru care este "
+"activată opțiunea Afișează în pagina Magazin."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:30
 msgid "Mini cart"
@@ -4459,16 +4433,16 @@ msgid ""
 "Put this in the site header. It shows a cart icon with the item count and "
 "opens the cart drawer."
 msgstr ""
-"Adăugați acest shortcode în antetul site-ului. Acesta afișează o pictogramă "
-"de coș cu numărul de articole și deschide panoul coșului."
+"Adaugă acest element în antetul site-ului. Afișează o pictogramă de coș cu "
+"numărul de articole și deschide panoul coșului."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:39
 msgid ""
 "Put this on the Cart page. It shows the items in the cart and the order "
 "summary."
 msgstr ""
-"Adăugați acest shortcode în pagina Coș. Acesta afișează articolele din coș "
-"și rezumatul comenzii."
+"Adaugă acest element în pagina Coș. Afișează articolele din coș și rezumatul "
+"comenzii."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:44
 msgid "Cart checkout"
@@ -4479,9 +4453,8 @@ msgid ""
 "Put this on the Checkout page. It shows the checkout form that pays for the "
 "whole cart."
 msgstr ""
-"Adăugați acest shortcode în pagina de finalizare a comenzii. Acesta "
-"afișează formularul de finalizare a comenzii, prin care se plătește "
-"întregul coș."
+"Adăugați acest element pe pagina de finalizare a comenzii. Afișează formularul "
+"de finalizare a comenzii, prin care se plătește întregul coș."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:53
 msgid "Display the receipt for the current order on the confirmation page."
@@ -4493,11 +4466,11 @@ msgstr "Cont"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:60
 msgid "Display the standard customer account page."
-msgstr "Afișați pagina standard a contului clientului."
+msgstr "Afișați pagina standard a contului de client."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:65
 msgid "Account page builder"
-msgstr "Constructorul paginii contului"
+msgstr "Generator de pagini pentru cont"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:67
 msgid "Display the account layout with navigation and its sections."
@@ -4505,24 +4478,23 @@ msgstr "Afișați aspectul contului, cu navigarea și secțiunile sale."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:72
 msgid "Account navigation"
-msgstr "Navigarea contului"
+msgstr "Navigare în cont"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:74
 msgid "Display tab navigation and its account sections."
-msgstr "Afișează navigarea filei și secțiunile contului."
+msgstr "Afișați navigarea pe file și secțiunile contului."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:79
 msgid "Account tab"
-msgstr "Filă cont"
+msgstr "Filă de cont"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:81
 msgid ""
 "Display one account section. Use account-orders, account-subscriptions, "
 "account-payment-plans, account-profile, or account-downloads."
 msgstr ""
-"Afișează o secțiune a contului. Folosiți account-orders, "
-"account-subscriptions, account-payment-plans, account-profile sau "
-"account-downloads."
+"Afișați o secțiune a contului. Folosiți account-orders, account-subscriptions, "
+"account-payment-plans, account-profile sau account-downloads."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:86
 msgid "Account orders"
@@ -4530,7 +4502,7 @@ msgstr "Comenzi din cont"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:88
 msgid "Display the account orders section."
-msgstr "Afișează secțiunea cu comenzile contului."
+msgstr "Afișați secțiunea cu comenzile din cont."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:93
 msgid "Account subscriptions"
@@ -4538,7 +4510,7 @@ msgstr "Abonamente din cont"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:95
 msgid "Display the account subscriptions section."
-msgstr "Afișează secțiunea cu abonamentele contului."
+msgstr "Afișați secțiunea cu abonamentele din cont."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:100
 msgid "Account payment plans"
@@ -4546,7 +4518,7 @@ msgstr "Planuri de plată din cont"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:102
 msgid "Display the account payment plans section."
-msgstr "Afișează secțiunea cu planurile de plată ale contului."
+msgstr "Afișați secțiunea cu planurile de plată din cont."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:107
 msgid "Account profile"
@@ -4554,7 +4526,7 @@ msgstr "Profilul contului"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:109
 msgid "Display the account profile section."
-msgstr "Afișează secțiunea cu profilul contului."
+msgstr "Afișați secțiunea profilului contului."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:114
 msgid "Account login"
@@ -4562,7 +4534,7 @@ msgstr "Autentificare în cont"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:116
 msgid "Display the account login section."
-msgstr "Afișează secțiunea de autentificare în cont."
+msgstr "Afișați secțiunea de autentificare în cont."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:121
 msgid "Account downloads"
@@ -4570,7 +4542,7 @@ msgstr "Descărcări din cont"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:123
 msgid "Display the account downloads section."
-msgstr "Afișează secțiunea cu descărcările contului."
+msgstr "Afișați secțiunea cu descărcările din cont."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:128
 msgid "Account link"
@@ -4578,31 +4550,31 @@ msgstr "Link către cont"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:130
 msgid "Link to the customer account page."
-msgstr "Creează un link către pagina contului clientului."
+msgstr "Adăugați un link către pagina contului de client."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:135
 msgid "Order details"
-msgstr "Detalii comandă"
+msgstr "Detalii despre comandă"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:137
 msgid "Display order details on the account page."
-msgstr "Afișează detaliile comenzii în pagina contului."
+msgstr "Afișați detaliile comenzii pe pagina contului."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:142
 msgid "Subscription details"
-msgstr "Detalii abonament"
+msgstr "Detalii despre abonament"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:144
 msgid "Display subscription details on the account page."
-msgstr "Afișează detaliile abonamentului în pagina contului."
+msgstr "Afișați detaliile abonamentului pe pagina contului."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:149
 msgid "Order downloads"
-msgstr "Descărcări comandă"
+msgstr "Descărcări pentru comandă"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:151
 msgid "Display downloads for an order. Replace 123 with the order ID."
-msgstr "Afișează descărcările pentru o comandă. Înlocuiți 123 cu ID-ul comenzii."
+msgstr "Afișați descărcările pentru o comandă. Înlocuiți 123 cu ID-ul comenzii."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:156
 msgid "Checkout and receipts"
@@ -4663,6 +4635,11 @@ msgstr "Toate produsele"
 msgid "Filters by the order or subscription's primary product"
 msgstr "Filtre după produsul principal al comenzii sau abonamentului"
 
+#: admin/reports/templates/admin-reports-page.php:121
+#: includes/templates/post-types-create-custom-post-type.php:12
+msgid "Products"
+msgstr "Produse"
+
 #: admin/reports/templates/admin-reports-page.php:124
 #: admin/reports/templates/customer-report/page.php:83
 msgid "Apply"
@@ -4679,8 +4656,8 @@ msgstr "Exportă Comenzi"
 
 #: admin/reports/templates/admin-reports-page.php:130
 msgid ""
-"The product filter matches the primary product on each order or "
-"subscription, not bump or upsell line items."
+"The product filter matches the primary product on each order or subscription, "
+"not bump or upsell line items."
 msgstr ""
 "Filtrul de produs se potrivește cu produsul principal de pe fiecare comandă "
 "sau abonament, nu cu articolele bump sau upsell."
@@ -4734,7 +4711,7 @@ msgstr "Venit net după comisioane"
 
 #: admin/reports/templates/admin-reports-page.php:428
 msgid "Net revenue minus all Stripe fees"
-msgstr "Venit net minus toate comisioanele Stripe"
+msgstr "Venitul net minus toate comisioanele Stripe"
 
 #: admin/reports/templates/admin-reports-page.php:432
 msgid "Customer Lifetime Value"
@@ -4801,8 +4778,8 @@ msgstr[1] ""
 "%s comenzi Stripe din această perioadă nu au încă date despre comisioane, "
 "așadar totalurile comisioanelor sunt incomplete."
 msgstr[2] ""
-"%s de comenzi Stripe din această perioadă nu au încă date despre "
-"comisioane, așadar totalurile comisioanelor sunt incomplete."
+"%s de comenzi Stripe din această perioadă nu au încă date despre comisioane, "
+"așadar totalurile comisioanelor sunt incomplete."
 
 #: admin/reports/templates/admin-reports-page.php:499
 msgid "Revenue Trend"
@@ -4907,11 +4884,11 @@ msgstr "Nu există tranzacții de gateway în această perioadă"
 
 #: admin/reports/templates/admin-reports-page.php:649
 msgid ""
-"Paid transactions will be grouped by gateway here after checkout activity "
-"is recorded."
+"Paid transactions will be grouped by gateway here after checkout activity is "
+"recorded."
 msgstr ""
-"Tranzacțiile plătite vor fi grupate după gateway aici după ce activitatea "
-"de checkout este înregistrată."
+"Tranzacțiile plătite vor fi grupate după gateway aici după ce activitatea de "
+"checkout este înregistrată."
 
 #: admin/reports/templates/admin-reports-page.php:676
 msgid "Orders by Type"
@@ -4960,9 +4937,9 @@ msgstr "Interval de date al raportului"
 #, php-format
 msgid "%s order not fetched yet"
 msgid_plural "%s orders not fetched yet"
-msgstr[0] "%s comandă nu a fost încă preluată"
-msgstr[1] "%s comenzi nu au fost încă preluate"
-msgstr[2] "%s de comenzi nu au fost încă preluate"
+msgstr[0] "%s comandă încă nu a fost preluată"
+msgstr[1] "%s comenzi încă nu au fost preluate"
+msgstr[2] "Încă nu au fost preluate %s comenzi"
 
 #: admin/reports/templates/customer-report/page.php:124
 msgid "Average Order"
@@ -5044,9 +5021,7 @@ msgid "No subscriptions in this date range"
 msgstr "Nu sunt abonamente în acest interval de date"
 
 #: admin/reports/templates/customer-report/page.php:239
-msgid ""
-"Try a broader date range or open the full subscriptions list for this "
-"customer."
+msgid "Try a broader date range or open the full subscriptions list for this customer."
 msgstr ""
 "Încercați un interval de date mai larg sau deschideți lista completă a "
 "abonamentelor pentru acest client."
@@ -5139,16 +5114,14 @@ msgstr "Nu există venituri în această perioadă"
 
 #: admin/reports/traits/templates/reports-render-render-revenue-chart.php:18
 msgid ""
-"Paid orders will appear in this chart after checkout activity is recorded "
-"for the selected date range."
+"Paid orders will appear in this chart after checkout activity is recorded for "
+"the selected date range."
 msgstr ""
-"Comenzile plătite vor apărea în acest grafic după ce activitatea de "
-"checkout este înregistrată pentru intervalul de date selectat."
+"Comenzile plătite vor apărea în acest grafic după ce activitatea de checkout "
+"este înregistrată pentru intervalul de date selectat."
 
 #: admin/reports/traits/templates/reports-render-render-revenue-chart.php:58
-msgid ""
-"Revenue trend chart. The revenue data table after the chart lists each "
-"period."
+msgid "Revenue trend chart. The revenue data table after the chart lists each period."
 msgstr ""
 "Grafic al tendinței veniturilor. Tabelul de date al veniturilor după grafic "
 "listează fiecare perioadă."
@@ -5191,24 +5164,24 @@ msgstr "Webhook-ul PayPal a fost înregistrat pentru modul %1$s la %2$s."
 #. translators: 1: live or sandbox, 2: PayPal error, 3: webhook URL, 4: event names.
 #, php-format
 msgid ""
-"PayPal refused the webhook for %1$s mode: %2$s. Add it yourself in your "
-"PayPal app (Developer Dashboard, your app, Webhooks) with the URL %3$s and "
-"these events: %4$s. Until then, the hourly check completes payments."
+"PayPal refused the webhook for %1$s mode: %2$s. Add it yourself in your PayPal "
+"app (Developer Dashboard, your app, Webhooks) with the URL %3$s and these "
+"events: %4$s. Until then, the hourly check completes payments."
 msgstr ""
-"PayPal a refuzat webhook-ul pentru modul %1$s: %2$s. Adaugă-l tu în "
-"aplicația ta PayPal (Dashboard pentru dezvoltatori, aplicația ta, Webhooks) "
-"cu URL-ul %3$s și aceste evenimente: %4$s. Până atunci, verificarea orară "
-"finalizează plățile."
+"PayPal a refuzat webhook-ul pentru modul %1$s: %2$s. Adaugă-l tu în aplicația "
+"ta PayPal (Dashboard pentru dezvoltatori, aplicația ta, Webhooks) cu URL-ul "
+"%3$s și aceste evenimente: %4$s. Până atunci, verificarea orară finalizează "
+"plățile."
 
 #: admin/settings/class-ppcart-admin-paypal-webhook.php:169
 #. translators: %s: webhook URL.
 #, php-format
 msgid ""
-"The PayPal webhook is registered when you save with Client ID and Secret "
-"set. URL: %s"
+"The PayPal webhook is registered when you save with Client ID and Secret set. "
+"URL: %s"
 msgstr ""
-"Webhook-ul PayPal este înregistrat atunci când salvezi cu Client ID și "
-"Secret setate. URL: %s"
+"Webhook-ul PayPal este înregistrat atunci când salvezi cu Client ID și Secret "
+"setate. URL: %s"
 
 #: admin/settings/class-ppcart-admin-paypal-webhook.php:190
 msgid "PayPal could not be reached."
@@ -5220,26 +5193,26 @@ msgstr "PayPal nu a putut fi accesat."
 msgid "HTTP %d"
 msgstr "HTTP %d"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:16
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:15
 msgid "Use the Create missing pages button to create pages."
 msgstr "Folosiți butonul „Creează paginile lipsă” pentru a crea pagini."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:19
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:18
 msgid "You cannot create shop pages."
-msgstr "Nu puteți crea pagini de magazin."
+msgstr "Nu puteți crea pagini pentru magazin."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:23
-msgid "Shop, Cart and Checkout pages are ready."
-msgstr "Paginile Magazin, Coș și Finalizarea comenzii sunt pregătite."
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:22
+msgid "Shop, Cart, Checkout, My Account, and Confirmation pages are ready."
+msgstr "Paginile Magazin, Coș, Finalizare comandă, Contul meu și Confirmare sunt gata."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:44
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:43
 #. translators: %s: page title.
 #, php-format
-msgid "The page \"%s\" was empty, so its Shop & Cart block was added."
-msgstr "Pagina \"%s\" era goală, așa că a fost adăugat blocul Magazin și coș."
+msgid "The page \"%s\" was empty, so its Cart content was added."
+msgstr "Pagina „%s” era goală, așa că a fost adăugat conținutul Coșului."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:53
-#: admin/settings/traits/options/shop-cart-fields.php:20
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:52
+#: admin/settings/traits/options/shop-cart-fields.php:21
 msgid "Create missing pages"
 msgstr "Creează paginile lipsă"
 
@@ -5247,11 +5220,11 @@ msgstr "Creează paginile lipsă"
 #. translators: %s: the Stripe permission name, wrapped in strong tags.
 #, php-format
 msgid ""
-"Stripe needs a temporary restricted key with %s. We use it once, install "
-"the endpoint, and never store it."
+"Stripe needs a temporary restricted key with %s. We use it once, install the "
+"endpoint, and never store it."
 msgstr ""
-"Stripe are nevoie de o cheie restricționată temporară cu %s. O folosim o "
-"dată, instalăm endpoint-ul și nu o stocăm niciodată."
+"Stripe are nevoie de o cheie restricționată temporară cu %s. O folosim o dată, "
+"instalăm endpoint-ul și nu o stocăm niciodată."
 
 #: admin/settings/templates/stripe-webhook-settings-get-manual-setup-html.php:29
 msgid "Webhook endpoints: Write"
@@ -5304,20 +5277,14 @@ msgstr "Adaugă mai întâi o cheie secretă Stripe pentru acest mod."
 #. translators: %s: local webhook URL.
 #, php-format
 msgid "Stripe cannot reach a local address. Forward events with Stripe CLI to %s"
-msgstr ""
-"Stripe nu poate accesa o adresă locală. Trimite evenimente cu Stripe CLI la "
-"%s"
+msgstr "Stripe nu poate accesa o adresă locală. Trimite evenimente cu Stripe CLI la %s"
 
 #: admin/settings/templates/stripe-webhook-settings-get-webhook-state.php:90
 msgid "Some events are missing, so parts of your store will not update."
-msgstr ""
-"Unele evenimente lipsesc, așa că părți ale magazinului tău nu se vor "
-"actualiza."
+msgstr "Unele evenimente lipsesc, așa că părți ale magazinului tău nu se vor actualiza."
 
 #: admin/settings/templates/stripe-webhook-settings-get-webhook-state.php:103
-msgid ""
-"This account does not let us re-check the endpoint, so no live status is "
-"shown."
+msgid "This account does not let us re-check the endpoint, so no live status is shown."
 msgstr ""
 "Acest cont nu ne permite să verificăm din nou endpoint-ul, așa că nu se "
 "afișează niciun status activ."
@@ -5343,8 +5310,8 @@ msgstr ""
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:44
 msgid ""
-"Webhook is active and the signing secret is saved. The key you pasted was "
-"not stored, so you can delete it in Stripe now."
+"Webhook is active and the signing secret is saved. The key you pasted was not "
+"stored, so you can delete it in Stripe now."
 msgstr ""
 "Webhook-ul este activ și secretul de semnare este salvat. Cheia pe care ai "
 "lipit-o nu a fost stocată, așa că o poți șterge în Stripe acum."
@@ -5354,19 +5321,19 @@ msgid ""
 "Webhook events were updated. The key you pasted was not stored, so you can "
 "delete it in Stripe now."
 msgstr ""
-"Evenimentele webhook au fost actualizate. Cheia pe care ai lipit-o nu a "
-"fost stocată, așa că o poți șterge în Stripe acum."
+"Evenimentele webhook au fost actualizate. Cheia pe care ai lipit-o nu a fost "
+"stocată, așa că o poți șterge în Stripe acum."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:56
 #: admin/settings/templates/stripe-webhook-settings-maybe-handle-stripe-webhook-setup.php:47
 msgid ""
 "That webhook endpoint already existed, so Stripe did not return a signing "
-"secret. Open the endpoint in your Stripe Dashboard, copy the signing "
-"secret, and paste it below."
+"secret. Open the endpoint in your Stripe Dashboard, copy the signing secret, "
+"and paste it below."
 msgstr ""
-"Acest endpoint de webhook exista deja, așa că Stripe nu a returnat un "
-"secret de semnare. Deschide endpoint-ul în tabloul de bord Stripe, copiază "
-"secretul de semnare și lipește-l mai jos."
+"Acest endpoint de webhook exista deja, așa că Stripe nu a returnat un secret "
+"de semnare. Deschide endpoint-ul în tabloul de bord Stripe, copiază secretul "
+"de semnare și lipește-l mai jos."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:69
 msgid ""
@@ -5378,8 +5345,8 @@ msgstr ""
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:77
 msgid ""
-"Signing secret saved. Send a test event from Stripe to confirm that your "
-"site accepts it."
+"Signing secret saved. Send a test event from Stripe to confirm that your site "
+"accepts it."
 msgstr ""
 "Secret de semnare salvat. Trimite un eveniment de test din Stripe pentru a "
 "confirma că site-ul tău îl acceptă."
@@ -5391,12 +5358,12 @@ msgstr "Lipește o cheie Stripe sau un secret de semnare înainte de a salva."
 #: admin/settings/templates/stripe-webhook-settings-maybe-handle-stripe-webhook-setup.php:30
 msgid ""
 "This connected account cannot update webhooks automatically. Paste a "
-"restricted key with Webhook endpoints: Write, or create the endpoint in "
-"Stripe yourself."
+"restricted key with Webhook endpoints: Write, or create the endpoint in Stripe "
+"yourself."
 msgstr ""
-"Acest cont conectat nu poate actualiza webhook-urile automat. Lipește o "
-"cheie restricționată cu Endpoint-uri Webhook: Scrie, sau creează "
-"endpoint-ul în Stripe tu însuți."
+"Acest cont conectat nu poate actualiza webhook-urile automat. Lipește o cheie "
+"restricționată cu Endpoint-uri Webhook: Scrie, sau creează endpoint-ul în "
+"Stripe tu însuți."
 
 #: admin/settings/templates/stripe-webhook-settings-maybe-handle-stripe-webhook-setup.php:41
 msgid "Stripe webhook is configured for the selected mode."
@@ -5410,260 +5377,256 @@ msgstr ""
 
 #: admin/settings/templates/stripe-webhook-settings-sync-stripe-webhook-for-mode.php:14
 msgid ""
-"Stripe cannot reach local-only webhook URLs (like .test/.local). Use a "
-"public tunnel URL for webhook testing, or use Stripe CLI forwarding while "
-"testing locally."
+"Stripe cannot reach local-only webhook URLs (like .test/.local). Use a public "
+"tunnel URL for webhook testing, or use Stripe CLI forwarding while testing "
+"locally."
 msgstr ""
 "Stripe nu poate accesa URL-urile webhook-urilor doar locale (cum ar fi "
-".test/.local). Folosiți un URL de tunel public pentru testarea "
-"webhook-urilor sau folosiți Stripe CLI forwarding în timp ce testați local."
+".test/.local). Folosiți un URL de tunel public pentru testarea webhook-urilor "
+"sau folosiți Stripe CLI forwarding în timp ce testați local."
 
 #: admin/settings/templates/stripe-webhook-settings-sync-stripe-webhook-for-mode.php:83
 msgid ""
 "This connected account token cannot manage webhooks automatically. Please "
 "create the webhook manually in Stripe dashboard for the active mode."
 msgstr ""
-"Acest token de cont conectat nu poate gestiona webhook-urile automat. Vă "
-"rugăm să creați webhook-ul manual în dashboard-ul Stripe pentru modul activ."
+"Acest token de cont conectat nu poate gestiona webhook-urile automat. Vă rugăm "
+"să creați webhook-ul manual în dashboard-ul Stripe pentru modul activ."
 
-#: admin/settings/traits/options/core-settings.php:11
+#: admin/settings/traits/options/core-settings.php:9
 msgid "Currency"
 msgstr "Monedă"
 
-#: admin/settings/traits/options/core-settings.php:21
+#: admin/settings/traits/options/core-settings.php:19
 msgid "Default Country"
 msgstr "Țară Implicită"
 
-#: admin/settings/traits/options/core-settings.php:31
+#: admin/settings/traits/options/core-settings.php:29
 msgid "Currency Position"
 msgstr "Poziție Monedă"
 
-#: admin/settings/traits/options/core-settings.php:41
+#: admin/settings/traits/options/core-settings.php:39
 msgid "Thousand Separator"
 msgstr "Separator de Mii"
 
-#: admin/settings/traits/options/core-settings.php:52
+#: admin/settings/traits/options/core-settings.php:50
 msgid "Decimal Separator"
 msgstr "Separator Zecimal"
 
-#: admin/settings/traits/options/core-settings.php:63
+#: admin/settings/traits/options/core-settings.php:61
 msgid "Number of Decimals"
 msgstr "Numărul de zecimale"
 
-#: admin/settings/traits/options/core-settings.php:69
+#: admin/settings/traits/options/core-settings.php:67
 msgid "The number of decimal points shown in prices."
 msgstr "Numărul de puncte zecimale afișate în prețuri."
 
-#: admin/settings/traits/options/core-settings.php:74
-msgid "My Account Page"
-msgstr "Pagina contului meu"
-
-#: admin/settings/traits/options/core-settings.php:84
+#: admin/settings/traits/options/core-settings.php:72
 msgid "Hide free orders in My Account"
 msgstr "Ascunde comenzile gratuite în contul meu"
 
-#: admin/settings/traits/options/core-settings.php:89
+#: admin/settings/traits/options/core-settings.php:77
 msgid "Turn on to hide free orders from the \"Orders\" tab in My Account"
 msgstr ""
-"Activează pentru a ascunde comenzile gratuite din tab-ul \"Comenzi\" în "
-"contul meu"
+"Activează pentru a ascunde comenzile gratuite din tab-ul \"Comenzi\" în contul "
+"meu"
 
-#: admin/settings/traits/options/core-settings.php:94
+#: admin/settings/traits/options/core-settings.php:82
 msgid "When the buyer's email already has an account"
 msgstr "Când adresa de e-mail a cumpărătorului are deja un cont"
 
-#: admin/settings/traits/options/core-settings.php:100
+#: admin/settings/traits/options/core-settings.php:88
 msgid "Do nothing"
 msgstr "Nu face nimic"
 
-#: admin/settings/traits/options/core-settings.php:101
+#: admin/settings/traits/options/core-settings.php:89
 msgid "Ask the buyer to log in or reset their password"
-msgstr "Solicitați cumpărătorului să se autentifice sau să își reseteze parola"
+msgstr "Cereți cumpărătorului să se conecteze sau să-și reseteze parola"
 
-#: admin/settings/traits/options/core-settings.php:103
+#: admin/settings/traits/options/core-settings.php:91
 msgid ""
 "Applies to products that create or update a user account. The checkout then "
 "tells visitors whether an email is registered on this site."
 msgstr ""
-"Se aplică produselor care creează sau actualizează un cont de utilizator. "
-"La finalizarea comenzii, vizitatorii sunt informați dacă o adresă de e-mail "
-"este înregistrată pe acest site."
+"Se aplică produselor care creează sau actualizează un cont de utilizator. În "
+"acest caz, la finalizarea comenzii, vizitatorii sunt informați dacă adresa de "
+"e-mail este înregistrată pe acest site."
 
-#: admin/settings/traits/options/core-settings.php:108
+#: admin/settings/traits/options/core-settings.php:96
 msgid "Terms and Conditions URL"
 msgstr "URL-ul termenilor și condițiilor"
 
-#: admin/settings/traits/options/core-settings.php:118
+#: admin/settings/traits/options/core-settings.php:106
 msgid "Privacy Policy URL"
 msgstr "URL-ul politicii de confidențialitate"
 
-#: admin/settings/traits/options/core-settings.php:128
+#: admin/settings/traits/options/core-settings.php:116
 #: public/templates/functions/plan-coupon-fields.php:590
 msgid "Company Name"
 msgstr "Numele companiei"
 
-#: admin/settings/traits/options/core-settings.php:138
+#: admin/settings/traits/options/core-settings.php:126
 msgid "Company Address"
 msgstr "Adresa companiei"
 
-#: admin/settings/traits/options/core-settings.php:148
+#: admin/settings/traits/options/core-settings.php:136
 msgid "Logo Image"
 msgstr "Imaginea logo-ului"
 
-#: admin/settings/traits/options/core-settings.php:155
+#: admin/settings/traits/options/core-settings.php:143
 msgid "Remove Image"
 msgstr "Elimină imaginea"
 
-#: admin/settings/traits/options/core-settings.php:156
+#: admin/settings/traits/options/core-settings.php:144
 msgid "Set Image"
 msgstr "Setează imaginea"
 
-#: admin/settings/traits/options/core-settings.php:161
+#: admin/settings/traits/options/core-settings.php:149
 msgid "Enable product duplicate action"
 msgstr "Activează acțiunea de duplicare a produsului"
 
-#: admin/settings/traits/options/core-settings.php:165
+#: admin/settings/traits/options/core-settings.php:153
 msgid "Show the Duplicate row action for products in wp-admin."
 msgstr "Afișează acțiunea de duplicare pentru produse în wp-admin."
 
-#: admin/settings/traits/options/core-settings.php:172
+#: admin/settings/traits/options/core-settings.php:160
 msgid "Email reports and confirmations to"
 msgstr "Trimite rapoarte și confirmări pe email la"
 
-#: admin/settings/traits/options/core-settings.php:175, fuzzy
+#: admin/settings/traits/options/core-settings.php:163, fuzzy
 msgid "admin@example.com, another@example.com"
 msgstr "admin@example.com, another@example.com"
 
-#: admin/settings/traits/options/core-settings.php:176
+#: admin/settings/traits/options/core-settings.php:164
 msgid "Recipients for sales reports and order confirmations. Comma-separated."
 msgstr ""
-"Destinatarii pentru rapoartele de vânzări și confirmările comenzilor. "
-"Separate prin virgulă."
+"Destinatarii pentru rapoartele de vânzări și confirmările comenzilor. Separate "
+"prin virgulă."
 
-#: admin/settings/traits/options/core-settings.php:183
+#: admin/settings/traits/options/core-settings.php:171
 msgid "Email Report Schedule"
 msgstr "Programul de raportare prin email"
 
-#: admin/settings/traits/options/core-settings.php:188
+#: admin/settings/traits/options/core-settings.php:176
 #: includes/schedule-event.php:46
 msgid "Daily"
 msgstr "Zilnic"
 
-#: admin/settings/traits/options/core-settings.php:189
+#: admin/settings/traits/options/core-settings.php:177
 #: includes/schedule-event.php:47
 msgid "Weekly"
 msgstr "Săptămânal"
 
-#: admin/settings/traits/options/core-settings.php:190
+#: admin/settings/traits/options/core-settings.php:178
 msgid "Semi monthly"
 msgstr "Semi lunar"
 
-#: admin/settings/traits/options/core-settings.php:192
+#: admin/settings/traits/options/core-settings.php:180
 msgid "How often summary reports should be emailed."
 msgstr "Cât de des ar trebui trimise rapoartele sumare prin email."
 
-#: admin/settings/traits/options/core-settings.php:200
+#: admin/settings/traits/options/core-settings.php:188
 msgid "\"From\" Name"
 msgstr "\"De la\" Nume"
 
-#: admin/settings/traits/options/core-settings.php:210
+#: admin/settings/traits/options/core-settings.php:198
 msgid "\"From\" Email"
 msgstr "\"De la\" Email"
 
-#: admin/settings/traits/options/core-settings.php:220
+#: admin/settings/traits/options/core-settings.php:208
 msgid "Reply-To Email"
 msgstr "Email pentru răspuns"
 
-#: admin/settings/traits/options/core-settings.php:225
+#: admin/settings/traits/options/core-settings.php:213
 msgid ""
-"Optional reply address used by transactional emails and inherited by "
-"product notifications."
+"Optional reply address used by transactional emails and inherited by product "
+"notifications."
 msgstr ""
 "Adresă opțională de răspuns utilizată de e-mailurile transacționale și "
 "moștenită de notificările produselor."
 
-#: admin/settings/traits/options/core-settings.php:231
+#: admin/settings/traits/options/core-settings.php:219
 msgid "Footer text"
 msgstr "Text de subsol"
 
-#: admin/settings/traits/options/core-settings.php:243
+#: admin/settings/traits/options/core-settings.php:231
 msgid "Test email"
 msgstr "E-mail de test"
 
-#: admin/settings/traits/options/core-settings.php:254
+#: admin/settings/traits/options/core-settings.php:242
 msgid "Order Received"
 msgstr "Comandă primită"
 
-#: admin/settings/traits/options/core-settings.php:255
+#: admin/settings/traits/options/core-settings.php:243
 msgid "New User Welcome"
 msgstr "Bun venit utilizator nou"
 
-#: admin/settings/traits/options/core-settings.php:256
+#: admin/settings/traits/options/core-settings.php:244
 msgid "Purchase Confirmation"
 msgstr "Confirmare Achiziție"
 
-#: admin/settings/traits/options/core-settings.php:257
+#: admin/settings/traits/options/core-settings.php:245
 msgid "Order Refunded"
 msgstr "Comandă Rambursată"
 
-#: admin/settings/traits/options/core-settings.php:258
+#: admin/settings/traits/options/core-settings.php:246
 msgid "Trial Ending Reminder"
 msgstr "Reamintire Sfârșit Perioadă de Probe"
 
-#: admin/settings/traits/options/core-settings.php:259
+#: admin/settings/traits/options/core-settings.php:247
 msgid "Upcoming Renewal Reminder"
 msgstr "Reamintire Reînnoire Viitoare"
 
-#: admin/settings/traits/options/core-settings.php:260
+#: admin/settings/traits/options/core-settings.php:248
 msgid "Subscription Renewal Confirmation"
 msgstr "Confirmare Reînnoire Abonament"
 
-#: admin/settings/traits/options/core-settings.php:261
+#: admin/settings/traits/options/core-settings.php:249
 msgid "Failed Renewal Payment"
 msgstr "Plata pentru reînnoire eșuată"
 
-#: admin/settings/traits/options/core-settings.php:262
+#: admin/settings/traits/options/core-settings.php:250
 msgid "Subscription Canceled Confirmation"
 msgstr "Confirmare Anulare Abonament"
 
-#: admin/settings/traits/options/core-settings.php:263
+#: admin/settings/traits/options/core-settings.php:251
 msgid "Subscription Paused Confirmation"
 msgstr "Confirmare Suspendare Abonament"
 
-#: admin/settings/traits/options/core-settings.php:265
+#: admin/settings/traits/options/core-settings.php:253
 msgid "Preview Email"
 msgstr "Previzualizare e-mail"
 
-#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:254
 msgid "Send Test"
 msgstr "Trimite test"
 
-#: admin/settings/traits/options/core-settings.php:268
+#: admin/settings/traits/options/core-settings.php:256
 msgid "Preview and test emails use sample order data for personalization tags."
 msgstr ""
 "Previzualizările și testele de e-mail folosesc datele de comandă de exemplu "
 "pentru etichetele de personalizare."
 
-#: admin/settings/traits/options/core-settings.php:299
-#: admin/settings/traits/options/core-settings.php:357
-#: admin/settings/traits/options/core-settings.php:424
-#: admin/settings/traits/options/core-settings.php:467
-#: admin/settings/traits/options/core-settings.php:510
-#: admin/settings/traits/options/core-settings.php:553
-#: admin/settings/traits/options/core-settings.php:596
+#: admin/settings/traits/options/core-settings.php:287
+#: admin/settings/traits/options/core-settings.php:345
+#: admin/settings/traits/options/core-settings.php:412
+#: admin/settings/traits/options/core-settings.php:455
+#: admin/settings/traits/options/core-settings.php:498
+#: admin/settings/traits/options/core-settings.php:541
+#: admin/settings/traits/options/core-settings.php:584
 msgid "Send to admin?"
 msgstr "Trimite către admin?"
 
-#: admin/settings/traits/options/core-settings.php:320
-#: admin/settings/traits/options/core-settings.php:378
+#: admin/settings/traits/options/core-settings.php:308
+#: admin/settings/traits/options/core-settings.php:366
 msgid "Body Text"
 msgstr "Text corp"
 
-#: admin/settings/traits/options/core-settings.php:404
+#: admin/settings/traits/options/core-settings.php:392
 msgid "Use WordPress Default Notification"
 msgstr "Folosește notificarea implicită WordPress"
 
-#: admin/settings/traits/options/core-settings.php:408
+#: admin/settings/traits/options/core-settings.php:396
 msgid ""
 "If enabled, WordPress default new user notification will be used instead of "
 "custom email template."
@@ -5671,33 +5634,32 @@ msgstr ""
 "Dacă este activat, va fi folosită notificarea implicită WordPress pentru "
 "utilizatorii noi în locul șablonului de e-mail personalizat."
 
-#: admin/settings/traits/options/core-settings.php:434
-#: admin/settings/traits/options/core-settings.php:477
-#: admin/settings/traits/options/core-settings.php:520
-#: admin/settings/traits/options/core-settings.php:563
+#: admin/settings/traits/options/core-settings.php:422
+#: admin/settings/traits/options/core-settings.php:465
+#: admin/settings/traits/options/core-settings.php:508
+#: admin/settings/traits/options/core-settings.php:551
 msgid "Body"
 msgstr "Corp"
 
-#: admin/settings/traits/options/core-settings.php:447
-#: admin/settings/traits/options/core-settings.php:490
-#: admin/settings/traits/options/core-settings.php:533
-#: admin/settings/traits/options/core-settings.php:576
+#: admin/settings/traits/options/core-settings.php:435
+#: admin/settings/traits/options/core-settings.php:478
+#: admin/settings/traits/options/core-settings.php:521
+#: admin/settings/traits/options/core-settings.php:564
 msgid "Enable/Disable"
 msgstr "Activare/Dezactivare"
 
-#: admin/settings/traits/options/core-settings.php:606
+#: admin/settings/traits/options/core-settings.php:594
 msgid "Subscription Canceled"
 msgstr "Abonament anulat"
 
 #: admin/settings/traits/options/invoice-fields.php:10
 #. translators: Invoice prefix/suffix help: date tokens. Do not translate {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, or the example INV-{YYYY}{MM}{DD}.
 msgid ""
-"Use date tokens {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, "
-"and custom alphanumeric characters. Example: INV-{YYYY}{MM}{DD}."
+"Use date tokens {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, and "
+"custom alphanumeric characters. Example: INV-{YYYY}{MM}{DD}."
 msgstr ""
 "Folosește token-uri de dată {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, "
-"{N}, {S} și caractere alfanumerice personalizate. Exemplu: "
-"INV-{YYYY}{MM}{DD}."
+"{N}, {S} și caractere alfanumerice personalizate. Exemplu: INV-{YYYY}{MM}{DD}."
 
 #: admin/settings/traits/options/invoice-fields.php:19
 msgid "Learn more"
@@ -5739,214 +5701,255 @@ msgstr "Formatul Facturii"
 msgid "Current Invoice Number"
 msgstr "Numărul Curent al Facturii"
 
-#: admin/settings/traits/options/payment-fields.php:43, fuzzy
+#: admin/settings/traits/options/payment-fields.php:22
+msgid ""
+"Create the Client ID and Secret in the PayPal Developer Dashboard, under your "
+"app. Cart uses them for on-page checkout, refunds and subscription changes."
+msgstr ""
+"Creați ID-ul clientului și cheia secretă în PayPal Developer Dashboard, în "
+"aplicația dvs. Coșul le folosește pentru finalizarea comenzii pe pagină, "
+"rambursări și modificarea abonamentelor."
+
+#: admin/settings/traits/options/payment-fields.php:23
+msgid ""
+"Optional. With this token, the confirmation page verifies the payment at once. "
+"Without it, PayPal confirms the payment in the background. Find the token in "
+"PayPal under Account Settings, Website payments, Website preferences."
+msgstr ""
+"Opțional. Cu acest token, pagina de confirmare verifică imediat plata. Fără "
+"el, PayPal confirmă plata în fundal. Găsiți tokenul în PayPal, la Setări cont, "
+"Plăți pe site, Preferințe pentru site."
+
+#: admin/settings/traits/options/payment-fields.php:51, fuzzy
 msgid "API"
 msgstr "API"
 
-#: admin/settings/traits/options/payment-fields.php:47
+#: admin/settings/traits/options/payment-fields.php:55
 msgid ""
-"GOING LIVE? Click the \"Update\" button on any subscription products "
-"created on the Test API after switching this setting to Live!"
+"GOING LIVE? Click the \"Update\" button on any subscription products created "
+"on the Test API after switching this setting to Live!"
 msgstr ""
 "MERGI LIVE? Fă clic pe butonul \"Actualizează\" pentru orice produse de "
 "abonament create pe API-ul de testare după ce ai comutat această setare pe "
 "Live!"
 
-#: admin/settings/traits/options/payment-fields.php:49
+#: admin/settings/traits/options/payment-fields.php:57
 msgid "More Information"
 msgstr "Mai multe informații"
 
-#: admin/settings/traits/options/payment-fields.php:62
+#: admin/settings/traits/options/payment-fields.php:70
 msgid "Connection Status"
 msgstr "Stare conexiune"
 
-#: admin/settings/traits/options/payment-fields.php:71
-#: admin/settings/traits/options/payment-fields.php:182
+#: admin/settings/traits/options/payment-fields.php:79
+#: admin/settings/traits/options/payment-fields.php:190
 msgid "Checkout experience"
 msgstr "Experiența de checkout"
 
-#: admin/settings/traits/options/payment-fields.php:80
+#: admin/settings/traits/options/payment-fields.php:88
 msgid "Express Payment"
 msgstr "Plată expres"
 
-#: admin/settings/traits/options/payment-fields.php:90
+#: admin/settings/traits/options/payment-fields.php:98
 msgid "Customer Portal"
 msgstr "Portal client"
 
-#: admin/settings/traits/options/payment-fields.php:101
+#: admin/settings/traits/options/payment-fields.php:109
 msgid "Hosted Checkout"
 msgstr "Checkout găzduit"
 
-#: admin/settings/traits/options/payment-fields.php:111
+#: admin/settings/traits/options/payment-fields.php:119
 msgid "Payment Element"
 msgstr "Element de plată"
 
-#: admin/settings/traits/options/payment-fields.php:121
+#: admin/settings/traits/options/payment-fields.php:129
 msgid "Statement Descriptor"
 msgstr "Descriere extrase"
 
-#: admin/settings/traits/options/payment-fields.php:125
+#: admin/settings/traits/options/payment-fields.php:133
 msgid "Required. 22 character maximum, no special characters"
 msgstr "Obligatoriu. Maximum 22 caractere, fără caractere speciale"
 
-#: admin/settings/traits/options/payment-fields.php:132
+#: admin/settings/traits/options/payment-fields.php:140
 msgid "Update subscription payment status in webhook only"
 msgstr "Actualizați starea plății abonamentului doar în webhook"
 
-#: admin/settings/traits/options/payment-fields.php:155
+#: admin/settings/traits/options/payment-fields.php:163
 msgid "Enable Sandbox"
 msgstr "Activare Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:160
+#: admin/settings/traits/options/payment-fields.php:168
 msgid "Yes"
 msgstr "Da"
 
-#: admin/settings/traits/options/payment-fields.php:161
+#: admin/settings/traits/options/payment-fields.php:169
 msgid "No"
 msgstr "Nu"
 
-#: admin/settings/traits/options/payment-fields.php:168
+#: admin/settings/traits/options/payment-fields.php:176
 msgid "Verify SSL certificates"
 msgstr "Verifică certificatele SSL"
 
-#: admin/settings/traits/options/payment-fields.php:172
+#: admin/settings/traits/options/payment-fields.php:180
 msgid ""
-"Verifies PayPal TLS certificates and hostname matches for server-side "
-"PayPal API requests."
+"Verifies PayPal TLS certificates and hostname matches for server-side PayPal "
+"API requests."
 msgstr ""
 "Verifică certificatul PayPal TLS și potrivirea numelui gazdelor pentru "
 "cererile API PayPal de server."
 
-#: admin/settings/traits/options/payment-fields.php:187
+#: admin/settings/traits/options/payment-fields.php:195
 msgid "Redirect to PayPal"
 msgstr "Redirecționează către PayPal"
 
-#: admin/settings/traits/options/payment-fields.php:188
+#: admin/settings/traits/options/payment-fields.php:196
 msgid "On this page (PayPal popup)"
 msgstr "Pe această pagină (popup PayPal)"
 
-#: admin/settings/traits/options/payment-fields.php:190
-msgid ""
-"On-page checkout needs the PayPal Email, Client ID and Secret of the "
-"selected mode. Without the Client ID and Secret the checkout redirects to "
-"PayPal."
-msgstr ""
-"Plata pe pagină necesită Email-ul PayPal, Client ID și Secret-ul modului "
-"selectat. Fără Client ID și Secret, plata se redirecționează către PayPal."
+#: admin/settings/traits/options/payment-fields.php:201
+msgid "The buyer pays on PayPal, then comes back to your site."
+msgstr "Cumpărătorul plătește pe PayPal, apoi revine pe site-ul dvs."
 
-#: admin/settings/traits/options/payment-fields.php:197
+#: admin/settings/traits/options/payment-fields.php:202
+msgid "The buyer pays in a PayPal popup and stays on your site."
+msgstr "Cumpărătorul plătește într-o fereastră pop-up PayPal și rămâne pe site-ul dvs."
+
+#: admin/settings/traits/options/payment-fields.php:210
 msgid "PayPal Email"
 msgstr "Email PayPal"
 
-#: admin/settings/traits/options/payment-fields.php:207
+#: admin/settings/traits/options/payment-fields.php:220
 msgid "Client ID"
 msgstr "ID client"
 
-#: admin/settings/traits/options/payment-fields.php:217, fuzzy
+#: admin/settings/traits/options/payment-fields.php:230, fuzzy
 msgid "Secret"
 msgstr "Secret"
 
-#: admin/settings/traits/options/payment-fields.php:227
+#: admin/settings/traits/options/payment-fields.php:240
 msgid "PDT Token"
 msgstr "Token PDT"
 
-#: admin/settings/traits/options/payment-fields.php:237
+#: admin/settings/traits/options/payment-fields.php:250
 msgid "Sandbox Email"
 msgstr "Email Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:247
+#: admin/settings/traits/options/payment-fields.php:260
 msgid "Sandbox Client ID"
 msgstr "ID client Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:257
+#: admin/settings/traits/options/payment-fields.php:270
 msgid "Sandbox Secret"
 msgstr "Secret Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:267
+#: admin/settings/traits/options/payment-fields.php:280
 msgid "Sandbox PDT Token"
 msgstr "Token PDT Sandbox"
 
-#: admin/settings/traits/options/shop-cart-fields.php:11
+#: admin/settings/traits/options/shop-cart-fields.php:9
 msgid "Enable shopping cart"
 msgstr "Activează coșul de cumpărături"
 
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:13
+msgid "Cart pages"
+msgstr "Pagini pentru coș"
+
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop page"
-msgstr "Pagina magazinului"
+msgstr "Pagina Magazin"
+
+#: admin/settings/traits/options/shop-cart-fields.php:17
+msgid "Cart page"
+msgstr "Pagina Coș"
 
 #: admin/settings/traits/options/shop-cart-fields.php:18
-msgid "Cart page"
-msgstr "Pagina coșului"
+msgid "Checkout page"
+msgstr "Pagina Finalizare comandă"
 
 #: admin/settings/traits/options/shop-cart-fields.php:19
-msgid "Checkout page"
-msgstr "Pagina de finalizare a comenzii"
+msgid "My Account Page"
+msgstr "Pagina contului meu"
 
-#: admin/settings/traits/options/shop-cart-fields.php:24
+#: admin/settings/traits/options/shop-cart-fields.php:19
+#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
+msgid "My Account"
+msgstr "Contul meu"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Confirmation page"
+msgstr "Pagina Confirmare"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Used when Confirmation is set to Show a page in Shop & Cart."
+msgstr ""
+"Se folosește când opțiunea Confirmare este setată la Afișează o pagină în "
+"Magazin și Coș."
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Order Confirmation"
+msgstr "Confirmarea comenzii"
+
+#: admin/settings/traits/options/shop-cart-fields.php:25
 #: includes/shopping-cart/functions-shopping-cart.php:156
 #: public/templates/shopping-cart/shop-card.php:53
 msgid "Add to cart"
 msgstr "Adaugă în coș"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "After add to cart"
 msgstr "După adăugarea în coș"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Open the mini cart"
 msgstr "Deschide mini-coșul"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to the Cart page"
-msgstr "Accesează pagina coșului"
+msgstr "Accesează pagina Coș"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to checkout"
 msgstr "Accesează pagina de finalizare a comenzii"
 
-#: admin/settings/traits/options/shop-cart-fields.php:32
+#: admin/settings/traits/options/shop-cart-fields.php:33
 msgid "Show phone field"
 msgstr "Afișează câmpul pentru telefon"
 
-#: admin/settings/traits/options/shop-cart-fields.php:33
+#: admin/settings/traits/options/shop-cart-fields.php:34
 msgid "Show address fields"
 msgstr "Afișează câmpurile pentru adresă"
 
-#: admin/settings/traits/options/shop-cart-fields.php:34
+#: admin/settings/traits/options/shop-cart-fields.php:35
 msgid "Terms checkbox"
 msgstr "Casetă de selectare pentru termeni"
 
-#: admin/settings/traits/options/shop-cart-fields.php:35
+#: admin/settings/traits/options/shop-cart-fields.php:36
 msgid "Terms URL"
 msgstr "Adresa URL a termenilor"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay button text"
 msgstr "Textul butonului de plată"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay {total}"
 msgstr "Plătește {total}"
 
-#: admin/settings/traits/options/shop-cart-fields.php:40
+#: admin/settings/traits/options/shop-cart-fields.php:41
 msgid "After payment"
 msgstr "După plată"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a message"
 msgstr "Afișează un mesaj"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a page"
 msgstr "Afișează o pagină"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Redirect to a URL"
 msgstr "Redirecționează către o adresă URL"
-
-#: admin/settings/traits/options/shop-cart-fields.php:43
-msgid "Confirmation page"
-msgstr "Pagina de confirmare"
 
 #: admin/settings/traits/options/shop-cart-fields.php:44
 msgid "Confirmation URL"
@@ -5958,7 +5961,7 @@ msgstr "Mesaj de confirmare"
 
 #: admin/settings/traits/options/shop-cart-fields.php:45
 msgid "Thank you. Check your email for your receipt."
-msgstr "Vă mulțumim. Verificați e-mailul pentru chitanță."
+msgstr "Vă mulțumim. Verificați-vă e-mailul pentru chitanță."
 
 #: admin/settings/traits/options/shop-cart-fields.php:49
 msgid "Storage"
@@ -6031,12 +6034,10 @@ msgid "We sync your API keys automatically, then walk you through the webhook."
 msgstr "Sincronizăm automat cheile dvs. API, apoi vă ghidăm prin webhook."
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:58
-msgid ""
-"Your saved keys are not direct Stripe keys, so reconnect before you "
-"continue."
+msgid "Your saved keys are not direct Stripe keys, so reconnect before you continue."
 msgstr ""
-"Cheile dvs. salvate nu sunt chei directe Stripe, așa că reconectați înainte "
-"de a continua."
+"Cheile dvs. salvate nu sunt chei directe Stripe, așa că reconectați înainte de "
+"a continua."
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:64
 msgid "Stripe checkout is disabled. You can still connect now."
@@ -6081,13 +6082,12 @@ msgstr "Înlocuiește secretul de semnare al webhook-ului"
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:119
 msgid ""
 "Stripe rejects events with \"Invalid Stripe webhook signature\" when this "
-"secret does not match your endpoint. Paste the current signing secret from "
-"the endpoint in your Stripe Dashboard."
+"secret does not match your endpoint. Paste the current signing secret from the "
+"endpoint in your Stripe Dashboard."
 msgstr ""
-"Stripe respinge evenimentele cu \"Semnătură invalidă a webhook-ului "
-"Stripe\" atunci când acest secret nu se potrivește cu punctul tău final. "
-"Lipsește secretul de semnare curent de la punctul tău final în Dashboard-ul "
-"tău Stripe."
+"Stripe respinge evenimentele cu \"Semnătură invalidă a webhook-ului Stripe\" "
+"atunci când acest secret nu se potrivește cu punctul tău final. Lipsește "
+"secretul de semnare curent de la punctul tău final în Dashboard-ul tău Stripe."
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:130
 msgid "1. Stripe account connected"
@@ -6147,8 +6147,8 @@ msgstr "Cheia API SendFox"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:174
 msgid ""
-"MailPoet is active. Assign lists on each product’s Integrations settings — "
-"no API key is required."
+"MailPoet is active. Assign lists on each product’s Integrations settings — no "
+"API key is required."
 msgstr ""
 "MailPoet este activ. Atribuiți liste pe setările de integrare ale fiecărui "
 "produs — nu este necesar un cheie API."
@@ -6183,8 +6183,8 @@ msgid ""
 "Sends an InitiateCheckout event to an existing Meta Pixel installation when "
 "the checkout form is displayed."
 msgstr ""
-"Trimite un eveniment InitiateCheckout către o instalare Meta Pixel "
-"existentă atunci când formularul de finalizare a comenzii este afișat."
+"Trimite un eveniment InitiateCheckout către o instalare Meta Pixel existentă "
+"atunci când formularul de finalizare a comenzii este afișat."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:203
 msgid "Add Payment Info"
@@ -6231,16 +6231,14 @@ msgstr ""
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:243
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:254
 msgid ""
-"Requires Google Analytics, Google Tag Manager, or another plugin/theme to "
-"load ga, gtag, or dataLayer on the checkout page."
+"Requires Google Analytics, Google Tag Manager, or another plugin/theme to load "
+"ga, gtag, or dataLayer on the checkout page."
 msgstr ""
 "Necesită Google Analytics, Google Tag Manager, sau alt plugin/temă pentru a "
 "încărca ga, gtag, sau dataLayer pe pagina de finalizare a cumpărăturilor."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:253
-msgid ""
-"Sends a generate_lead event when a two-step checkout captures customer "
-"details."
+msgid "Sends a generate_lead event when a two-step checkout captures customer details."
 msgstr ""
 "Trimite un eveniment generate_lead atunci când un checkout în două etape "
 "captează detalii ale clientului."
@@ -6251,11 +6249,11 @@ msgstr "Tip"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:265
 msgid ""
-"Choose the event format that matches the analytics script already installed "
-"on this site."
+"Choose the event format that matches the analytics script already installed on "
+"this site."
 msgstr ""
-"Alegeți formatul evenimentului care se potrivește cu scriptul de analiză "
-"deja instalat pe acest site."
+"Alegeți formatul evenimentului care se potrivește cu scriptul de analiză deja "
+"instalat pe acest site."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:267, fuzzy
 msgid "analytics.js"
@@ -6316,42 +6314,44 @@ msgid "Tags"
 msgstr "Etichete"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:289
+#: admin/welcome/shell.php:55
 #. translators: %s: plugin title.
+#. translators: %s: plugin name.
 #, php-format
 msgid "Welcome to %s"
 msgstr "Bine ai venit la %s"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:290
 msgid ""
-"To get started, head over to the settings page to connect your Stripe "
-"account and select your currency. Once that's done, you'll be ready to "
-"create your first product!"
+"To get started, head over to the settings page to connect your Stripe account "
+"and select your currency. Once that's done, you'll be ready to create your "
+"first product!"
 msgstr ""
-"Pentru a începe, accesează pagina de setări pentru a conecta contul tău "
-"Stripe și a selecta moneda ta. Odată ce asta este făcut, vei fi pregătit să "
-"creezi primul tău produs!"
+"Pentru a începe, accesează pagina de setări pentru a conecta contul tău Stripe "
+"și a selecta moneda ta. Odată ce asta este făcut, vei fi pregătit să creezi "
+"primul tău produs!"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:294
 msgid "Get Started!"
 msgstr "Începe!"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:65
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:71
 msgid "Tax Options"
 msgstr "Opțiuni de taxă"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:85
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:91
 msgid "Invoice Options"
 msgstr "Opțiuni de factură"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:117
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:123
 msgid "Import Stripe subscriptions"
 msgstr "Importă abonamentele Stripe"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:124
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:130
 msgid "Import a Stripe payment"
 msgstr "Importă o plată Stripe"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:131
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:137
 msgid "Stripe fees"
 msgstr "Comisioane Stripe"
 
@@ -6377,15 +6377,11 @@ msgstr "Imposibil de criptat acreditivul site-ului Stripe Connect."
 #. translators: %s: HTTP error message.
 #, php-format
 msgid "Unable to fetch the Stripe Connect preregistration public key. Error: %s"
-msgstr ""
-"Imposibil de obținut cheia publică de preregistrare Stripe Connect. Eroare: "
-"%s"
+msgstr "Imposibil de obținut cheia publică de preregistrare Stripe Connect. Eroare: %s"
 
 #: admin/settings/traits/trait-ppcart-admin-stripe-connect-flow.php:154
 msgid "The Stripe Connect preregistration public key is unavailable or invalid."
-msgstr ""
-"Cheia publică de preregistrare Stripe Connect este indisponibilă sau "
-"invalidă."
+msgstr "Cheia publică de preregistrare Stripe Connect este indisponibilă sau invalidă."
 
 #: admin/settings/traits/trait-ppcart-admin-stripe-connect-flow.php:225
 msgid "Stripe account disconnected for the selected mode."
@@ -6455,6 +6451,43 @@ msgstr "Activarea addonului Square a eșuat."
 msgid "Square Addon deactivation failed."
 msgstr "Dezactivarea addonului Square a eșuat."
 
+#: admin/templates/extensions-list.php:14
+msgid ""
+"Run referral, influencer, and affiliate programs effortlessly. Recruit "
+"partners, customize commission plans, and automate payouts. The trusted plugin "
+"to expand reach, boost sales, grow your brand, and maximize ROI."
+msgstr ""
+"Rulează fără efort programe de recomandare, influencer și afiliere. Recrutează "
+"parteneri, personalizează planurile de comision și automatizează plățile. "
+"Pluginul de încredere pentru a-ți extinde audiența, a crește vânzările, a-ți "
+"dezvolta brandul și a maximiza rentabilitatea investiției."
+
+#: admin/templates/extensions-list.php:23
+msgid ""
+"Offer global and local payment methods and get onboarded in minutes, with "
+"support in your language."
+msgstr ""
+"Oferă metode de plată globale și locale și începe în câteva minute, cu "
+"asistență în limba ta."
+
+#: admin/templates/extensions-list.php:32
+msgid ""
+"Accept payments in your PublishPress Cart store with Razorpay. Integration and "
+"online onboarding included."
+msgstr ""
+"Acceptă plăți în magazinul tău PublishPress Cart cu Razorpay. Integrarea și "
+"înregistrarea online sunt incluse."
+
+#: admin/templates/extensions-list.php:41
+msgid ""
+"Accepting payments is easy with Square. Clear rates, fast deposits (1-2 "
+"business days). Sell online and in person, and sync all payments, items and "
+"inventory."
+msgstr ""
+"Acceptarea plăților este simplă cu Square. Tarife clare, depuneri rapide (1–2 "
+"zile lucrătoare). Vinde online și în persoană și sincronizează toate plățile, "
+"produsele și stocurile."
+
 #: admin/templates/order-admin-save-post-ppcart-order.php:111
 #. translators: %1$s is replaced with "string"
 #, php-format
@@ -6509,7 +6542,7 @@ msgstr "Lipsește ID-ul comenzii."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:66
 msgid "Sync this order with Stripe?"
-msgstr "Sincronizați această comandă cu Stripe?"
+msgstr "Sincronizezi această comandă cu Stripe?"
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:68
 msgid "Migration required"
@@ -6530,15 +6563,17 @@ msgid ""
 "You have %d stored credentials in plaintext. After enabling encryption, run "
 "migration from Settings → Maintenance to encrypt them."
 msgstr ""
-"Aveți %d acreditive stocate în text simplu. După activarea criptării, "
-"rulați migrarea din Setări → Întreținere pentru a le cripta."
+"Aveți %d acreditive stocate în text simplu. După activarea criptării, rulați "
+"migrarea din Setări → Întreținere pentru a le cripta."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:72
 msgid "Encryption updated"
 msgstr "Criptare actualizată"
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:73
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:203
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:189
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:223
 msgid "Continue"
 msgstr "Continuă"
 
@@ -6585,8 +6620,8 @@ msgstr "Nu există setări corespunzătoare"
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:126
 msgid "Try a different keyword or clear the search to see all settings."
 msgstr ""
-"Încercați un cuvânt cheie diferit sau ștergeți căutarea pentru a vedea "
-"toate setările."
+"Încercați un cuvânt cheie diferit sau ștergeți căutarea pentru a vedea toate "
+"setările."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:127
 msgid "Discard your unsaved changes?"
@@ -6630,16 +6665,16 @@ msgid ""
 "Encrypt %d plaintext credential(s) in the database? Take a backup first and "
 "run this during a maintenance window."
 msgstr ""
-"Criptați %d acreditiv(e) în text simplu în baza de date? Faceți un backup "
-"mai întâi și rulați acest lucru în timpul unei feronii de întreținere."
+"Criptați %d acreditiv(e) în text simplu în baza de date? Faceți un backup mai "
+"întâi și rulați acest lucru în timpul unei feronii de întreținere."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:141
 msgid ""
-"Scan stored credentials and encrypt any plaintext values? Take a backup "
-"first and run this during a maintenance window."
+"Scan stored credentials and encrypt any plaintext values? Take a backup first "
+"and run this during a maintenance window."
 msgstr ""
-"Scanați acreditivele stocate și criptați orice valori în text simplu? "
-"Faceți un backup mai întâi și rulați acest lucru în timpul unei feronii de "
+"Scanați acreditivele stocate și criptați orice valori în text simplu? Faceți "
+"un backup mai întâi și rulați acest lucru în timpul unei feronii de "
 "întreținere."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:152
@@ -6683,8 +6718,8 @@ msgstr "Trimitere e-mail de test…"
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:172
 msgid "Test email failed to send. Please refresh the page and try again."
 msgstr ""
-"E-mailul de test nu a putut fi trimis. Vă rugăm să reîmprospătați pagina și "
-"să încercați din nou."
+"E-mailul de test nu a putut fi trimis. Vă rugăm să reîmprospătați pagina și să "
+"încercați din nou."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:173
 msgid "Enter an email address to send the test to."
@@ -6744,14 +6779,13 @@ msgstr "Eroare de sincronizare etichete Mailchimp: %s"
 #: public/controllers/checkout/traits/templates/checkout-validation-check-purchase-limit.php:16
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:14
 #: public/controllers/order/traits/templates/order-cart-ppcart-update-cart-amount.php:13
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:34
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:109
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:32
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:111
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:35
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:43
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:48
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:64
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:11
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:36
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:59
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:73
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:22
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:19
 #: public/controllers/payment/traits/trait-ppcart-public-payment-intent.php:30
@@ -6781,13 +6815,13 @@ msgstr "%s eroare de integrare."
 msgid ""
 "Unable to connect to the integration(s) listed below. Go to the %1$s <a "
 "href=\"%2$s\" rel=\"noreferrer noopener\" "
-"data-testid=\"ppcart-admin-notice-integration-settings\">settings page</a> "
-"to check your integration settings.</p>"
+"data-testid=\"ppcart-admin-notice-integration-settings\">settings page</a> to "
+"check your integration settings.</p>"
 msgstr ""
-"Imposibil de conectat la integrarea(e) enumerate mai jos. Mergeți la pagina "
-"de %1$s <a href=\"%2$s\" rel=\"noreferrer noopener\" "
-"data-testid=\"ppcart-admin-notice-integration-settings\">setări</a> pentru "
-"a verifica setările de integrare.</p>"
+"Imposibil de conectat la integrarea(e) enumerate mai jos. Mergeți la pagina de "
+"%1$s <a href=\"%2$s\" rel=\"noreferrer noopener\" "
+"data-testid=\"ppcart-admin-notice-integration-settings\">setări</a> pentru a "
+"verifica setările de integrare.</p>"
 
 #: admin/traits/templates/notices-admin-notices.php:70
 msgid ""
@@ -6802,8 +6836,8 @@ msgid ""
 "Use the Connect with Stripe button in Stripe settings to connect an account "
 "for this mode."
 msgstr ""
-"Folosește butonul Conectare cu Stripe în setările Stripe pentru a conecta "
-"un cont pentru acest mod."
+"Folosește butonul Conectare cu Stripe în setările Stripe pentru a conecta un "
+"cont pentru acest mod."
 
 #: admin/traits/templates/notices-admin-notices.php:74
 msgid "Stripe Connect destination account format is invalid."
@@ -6832,12 +6866,12 @@ msgstr ""
 
 #: admin/traits/templates/notices-admin-notices.php:83
 msgid ""
-"Stripe is using legacy credentials that are not stored as direct Stripe "
-"keys. Use Connect with Stripe before removing payment decryptor support."
+"Stripe is using legacy credentials that are not stored as direct Stripe keys. "
+"Use Connect with Stripe before removing payment decryptor support."
 msgstr ""
-"Stripe folosește acreditive vechi care nu sunt stocate ca chei directe "
-"Stripe. Folosește Conectare cu Stripe înainte de a elimina suportul pentru "
-"decriptarea plăților."
+"Stripe folosește acreditive vechi care nu sunt stocate ca chei directe Stripe. "
+"Folosește Conectare cu Stripe înainte de a elimina suportul pentru decriptarea "
+"plăților."
 
 #: admin/traits/templates/notices-admin-notices.php:86
 msgid "Stripe secret key is missing for the active API mode."
@@ -6863,11 +6897,11 @@ msgstr "Starea Conectării Stripe necesită atenție."
 #. translators: 1: charges enabled status, 2: payouts enabled status, 3: currently due count, 4: past due count.
 #, php-format
 msgid ""
-"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, "
-"past_due: %4$d."
+"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, past_due: "
+"%4$d."
 msgstr ""
-"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, "
-"past_due: %4$d."
+"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, past_due: "
+"%4$d."
 
 #: admin/traits/templates/notices-admin-notices.php:117
 msgid "Open connected account in Stripe"
@@ -6929,13 +6963,13 @@ msgstr "A apărut o problemă la eliminarea %1$s dvs. din comanda #%2$d."
 
 #: admin/traits/trait-ppcart-admin-privacy.php:193
 msgid ""
-"<p class=\"privacy-policy-tutorial\">This sample language includes the "
-"basics around what personal data your PublishPress Cart installation may be "
-"collecting, storing and sharing, as well as who may have access to that "
-"data. Depending on what settings are enabled and which additional plugins "
-"are used, the specific information shared by your site will vary. We "
-"recommend consulting with a lawyer when deciding what information to "
-"disclose on your privacy policy.</p>\n"
+"<p class=\"privacy-policy-tutorial\">This sample language includes the basics "
+"around what personal data your PublishPress Cart installation may be "
+"collecting, storing and sharing, as well as who may have access to that data. "
+"Depending on what settings are enabled and which additional plugins are used, "
+"the specific information shared by your site will vary. We recommend "
+"consulting with a lawyer when deciding what information to disclose on your "
+"privacy policy.</p>\n"
 "<h2>What we collect and store</h2>\n"
 "<p>We collect information about you during the checkout process as well as "
 "some basic activities such as the dates you make purchases, or cancel your "
@@ -6944,16 +6978,15 @@ msgid ""
 "<ul>\n"
 "   <li>— Products you’ve viewed:  we’ll use this to, for example, send you "
 "reminders about products you’ve recently viewed</li>\n"
-"   <li>— IP address: we’ll use this for purposes like tracking which "
-"products you've purchased and what discounts you’re eligible for</li>\n"
-"   <li>— Name, email and physical address: we’ll ask you to enter this so "
-"we can communicate with you about your order and deliver your order to "
-"you!</li>\n"
+"   <li>— IP address: we’ll use this for purposes like tracking which products "
+"you've purchased and what discounts you’re eligible for</li>\n"
+"   <li>— Name, email and physical address: we’ll ask you to enter this so we "
+"can communicate with you about your order and deliver your order to you!</li>\n"
 "</ul>\n"
-"<p>When you purchase from us, we’ll ask you to provide information "
-"including your name, billing/shipping address, email address, phone number, "
-"credit card/payment details and optional account information like username "
-"and password. We’ll use this information for purposes, such as, to:</p>\n"
+"<p>When you purchase from us, we’ll ask you to provide information including "
+"your name, billing/shipping address, email address, phone number, credit "
+"card/payment details and optional account information like username and "
+"password. We’ll use this information for purposes, such as, to:</p>\n"
 "<ul>\n"
 "   <li>— Send you information about your account and order</li>\n"
 "   <li>— Respond to your requests, including refunds and complaints</li>\n"
@@ -6962,20 +6995,19 @@ msgid ""
 "   <li>— Improve our store offerings</li>\n"
 "   <li>— Send you marketing messages, if you choose to receive them</li>\n"
 "</ul>\n"
-"<p>If you create an account, we will store your name, address, email and "
-"phone number, which will be used to populate the checkout for future "
-"orders.</p>\n"
+"<p>If you create an account, we will store your name, address, email and phone "
+"number, which will be used to populate the checkout for future orders.</p>\n"
 "<p>We generally store information about you for as long as we need the "
-"information for the purposes for which we collect and use it, and we are "
-"not legally required to continue to keep it. For example, we will store "
-"order information for XXX years for tax and accounting purposes. This "
-"includes your name, email address and billing/shipping address.</p>\n"
+"information for the purposes for which we collect and use it, and we are not "
+"legally required to continue to keep it. For example, we will store order "
+"information for XXX years for tax and accounting purposes. This includes your "
+"name, email address and billing/shipping address.</p>\n"
 "<h2>Who on our team has access</h2>\n"
 "<p>Members of our team have access to the information you provide us. For "
 "example, site Owner/Administrators can access:</p>\n"
 "<ul>\n"
-"   <li>— Order information like what was purchased, subscription "
-"information, payment dates and amounts, and</li>\n"
+"   <li>— Order information like what was purchased, subscription information, "
+"payment dates and amounts, and</li>\n"
 "   <li>— Customer information like your name, username / email address, and "
 "address information.</li>\n"
 "</ul>\n"
@@ -6983,63 +7015,57 @@ msgid ""
 "process refunds and support you.</p>\n"
 "<h2>What we share with others</h2>\n"
 "<p><em>\n"
-"  In this section you should list who you’re sharing data with, and for "
-"what purpose. This could include, but may not be limited to, "
-"analytics/reporting tools, marketing services (such as email services like "
-"MailChimp, ActiveCampaign or Kit), payment gateways, and third party "
-"embeds.\n"
+"  In this section you should list who you’re sharing data with, and for what "
+"purpose. This could include, but may not be limited to, analytics/reporting "
+"tools, marketing services (such as email services like MailChimp, "
+"ActiveCampaign or Kit), payment gateways, and third party embeds.\n"
 "</em></p>\n"
 "<p><em>\n"
-"We share information with third parties who help us provide additional "
-"contact services to you; for example – [enter your third party platforms "
-"such as Analytics, Email Marketing, or any others and short description of "
-"their purpose. If you have a DPA from that service, this would be a good "
-"place to include that also.]\n"
+"We share information with third parties who help us provide additional contact "
+"services to you; for example – [enter your third party platforms such as "
+"Analytics, Email Marketing, or any others and short description of their "
+"purpose. If you have a DPA from that service, this would be a good place to "
+"include that also.]\n"
 "</em></p>\n"
 "<h3>Payments</h3>\n"
-"<p class=\"privacy-policy-tutorial\">In this subsection you should list "
-"which third party payment processors you’re using to take payments on your "
-"store since these may handle customer data. We’ve included Stripe as an "
-"example, but you should remove this if you’re not using Stripe.</p>\n"
-"<p>We accept payments through Stripe. When processing payments, some of "
-"your data will be passed to Stripe, including information required to "
-"process or support the payment, such as the purchase total and billing "
-"information.</p>\n"
+"<p class=\"privacy-policy-tutorial\">In this subsection you should list which "
+"third party payment processors you’re using to take payments on your store "
+"since these may handle customer data. We’ve included Stripe as an example, but "
+"you should remove this if you’re not using Stripe.</p>\n"
+"<p>We accept payments through Stripe. When processing payments, some of your "
+"data will be passed to Stripe, including information required to process or "
+"support the payment, such as the purchase total and billing information.</p>\n"
 "<p>Please see the <a href=\"https://stripe.com/privacy\">Stripe Privacy "
 "Policy</a> for more details.</p>"
 msgstr ""
 "<p class=\"privacy-policy-tutorial\">Această limbaj de mostră include "
-"elementele de bază despre ce date personale ar putea colecta, stoca și "
-"partaja instalarea dumneavoastră PublishPress Cart, precum și cine ar putea "
-"avea acces la aceste date. În funcție de setările activate și de "
-"pluginurile suplimentare utilizate, informațiile specifice partajate de "
-"site-ul dumneavoastră vor varia. Recomandăm consultarea unui avocat atunci "
-"când decideți ce informații să dezvăluiți în politica dumneavoastră de "
-"confidențialitate.</p>\r\n"
+"elementele de bază despre ce date personale ar putea colecta, stoca și partaja "
+"instalarea dumneavoastră PublishPress Cart, precum și cine ar putea avea acces "
+"la aceste date. În funcție de setările activate și de pluginurile suplimentare "
+"utilizate, informațiile specifice partajate de site-ul dumneavoastră vor "
+"varia. Recomandăm consultarea unui avocat atunci când decideți ce informații "
+"să dezvăluiți în politica dumneavoastră de confidențialitate.</p>\r\n"
 "<h2>Ce colectăm și stocăm</h2>\r\n"
-"<p>Colectăm informații despre dumneavoastră în timpul procesului de "
-"checkout, precum și unele activități de bază, cum ar fi datele la care "
-"efectuați achiziții sau anulați abonamentele cu noi.</p>\r\n"
+"<p>Colectăm informații despre dumneavoastră în timpul procesului de checkout, "
+"precum și unele activități de bază, cum ar fi datele la care efectuați "
+"achiziții sau anulați abonamentele cu noi.</p>\r\n"
 "<p>În timp ce vizitați site-ul nostru, vom urmări:</p>\r\n"
 "<ul>\r\n"
-"   <li>— Produse vizualizate:  vom folosi acest lucru pentru, de exemplu, a "
-"vă trimite mementouri despre produsele pe care le-ați vizualizat "
-"recent</li>\r\n"
+"   <li>— Produse vizualizate:  vom folosi acest lucru pentru, de exemplu, a vă "
+"trimite mementouri despre produsele pe care le-ați vizualizat recent</li>\r\n"
 "   <li>— Adresa IP: vom folosi acest lucru în scopuri precum urmărirea "
-"produselor pe care le-ați achiziționat și ce reduceri sunteți "
-"eligibil</li>\r\n"
-"   <li>— Nume, email și adresă fizică: vă vom solicita să introduceți "
-"aceste informații pentru a putea comunica cu dumneavoastră despre comanda "
+"produselor pe care le-ați achiziționat și ce reduceri sunteți eligibil</li>\r\n"
+"   <li>— Nume, email și adresă fizică: vă vom solicita să introduceți aceste "
+"informații pentru a putea comunica cu dumneavoastră despre comanda "
 "dumneavoastră și pentru a vă livra comanda!</li>\r\n"
 "</ul>\r\n"
 "<p>Când achiziționați de la noi, vă vom solicita să furnizați informații "
 "inclusiv numele, adresa de facturare/livrare, adresa de email, numărul de "
-"telefon, detalii despre cardul de credit/plata și informații opționale "
-"despre cont, cum ar fi numele de utilizator și parola. Vom folosi aceste "
-"informații în scopuri, cum ar fi:</p>\r\n"
+"telefon, detalii despre cardul de credit/plata și informații opționale despre "
+"cont, cum ar fi numele de utilizator și parola. Vom folosi aceste informații "
+"în scopuri, cum ar fi:</p>\r\n"
 "<ul>\r\n"
-"   <li>— Vă trimitem informații despre contul și comanda "
-"dumneavoastră</li>\r\n"
+"   <li>— Vă trimitem informații despre contul și comanda dumneavoastră</li>\r\n"
 "   <li>— Răspundem la solicitările dumneavoastră, inclusiv returnări și "
 "plângeri</li>\r\n"
 "   <li>— Procesăm plățile și prevenim frauda</li>\r\n"
@@ -7051,37 +7077,37 @@ msgstr ""
 "telefon, care vor fi folosite pentru a completa checkout-ul pentru comenzi "
 "viitoare.</p>\r\n"
 "<p>În general, stocăm informații despre dumneavoastră atât timp cât avem "
-"nevoie de informațiile respective pentru scopurile pentru care le colectăm "
-"și utilizăm, și nu suntem obligați legal să continuăm să le păstrăm. De "
-"exemplu, vom stoca informațiile despre comenzi timp de XXX ani în scopuri "
-"fiscale și contabile. Acest lucru include numele dumneavoastră, adresa de "
-"email și adresa de facturare/livrare.</p>\r\n"
+"nevoie de informațiile respective pentru scopurile pentru care le colectăm și "
+"utilizăm, și nu suntem obligați legal să continuăm să le păstrăm. De exemplu, "
+"vom stoca informațiile despre comenzi timp de XXX ani în scopuri fiscale și "
+"contabile. Acest lucru include numele dumneavoastră, adresa de email și adresa "
+"de facturare/livrare.</p>\r\n"
 "<h2>Cine din echipa noastră are acces</h2>\r\n"
-"<p>Membrii echipei noastre au acces la informațiile pe care ni le oferiți. "
-"De exemplu, proprietarii/administratorii site-ului pot accesa:</p>\r\n"
+"<p>Membrii echipei noastre au acces la informațiile pe care ni le oferiți. De "
+"exemplu, proprietarii/administratorii site-ului pot accesa:</p>\r\n"
 "<ul>\r\n"
 "   <li>— Informații despre comenzi, cum ar fi ce a fost achiziționat, "
 "informații despre abonament, date și sume de plată, și</li>\r\n"
-"   <li>— Informații despre clienți, cum ar fi numele dumneavoastră, numele "
-"de utilizator / adresa de email și informațiile de adresă.</li>\r\n"
+"   <li>— Informații despre clienți, cum ar fi numele dumneavoastră, numele de "
+"utilizator / adresa de email și informațiile de adresă.</li>\r\n"
 "</ul>\r\n"
 "<p>Membrii echipei noastre au acces la aceste informații pentru a ajuta la "
 "îndeplinirea comenzilor, procesarea returnărilor și susținerea "
 "dumneavoastră.</p>\r\n"
 "<h2>Ce partajăm cu alții</h2>\r\n"
 "<p><em>\r\n"
-"  În această secțiune ar trebui să listați cu cine partajați datele și în "
-"ce scop. Acest lucru ar putea include, dar nu se limitează la, instrumente "
-"de analiză/raportare, servicii de marketing (cum ar fi servicii de email "
-"precum MailChimp, ActiveCampaign sau Kit), gateway-uri de plată și "
-"încorporări de terță parte.\r\n"
+"  În această secțiune ar trebui să listați cu cine partajați datele și în ce "
+"scop. Acest lucru ar putea include, dar nu se limitează la, instrumente de "
+"analiză/raportare, servicii de marketing (cum ar fi servicii de email precum "
+"MailChimp, ActiveCampaign sau Kit), gateway-uri de plată și încorporări de "
+"terță parte.\r\n"
 "</em></p>\r\n"
 "<p><em>\r\n"
 "Partajăm informații cu terți care ne ajută să vă oferim servicii de contact "
-"suplimentare; de exemplu – [introduceți platformele de terță parte, cum ar "
-"fi Analitica, Marketing prin email sau orice altele și o scurtă descriere a "
-"scopului lor. Dacă aveți un DPA de la acel serviciu, acest lucru ar fi un "
-"loc bun pentru a include și acesta.]\r\n"
+"suplimentare; de exemplu – [introduceți platformele de terță parte, cum ar fi "
+"Analitica, Marketing prin email sau orice altele și o scurtă descriere a "
+"scopului lor. Dacă aveți un DPA de la acel serviciu, acest lucru ar fi un loc "
+"bun pentru a include și acesta.]\r\n"
 "</em></p>\r\n"
 "<h3>Plăți</h3>\r\n"
 "<p class=\"privacy-policy-tutorial\">În această subsecțiune ar trebui să "
@@ -7091,10 +7117,10 @@ msgstr ""
 "dacă nu utilizați Stripe.</p>\r\n"
 "<p>Acceptăm plăți prin Stripe. Atunci când procesăm plățile, unele dintre "
 "datele dumneavoastră vor fi transmise la Stripe, inclusiv informațiile "
-"necesare pentru a procesa sau a susține plata, cum ar fi totalul achiziției "
-"și informațiile de facturare.</p>\r\n"
-"<p>Vă rugăm să consultați <a href=\"https://stripe.com/privacy\">Politica "
-"de confidențialitate Stripe</a> pentru mai multe detalii.</p>"
+"necesare pentru a procesa sau a susține plata, cum ar fi totalul achiziției și "
+"informațiile de facturare.</p>\r\n"
+"<p>Vă rugăm să consultați <a href=\"https://stripe.com/privacy\">Politica de "
+"confidențialitate Stripe</a> pentru mai multe detalii.</p>"
 
 #: admin/traits/trait-ppcart-admin-product-duplicate.php:51
 #. translators: %s: Product title.
@@ -7133,6 +7159,164 @@ msgstr "Produsul a fost duplicat. ID-ul noului produs: %d."
 #: public/templates/functions/payment-address.php:321
 msgid "Address Line 2"
 msgstr "Adresă Linia 2"
+
+#: admin/welcome/class-ppcart-welcome-pages.php:10
+msgid "Customers browse your products."
+msgstr "Clienții răsfoiesc produsele tale."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:11
+msgid "Customers review what they selected."
+msgstr "Clienții verifică produsele selectate."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:12
+msgid "Customers enter their details and pay."
+msgstr "Clienții își introduc datele și plătesc."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:13
+msgid "Customers find their orders and downloads."
+msgstr "Clienții își găsesc comenzile și descărcările."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:14
+msgid "Customers see this page after they pay."
+msgstr "Clienții văd această pagină după ce plătesc."
+
+#: admin/welcome/class-ppcart-welcome-steps.php:12
+#: admin/welcome/store.php:12
+msgid "Store name"
+msgstr "Numele magazinului"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:17
+msgid "Save and continue"
+msgstr "Salvează și continuă"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+msgid "Create pages"
+msgstr "Creează pagini"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:28
+msgid "Finish"
+msgstr "Finalizează"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:41
+msgid "Enter a store name to continue."
+msgstr "Introdu un nume pentru magazin ca să continui."
+
+#: admin/welcome/finish.php:7
+msgid "Set up payments"
+msgstr "Configurează plățile"
+
+#: admin/welcome/finish.php:7
+msgid "Choose how customers pay at checkout."
+msgstr "Alegeți cum plătesc clienții la finalizarea comenzii."
+
+#: admin/welcome/finish.php:8
+msgid "Getting started guide"
+msgstr "Ghid de început"
+
+#: admin/welcome/finish.php:8
+msgid "Learn how to publish and share a checkout page."
+msgstr "Învățați cum să publicați și să partajați o pagină de finalizare a comenzii."
+
+#: admin/welcome/finish.php:9
+msgid "Dashboard"
+msgstr "dashboard"
+
+#: admin/welcome/finish.php:9
+msgid "See your orders and sales."
+msgstr "Vezi comenzile și vânzările."
+
+#: admin/welcome/finish.php:12
+msgid "Your store is ready."
+msgstr "Magazinul tău este gata."
+
+#: admin/welcome/finish.php:13
+msgid ""
+"Add a product and set its price. Then share its checkout page with your "
+"customers."
+msgstr ""
+"Adaugă un produs și stabilește-i prețul. Apoi distribuie clienților pagina de "
+"finalizare a comenzii."
+
+#: admin/welcome/finish.php:14
+msgid "Create your first product"
+msgstr "Creați primul dumneavoastră produs"
+
+#: admin/welcome/finish.php:15
+msgid "Next steps"
+msgstr "Pașii următori"
+
+#: admin/welcome/pages.php:6
+msgid "Create your store pages."
+msgstr "Creează paginile magazinului."
+
+#: admin/welcome/pages.php:7
+msgid ""
+"Customers need these pages. We keep the pages you have and create the missing "
+"ones."
+msgstr ""
+"Clienții au nevoie de aceste pagini. Păstrăm paginile existente și le creăm pe "
+"cele care lipsesc."
+
+#: admin/welcome/pages.php:15
+msgid "Ready"
+msgstr "Gata"
+
+#: admin/welcome/pages.php:17
+msgid "Will be created"
+msgstr "Va fi creată"
+
+#: admin/welcome/pages.php:22
+msgid "View page"
+msgstr "Vezi pagina"
+
+#: admin/welcome/shell.php:25
+msgid "Get Support"
+msgstr "Obține asistență"
+
+#: admin/welcome/shell.php:29
+msgid "Setup steps"
+msgstr "Pașii de configurare"
+
+#: admin/welcome/shell.php:38
+msgid "(completed)"
+msgstr "(finalizat)"
+
+#: admin/welcome/shell.php:44
+msgid "Exit setup"
+msgstr "Ieși din configurare"
+
+#: admin/welcome/shell.php:58
+#. translators: 1: current step number, 2: number of steps.
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Pasul %1$d din %2$d"
+
+#: admin/welcome/shell.php:69
+#: public/templates/my-account/order-detail.php:13
+#: public/templates/my-account/slm-plan-detail.php:9
+#: public/templates/my-account/subscription-detail.php:9
+msgid "Back"
+msgstr "Înapoi"
+
+#: admin/welcome/shell.php:72
+msgid "Skip this step"
+msgstr "Omite acest pas"
+
+#: admin/welcome/store.php:10
+msgid "Let’s set up your store."
+msgstr "Hai să-ți configurăm magazinul."
+
+#: admin/welcome/store.php:11
+msgid ""
+"A few short steps and you are ready for your first customer. Start with your "
+"store name."
+msgstr ""
+"Câțiva pași simpli și vei fi gata să primești primul client. Începe cu numele "
+"magazinului."
+
+#: admin/welcome/store.php:14
+msgid "Shown on invoices and emails. You can change it later in Settings."
+msgstr "Afișat pe facturi și în e-mailuri. Îl puteți schimba mai târziu în Setări."
 
 #: includes/schedule-event.php:28
 #: includes/scheduled-reports/report-email-template.php:25
@@ -7241,8 +7425,7 @@ msgid ""
 "encryption to reduce risk if your database is exposed."
 msgstr ""
 "Cheile de plată și integrare sunt stocate în text clar în mod implicit. "
-"Activați criptarea pentru a reduce riscul dacă baza dvs. de date este "
-"expusă."
+"Activați criptarea pentru a reduce riscul dacă baza dvs. de date este expusă."
 
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:58
 msgid "Enable encryption"
@@ -7275,8 +7458,8 @@ msgstr "Criptare"
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:31
 msgid ""
-"Controlled by PPCART_ENCRYPT_SECRETS in wp-config.php. The database setting "
-"is ignored."
+"Controlled by PPCART_ENCRYPT_SECRETS in wp-config.php. The database setting is "
+"ignored."
 msgstr ""
 "Controlat de PPCART_ENCRYPT_SECRETS în wp-config.php. Setarea bazei de date "
 "este ignorată."
@@ -7296,8 +7479,8 @@ msgid ""
 "When that constant is defined, it takes precedence and this checkbox is "
 "ignored."
 msgstr ""
-"Când acea constantă este definită, aceasta are prioritate și această casetă "
-"de selectare este ignorată."
+"Când acea constantă este definită, aceasta are prioritate și această casetă de "
+"selectare este ignorată."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:68
 #. translators: %s: encryption key source label.
@@ -7335,26 +7518,35 @@ msgid ""
 "plaintext. Existing encrypted values are not rewritten automatically; Cart "
 "continues to read them normally."
 msgstr ""
-"În timp ce criptarea este dezactivată, noile credențiale și cele "
-"actualizate sunt stocate în text clar. Valorile criptate existente nu sunt "
-"rescrise automat; Coșul continuă să le citească normal."
+"În timp ce criptarea este dezactivată, noile credențiale și cele actualizate "
+"sunt stocate în text clar. Valorile criptate existente nu sunt rescrise "
+"automat; Coșul continuă să le citească normal."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:99
 #. translators: %d: number of encrypted credentials.
 #, php-format
-msgid "%d credential remains encrypted in the database until you re-save it or enable encryption again."
-msgid_plural "%d credentials remain encrypted in the database until you re-save them or enable encryption again."
-msgstr[0] "%d credențială rămâne criptată în baza de date până când o re-salvați sau activați din nou criptarea."
-msgstr[1] "%d credențiale rămân criptate în baza de date până când le re-salvați sau activați din nou criptarea."
-msgstr[2] "%d de credențiale rămân criptate în baza de date până când le re-salvați sau activați din nou criptarea."
+msgid ""
+"%d credential remains encrypted in the database until you re-save it or enable "
+"encryption again."
+msgid_plural ""
+"%d credentials remain encrypted in the database until you re-save them or "
+"enable encryption again."
+msgstr[0] ""
+"%d credențială rămâne criptată în baza de date până când o re-salvați sau "
+"activați din nou criptarea.|%d credențiale rămân criptate în baza de date până "
+"când le re-salvați sau activați din nou criptarea."
+msgstr[1] ""
+"%d credențiale rămân criptate în baza de date până când le re-salvați sau "
+"activați din nou criptarea."
+msgstr[2] ""
+"%d de credențiale rămân criptate în baza de date până când le re-salvați sau "
+"activați din nou criptarea."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:112
 msgid ""
 "When you enable encryption, any plaintext credentials are encrypted "
 "automatically."
-msgstr ""
-"Când activați criptarea, orice credențiale în text clar sunt criptate "
-"automat."
+msgstr "Când activați criptarea, orice credențiale în text clar sunt criptate automat."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:121
 #. translators: %s: formatted datetime.
@@ -7364,17 +7556,15 @@ msgstr "Ultima migrare: %s"
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:138
 msgid "Enable encryption above or in wp-config.php before running migration."
-msgstr ""
-"Activați criptarea de mai sus sau în wp-config.php înainte de a rula "
-"migrarea."
+msgstr "Activați criptarea de mai sus sau în wp-config.php înainte de a rula migrarea."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:156
 msgid ""
 "Rewrites existing plaintext payment and integration credentials in the "
 "database. Run during a maintenance window after taking a backup."
 msgstr ""
-"Rescrie credențialele de plată și integrare existente în baza de date. "
-"Rulați în timpul unei feronii de întreținere după ce ați făcut un backup."
+"Rescrie credențialele de plată și integrare existente în baza de date. Rulați "
+"în timpul unei feronii de întreținere după ce ați făcut un backup."
 
 #: includes/secrets/traits/templates/secrets-render-render-migration-admin-notice.php:32
 msgid "PublishPress Cart security"
@@ -7388,19 +7578,19 @@ msgstr "Credențiale stocate criptate %1$d (%2$d sărite, %3$d eșuate)."
 
 #: includes/secrets/traits/templates/secrets-render-render-migration-admin-notice.php:48
 msgid ""
-"Do not change AUTH_KEY or PPCART_SECRETS_KEY without re-entering payment "
-"and integration keys in Cart settings."
+"Do not change AUTH_KEY or PPCART_SECRETS_KEY without re-entering payment and "
+"integration keys in Cart settings."
 msgstr ""
 "Nu schimbați AUTH_KEY sau PPCART_SECRETS_KEY fără a reintroduce cheile de "
 "plată și integrare în setările Coșului."
 
 #: includes/secrets/traits/templates/secrets-render-render-migration-admin-notice.php:52
 msgid ""
-"Some credentials could not be encrypted. Re-run migration from Cart → "
-"Settings → Maintenance or re-save keys manually."
+"Some credentials could not be encrypted. Re-run migration from Cart → Settings "
+"→ Maintenance or re-save keys manually."
 msgstr ""
-"Unele credențiale nu au putut fi criptate. Rulați din nou migrarea din Coș "
-"→ Setări → Întreținere sau re-salvați cheile manual."
+"Unele credențiale nu au putut fi criptate. Rulați din nou migrarea din Coș → "
+"Setări → Întreținere sau re-salvați cheile manual."
 
 #: includes/secrets/traits/trait-ppcart-secrets-ajax.php:20
 msgid "You do not have permission to change security encryption settings."
@@ -7447,25 +7637,48 @@ msgstr "Indisponibil"
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:82
 #. translators: %d: number of plaintext credentials.
 #, php-format
-msgid "Encryption is enabled but %d stored credential is still in plaintext. Use Encrypt stored credentials to retry."
-msgid_plural "Encryption is enabled but %d stored credentials are still in plaintext. Use Encrypt stored credentials to retry."
-msgstr[0] "Criptarea este activată, dar %d credențială stocată este încă în text clar. Utilizați Criptați credențialele stocate pentru a reîncerca."
-msgstr[1] "Criptarea este activată, dar %d credențiale stocate sunt încă în text clar. Utilizați Criptați credențialele stocate pentru a reîncerca."
-msgstr[2] "Criptarea este activată, dar %d de credențiale stocate sunt încă în text clar. Utilizați Criptați credențialele stocate pentru a reîncerca."
+msgid ""
+"Encryption is enabled but %d stored credential is still in plaintext. Use "
+"Encrypt stored credentials to retry."
+msgid_plural ""
+"Encryption is enabled but %d stored credentials are still in plaintext. Use "
+"Encrypt stored credentials to retry."
+msgstr[0] ""
+"Criptarea este activată, dar %d credențială stocată este încă în text clar. "
+"Utilizați Criptați credențialele stocate pentru a reîncerca.|Criptarea este "
+"activată, dar %d credențiale stocate sunt încă în text clar. Utilizați "
+"Criptați credențialele stocate pentru a reîncerca."
+msgstr[1] ""
+"Criptarea este activată, dar %d credențiale stocate sunt încă în text clar. "
+"Utilizați Criptați credențialele stocate pentru a reîncerca."
+msgstr[2] ""
+"Criptarea este activată, dar %d de credențiale stocate sunt încă în text clar. "
+"Utilizați Criptați credențialele stocate pentru a reîncerca."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:94
 #. translators: %d: number of plaintext credentials.
 #, php-format
-msgid "You have %d stored credential in plaintext. Enabling encryption will encrypt it automatically."
-msgid_plural "You have %d stored credentials in plaintext. Enabling encryption will encrypt them automatically."
-msgstr[0] "Ai %d acreditiv stocat în text simplu. Activarea criptării îl va cripta automat."
-msgstr[1] "Ai %d acreditive stocate în text simplu. Activarea criptării le va cripta automat."
-msgstr[2] "Ai %d de acreditive stocate în text simplu. Activarea criptării le va cripta automat."
+msgid ""
+"You have %d stored credential in plaintext. Enabling encryption will encrypt "
+"it automatically."
+msgid_plural ""
+"You have %d stored credentials in plaintext. Enabling encryption will encrypt "
+"them automatically."
+msgstr[0] ""
+"Ai %d acreditiv stocat în text simplu. Activarea criptării îl va cripta "
+"automat.|Ai %d acreditive stocate în text simplu. Activarea criptării le va "
+"cripta automat."
+msgstr[1] ""
+"Ai %d acreditive stocate în text simplu. Activarea criptării le va cripta "
+"automat."
+msgstr[2] ""
+"Ai %d de acreditive stocate în text simplu. Activarea criptării le va cripta "
+"automat."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:115
 msgid ""
-"Encryption is not enabled. Enable it in Cart → Settings → Maintenance or "
-"add define( 'PPCART_ENCRYPT_SECRETS', true ); to wp-config.php."
+"Encryption is not enabled. Enable it in Cart → Settings → Maintenance or add "
+"define( 'PPCART_ENCRYPT_SECRETS', true ); to wp-config.php."
 msgstr ""
 "Criptarea nu este activată. Activeaz-o în Cart → Setări → Întreținere sau "
 "adaugă define( 'PPCART_ENCRYPT_SECRETS', true ); în wp-config.php."
@@ -7509,7 +7722,7 @@ msgstr "Coșul tău este gol."
 #: includes/shopping-cart/class-ppcart-shopping-cart-priced.php:112
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:92
 msgid "Your cart changed. Review it, then try again."
-msgstr "Coșul dvs. s-a modificat. Verificați-l, apoi încercați din nou."
+msgstr "Coșul s-a modificat. Verificați-l, apoi încercați din nou."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-priced.php:127
 #. translators: %s: product name.
@@ -7521,23 +7734,23 @@ msgstr "%s nu are suficiente produse în stoc pentru coșul dvs."
 msgid "Your session expired. Please try again."
 msgstr "Sesiunea dvs. a expirat. Încercați din nou."
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:50
 msgid "First name"
 msgstr "Prenume"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
 msgid "Last name"
 msgstr "Nume"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Address line 2"
-msgstr "Adresa, linia 2"
+msgstr "A doua linie a adresei"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Postal code"
 msgstr "Cod poștal"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:65
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:64
 msgid "I agree to the terms and conditions"
 msgstr "Sunt de acord cu termenii și condițiile"
 
@@ -7547,28 +7760,28 @@ msgstr "Coșul nu a putut fi salvat. Încercați din nou."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:160
 msgid "Your cart changed at the same time. Please try again."
-msgstr "Coșul dvs. s-a modificat în același timp. Încercați din nou."
+msgstr "Coșul dvs. s-a modificat simultan. Încercați din nou."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:53
 #. translators: 1: order ID, 2: number of items in the order.
 #, php-format
 msgid "Order #%1$d (%2$d item)"
 msgid_plural "Order #%1$d (%2$d items)"
-msgstr[0] "Comanda #%1$d (%2$d articol)"
-msgstr[1] "Comanda #%1$d (%2$d articole)"
-msgstr[2] "Comanda #%1$d (%2$d de articole)"
+msgstr[0] "Comanda nr. %1$d (%2$d articol)"
+msgstr[1] "Comanda nr. %1$d (%2$d articole)"
+msgstr[2] "Comanda nr. %1$d (%2$d de articole)"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:68
 #: public/controllers/checkout/traits/templates/checkout-upsell-ppcart-process-upsell.php:168
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:209
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:220
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:75
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:252
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:152
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:167
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:251
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:159
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:174
 msgid "This checkout could not be started. Please contact the site administrator."
 msgstr ""
-"Această finalizare a comenzii nu a putut fi începută. Vă rugăm să "
-"contactați administratorul site-ului."
+"Această finalizare a comenzii nu a putut fi începută. Vă rugăm să contactați "
+"administratorul site-ului."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:91
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:99
@@ -7591,7 +7804,7 @@ msgstr "Coșul dvs. este plin."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:97
 msgid "This item is not in your cart."
-msgstr "Acest articol nu este în coș."
+msgstr "Acest articol nu se află în coș."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:101
 msgid "This quantity is not available."
@@ -7603,13 +7816,13 @@ msgstr "Această cheie meta a coșului este rezervată."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:211
 msgid "An item was removed from your cart because it is no longer available."
-msgstr "Un articol a fost eliminat din coș, deoarece nu mai este disponibil."
+msgstr "Un articol a fost eliminat din coș deoarece nu mai este disponibil."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:214
 #. translators: %s: product name.
 #, php-format
 msgid "%s was removed from your cart because it is no longer available."
-msgstr "%s a fost eliminat din coș, deoarece nu mai este disponibil."
+msgstr "%s a fost eliminat din coș deoarece nu mai este disponibil."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:224
 #. translators: 1: product name, 2: old price, 3: new price.
@@ -7664,13 +7877,13 @@ msgstr "Abonamentul Stripe nu este legat de un abonament PublishPress Cart."
 #. translators: %d: order ID
 #, php-format
 msgid "This payment is already order #%d."
-msgstr "Această plată este deja comanda #%d."
+msgstr "Această plată este deja comanda nr. %d."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-reconciliation.php:179
 msgid "Missing renewal orders imported from Stripe by the background sync"
 msgstr ""
-"Comenzile de reînnoire lipsă au fost importate din Stripe prin "
-"sincronizarea în fundal"
+"Comenzile de reînnoire lipsă au fost importate din Stripe prin sincronizarea "
+"în fundal"
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:65
 #. translators: 1: manual refund total, 2: Stripe refund IDs
@@ -7695,19 +7908,17 @@ msgid ""
 "Stripe refund %1$s (%2$s) was not recorded because the manual refund total "
 "(%3$s) is different. Check the refunds in Stripe and update this order."
 msgstr ""
-"Rambursarea Stripe %1$s (%2$s) nu a fost înregistrată, deoarece totalul "
-"rambursărilor manuale (%3$s) este diferit. Verificați rambursările în "
-"Stripe și actualizați această comandă."
+"Rambursarea Stripe %1$s (%2$s) nu a fost înregistrată deoarece totalul "
+"rambursărilor manuale (%3$s) este diferit. Verificați rambursările în Stripe "
+"și actualizați această comandă."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:121
 #. translators: 1: manual refund total, 2: Stripe refund IDs
 #, php-format
-msgid ""
-"Manual refund of %1$s removed, because Stripe refund %2$s already records "
-"it."
+msgid "Manual refund of %1$s removed, because Stripe refund %2$s already records it."
 msgstr ""
-"Rambursarea manuală de %1$s a fost eliminată, deoarece rambursarea Stripe "
-"%2$s o înregistrează deja."
+"Rambursarea manuală de %1$s a fost eliminată deoarece rambursarea Stripe %2$s "
+"o înregistrează deja."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refunds.php:206
 msgid "Payment method set to Stripe by Stripe sync."
@@ -7717,12 +7928,12 @@ msgstr "Metoda de plată a fost setată la Stripe prin sincronizarea Stripe."
 #: public/controllers/traits/templates/subscription-create-create-subscription.php:73
 msgid "This payment could not be verified. Please reload the page and try again."
 msgstr ""
-"Această plată nu a putut fi verificată. Vă rugăm să reîncărcați pagina și "
-"să încercați din nou."
+"Această plată nu a putut fi verificată. Vă rugăm să reîncărcați pagina și să "
+"încercați din nou."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:149
 msgid "This order has no Stripe payment."
-msgstr "Această comandă nu are nicio plată Stripe."
+msgstr "Această comandă nu are o plată Stripe."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:166
 msgid "The Stripe payment has not succeeded."
@@ -7730,7 +7941,7 @@ msgstr "Plata Stripe nu a fost efectuată cu succes."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:170
 msgid "Stripe has no balance transaction for this payment yet."
-msgstr "Stripe nu are încă nicio tranzacție de sold pentru această plată."
+msgstr "Stripe nu are încă o tranzacție de sold pentru această plată."
 
 #: includes/stripe/templates/order-save.php:109
 #. translators: %s: order status.
@@ -7861,12 +8072,12 @@ msgstr "Inclus în preț"
 msgid "accepted"
 msgstr "acceptat"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:290
+#: models/order/traits/trait-ppcart-order-invoices.php:329
 #: public/templates/my-account/slm-plan-detail.php:129
 msgid "Download Invoice"
 msgstr "Descarcă factură"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:324
+#: models/order/traits/trait-ppcart-order-invoices.php:363
 msgid "Download Receipt"
 msgstr "Descarcă chitanță"
 
@@ -7877,12 +8088,10 @@ msgid "%1$s + %2$d more"
 msgstr "%1$s + încă %2$d"
 
 #: models/order/traits/trait-ppcart-order-shopping-cart.php:53
-msgid ""
-"The ppcart_shopping_cart_order_loaded filter must return the order it "
-"received."
+msgid "The ppcart_shopping_cart_order_loaded filter must return the order it received."
 msgstr ""
-"Filtrul ppcart_shopping_cart_order_loaded trebuie să returneze comanda "
-"primită."
+"Filtrul ppcart_shopping_cart_order_loaded trebuie să returneze comanda pe care "
+"a primit-o."
 
 #: models/traits/templates/subscription-storage-store.php:26
 #: public/controllers/traits/templates/subscription-create-update-subscription-db.php:27
@@ -7901,8 +8110,8 @@ msgid ""
 "There was a problem with your submission, please refresh the page and try "
 "again."
 msgstr ""
-"A apărut o problemă cu trimiterea ta, te rugăm să reîmprospătezi pagina și "
-"să încerci din nou."
+"A apărut o problemă cu trimiterea ta, te rugăm să reîmprospătezi pagina și să "
+"încerci din nou."
 
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:107
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:113
@@ -7933,9 +8142,7 @@ msgid "Enter a valid email"
 msgstr "Introdu o adresă de email validă"
 
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:180
-msgid ""
-"There was a problem with your submission, please check your info and try "
-"again:"
+msgid "There was a problem with your submission, please check your info and try again:"
 msgstr ""
 "A apărut o problemă cu trimiterea ta, te rog să verifici informațiile și să "
 "încerci din nou:"
@@ -7970,7 +8177,7 @@ msgstr "Alegeți o metodă de plată."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:45
 msgid "Your session expired. Reload the page and try again."
-msgstr "Sesiunea dvs. a expirat. Reîncărcați pagina și încercați din nou."
+msgstr "Sesiunea a expirat. Reîncărcați pagina și încercați din nou."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:50
 msgid "Choose a product and payment plan."
@@ -7999,9 +8206,18 @@ msgstr "Sumă datorată"
 msgid "Due Today"
 msgstr "Scadent astăzi"
 
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:129
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:72
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:48
+msgid "This product is unavailable for checkout."
+msgstr "Acest produs nu este disponibil pentru finalizarea comenzii."
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:132
 msgid "No items added"
 msgstr "Nu au fost adăugate articole"
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:141
+msgid "This Stripe payment could not be matched to the checkout."
+msgstr "Această plată Stripe nu a putut fi asociată cu finalizarea comenzii."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:25
 msgid "Authentication required."
@@ -8022,9 +8238,7 @@ msgid "Payment processor is unavailable. Please try again later."
 msgstr "Limită de rată depășită. Te rugăm să încerci din nou mai târziu."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:68
-msgid ""
-"Unable to save the new card. Please check your payment details and try "
-"again."
+msgid "Unable to save the new card. Please check your payment details and try again."
 msgstr ""
 "Imposibil de salvat noua carte. Verifică detaliile de plată și încearcă din "
 "nou."
@@ -8034,36 +8248,48 @@ msgid ""
 "The new card was saved, but some of your other subscriptions could not be "
 "updated. Please try again."
 msgstr ""
-"Noua carte a fost salvată, dar unele dintre celelalte abonamente nu au "
-"putut fi actualizate. Vă rugăm să încercați din nou."
+"Noua carte a fost salvată, dar unele dintre celelalte abonamente nu au putut "
+"fi actualizate. Vă rugăm să încercați din nou."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:86
 msgid "The new card was saved, but the payment failed: "
 msgstr "Noua carte a fost salvată, dar plata a eșuat: "
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:201
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:187
+msgid "Waiting for your payment"
+msgstr "Așteptăm plata dvs."
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:188
+msgid ""
+"We received your order. It is waiting for your payment. Follow the payment "
+"instructions you received, and we will email you when the payment is confirmed."
+msgstr ""
+"Am primit comanda dvs. Aceasta așteaptă plata. Urmați instrucțiunile de plată "
+"primite, iar noi vă vom trimite un e-mail când plata este confirmată."
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
 msgid "Processing payment…"
 msgstr "Se procesează plata…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:202
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:222
 msgid "Your payment is being confirmed. This page will refresh automatically…"
 msgstr ""
-"Plata dumneavoastră este în curs de confirmare. Această pagină se va "
-"actualiza automat…"
+"Plata dumneavoastră este în curs de confirmare. Această pagină se va actualiza "
+"automat…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:218
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:238
 msgid "Payment processing"
 msgstr "Procesare plată"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:219
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:239
 msgid ""
-"We are still confirming your payment. You can leave this page open and "
-"refresh shortly, or check your email for a confirmation."
+"We are still confirming your payment. You can leave this page open and refresh "
+"shortly, or check your email for a confirmation."
 msgstr ""
-"Încă confirmăm plata dumneavoastră. Puteți lăsa această pagină deschisă și "
-"să actualizați în scurt timp, sau verificați-vă emailul pentru o confirmare."
+"Încă confirmăm plata dumneavoastră. Puteți lăsa această pagină deschisă și să "
+"actualizați în scurt timp, sau verificați-vă emailul pentru o confirmare."
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:241
 msgid "View order status"
 msgstr "Vizualizați starea comenzii"
 
@@ -8071,12 +8297,17 @@ msgstr "Vizualizați starea comenzii"
 msgid "Invalid request."
 msgstr "Cerere invalidă."
 
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:49
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:15
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:55
 msgid "Payment preparation is unavailable for this checkout."
 msgstr "Pregătirea plății nu este disponibilă pentru acest checkout."
 
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:67
+msgid "This payment plan is unavailable for checkout."
+msgstr "Acest plan de plată nu este disponibil pentru finalizarea comenzii."
+
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:77
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:119
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:118
 msgid "There was an error, please try again."
 msgstr "A apărut o eroare, vă rugăm să încercați din nou."
 
@@ -8098,7 +8329,7 @@ msgstr "Add-on personalizat"
 msgid "Hosted Checkout is not enabled."
 msgstr "Finalizarea comenzii găzduite nu este activată."
 
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:186
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:185
 msgid ""
 "This subscription is not ready for checkout, please contact the site "
 "administrator."
@@ -8116,9 +8347,12 @@ msgstr "Nu ai permisiunea de a accesa această comandă."
 msgid "You do not have permission to access this subscription."
 msgstr "Nu ai permisiunea de a accesa acest abonament."
 
-#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
-msgid "My Account"
-msgstr "Contul meu"
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:106
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:136
+msgid "This plan is not ready for checkout yet. Please contact the store."
+msgstr ""
+"Acest plan nu este încă pregătit pentru finalizarea comenzii. Contactați "
+"magazinul."
 
 #: public/partials/csv-export.php:20
 #: public/partials/csv-export.php:139
@@ -8181,8 +8415,8 @@ msgstr "Neautorizat"
 
 #: public/paypal/class-ppcart-paypal-onpage.php:182
 msgid ""
-"Your PayPal payment is being processed. You will receive a confirmation "
-"email when it completes."
+"Your PayPal payment is being processed. You will receive a confirmation email "
+"when it completes."
 msgstr ""
 "Plata ta PayPal este în curs de procesare. Vei primi un email de confirmare "
 "când se finalizează."
@@ -8198,8 +8432,8 @@ msgstr "Plata PayPal a fost anulată."
 #: public/paypal/class-ppcart-paypal-onpage.php:185
 msgid "PayPal could not open on this page. Please click the button again."
 msgstr ""
-"PayPal nu a putut deschide această pagină. Te rugăm să dai clic pe buton "
-"din nou."
+"PayPal nu a putut deschide această pagină. Te rugăm să dai clic pe buton din "
+"nou."
 
 #: public/paypal/class-ppcart-paypal-onpage.php:205
 #: public/paypal/class-ppcart-paypal-onpage.php:277
@@ -8233,11 +8467,11 @@ msgstr "PayPal nu a finalizat rambursarea."
 #: public/templates/checkout/existing-account-notice.php:23
 #: public/templates/checkout/existing-account-notice.php:43
 msgid "Log in"
-msgstr "Conectați-vă"
+msgstr "Autentificare"
 
 #: public/templates/checkout/existing-account-notice.php:26
 msgid "reset your password"
-msgstr "resetați-vă parola"
+msgstr "resetați parola"
 
 #: public/templates/checkout/existing-account-notice.php:34
 #. translators: 1: "Log in" button, 2: "reset your password" link.
@@ -8254,7 +8488,7 @@ msgstr "Parolă"
 
 #: public/templates/checkout/existing-account-notice.php:46
 msgid "Log in on the account page instead"
-msgstr "Conectați-vă pe pagina contului"
+msgstr "Autentificați-vă în schimb pe pagina contului"
 
 #: public/templates/checkout1.php:218
 #: public/templates/checkout1.php:260
@@ -8283,16 +8517,16 @@ msgstr "Informații despre client"
 #, php-format
 msgid ""
 "TEST MODE ENABLED: To make a test (US) purchase, use Credit Card Number "
-"\"4242424242424242\" with any CVC and a valid expiration date. <a "
-"href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\" "
+"\"4242424242424242\" with any CVC and a valid expiration date. <a href=\"%s\" "
+"target=\"_blank\" rel=\"noopener noreferrer\" "
 "data-testid=\"ppcart-checkout-stripe-test-card-link\">Find a test card for "
 "another country</a>."
 msgstr ""
-"MOD TEST ACTIVAT: Pentru a face o achiziție de test (SUA), folosiți numărul "
-"de card de credit \"4242424242424242\" cu orice CVC și o dată de expirare "
-"validă. <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\" "
-"data-testid=\"ppcart-checkout-stripe-test-card-link\">Găsiți un card de "
-"test pentru o altă țară</a>."
+"MOD TEST ACTIVAT: Pentru a face o achiziție de test (SUA), folosiți numărul de "
+"card de credit \"4242424242424242\" cu orice CVC și o dată de expirare validă. "
+"<a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\" "
+"data-testid=\"ppcart-checkout-stripe-test-card-link\">Găsiți un card de test "
+"pentru o altă țară</a>."
 
 #: public/templates/functions/payment-address.php:86
 #: public/templates/shopping-cart/checkout.php:84
@@ -8301,11 +8535,11 @@ msgstr "Informații de plată"
 
 #: public/templates/functions/payment-address.php:106
 msgid ""
-"Sorry, it seems that there are no payment methods available. Please contact "
-"us for assistance."
+"Sorry, it seems that there are no payment methods available. Please contact us "
+"for assistance."
 msgstr ""
-"Ne pare rău, se pare că nu există metode de plată disponibile. Vă rugăm să "
-"ne contactați pentru asistență."
+"Ne pare rău, se pare că nu există metode de plată disponibile. Vă rugăm să ne "
+"contactați pentru asistență."
 
 #: public/templates/functions/payment-address.php:148
 msgid "Enter VAT number"
@@ -8443,11 +8677,11 @@ msgstr "Înapoi la autentificare"
 
 #: public/templates/my-account/forms/login-form.php:64
 msgid ""
-"Please enter your username or email address. You will receive an email "
-"message with instructions on how to reset your password."
+"Please enter your username or email address. You will receive an email message "
+"with instructions on how to reset your password."
 msgstr ""
-"Te rugăm să introduci numele tău de utilizator sau adresa de email. Vei "
-"primi un mesaj pe email cu instrucțiuni despre cum să-ți resetezi parola."
+"Te rugăm să introduci numele tău de utilizator sau adresa de email. Vei primi "
+"un mesaj pe email cu instrucțiuni despre cum să-ți resetezi parola."
 
 #: public/templates/my-account/forms/login-form.php:77
 msgid "Username or Email Address"
@@ -8468,12 +8702,6 @@ msgstr "Ține-mă minte"
 #: public/templates/my-account/forms/login-form.php:113
 msgid "Log In"
 msgstr "Autentificare"
-
-#: public/templates/my-account/order-detail.php:13
-#: public/templates/my-account/slm-plan-detail.php:9
-#: public/templates/my-account/subscription-detail.php:9
-msgid "Back"
-msgstr "Înapoi"
 
 #: public/templates/my-account/order-detail.php:46
 #: public/templates/my-account/slm-plan-detail.php:158
@@ -8685,12 +8913,12 @@ msgstr "Plătiți în siguranță cu PayPal."
 
 #: public/templates/shopping-cart/checkout.php:135
 msgid "Turn on JavaScript in your browser to pay for your cart."
-msgstr "Activați JavaScript în browser pentru a plăti pentru coșul dvs."
+msgstr "Activați JavaScript în browser pentru a plăti produsele din coș."
 
 #: public/templates/shopping-cart/confirmation.php:21
 msgid ""
-"We are waiting for your payment. This page shows your order when the "
-"payment is complete."
+"We are waiting for your payment. This page shows your order when the payment "
+"is complete."
 msgstr "Așteptăm plata dvs. Această pagină va afișa comanda după finalizarea plății."
 
 #: public/templates/shopping-cart/drawer.php:10
@@ -8699,11 +8927,11 @@ msgstr "Închideți coșul"
 
 #: public/templates/shopping-cart/drawer.php:21
 msgid "Loading your cart."
-msgstr "Se încarcă coșul dvs."
+msgstr "Se încarcă coșul."
 
 #: public/templates/shopping-cart/drawer.php:39
 msgid "View cart"
-msgstr "Vizualizați coșul"
+msgstr "Vezi coșul"
 
 #: public/templates/shopping-cart/shop-card.php:24
 msgid "Purchased"
@@ -8711,19 +8939,19 @@ msgstr "Achiziționat"
 
 #: public/templates/shopping-cart/shop-card.php:56
 msgid "Subscribe"
-msgstr "Abonați-vă"
+msgstr "Abonează-te"
 
 #: public/templates/shopping-cart/shop-card.php:56
 msgid "View"
-msgstr "Vizualizați"
+msgstr "Vezi"
 
 #: public/templates/shopping-cart/shop-pagination.php:15
 msgid "Load more products"
-msgstr "Încărcați mai multe produse"
+msgstr "Încarcă mai multe produse"
 
 #: public/templates/shopping-cart/shop-pagination.php:19
 msgid "Product pages"
-msgstr "Pagini de produs"
+msgstr "Pagini de produse"
 
 #: public/templates/shopping-cart/shop-pagination.php:21
 msgid "Previous"
@@ -8750,11 +8978,11 @@ msgstr "Rezumatul comenzii"
 
 #: public/templates/shopping-cart/summary.php:21
 msgid "Edit cart"
-msgstr "Editați coșul"
+msgstr "Editează coșul"
 
 #: public/templates/shopping-cart/summary.php:26
 msgid "The items in the cart show here."
-msgstr "Articolele din coș sunt afișate aici."
+msgstr "Articolele din coș apar aici."
 
 #: admin/reports/templates/customer-reports-page.php:48
 #. translators: 1: start date, 2: end date.

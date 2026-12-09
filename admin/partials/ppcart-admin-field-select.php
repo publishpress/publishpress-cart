@@ -1,8 +1,6 @@
 <?php
 
-if (! defined('ABSPATH')) {
-    exit;
-}
+defined('ABSPATH') || exit;
 
 
 /**
@@ -126,7 +124,7 @@ if (is_array($atts['selections'])) {
 <?php if (! empty($atts['lock_icon'])) : ?>
     <span class="dashicons dashicons-lock ppcart-field-lock" aria-hidden="true"></span>
 <?php endif; ?>
-<?php if ('' !== $help_id) :?>
+<?php if ('' !== $help_id && empty($atts['defer_description'])) :?>
     <p class="description ppcart-field-help" id="<?php echo esc_attr($help_id); ?>"><?php echo wp_kses_post(wp_specialchars_decode($atts['description'], ENT_QUOTES)); ?></p>
 <?php endif; ?>
 <?php if (! empty($atts['note'])) :?>

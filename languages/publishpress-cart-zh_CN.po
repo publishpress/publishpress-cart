@@ -2,7 +2,8 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.1\n"
+"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products "
+"1.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -10,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-10-14T16:18:02+00:00\n"
-"PO-Revision-Date: 2026-11-30 09:46+0000\n"
+"PO-Revision-Date: 2026-12-07 09:40+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: publishpress-cart\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
@@ -34,9 +35,9 @@ msgid ""
 msgstr "创建订单页面和简化的销售流程，帮助您销售数字产品、程序和服务。"
 
 #: publishpress-cart.php:21
-#: admin/class-ppcart-welcome.php:81
 #: admin/partials/settings-page/tabs/topbar.php:9
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:115
+#: admin/welcome/shell.php:20
 #. Author of the plugin
 msgid "PublishPress"
 msgstr "PublishPress"
@@ -56,7 +57,7 @@ msgstr[0] "待取消 <span class=\"count\">(%s)</span>"
 
 #: admin/class-ppcart-admin-reports.php:89
 #: admin/class-ppcart-admin-reports.php:90
-#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/ppcart-admin-page-settings.php:155
 #: admin/reports/templates/admin-reports-page.php:43
 msgid "Reports"
 msgstr "报告"
@@ -320,9 +321,9 @@ msgstr "日期"
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:207
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:48
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:216
-#: admin/partials/ppcart-admin-page-settings.php:152
+#: admin/partials/ppcart-admin-page-settings.php:153
 #: admin/partials/settings-page/sections/email-notifications.php:10
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:53
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
 #: public/partials/csv-export.php:22
 #: public/partials/csv-export.php:141
 #: public/templates/functions/plan-coupon-fields.php:584
@@ -489,66 +490,21 @@ msgstr "状态"
 msgid "Active"
 msgstr "活动"
 
-#: admin/class-ppcart-welcome.php:45
-#: admin/class-ppcart-welcome.php:91
+#: admin/class-ppcart-welcome.php:47
 msgid "Welcome to Cart"
 msgstr "欢迎来到购物车"
 
-#: admin/class-ppcart-welcome.php:72
-#: admin/reports/templates/admin-reports-page.php:121
-#: includes/templates/post-types-create-custom-post-type.php:12
-msgid "Products"
-msgstr "产品"
+#: admin/class-ppcart-welcome.php:76
+msgid "Use the setup form to save this step."
+msgstr "使用设置表单保存此步骤。"
 
-#: admin/class-ppcart-welcome.php:72
-msgid "Add a digital product and set its price."
-msgstr "添加数字产品并设置其价格。"
+#: admin/class-ppcart-welcome.php:79
+msgid "You cannot manage store setup."
+msgstr "您无法管理商店设置。"
 
-#: admin/class-ppcart-welcome.php:73
-msgid "Payments"
-msgstr "付款"
-
-#: admin/class-ppcart-welcome.php:73
-msgid "Choose how customers pay at checkout."
-msgstr "选择客户在结账时的付款方式。"
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Getting started guide"
-msgstr "入门指南"
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Learn how to publish and share a checkout page."
-msgstr "学习如何发布和分享结账页面。"
-
-#: admin/class-ppcart-welcome.php:83
-#: admin/partials/ppcart-admin-page-settings.php:24
-#: admin/partials/settings-page/tabs/shortcodes.php:37
-#: admin/settings/traits/options/shop-cart-fields.php:18
-#: public/templates/shopping-cart/mini-cart.php:17
-msgid "Cart"
-msgstr "购物车"
-
-#: admin/class-ppcart-welcome.php:86
-msgid "Get support"
-msgstr "获取支持"
-
-#: admin/class-ppcart-welcome.php:92
-msgid "Start selling from your WordPress site"
-msgstr "从您的 WordPress 网站开始销售"
-
-#: admin/class-ppcart-welcome.php:93
-msgid ""
-"Create a product, set its price, and share its checkout page with your "
-"customers."
-msgstr "创建一个产品，设置其价格，并与您的客户分享其结账页面。"
-
-#: admin/class-ppcart-welcome.php:95
-msgid "Create your first product"
-msgstr "创建您的第一个产品"
-
-#: admin/class-ppcart-welcome.php:110
-msgid "Set up your store"
-msgstr "设置您的商店"
+#: admin/class-ppcart-welcome.php:85
+msgid "This setup step cannot be saved."
+msgstr "无法保存此设置步骤。"
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:49
 msgid "Studiocart custom tracking scripts are not available in PublishPress Cart."
@@ -727,20 +683,20 @@ msgstr[0] "已从 Stripe 同步 %s 个订单。"
 #, php-format
 msgid "%s failed; see its order log for the reason."
 msgid_plural "%s failed; see their order logs for the reason."
-msgstr[0] "%s 个订单同步失败；请查看相应订单日志了解原因。"
+msgstr[0] "%s 个订单同步失败；请查看其订单日志了解原因。"
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:379
 #. translators: %s: number of orders skipped.
 #, php-format
 msgid "%s skipped because it has no Stripe payment to sync from."
 msgid_plural "%s skipped because they have no Stripe payment to sync from."
-msgstr[0] "由于没有可同步的 Stripe 付款，已跳过 %s 项。"
+msgstr[0] "已跳过 %s 个订单，因为没有可供同步的 Stripe 付款。"
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:389
 msgid ""
 "Each run syncs a limited number of orders. Select the rest and run it again "
 "to continue."
-msgstr "每次运行仅同步有限数量的订单。选择其余订单并再次运行以继续。"
+msgstr "每次运行只会同步有限数量的订单。选择其余订单并再次运行以继续。"
 
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:44
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:51
@@ -904,8 +860,8 @@ msgstr "重新进货已退款商品"
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:168
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:169
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:87
-#: admin/partials/settings-page/sections/payment-method.php:268
-#: admin/partials/settings-page/tabs/panels.php:457
+#: admin/partials/settings-page/sections/payment-method.php:276
+#: admin/partials/settings-page/tabs/panels.php:458
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:74
 #: public/templates/my-account/subscription-detail.php:56
 #: public/templates/my-account/tabs/user-profile.php:92
@@ -1101,7 +1057,7 @@ msgstr "账单地址"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:225
 #: admin/reports/templates/customer-report/page.php:258
 #: admin/traits/trait-ppcart-admin-profile.php:28
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:56
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:55
 #: public/partials/csv-export.php:142
 #: public/templates/my-account/tabs/user-profile.php:32
 #: public/templates/my-account/tabs/user-profile.php:33
@@ -1129,7 +1085,7 @@ msgstr "增值税号码"
 #: admin/controllers/order/templates/product-info-metabox.php:246
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:196
 #: admin/traits/trait-ppcart-admin-profile.php:22
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/templates/functions/payment-address.php:311
 #: public/templates/my-account/order-detail.php:35
 #: public/templates/my-account/tabs/user-profile.php:38
@@ -1150,7 +1106,7 @@ msgstr "地址 2"
 #: admin/partials/ppcart-admin-page-settings-tax.php:25
 #: admin/traits/templates/admin-assets-tax-rate-templates.php:39
 #: admin/traits/trait-ppcart-admin-profile.php:24
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:145
 #: public/templates/my-account/tabs/user-profile.php:48
 #: public/templates/my-account/tabs/user-profile.php:49
@@ -1160,7 +1116,7 @@ msgstr "城市"
 #: admin/controllers/order/templates/product-info-metabox.php:258
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:208
 #: admin/traits/trait-ppcart-admin-profile.php:25
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:146
 #: public/templates/my-account/tabs/user-profile.php:53
 #: public/templates/my-account/tabs/user-profile.php:54
@@ -1181,7 +1137,7 @@ msgstr "邮政编码"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:129
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:297
 #: admin/traits/trait-ppcart-admin-profile.php:27
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:148
 #: public/templates/functions/payment-address.php:300
 #: public/templates/my-account/tabs/user-profile.php:63
@@ -1218,7 +1174,7 @@ msgid "Order status"
 msgstr "订单状态"
 
 #: admin/controllers/order/templates/product-info-metabox.php:297
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 #: public/templates/shopping-cart/summary.php:58
 msgid "Checkout"
 msgstr "结账"
@@ -1297,7 +1253,10 @@ msgstr "订单备注"
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:103
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-render.php:26
 #: admin/partials/ppcart-admin-page-settings.php:37
-#: admin/traits/trait-ppcart-admin-profile.php:32, fuzzy
+#: admin/traits/trait-ppcart-admin-profile.php:32
+#: admin/welcome/shell.php:14
+#: admin/welcome/shell.php:55, fuzzy
+#. translators: %s: plugin name.
 msgid "PublishPress Cart"
 msgstr "PublishPress Cart"
 
@@ -1307,7 +1266,7 @@ msgstr "当该产品的结账关闭时，访问此页面的访客将被重定向
 
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:126
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:164
-#: admin/settings/traits/options/core-settings.php:187
+#: admin/settings/traits/options/core-settings.php:175
 msgid "None"
 msgstr "无"
 
@@ -1369,7 +1328,7 @@ msgstr "取消待处理"
 #. translators: %s: date the subscription ends.
 #, php-format
 msgid "Ends on %s"
-msgstr "于 %s 结束"
+msgstr "结束日期：%s"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:141
 msgid ""
@@ -1513,7 +1472,7 @@ msgstr "订阅和发票已成功同步。"
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:66
 msgid "Order synced from Stripe by admin. The refund needs a check."
-msgstr "订单由 admin 从 Stripe 同步。需要检查退款。"
+msgstr "订单由 admin 从 Stripe 同步。退款需要检查。"
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:67
 msgid "Order synced from Stripe by admin"
@@ -1892,7 +1851,7 @@ msgid "Message"
 msgstr "消息"
 
 #: admin/metaboxes/field-groups/message-fields.php:31
-#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:31
+#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:35
 #: public/templates/functions/checkout-core.php:389
 msgid "Thank you. We've received your order."
 msgstr "谢谢。我们已经收到您的订单。"
@@ -1971,12 +1930,12 @@ msgstr "通知标签"
 
 #: admin/metaboxes/field-groups/message-fields.php:158
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:30
-#: admin/settings/traits/options/core-settings.php:278
-#: admin/settings/traits/options/core-settings.php:336
-#: admin/settings/traits/options/core-settings.php:394
-#: admin/settings/traits/options/payment-fields.php:21
-#: admin/settings/traits/options/payment-fields.php:33
-#: admin/settings/traits/options/payment-fields.php:145
+#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:324
+#: admin/settings/traits/options/core-settings.php:382
+#: admin/settings/traits/options/payment-fields.php:29
+#: admin/settings/traits/options/payment-fields.php:41
+#: admin/settings/traits/options/payment-fields.php:153
 msgid "Enable"
 msgstr "启用"
 
@@ -2025,13 +1984,13 @@ msgid "Bcc"
 msgstr "密送"
 
 #: admin/metaboxes/field-groups/message-fields.php:266
-#: admin/settings/traits/options/core-settings.php:288
-#: admin/settings/traits/options/core-settings.php:346
-#: admin/settings/traits/options/core-settings.php:414
-#: admin/settings/traits/options/core-settings.php:457
-#: admin/settings/traits/options/core-settings.php:500
-#: admin/settings/traits/options/core-settings.php:543
-#: admin/settings/traits/options/core-settings.php:586
+#: admin/settings/traits/options/core-settings.php:276
+#: admin/settings/traits/options/core-settings.php:334
+#: admin/settings/traits/options/core-settings.php:402
+#: admin/settings/traits/options/core-settings.php:445
+#: admin/settings/traits/options/core-settings.php:488
+#: admin/settings/traits/options/core-settings.php:531
+#: admin/settings/traits/options/core-settings.php:574
 msgid "Subject"
 msgstr "主题"
 
@@ -2140,7 +2099,7 @@ msgstr "使用默认设置"
 #: admin/partials/ppcart-admin-field-repeater.php:156
 #: admin/partials/settings-page/render-helpers.php:7
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:137
 msgid "Disabled"
 msgstr "禁用"
@@ -2227,6 +2186,18 @@ msgstr "在促销期间显示划去的常规价格。"
 msgid "Show original price"
 msgstr "显示原价"
 
+#: admin/metaboxes/field-groups/sales-payment-fields.php:17
+msgid "Stripe checkout experience"
+msgstr "Stripe 结账体验"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:20
+msgid "Use store default"
+msgstr "使用商店默认设置"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:21
+msgid "Stripe-hosted page:"
+msgstr "Stripe 托管页面："
+
 #: admin/metaboxes/field-groups/sales-plan-fields.php:10
 msgid "Hide the plan list at checkout."
 msgstr "在结账时隐藏计划列表。"
@@ -2289,7 +2260,7 @@ msgid "Sale billing"
 msgstr "促销账单"
 
 #: admin/metaboxes/field-groups/sales-plan-fields.php:71
-#: admin/partials/ppcart-admin-page-settings.php:157
+#: admin/partials/ppcart-admin-page-settings.php:158
 #: admin/partials/settings-page/metadata.php:116
 msgid "Advanced"
 msgstr "高级"
@@ -2830,7 +2801,7 @@ msgstr "增加销售"
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:9
 #: admin/partials/ppcart-admin-page-settings.php:145
 #: admin/partials/settings-page/tabs/topbar.php:12
-#: admin/settings/traits/options/shop-cart-fields.php:9
+#: admin/settings/traits/options/shop-cart-fields.php:7
 msgid "General"
 msgstr "常规"
 
@@ -2843,23 +2814,27 @@ msgid "Availability"
 msgstr "可用性"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:12
+msgid "Payments"
+msgstr "付款"
+
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
 #: admin/partials/settings-page/tabs/shortcodes.php:9
-#: admin/settings/traits/options/shop-cart-fields.php:30
+#: admin/settings/traits/options/shop-cart-fields.php:31
 msgid "Checkout form"
 msgstr "结账表单"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Confirmation"
 msgstr "确认"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
 msgid "Emails"
 msgstr "电子邮件"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
-#: admin/partials/ppcart-admin-page-settings.php:153
-#: admin/partials/settings-page/tabs/panels.php:71
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:16
+#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/settings-page/tabs/panels.php:72
 msgid "Integrations"
 msgstr "集成"
 
@@ -2938,35 +2913,35 @@ msgstr "当结账关闭时"
 msgid "Before it opens, after it ends, or when stock runs out."
 msgstr "在它打开之前、结束之后或库存耗尽时。"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:60
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:65
 msgid "Form fields"
 msgstr "表单字段"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:64
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:69
 msgid "Button and checkboxes"
 msgstr "按钮和复选框"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:80
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:85
 msgid "Opt-in checkbox"
 msgstr "选择加入复选框"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:81
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:86
 msgid "Ask for consent before customers join a mailing list."
 msgstr "在客户加入邮件列表之前请求同意。"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:87
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
 msgid "Default emails"
 msgstr "默认电子邮件"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:88
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
 msgid "Turn an email off to skip it for this product only."
 msgstr "关闭电子邮件以仅跳过此产品。"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:97
 msgid "Custom notifications"
 msgstr "自定义通知"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:98
 msgid "Send more emails when someone buys this product."
 msgstr "当有人购买此产品时发送更多电子邮件。"
 
@@ -3032,7 +3007,7 @@ msgstr "选择"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:107
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:156
-#: admin/settings/traits/options/core-settings.php:253
+#: admin/settings/traits/options/core-settings.php:241
 msgid "-- Select --"
 msgstr "-- 选择 --"
 
@@ -3128,8 +3103,8 @@ msgid "Checkbox label"
 msgstr "复选框标签"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:143
-#: admin/settings/traits/options/core-settings.php:309
-#: admin/settings/traits/options/core-settings.php:367
+#: admin/settings/traits/options/core-settings.php:297
+#: admin/settings/traits/options/core-settings.php:355
 msgid "Headline"
 msgstr "标题"
 
@@ -3279,10 +3254,10 @@ msgstr "未保存的更改"
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:88
 #: admin/partials/settings-page/sections/email-notifications.php:121
 #: admin/partials/settings-page/sections/email-notifications.php:122
-#: admin/partials/settings-page/sections/payment-method.php:269
+#: admin/partials/settings-page/sections/payment-method.php:277
 #: admin/partials/settings-page/tabs/form-actions.php:7
 #: admin/partials/settings-page/tabs/form-actions.php:8
-#: admin/partials/settings-page/tabs/panels.php:458
+#: admin/partials/settings-page/tabs/panels.php:459
 #: admin/partials/settings-page/tabs/savebar.php:12
 msgid "Save changes"
 msgstr "保存更改"
@@ -3393,6 +3368,14 @@ msgstr "导出CSV"
 msgid "Loading&hellip;"
 msgstr "加载中&hellip;"
 
+#: admin/partials/ppcart-admin-page-settings.php:24
+#: admin/partials/settings-page/tabs/shortcodes.php:37
+#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/welcome/shell.php:14
+#: public/templates/shopping-cart/mini-cart.php:17
+msgid "Cart"
+msgstr "购物车"
+
 #: admin/partials/ppcart-admin-page-settings.php:42
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:176
 #. translators: %s: plugin title.
@@ -3421,7 +3404,7 @@ msgid "Stripe webhook log cleared."
 msgstr "Stripe webhook 日志已清除。"
 
 #: admin/partials/ppcart-admin-page-settings.php:146
-#: admin/settings/traits/options/shop-cart-fields.php:15
+#: admin/welcome/class-ppcart-welcome-steps.php:20
 msgid "Pages"
 msgstr "页面"
 
@@ -3434,30 +3417,34 @@ msgid "Payment Methods"
 msgstr "支付方式"
 
 #: admin/partials/ppcart-admin-page-settings.php:149
+msgid "Taxes"
+msgstr "税费"
+
+#: admin/partials/ppcart-admin-page-settings.php:150
 msgid "Shop & Cart"
 msgstr "商店和购物车"
 
-#: admin/partials/ppcart-admin-page-settings.php:150
+#: admin/partials/ppcart-admin-page-settings.php:151
 msgid "Invoices"
 msgstr "发票"
 
-#: admin/partials/ppcart-admin-page-settings.php:151
+#: admin/partials/ppcart-admin-page-settings.php:152
 msgid "Downloads"
 msgstr "下载"
 
-#: admin/partials/ppcart-admin-page-settings.php:155
+#: admin/partials/ppcart-admin-page-settings.php:156
 msgid "Debug"
 msgstr "调试"
 
-#: admin/partials/ppcart-admin-page-settings.php:156
+#: admin/partials/ppcart-admin-page-settings.php:157
 msgid "Maintenance"
 msgstr "维护"
 
-#: admin/partials/ppcart-admin-page-settings.php:158
+#: admin/partials/ppcart-admin-page-settings.php:159
 msgid "Shortcodes"
-msgstr "shortcode"
+msgstr "Shortcode"
 
-#: admin/partials/ppcart-admin-page-settings.php:173
+#: admin/partials/ppcart-admin-page-settings.php:174
 msgid "White Label"
 msgstr "白标"
 
@@ -3470,18 +3457,18 @@ msgid "Move down"
 msgstr "下移"
 
 #: admin/partials/settings-page/metadata.php:9
-msgid ""
-"Turn the shopping cart on, choose its pages and set up the cart checkout "
-"form."
-msgstr "启用购物车，选择购物车页面，并设置购物车结账表单。"
+msgid "Turn the shopping cart on and configure checkout and post-payment behavior."
+msgstr "启用购物车，并配置结账和付款后行为。"
 
 #: admin/partials/settings-page/metadata.php:14
 msgid "Currency and pricing defaults for your store."
 msgstr "您的商店的货币和定价默认值。"
 
 #: admin/partials/settings-page/metadata.php:19
-msgid "Choose the customer account page and policy links."
-msgstr "选择客户账户页面和政策链接。"
+msgid ""
+"Create or select your store pages and set your policy links. Click Save "
+"changes to assign a selected page."
+msgstr "创建或选择商店页面，并设置政策链接。点击“保存更改”以指定所选页面。"
 
 #: admin/partials/settings-page/metadata.php:24
 msgid "Set the company details and logo used across customer documents."
@@ -3923,7 +3910,7 @@ msgid "Membership"
 msgstr "会员"
 
 #: admin/partials/settings-page/metadata.php:490
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:110
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:116
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:30
 msgid "Security"
 msgstr "安全"
@@ -3934,7 +3921,7 @@ msgstr "构建者"
 
 #: admin/partials/settings-page/metadata.php:496
 #: admin/reports/templates/admin-reports-page.php:371
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:34
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:40
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:56
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:176
 #: public/templates/functions/payment-address.php:74
@@ -3957,7 +3944,7 @@ msgid "Manage"
 msgstr "管理"
 
 #: admin/partials/settings-page/metadata.php:503
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:35
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:41
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:57, fuzzy
 msgid "Stripe"
 msgstr "Stripe"
@@ -3972,7 +3959,7 @@ msgid "Accept credit cards and other payments securely via Stripe."
 msgstr "通过 Stripe 安全接受信用卡和其他支付。"
 
 #: admin/partials/settings-page/metadata.php:511
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:36
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:42
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:58
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:173
 #: public/paypal/traits/trait-ppcart-paypal-settings.php:48
@@ -4040,7 +4027,7 @@ msgstr "配置此自动电子邮件通知。"
 
 #: admin/partials/settings-page/render-helpers.php:8
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:136
 msgid "Enabled"
 msgstr "已启用"
@@ -4105,17 +4092,17 @@ msgid "Close payment method settings"
 msgstr "关闭支付方式设置"
 
 #: admin/partials/settings-page/sections/payment-method.php:194
-#: admin/settings/traits/options/payment-fields.php:54
+#: admin/settings/traits/options/payment-fields.php:62
 msgid "Test"
 msgstr "测试"
 
 #: admin/partials/settings-page/sections/payment-method.php:201
 #: admin/partials/settings-page/sections/payment-method.php:230
-#: admin/settings/traits/options/payment-fields.php:55
+#: admin/settings/traits/options/payment-fields.php:63
 msgid "Live"
 msgstr "上线"
 
-#: admin/partials/settings-page/sections/payment-method.php:274
+#: admin/partials/settings-page/sections/payment-method.php:282
 #. translators: %s is the payment method name.
 #, php-format
 msgid "Save %s"
@@ -4129,103 +4116,103 @@ msgstr "找不到所需的集成？"
 msgid "Request an integration."
 msgstr "请求集成。"
 
-#: admin/partials/settings-page/tabs/panels.php:51
+#: admin/partials/settings-page/tabs/panels.php:52
 msgid "Payment methods"
 msgstr "支付方式"
 
-#: admin/partials/settings-page/tabs/panels.php:60
 #: admin/partials/settings-page/tabs/panels.php:61
+#: admin/partials/settings-page/tabs/panels.php:62
 msgid "Search integrations"
 msgstr "搜索集成"
 
-#: admin/partials/settings-page/tabs/panels.php:63
+#: admin/partials/settings-page/tabs/panels.php:64
 msgid "Integration categories"
 msgstr "集成类别"
 
-#: admin/partials/settings-page/tabs/panels.php:172
+#: admin/partials/settings-page/tabs/panels.php:173
 msgid "Log file:"
 msgstr "日志文件："
 
-#: admin/partials/settings-page/tabs/panels.php:176
-#: admin/partials/settings-page/tabs/panels.php:190
+#: admin/partials/settings-page/tabs/panels.php:177
+#: admin/partials/settings-page/tabs/panels.php:191
 msgid "Size:"
 msgstr "大小："
 
-#: admin/partials/settings-page/tabs/panels.php:180
-#: admin/partials/settings-page/tabs/panels.php:194
+#: admin/partials/settings-page/tabs/panels.php:181
+#: admin/partials/settings-page/tabs/panels.php:195
 msgid "Last written:"
 msgstr "最后写入："
 
-#: admin/partials/settings-page/tabs/panels.php:186
+#: admin/partials/settings-page/tabs/panels.php:187
 msgid "Stripe webhook file:"
 msgstr "Stripe Webhook 文件："
 
-#: admin/partials/settings-page/tabs/panels.php:202
+#: admin/partials/settings-page/tabs/panels.php:203
 msgid "Debug log"
 msgstr "调试日志"
 
-#: admin/partials/settings-page/tabs/panels.php:204
-#: admin/partials/settings-page/tabs/panels.php:225
+#: admin/partials/settings-page/tabs/panels.php:205
+#: admin/partials/settings-page/tabs/panels.php:226
 msgid "View log"
 msgstr "查看日志"
 
-#: admin/partials/settings-page/tabs/panels.php:205
-#: admin/partials/settings-page/tabs/panels.php:226
+#: admin/partials/settings-page/tabs/panels.php:206
+#: admin/partials/settings-page/tabs/panels.php:227
 msgid "Download"
 msgstr "下载"
 
-#: admin/partials/settings-page/tabs/panels.php:206
-#: admin/partials/settings-page/tabs/panels.php:227
+#: admin/partials/settings-page/tabs/panels.php:207
+#: admin/partials/settings-page/tabs/panels.php:228
 msgid "Clear log"
 msgstr "清除日志"
 
-#: admin/partials/settings-page/tabs/panels.php:212
+#: admin/partials/settings-page/tabs/panels.php:213
 msgid "Showing the latest log entries."
 msgstr "显示最新的日志条目。"
 
-#: admin/partials/settings-page/tabs/panels.php:217
+#: admin/partials/settings-page/tabs/panels.php:218
 msgid "No debug log entries yet."
 msgstr "目前没有调试日志条目。"
 
-#: admin/partials/settings-page/tabs/panels.php:223
+#: admin/partials/settings-page/tabs/panels.php:224
 msgid "Stripe webhook log"
 msgstr "Stripe Webhook 日志"
 
-#: admin/partials/settings-page/tabs/panels.php:234
+#: admin/partials/settings-page/tabs/panels.php:235
 msgid "No Stripe webhook log entries yet."
 msgstr "目前没有 Stripe Webhook 日志条目。"
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Configured"
 msgstr "已配置"
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Not configured"
 msgstr "未配置"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin active"
 msgstr "插件已启用"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin inactive"
-msgstr "插件未启用"
+msgstr "插件已停用"
 
-#: admin/partials/settings-page/tabs/panels.php:397
+#: admin/partials/settings-page/tabs/panels.php:398
 msgid "Configure"
 msgstr "配置"
 
-#: admin/partials/settings-page/tabs/panels.php:422
+#: admin/partials/settings-page/tabs/panels.php:423
 msgid "Close integration settings"
 msgstr "关闭集成设置"
 
-#: admin/partials/settings-page/tabs/panels.php:443
+#: admin/partials/settings-page/tabs/panels.php:444
 #. translators: %s is the integration name.
 #, php-format
 msgid "Learn more about %s"
 msgstr "了解有关 %s 的更多信息"
 
-#: admin/partials/settings-page/tabs/panels.php:451
+#: admin/partials/settings-page/tabs/panels.php:452
 msgid "Configuration"
 msgstr "配置"
 
@@ -4240,7 +4227,7 @@ msgstr "放弃"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:11
 msgid "Embed checkout for a product. Replace 123 with the product ID."
-msgstr "嵌入产品的结账表单。将 123 替换为产品 ID。"
+msgstr "嵌入产品的结账功能。将 123 替换为产品 ID。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:16
 msgid "Product form"
@@ -4248,10 +4235,10 @@ msgstr "产品表单"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:18
 msgid "Display a product checkout using its configured template."
-msgstr "使用已配置的模板显示产品结账表单。"
+msgstr "使用已配置的模板显示产品结账页面。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:23
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop"
 msgstr "商店"
 
@@ -4275,7 +4262,7 @@ msgstr "将此内容放在网站页眉中。它会显示带有商品数量的购
 msgid ""
 "Put this on the Cart page. It shows the items in the cart and the order "
 "summary."
-msgstr "将此内容放在购物车页面上。此处会显示购物车中的商品和订单摘要。"
+msgstr "将此内容放在购物车页面上。它会显示购物车中的商品和订单摘要。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:44
 msgid "Cart checkout"
@@ -4285,7 +4272,7 @@ msgstr "购物车结账"
 msgid ""
 "Put this on the Checkout page. It shows the checkout form that pays for the "
 "whole cart."
-msgstr "将此内容放在结账页面上。此处会显示用于支付整个购物车订单的结账表单。"
+msgstr "将此内容放在结账页面上。它会显示用于支付整个购物车商品的结账表单。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:53
 msgid "Display the receipt for the current order on the confirmation page."
@@ -4313,18 +4300,18 @@ msgstr "账户导航"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:74
 msgid "Display tab navigation and its account sections."
-msgstr "显示选项卡导航及其账户分区。"
+msgstr "显示标签导航及其账户版块。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:79
 msgid "Account tab"
-msgstr "账户选项卡"
+msgstr "账户标签"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:81
 msgid ""
 "Display one account section. Use account-orders, account-subscriptions, "
 "account-payment-plans, account-profile, or account-downloads."
 msgstr ""
-"显示一个账户分区。使用 "
+"显示一个账户版块。请使用 "
 "account-orders、account-subscriptions、account-payment-plans、account-profile "
 "或 account-downloads。"
 
@@ -4334,7 +4321,7 @@ msgstr "账户订单"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:88
 msgid "Display the account orders section."
-msgstr "显示账户订单分区。"
+msgstr "显示账户订单版块。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:93
 msgid "Account subscriptions"
@@ -4342,7 +4329,7 @@ msgstr "账户订阅"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:95
 msgid "Display the account subscriptions section."
-msgstr "显示账户订阅分区。"
+msgstr "显示账户订阅版块。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:100
 msgid "Account payment plans"
@@ -4350,15 +4337,15 @@ msgstr "账户付款计划"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:102
 msgid "Display the account payment plans section."
-msgstr "显示账户付款计划分区。"
+msgstr "显示账户付款计划版块。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:107
 msgid "Account profile"
-msgstr "账户资料"
+msgstr "账户个人资料"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:109
 msgid "Display the account profile section."
-msgstr "显示账户资料分区。"
+msgstr "显示账户个人资料版块。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:114
 msgid "Account login"
@@ -4366,7 +4353,7 @@ msgstr "账户登录"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:116
 msgid "Display the account login section."
-msgstr "显示账户登录分区。"
+msgstr "显示账户登录版块。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:121
 msgid "Account downloads"
@@ -4374,7 +4361,7 @@ msgstr "账户下载"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:123
 msgid "Display the account downloads section."
-msgstr "显示账户下载分区。"
+msgstr "显示账户下载版块。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:128
 msgid "Account link"
@@ -4390,7 +4377,7 @@ msgstr "订单详情"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:137
 msgid "Display order details on the account page."
-msgstr "在账户页面显示订单详情。"
+msgstr "在账户页面上显示订单详情。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:142
 msgid "Subscription details"
@@ -4398,7 +4385,7 @@ msgstr "订阅详情"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:144
 msgid "Display subscription details on the account page."
-msgstr "在账户页面显示订阅详情。"
+msgstr "在账户页面上显示订阅详情。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:149
 msgid "Order downloads"
@@ -4418,7 +4405,7 @@ msgstr "商店和购物车"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:160
 msgid "Additional shortcodes"
-msgstr "其他短代码"
+msgstr "其他简码"
 
 #: admin/partials/settings-page/tabs/sidebar.php:6
 msgid "Settings sections"
@@ -4466,6 +4453,11 @@ msgstr "所有产品"
 #: admin/reports/templates/admin-reports-page.php:118
 msgid "Filters by the order or subscription's primary product"
 msgstr "按订单或订阅的主要产品筛选"
+
+#: admin/reports/templates/admin-reports-page.php:121
+#: includes/templates/post-types-create-custom-post-type.php:12
+msgid "Products"
+msgstr "产品"
 
 #: admin/reports/templates/admin-reports-page.php:124
 #: admin/reports/templates/customer-report/page.php:83
@@ -4746,7 +4738,7 @@ msgstr "报告日期范围"
 #, php-format
 msgid "%s order not fetched yet"
 msgid_plural "%s orders not fetched yet"
-msgstr[0] "还有 %s 笔订单尚未获取"
+msgstr[0] "%s 个订单尚未获取"
 
 #: admin/reports/templates/customer-report/page.php:124
 msgid "Average Order"
@@ -4988,26 +4980,26 @@ msgstr "无法联系到 PayPal。"
 msgid "HTTP %d"
 msgstr "HTTP %d"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:16
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:15
 msgid "Use the Create missing pages button to create pages."
 msgstr "使用“创建缺失页面”按钮创建页面。"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:19
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:18
 msgid "You cannot create shop pages."
 msgstr "您无法创建商店页面。"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:23
-msgid "Shop, Cart and Checkout pages are ready."
-msgstr "商店、购物车和结账页面已准备就绪。"
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:22
+msgid "Shop, Cart, Checkout, My Account, and Confirmation pages are ready."
+msgstr "商店、购物车、结账、我的帐户和确认页面已就绪。"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:44
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:43
 #. translators: %s: page title.
 #, php-format
-msgid "The page \"%s\" was empty, so its Shop & Cart block was added."
-msgstr "页面 \"%s\" 为空，因此已添加其商店和购物车区块。"
+msgid "The page \"%s\" was empty, so its Cart content was added."
+msgstr "页面“%s”为空，因此已添加其购物车内容。"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:53
-#: admin/settings/traits/options/shop-cart-fields.php:20
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:52
+#: admin/settings/traits/options/shop-cart-fields.php:21
 msgid "Create missing pages"
 msgstr "创建缺失页面"
 
@@ -5162,253 +5154,249 @@ msgid ""
 "create the webhook manually in Stripe dashboard for the active mode."
 msgstr "该连接账户令牌无法自动管理 webhooks。请在活动模式下手动在 Stripe dashboard 中创建 webhook。"
 
-#: admin/settings/traits/options/core-settings.php:11
+#: admin/settings/traits/options/core-settings.php:9
 msgid "Currency"
 msgstr "货币"
 
-#: admin/settings/traits/options/core-settings.php:21
+#: admin/settings/traits/options/core-settings.php:19
 msgid "Default Country"
 msgstr "默认国家"
 
-#: admin/settings/traits/options/core-settings.php:31
+#: admin/settings/traits/options/core-settings.php:29
 msgid "Currency Position"
 msgstr "货币位置"
 
-#: admin/settings/traits/options/core-settings.php:41
+#: admin/settings/traits/options/core-settings.php:39
 msgid "Thousand Separator"
 msgstr "千位分隔符"
 
-#: admin/settings/traits/options/core-settings.php:52
+#: admin/settings/traits/options/core-settings.php:50
 msgid "Decimal Separator"
 msgstr "小数分隔符"
 
-#: admin/settings/traits/options/core-settings.php:63
+#: admin/settings/traits/options/core-settings.php:61
 msgid "Number of Decimals"
 msgstr "小数位数"
 
-#: admin/settings/traits/options/core-settings.php:69
+#: admin/settings/traits/options/core-settings.php:67
 msgid "The number of decimal points shown in prices."
 msgstr "价格中显示的小数点数量。"
 
-#: admin/settings/traits/options/core-settings.php:74
-msgid "My Account Page"
-msgstr "我的账户页面"
-
-#: admin/settings/traits/options/core-settings.php:84
+#: admin/settings/traits/options/core-settings.php:72
 msgid "Hide free orders in My Account"
 msgstr "在我的账户中隐藏免费订单"
 
-#: admin/settings/traits/options/core-settings.php:89
+#: admin/settings/traits/options/core-settings.php:77
 msgid "Turn on to hide free orders from the \"Orders\" tab in My Account"
 msgstr "开启以隐藏我的账户中“订单”标签下的免费订单"
 
-#: admin/settings/traits/options/core-settings.php:94
+#: admin/settings/traits/options/core-settings.php:82
 msgid "When the buyer's email already has an account"
-msgstr "买家的电子邮件地址已有账户时"
+msgstr "买家的电子邮箱已关联帐户时"
 
-#: admin/settings/traits/options/core-settings.php:100
+#: admin/settings/traits/options/core-settings.php:88
 msgid "Do nothing"
 msgstr "不执行任何操作"
 
-#: admin/settings/traits/options/core-settings.php:101
+#: admin/settings/traits/options/core-settings.php:89
 msgid "Ask the buyer to log in or reset their password"
-msgstr "请让买家登录或重置密码"
+msgstr "要求买家登录或重置密码"
 
-#: admin/settings/traits/options/core-settings.php:103
+#: admin/settings/traits/options/core-settings.php:91
 msgid ""
 "Applies to products that create or update a user account. The checkout then "
 "tells visitors whether an email is registered on this site."
-msgstr "适用于会创建或更新用户账户的产品。结账时会告知访客此网站是否已注册该邮箱。"
+msgstr "适用于会创建或更新用户帐户的产品。结账时会告知访客其电子邮箱是否已在此网站注册。"
 
-#: admin/settings/traits/options/core-settings.php:108
+#: admin/settings/traits/options/core-settings.php:96
 msgid "Terms and Conditions URL"
 msgstr "条款和条件网址"
 
-#: admin/settings/traits/options/core-settings.php:118
+#: admin/settings/traits/options/core-settings.php:106
 msgid "Privacy Policy URL"
 msgstr "隐私政策网址"
 
-#: admin/settings/traits/options/core-settings.php:128
+#: admin/settings/traits/options/core-settings.php:116
 #: public/templates/functions/plan-coupon-fields.php:590
 msgid "Company Name"
 msgstr "公司名称"
 
-#: admin/settings/traits/options/core-settings.php:138
+#: admin/settings/traits/options/core-settings.php:126
 msgid "Company Address"
 msgstr "公司地址"
 
-#: admin/settings/traits/options/core-settings.php:148
+#: admin/settings/traits/options/core-settings.php:136
 msgid "Logo Image"
 msgstr "logo 图片"
 
-#: admin/settings/traits/options/core-settings.php:155
+#: admin/settings/traits/options/core-settings.php:143
 msgid "Remove Image"
 msgstr "移除图片"
 
-#: admin/settings/traits/options/core-settings.php:156
+#: admin/settings/traits/options/core-settings.php:144
 msgid "Set Image"
 msgstr "设置图片"
 
-#: admin/settings/traits/options/core-settings.php:161
+#: admin/settings/traits/options/core-settings.php:149
 msgid "Enable product duplicate action"
 msgstr "启用产品重复操作"
 
-#: admin/settings/traits/options/core-settings.php:165
+#: admin/settings/traits/options/core-settings.php:153
 msgid "Show the Duplicate row action for products in wp-admin."
 msgstr "在 wp-admin 中显示产品的重复行操作。"
 
-#: admin/settings/traits/options/core-settings.php:172
+#: admin/settings/traits/options/core-settings.php:160
 msgid "Email reports and confirmations to"
 msgstr "将报告和确认邮件发送至"
 
-#: admin/settings/traits/options/core-settings.php:175, fuzzy
+#: admin/settings/traits/options/core-settings.php:163, fuzzy
 msgid "admin@example.com, another@example.com"
 msgstr "admin@example.com, another@example.com"
 
-#: admin/settings/traits/options/core-settings.php:176
+#: admin/settings/traits/options/core-settings.php:164
 msgid "Recipients for sales reports and order confirmations. Comma-separated."
 msgstr "销售报告和订单确认的收件人。用逗号分隔。"
 
-#: admin/settings/traits/options/core-settings.php:183
+#: admin/settings/traits/options/core-settings.php:171
 msgid "Email Report Schedule"
 msgstr "邮件报告计划"
 
-#: admin/settings/traits/options/core-settings.php:188
+#: admin/settings/traits/options/core-settings.php:176
 #: includes/schedule-event.php:46
 msgid "Daily"
 msgstr "每日"
 
-#: admin/settings/traits/options/core-settings.php:189
+#: admin/settings/traits/options/core-settings.php:177
 #: includes/schedule-event.php:47
 msgid "Weekly"
 msgstr "每周"
 
-#: admin/settings/traits/options/core-settings.php:190
+#: admin/settings/traits/options/core-settings.php:178
 msgid "Semi monthly"
 msgstr "半月"
 
-#: admin/settings/traits/options/core-settings.php:192
+#: admin/settings/traits/options/core-settings.php:180
 msgid "How often summary reports should be emailed."
 msgstr "摘要报告应多久发送一次。"
 
-#: admin/settings/traits/options/core-settings.php:200
+#: admin/settings/traits/options/core-settings.php:188
 msgid "\"From\" Name"
 msgstr "发件人名称"
 
-#: admin/settings/traits/options/core-settings.php:210
+#: admin/settings/traits/options/core-settings.php:198
 msgid "\"From\" Email"
 msgstr "发件人邮箱"
 
-#: admin/settings/traits/options/core-settings.php:220
+#: admin/settings/traits/options/core-settings.php:208
 msgid "Reply-To Email"
 msgstr "回复邮箱"
 
-#: admin/settings/traits/options/core-settings.php:225
+#: admin/settings/traits/options/core-settings.php:213
 msgid ""
 "Optional reply address used by transactional emails and inherited by "
 "product notifications."
 msgstr "用于事务性电子邮件的可选回复地址，并由产品通知继承。"
 
-#: admin/settings/traits/options/core-settings.php:231
+#: admin/settings/traits/options/core-settings.php:219
 msgid "Footer text"
 msgstr "页脚文本"
 
-#: admin/settings/traits/options/core-settings.php:243
+#: admin/settings/traits/options/core-settings.php:231
 msgid "Test email"
 msgstr "测试邮件"
 
-#: admin/settings/traits/options/core-settings.php:254
+#: admin/settings/traits/options/core-settings.php:242
 msgid "Order Received"
 msgstr "订单已收到"
 
-#: admin/settings/traits/options/core-settings.php:255
+#: admin/settings/traits/options/core-settings.php:243
 msgid "New User Welcome"
 msgstr "新用户欢迎"
 
-#: admin/settings/traits/options/core-settings.php:256
+#: admin/settings/traits/options/core-settings.php:244
 msgid "Purchase Confirmation"
 msgstr "购买确认"
 
-#: admin/settings/traits/options/core-settings.php:257
+#: admin/settings/traits/options/core-settings.php:245
 msgid "Order Refunded"
 msgstr "订单退款"
 
-#: admin/settings/traits/options/core-settings.php:258
+#: admin/settings/traits/options/core-settings.php:246
 msgid "Trial Ending Reminder"
 msgstr "试用结束提醒"
 
-#: admin/settings/traits/options/core-settings.php:259
+#: admin/settings/traits/options/core-settings.php:247
 msgid "Upcoming Renewal Reminder"
 msgstr "即将续订提醒"
 
-#: admin/settings/traits/options/core-settings.php:260
+#: admin/settings/traits/options/core-settings.php:248
 msgid "Subscription Renewal Confirmation"
 msgstr "订阅续订确认"
 
-#: admin/settings/traits/options/core-settings.php:261
+#: admin/settings/traits/options/core-settings.php:249
 msgid "Failed Renewal Payment"
 msgstr "续订付款失败"
 
-#: admin/settings/traits/options/core-settings.php:262
+#: admin/settings/traits/options/core-settings.php:250
 msgid "Subscription Canceled Confirmation"
 msgstr "订阅取消确认"
 
-#: admin/settings/traits/options/core-settings.php:263
+#: admin/settings/traits/options/core-settings.php:251
 msgid "Subscription Paused Confirmation"
 msgstr "订阅暂停确认"
 
-#: admin/settings/traits/options/core-settings.php:265
+#: admin/settings/traits/options/core-settings.php:253
 msgid "Preview Email"
 msgstr "预览邮件"
 
-#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:254
 msgid "Send Test"
 msgstr "发送测试"
 
-#: admin/settings/traits/options/core-settings.php:268
+#: admin/settings/traits/options/core-settings.php:256
 msgid "Preview and test emails use sample order data for personalization tags."
 msgstr "预览和测试邮件使用示例订单数据来填充个性化标签。"
 
-#: admin/settings/traits/options/core-settings.php:299
-#: admin/settings/traits/options/core-settings.php:357
-#: admin/settings/traits/options/core-settings.php:424
-#: admin/settings/traits/options/core-settings.php:467
-#: admin/settings/traits/options/core-settings.php:510
-#: admin/settings/traits/options/core-settings.php:553
-#: admin/settings/traits/options/core-settings.php:596
+#: admin/settings/traits/options/core-settings.php:287
+#: admin/settings/traits/options/core-settings.php:345
+#: admin/settings/traits/options/core-settings.php:412
+#: admin/settings/traits/options/core-settings.php:455
+#: admin/settings/traits/options/core-settings.php:498
+#: admin/settings/traits/options/core-settings.php:541
+#: admin/settings/traits/options/core-settings.php:584
 msgid "Send to admin?"
 msgstr "发送给管理员？"
 
-#: admin/settings/traits/options/core-settings.php:320
-#: admin/settings/traits/options/core-settings.php:378
+#: admin/settings/traits/options/core-settings.php:308
+#: admin/settings/traits/options/core-settings.php:366
 msgid "Body Text"
 msgstr "正文文本"
 
-#: admin/settings/traits/options/core-settings.php:404
+#: admin/settings/traits/options/core-settings.php:392
 msgid "Use WordPress Default Notification"
 msgstr "使用WordPress默认通知"
 
-#: admin/settings/traits/options/core-settings.php:408
+#: admin/settings/traits/options/core-settings.php:396
 msgid ""
 "If enabled, WordPress default new user notification will be used instead of "
 "custom email template."
 msgstr "如果启用，将使用WordPress默认的新用户通知，而不是自定义电子邮件模板。"
 
-#: admin/settings/traits/options/core-settings.php:434
-#: admin/settings/traits/options/core-settings.php:477
-#: admin/settings/traits/options/core-settings.php:520
-#: admin/settings/traits/options/core-settings.php:563
+#: admin/settings/traits/options/core-settings.php:422
+#: admin/settings/traits/options/core-settings.php:465
+#: admin/settings/traits/options/core-settings.php:508
+#: admin/settings/traits/options/core-settings.php:551
 msgid "Body"
 msgstr "正文"
 
-#: admin/settings/traits/options/core-settings.php:447
-#: admin/settings/traits/options/core-settings.php:490
-#: admin/settings/traits/options/core-settings.php:533
-#: admin/settings/traits/options/core-settings.php:576
+#: admin/settings/traits/options/core-settings.php:435
+#: admin/settings/traits/options/core-settings.php:478
+#: admin/settings/traits/options/core-settings.php:521
+#: admin/settings/traits/options/core-settings.php:564
 msgid "Enable/Disable"
 msgstr "启用/禁用"
 
-#: admin/settings/traits/options/core-settings.php:606
+#: admin/settings/traits/options/core-settings.php:594
 msgid "Subscription Canceled"
 msgstr "订阅已取消"
 
@@ -5461,207 +5449,248 @@ msgstr "发票格式"
 msgid "Current Invoice Number"
 msgstr "当前发票编号"
 
-#: admin/settings/traits/options/payment-fields.php:43, fuzzy
+#: admin/settings/traits/options/payment-fields.php:22
+msgid ""
+"Create the Client ID and Secret in the PayPal Developer Dashboard, under "
+"your app. Cart uses them for on-page checkout, refunds and subscription "
+"changes."
+msgstr ""
+"在 PayPal Developer dashboard 中的应用下创建 Client ID 和 "
+"Secret。购物车会使用它们进行页面内结账、退款和订阅更改。"
+
+#: admin/settings/traits/options/payment-fields.php:23
+msgid ""
+"Optional. With this token, the confirmation page verifies the payment at "
+"once. Without it, PayPal confirms the payment in the background. Find the "
+"token in PayPal under Account Settings, Website payments, Website "
+"preferences."
+msgstr ""
+"可选。使用此令牌，确认页面可立即验证付款。不使用令牌时，PayPal 会在后台确认付款。可在 PayPal "
+"的“帐户设置”>“网站付款”>“网站偏好设置”中找到此令牌。"
+
+#: admin/settings/traits/options/payment-fields.php:51, fuzzy
 msgid "API"
 msgstr "API"
 
-#: admin/settings/traits/options/payment-fields.php:47
+#: admin/settings/traits/options/payment-fields.php:55
 msgid ""
 "GOING LIVE? Click the \"Update\" button on any subscription products "
 "created on the Test API after switching this setting to Live!"
 msgstr "即将上线？在将此设置切换为“实时”后，请点击任何在测试 API 上创建的订阅产品的“更新”按钮！"
 
-#: admin/settings/traits/options/payment-fields.php:49
+#: admin/settings/traits/options/payment-fields.php:57
 msgid "More Information"
 msgstr "更多信息"
 
-#: admin/settings/traits/options/payment-fields.php:62
+#: admin/settings/traits/options/payment-fields.php:70
 msgid "Connection Status"
 msgstr "连接状态"
 
-#: admin/settings/traits/options/payment-fields.php:71
-#: admin/settings/traits/options/payment-fields.php:182
+#: admin/settings/traits/options/payment-fields.php:79
+#: admin/settings/traits/options/payment-fields.php:190
 msgid "Checkout experience"
 msgstr "结账体验"
 
-#: admin/settings/traits/options/payment-fields.php:80
+#: admin/settings/traits/options/payment-fields.php:88
 msgid "Express Payment"
 msgstr "快速付款"
 
-#: admin/settings/traits/options/payment-fields.php:90
+#: admin/settings/traits/options/payment-fields.php:98
 msgid "Customer Portal"
 msgstr "客户门户"
 
-#: admin/settings/traits/options/payment-fields.php:101
+#: admin/settings/traits/options/payment-fields.php:109
 msgid "Hosted Checkout"
 msgstr "托管结账"
 
-#: admin/settings/traits/options/payment-fields.php:111
+#: admin/settings/traits/options/payment-fields.php:119
 msgid "Payment Element"
 msgstr "支付元素"
 
-#: admin/settings/traits/options/payment-fields.php:121
+#: admin/settings/traits/options/payment-fields.php:129
 msgid "Statement Descriptor"
 msgstr "账单描述"
 
-#: admin/settings/traits/options/payment-fields.php:125
+#: admin/settings/traits/options/payment-fields.php:133
 msgid "Required. 22 character maximum, no special characters"
 msgstr "必填，最多22个字符，不含特殊字符"
 
-#: admin/settings/traits/options/payment-fields.php:132
+#: admin/settings/traits/options/payment-fields.php:140
 msgid "Update subscription payment status in webhook only"
 msgstr "仅在Webhook中更新订阅付款状态"
 
-#: admin/settings/traits/options/payment-fields.php:155
+#: admin/settings/traits/options/payment-fields.php:163
 msgid "Enable Sandbox"
 msgstr "启用沙盒"
 
-#: admin/settings/traits/options/payment-fields.php:160
+#: admin/settings/traits/options/payment-fields.php:168
 msgid "Yes"
 msgstr "是"
 
-#: admin/settings/traits/options/payment-fields.php:161
+#: admin/settings/traits/options/payment-fields.php:169
 msgid "No"
 msgstr "否"
 
-#: admin/settings/traits/options/payment-fields.php:168
+#: admin/settings/traits/options/payment-fields.php:176
 msgid "Verify SSL certificates"
 msgstr "验证 SSL 证书"
 
-#: admin/settings/traits/options/payment-fields.php:172
+#: admin/settings/traits/options/payment-fields.php:180
 msgid ""
 "Verifies PayPal TLS certificates and hostname matches for server-side "
 "PayPal API requests."
 msgstr "验证 PayPal TLS 证书和主机名是否与服务器端 PayPal API 请求匹配。"
 
-#: admin/settings/traits/options/payment-fields.php:187
+#: admin/settings/traits/options/payment-fields.php:195
 msgid "Redirect to PayPal"
 msgstr "重定向到 PayPal"
 
-#: admin/settings/traits/options/payment-fields.php:188
+#: admin/settings/traits/options/payment-fields.php:196
 msgid "On this page (PayPal popup)"
 msgstr "在此页面上（PayPal 弹出窗口）"
 
-#: admin/settings/traits/options/payment-fields.php:190
-msgid ""
-"On-page checkout needs the PayPal Email, Client ID and Secret of the "
-"selected mode. Without the Client ID and Secret the checkout redirects to "
-"PayPal."
-msgstr "页面结账需要所选模式的 PayPal 邮箱、客户端 ID 和密钥。如果没有客户端 ID 和密钥，结账将重定向到 PayPal。"
+#: admin/settings/traits/options/payment-fields.php:201
+msgid "The buyer pays on PayPal, then comes back to your site."
+msgstr "买家在 PayPal 上付款，然后返回您的网站。"
 
-#: admin/settings/traits/options/payment-fields.php:197
+#: admin/settings/traits/options/payment-fields.php:202
+msgid "The buyer pays in a PayPal popup and stays on your site."
+msgstr "买家在 PayPal 弹出窗口中付款，并留在您的网站上。"
+
+#: admin/settings/traits/options/payment-fields.php:210
 msgid "PayPal Email"
 msgstr "PayPal 邮箱"
 
-#: admin/settings/traits/options/payment-fields.php:207
+#: admin/settings/traits/options/payment-fields.php:220
 msgid "Client ID"
 msgstr "客户端 ID"
 
-#: admin/settings/traits/options/payment-fields.php:217
+#: admin/settings/traits/options/payment-fields.php:230
 msgid "Secret"
 msgstr "密钥"
 
-#: admin/settings/traits/options/payment-fields.php:227
+#: admin/settings/traits/options/payment-fields.php:240
 msgid "PDT Token"
 msgstr "PDT 令牌"
 
-#: admin/settings/traits/options/payment-fields.php:237
+#: admin/settings/traits/options/payment-fields.php:250
 msgid "Sandbox Email"
 msgstr "沙盒邮箱"
 
-#: admin/settings/traits/options/payment-fields.php:247
+#: admin/settings/traits/options/payment-fields.php:260
 msgid "Sandbox Client ID"
 msgstr "沙盒客户端 ID"
 
-#: admin/settings/traits/options/payment-fields.php:257
+#: admin/settings/traits/options/payment-fields.php:270
 msgid "Sandbox Secret"
 msgstr "沙盒密钥"
 
-#: admin/settings/traits/options/payment-fields.php:267
+#: admin/settings/traits/options/payment-fields.php:280
 msgid "Sandbox PDT Token"
 msgstr "沙盒 PDT 令牌"
 
-#: admin/settings/traits/options/shop-cart-fields.php:11
+#: admin/settings/traits/options/shop-cart-fields.php:9
 msgid "Enable shopping cart"
 msgstr "启用购物车"
 
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:13
+msgid "Cart pages"
+msgstr "购物车页面"
+
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop page"
 msgstr "商店页面"
 
-#: admin/settings/traits/options/shop-cart-fields.php:18
+#: admin/settings/traits/options/shop-cart-fields.php:17
 msgid "Cart page"
 msgstr "购物车页面"
 
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 msgid "Checkout page"
 msgstr "结账页面"
 
-#: admin/settings/traits/options/shop-cart-fields.php:24
+#: admin/settings/traits/options/shop-cart-fields.php:19
+msgid "My Account Page"
+msgstr "我的账户页面"
+
+#: admin/settings/traits/options/shop-cart-fields.php:19
+#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
+msgid "My Account"
+msgstr "我的账户"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Confirmation page"
+msgstr "确认页面"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Used when Confirmation is set to Show a page in Shop & Cart."
+msgstr "当“商店和购物车”中的“确认”设置为“显示页面”时使用。"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Order Confirmation"
+msgstr "订单确认"
+
+#: admin/settings/traits/options/shop-cart-fields.php:25
 #: includes/shopping-cart/functions-shopping-cart.php:156
 #: public/templates/shopping-cart/shop-card.php:53
 msgid "Add to cart"
 msgstr "加入购物车"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "After add to cart"
 msgstr "加入购物车后"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Open the mini cart"
 msgstr "打开迷你购物车"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to the Cart page"
-msgstr "前往购物车页面"
+msgstr "转到购物车页面"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to checkout"
 msgstr "前往结账"
 
-#: admin/settings/traits/options/shop-cart-fields.php:32
+#: admin/settings/traits/options/shop-cart-fields.php:33
 msgid "Show phone field"
 msgstr "显示电话字段"
 
-#: admin/settings/traits/options/shop-cart-fields.php:33
+#: admin/settings/traits/options/shop-cart-fields.php:34
 msgid "Show address fields"
 msgstr "显示地址字段"
 
-#: admin/settings/traits/options/shop-cart-fields.php:34
+#: admin/settings/traits/options/shop-cart-fields.php:35
 msgid "Terms checkbox"
 msgstr "条款复选框"
 
-#: admin/settings/traits/options/shop-cart-fields.php:35
+#: admin/settings/traits/options/shop-cart-fields.php:36
 msgid "Terms URL"
 msgstr "条款网址"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay button text"
-msgstr "付款按钮文本"
+msgstr "付款按钮文字"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay {total}"
 msgstr "支付 {total}"
 
-#: admin/settings/traits/options/shop-cart-fields.php:40
+#: admin/settings/traits/options/shop-cart-fields.php:41
 msgid "After payment"
 msgstr "付款后"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a message"
 msgstr "显示消息"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a page"
 msgstr "显示页面"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Redirect to a URL"
 msgstr "重定向到网址"
-
-#: admin/settings/traits/options/shop-cart-fields.php:43
-msgid "Confirmation page"
-msgstr "确认页面"
 
 #: admin/settings/traits/options/shop-cart-fields.php:44
 msgid "Confirmation URL"
@@ -5673,7 +5702,7 @@ msgstr "确认消息"
 
 #: admin/settings/traits/options/shop-cart-fields.php:45
 msgid "Thank you. Check your email for your receipt."
-msgstr "谢谢。请查看您的电子邮件以获取收据。"
+msgstr "谢谢。请查看您的电子邮箱以获取收据。"
 
 #: admin/settings/traits/options/shop-cart-fields.php:49
 msgid "Storage"
@@ -5681,7 +5710,7 @@ msgstr "存储"
 
 #: admin/settings/traits/options/shop-cart-fields.php:51
 msgid "Keep carts for (days)"
-msgstr "购物车保留时间（天）"
+msgstr "购物车保留期限（天）"
 
 #: admin/settings/traits/options/tax-fields.php:10
 msgid "Enable Tax"
@@ -6006,7 +6035,9 @@ msgid "Tags"
 msgstr "标签"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:289
+#: admin/welcome/shell.php:55
 #. translators: %s: plugin title.
+#. translators: %s: plugin name.
 #, php-format
 msgid "Welcome to %s"
 msgstr "欢迎来到 %s"
@@ -6022,23 +6053,23 @@ msgstr "要开始使用，请前往设置页面连接您的 Stripe 账户并选�
 msgid "Get Started!"
 msgstr "开始使用！"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:65
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:71
 msgid "Tax Options"
 msgstr "税务选项"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:85
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:91
 msgid "Invoice Options"
 msgstr "发票选项"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:117
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:123
 msgid "Import Stripe subscriptions"
 msgstr "导入 Stripe 订阅"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:124
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:130
 msgid "Import a Stripe payment"
 msgstr "导入 Stripe 付款"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:131
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:137
 msgid "Stripe fees"
 msgstr "Stripe 费用"
 
@@ -6138,6 +6169,32 @@ msgstr "Square 附加组件激活失败。"
 msgid "Square Addon deactivation failed."
 msgstr "Square 附加组件停用失败。"
 
+#: admin/templates/extensions-list.php:14
+msgid ""
+"Run referral, influencer, and affiliate programs effortlessly. Recruit "
+"partners, customize commission plans, and automate payouts. The trusted "
+"plugin to expand reach, boost sales, grow your brand, and maximize ROI."
+msgstr "轻松运行推荐、网红和联盟营销计划。招募合作伙伴、自定义佣金方案并自动发放佣金。值得信赖的插件，助您扩大影响力、提升销量、发展品牌并最大化投资回报率。"
+
+#: admin/templates/extensions-list.php:23
+msgid ""
+"Offer global and local payment methods and get onboarded in minutes, with "
+"support in your language."
+msgstr "提供全球和本地支付方式，几分钟内即可完成入驻，并可获得使用您所用语言的支持。"
+
+#: admin/templates/extensions-list.php:32
+msgid ""
+"Accept payments in your PublishPress Cart store with Razorpay. Integration "
+"and online onboarding included."
+msgstr "通过 Razorpay 在您的 PublishPress Cart 商店中收款。包含集成和在线入驻服务。"
+
+#: admin/templates/extensions-list.php:41
+msgid ""
+"Accepting payments is easy with Square. Clear rates, fast deposits (1-2 "
+"business days). Sell online and in person, and sync all payments, items and "
+"inventory."
+msgstr "使用 Square 轻松收款。费率清晰，到账迅速（1–2 个工作日）。在线上和线下销售，并同步所有付款、商品和库存。"
+
 #: admin/templates/order-admin-save-post-ppcart-order.php:111
 #. translators: %1$s is replaced with "string"
 #, php-format
@@ -6217,7 +6274,9 @@ msgid "Encryption updated"
 msgstr "加密已更新"
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:73
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:203
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:189
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:223
 msgid "Continue"
 msgstr "继续"
 
@@ -6412,14 +6471,13 @@ msgstr "Mailchimp 标签同步错误：%s"
 #: public/controllers/checkout/traits/templates/checkout-validation-check-purchase-limit.php:16
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:14
 #: public/controllers/order/traits/templates/order-cart-ppcart-update-cart-amount.php:13
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:34
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:109
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:32
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:111
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:35
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:43
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:48
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:64
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:11
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:36
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:59
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:73
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:22
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:19
 #: public/controllers/payment/traits/trait-ppcart-public-payment-intent.php:30
@@ -6750,6 +6808,158 @@ msgstr "产品已复制。新产品 ID: %d。"
 msgid "Address Line 2"
 msgstr "地址行 2"
 
+#: admin/welcome/class-ppcart-welcome-pages.php:10
+msgid "Customers browse your products."
+msgstr "客户浏览您的商品。"
+
+#: admin/welcome/class-ppcart-welcome-pages.php:11
+msgid "Customers review what they selected."
+msgstr "客户查看所选商品。"
+
+#: admin/welcome/class-ppcart-welcome-pages.php:12
+msgid "Customers enter their details and pay."
+msgstr "客户填写详细信息并付款。"
+
+#: admin/welcome/class-ppcart-welcome-pages.php:13
+msgid "Customers find their orders and downloads."
+msgstr "客户查找订单和下载内容。"
+
+#: admin/welcome/class-ppcart-welcome-pages.php:14
+msgid "Customers see this page after they pay."
+msgstr "客户付款后会看到此页面。"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:12
+#: admin/welcome/store.php:12
+msgid "Store name"
+msgstr "商店名称"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:17
+msgid "Save and continue"
+msgstr "保存并继续"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+msgid "Create pages"
+msgstr "创建页面"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:28
+msgid "Finish"
+msgstr "完成"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:41
+msgid "Enter a store name to continue."
+msgstr "请输入商店名称以继续。"
+
+#: admin/welcome/finish.php:7
+msgid "Set up payments"
+msgstr "设置付款"
+
+#: admin/welcome/finish.php:7
+msgid "Choose how customers pay at checkout."
+msgstr "选择客户在结账时的付款方式。"
+
+#: admin/welcome/finish.php:8
+msgid "Getting started guide"
+msgstr "入门指南"
+
+#: admin/welcome/finish.php:8
+msgid "Learn how to publish and share a checkout page."
+msgstr "学习如何发布和分享结账页面。"
+
+#: admin/welcome/finish.php:9
+msgid "Dashboard"
+msgstr "dashboard"
+
+#: admin/welcome/finish.php:9
+msgid "See your orders and sales."
+msgstr "查看订单和销售额。"
+
+#: admin/welcome/finish.php:12
+msgid "Your store is ready."
+msgstr "您的商店已准备就绪。"
+
+#: admin/welcome/finish.php:13
+msgid ""
+"Add a product and set its price. Then share its checkout page with your "
+"customers."
+msgstr "添加商品并设置价格，然后与客户分享商品的结账页面。"
+
+#: admin/welcome/finish.php:14
+msgid "Create your first product"
+msgstr "创建您的第一个产品"
+
+#: admin/welcome/finish.php:15
+msgid "Next steps"
+msgstr "后续步骤"
+
+#: admin/welcome/pages.php:6
+msgid "Create your store pages."
+msgstr "创建商店页面。"
+
+#: admin/welcome/pages.php:7
+msgid ""
+"Customers need these pages. We keep the pages you have and create the "
+"missing ones."
+msgstr "客户需要这些页面。我们会保留您已有的页面，并创建缺少的页面。"
+
+#: admin/welcome/pages.php:15
+msgid "Ready"
+msgstr "就绪"
+
+#: admin/welcome/pages.php:17
+msgid "Will be created"
+msgstr "将创建"
+
+#: admin/welcome/pages.php:22
+msgid "View page"
+msgstr "查看页面"
+
+#: admin/welcome/shell.php:25
+msgid "Get Support"
+msgstr "获取支持"
+
+#: admin/welcome/shell.php:29
+msgid "Setup steps"
+msgstr "设置步骤"
+
+#: admin/welcome/shell.php:38
+msgid "(completed)"
+msgstr "（已完成）"
+
+#: admin/welcome/shell.php:44
+msgid "Exit setup"
+msgstr "退出设置"
+
+#: admin/welcome/shell.php:58
+#. translators: 1: current step number, 2: number of steps.
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "第 %1$d 步，共 %2$d 步"
+
+#: admin/welcome/shell.php:69
+#: public/templates/my-account/order-detail.php:13
+#: public/templates/my-account/slm-plan-detail.php:9
+#: public/templates/my-account/subscription-detail.php:9
+msgid "Back"
+msgstr "返回"
+
+#: admin/welcome/shell.php:72
+msgid "Skip this step"
+msgstr "跳过此步骤"
+
+#: admin/welcome/store.php:10
+msgid "Let’s set up your store."
+msgstr "让我们来设置您的商店。"
+
+#: admin/welcome/store.php:11
+msgid ""
+"A few short steps and you are ready for your first customer. Start with "
+"your store name."
+msgstr "只需几个简单步骤，您就可以迎接首位客户。首先设置商店名称。"
+
+#: admin/welcome/store.php:14
+msgid "Shown on invoices and emails. You can change it later in Settings."
+msgstr "显示在发票和电子邮件中。您可以稍后在“设置”中更改。"
+
 #: includes/schedule-event.php:28
 #: includes/scheduled-reports/report-email-template.php:25
 #. translators: %s: plugin title.
@@ -6759,7 +6969,7 @@ msgstr "您的 %s 摘要报告"
 
 #: includes/schedule-event.php:48
 msgid "Semi Monthly"
-msgstr "半月付"
+msgstr "每月两次"
 
 #: includes/scheduled-reports/report-email-template.php:58
 msgid "Ending Trials"
@@ -7078,11 +7288,11 @@ msgstr "加密需要在 wp-config.php 中设置 AUTH_KEY 或 PPCART_SECRETS_KEY�
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:35
 msgid "This product cannot be added to the cart."
-msgstr "无法将此产品加入购物车。"
+msgstr "无法将此商品添加到购物车。"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:39
 msgid "This plan cannot be added to the cart."
-msgstr "无法将此方案加入购物车。"
+msgstr "无法将此套餐添加到购物车。"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:87
 #. translators: %s: lowest plan price.
@@ -7111,7 +7321,7 @@ msgstr "您的购物车是空的。"
 #: includes/shopping-cart/class-ppcart-shopping-cart-priced.php:112
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:92
 msgid "Your cart changed. Review it, then try again."
-msgstr "您的购物车已更改。请检查购物车，然后重试。"
+msgstr "您的购物车已发生变化。请检查后重试。"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-priced.php:127
 #. translators: %s: product name.
@@ -7123,23 +7333,23 @@ msgstr "%s 的库存不足，无法满足您的购物车需求。"
 msgid "Your session expired. Please try again."
 msgstr "您的会话已过期。请重试。"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:50
 msgid "First name"
 msgstr "名字"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
 msgid "Last name"
 msgstr "姓氏"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Address line 2"
-msgstr "地址第 2 行"
+msgstr "地址第二行"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Postal code"
 msgstr "邮政编码"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:65
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:64
 msgid "I agree to the terms and conditions"
 msgstr "我同意条款和条件"
 
@@ -7149,7 +7359,7 @@ msgstr "无法保存购物车。请重试。"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:160
 msgid "Your cart changed at the same time. Please try again."
-msgstr "您的购物车同时发生了更改。请重试。"
+msgstr "您的购物车同时发生了变化。请重试。"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:53
 #. translators: 1: order ID, 2: number of items in the order.
@@ -7160,11 +7370,11 @@ msgstr[0] "订单 #%1$d（%2$d 件商品）"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:68
 #: public/controllers/checkout/traits/templates/checkout-upsell-ppcart-process-upsell.php:168
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:209
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:220
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:75
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:252
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:152
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:167
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:251
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:159
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:174
 msgid "This checkout could not be started. Please contact the site administrator."
 msgstr "无法开始此结账。请联系网站管理员。"
 
@@ -7189,7 +7399,7 @@ msgstr "您的购物车已满。"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:97
 msgid "This item is not in your cart."
-msgstr "此商品不在您的购物车中。"
+msgstr "您的购物车中没有此商品。"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:101
 msgid "This quantity is not available."
@@ -7197,23 +7407,23 @@ msgstr "此数量不可用。"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:110
 msgid "This cart meta key is reserved."
-msgstr "此购物车元数据键为保留键。"
+msgstr "此购物车元键已被保留。"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:211
 msgid "An item was removed from your cart because it is no longer available."
-msgstr "某件商品已从您的购物车中移除，因为该商品已不可用。"
+msgstr "一件商品已从购物车中移除，因为该商品已无法购买。"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:214
 #. translators: %s: product name.
 #, php-format
 msgid "%s was removed from your cart because it is no longer available."
-msgstr "由于 %s 已不可用，已将其从您的购物车中移除。"
+msgstr "%s 已从购物车中移除，因为该商品已无法购买。"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:224
 #. translators: 1: product name, 2: old price, 3: new price.
 #, php-format
 msgid "The price of %1$s changed from %2$s to %3$s."
-msgstr "%1$s 的价格从 %2$s 变为 %3$s。"
+msgstr "%1$s 的价格已从 %2$s 变为 %3$s。"
 
 #: includes/shopping-cart/functions-shopping-cart.php:157
 #: public/templates/shopping-cart/shop-card.php:53
@@ -7222,11 +7432,11 @@ msgstr "✓ 已在购物车中"
 
 #: includes/shopping-cart/functions-shopping-cart.php:158
 msgid "Added to your cart."
-msgstr "已添加到您的购物车。"
+msgstr "已添加到购物车。"
 
 #: includes/shopping-cart/functions-shopping-cart.php:159
 msgid "Removed from your cart."
-msgstr "已从您的购物车中移除。"
+msgstr "已从购物车中移除。"
 
 #: includes/shopping-cart/functions-shopping-cart.php:160
 msgid "Quantity updated."
@@ -7234,7 +7444,7 @@ msgstr "数量已更新。"
 
 #: includes/shopping-cart/functions-shopping-cart.php:161
 msgid "Already in your cart."
-msgstr "已在您的购物车中。"
+msgstr "已在购物车中。"
 
 #: includes/shopping-cart/functions-shopping-cart.php:162
 msgid "The cart could not be updated. Please try again."
@@ -7272,7 +7482,7 @@ msgstr "缺少从 Stripe 导入的续订订单"
 #. translators: 1: manual refund total, 2: Stripe refund IDs
 #, php-format
 msgid "Manual refund of %1$s matched to Stripe refund %2$s."
-msgstr "金额为 %1$s 的手动退款与 Stripe 退款 %2$s 相匹配。"
+msgstr "%1$s 的手动退款与 Stripe 退款 %2$s 匹配。"
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:68
 #. translators: 1: manual refund total, 2: Stripe refund IDs
@@ -7280,7 +7490,7 @@ msgstr "金额为 %1$s 的手动退款与 Stripe 退款 %2$s 相匹配。"
 msgid ""
 "Manual refund of %1$s replaced by Stripe refund %2$s, because Stripe fully "
 "refunded this payment."
-msgstr "金额为 %1$s 的手动退款已被 Stripe 退款 %2$s 替代，因为 Stripe 已全额退还此笔付款。"
+msgstr "由于 Stripe 已全额退还此笔付款，%1$s 的手动退款已由 Stripe 退款 %2$s 取代。"
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:75
 #. translators: 1: Stripe refund IDs, 2: Stripe refund total, 3: manual refund total
@@ -7288,7 +7498,7 @@ msgstr "金额为 %1$s 的手动退款已被 Stripe 退款 %2$s 替代，因为 
 msgid ""
 "Stripe refund %1$s (%2$s) was not recorded because the manual refund total "
 "(%3$s) is different. Check the refunds in Stripe and update this order."
-msgstr "未记录 Stripe 退款 %1$s（%2$s），因为手动退款总额（%3$s）不一致。请在 Stripe 中检查退款并更新此订单。"
+msgstr "Stripe 退款 %1$s（%2$s）未被记录，因为手动退款总额（%3$s）与之不同。请检查 Stripe 中的退款并更新此订单。"
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:121
 #. translators: 1: manual refund total, 2: Stripe refund IDs
@@ -7296,11 +7506,11 @@ msgstr "未记录 Stripe 退款 %1$s（%2$s），因为手动退款总额（%3$s
 msgid ""
 "Manual refund of %1$s removed, because Stripe refund %2$s already records "
 "it."
-msgstr "金额为 %1$s 的手动退款已移除，因为 Stripe 退款 %2$s 已记录该退款。"
+msgstr "已移除 %1$s 的手动退款，因为 Stripe 退款 %2$s 已记录该退款。"
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refunds.php:206
 msgid "Payment method set to Stripe by Stripe sync."
-msgstr "Stripe 同步已将付款方式设为 Stripe。"
+msgstr "Stripe 同步已将付款方式设置为 Stripe。"
 
 #: includes/stripe/class-ppcart-stripe-checkout-customer.php:472
 #: public/controllers/traits/templates/subscription-create-create-subscription.php:73
@@ -7448,12 +7658,12 @@ msgstr "包含在价格中"
 msgid "accepted"
 msgstr "已接受"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:290
+#: models/order/traits/trait-ppcart-order-invoices.php:329
 #: public/templates/my-account/slm-plan-detail.php:129
 msgid "Download Invoice"
 msgstr "下载发票"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:324
+#: models/order/traits/trait-ppcart-order-invoices.php:363
 msgid "Download Receipt"
 msgstr "下载收据"
 
@@ -7461,13 +7671,13 @@ msgstr "下载收据"
 #. translators: 1: name of the first product in the order, 2: number of other products.
 #, php-format
 msgid "%1$s + %2$d more"
-msgstr "%1$s 及另外 %2$d 件商品"
+msgstr "%1$s + 另外 %2$d 个"
 
 #: models/order/traits/trait-ppcart-order-shopping-cart.php:53
 msgid ""
 "The ppcart_shopping_cart_order_loaded filter must return the order it "
 "received."
-msgstr "ppcart_shopping_cart_order_loaded 筛选器必须返回它收到的订单。"
+msgstr "ppcart_shopping_cart_order_loaded 过滤器必须返回它收到的订单。"
 
 #: models/traits/templates/subscription-storage-store.php:26
 #: public/controllers/traits/templates/subscription-create-update-subscription-db.php:27
@@ -7545,23 +7755,23 @@ msgstr "信用卡"
 
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:243
 msgid "Choose a payment method."
-msgstr "选择付款方式。"
+msgstr "请选择一种付款方式。"
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:45
 msgid "Your session expired. Reload the page and try again."
-msgstr "您的会话已过期。请重新加载页面并重试。"
+msgstr "您的会话已过期。请重新加载页面，然后重试。"
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:50
 msgid "Choose a product and payment plan."
-msgstr "选择产品和付款计划。"
+msgstr "请选择产品和付款计划。"
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:57
 msgid "Choose an item and a quantity."
-msgstr "选择商品和数量。"
+msgstr "请选择商品和数量。"
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:64
 msgid "Choose an item to remove."
-msgstr "选择要移除的商品。"
+msgstr "请选择要移除的商品。"
 
 #: public/controllers/order/traits/templates/order-cart-ppcart-update-cart-amount.php:31
 #: public/templates/functions/checkout-core.php:186
@@ -7578,9 +7788,18 @@ msgstr "应付款项"
 msgid "Due Today"
 msgstr "今天到期"
 
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:129
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:72
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:48
+msgid "This product is unavailable for checkout."
+msgstr "此产品无法结账。"
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:132
 msgid "No items added"
 msgstr "未添加任何项目"
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:141
+msgid "This Stripe payment could not be matched to the checkout."
+msgstr "无法将此 Stripe 付款与此次结账匹配。"
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:25
 msgid "Authentication required."
@@ -7616,25 +7835,36 @@ msgstr "新卡已保存，但您的其他一些订阅无法更新。请再试一
 msgid "The new card was saved, but the payment failed: "
 msgstr "新卡已保存，但付款失败："
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:201
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:187
+msgid "Waiting for your payment"
+msgstr "正在等待您付款"
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:188
+msgid ""
+"We received your order. It is waiting for your payment. Follow the payment "
+"instructions you received, and we will email you when the payment is "
+"confirmed."
+msgstr "我们已收到您的订单。订单正在等待付款。请按照您收到的付款说明操作；付款确认后，我们会向您发送邮件。"
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
 msgid "Processing payment…"
 msgstr "正在处理付款…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:202
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:222
 msgid "Your payment is being confirmed. This page will refresh automatically…"
 msgstr "您的付款正在确认中。此页面将自动刷新…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:218
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:238
 msgid "Payment processing"
 msgstr "付款处理中"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:219
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:239
 msgid ""
 "We are still confirming your payment. You can leave this page open and "
 "refresh shortly, or check your email for a confirmation."
 msgstr "我们仍在确认您的付款。您可以保持此页面打开并稍后刷新，或检查您的电子邮件以获取确认。"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:241
 msgid "View order status"
 msgstr "查看订单状态"
 
@@ -7642,12 +7872,17 @@ msgstr "查看订单状态"
 msgid "Invalid request."
 msgstr "无效请求。"
 
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:49
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:15
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:55
 msgid "Payment preparation is unavailable for this checkout."
 msgstr "此结账不支持支付准备。"
 
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:67
+msgid "This payment plan is unavailable for checkout."
+msgstr "此付款计划无法结账。"
+
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:77
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:119
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:118
 msgid "There was an error, please try again."
 msgstr "发生错误，请再试一次。"
 
@@ -7669,7 +7904,7 @@ msgstr "自定义附加组件"
 msgid "Hosted Checkout is not enabled."
 msgstr "托管结账未启用。"
 
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:186
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:185
 msgid ""
 "This subscription is not ready for checkout, please contact the site "
 "administrator."
@@ -7685,9 +7920,10 @@ msgstr "您没有权限访问此订单。"
 msgid "You do not have permission to access this subscription."
 msgstr "您没有权限访问此订阅。"
 
-#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
-msgid "My Account"
-msgstr "我的账户"
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:106
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:136
+msgid "This plan is not ready for checkout yet. Please contact the store."
+msgstr "此计划尚未准备好结账。请联系商店。"
 
 #: public/partials/csv-export.php:20
 #: public/partials/csv-export.php:139
@@ -7808,7 +8044,7 @@ msgstr "重置密码"
 #. translators: 1: "Log in" button, 2: "reset your password" link.
 #, php-format
 msgid "You already have an account with this email. %1$s to continue, or %2$s."
-msgstr "此邮箱已关联一个账户。%1$s 以继续，或 %2$s。"
+msgstr "您已使用此邮箱注册过账号。请%1$s以继续，或%2$s。"
 
 #: public/templates/checkout/existing-account-notice.php:41
 #: public/templates/my-account/forms/login-form.php:111
@@ -8026,12 +8262,6 @@ msgstr "记住我"
 msgid "Log In"
 msgstr "登录"
 
-#: public/templates/my-account/order-detail.php:13
-#: public/templates/my-account/slm-plan-detail.php:9
-#: public/templates/my-account/subscription-detail.php:9
-msgid "Back"
-msgstr "返回"
-
 #: public/templates/my-account/order-detail.php:46
 #: public/templates/my-account/slm-plan-detail.php:158
 msgid "No orders found."
@@ -8232,7 +8462,7 @@ msgstr "付款方式"
 
 #: public/templates/shopping-cart/checkout.php:105
 msgid "You pay when you receive your order."
-msgstr "收到订单后付款。"
+msgstr "收到订单时付款。"
 
 #: public/templates/shopping-cart/checkout.php:108
 msgid "Pay securely with PayPal."
@@ -8240,13 +8470,13 @@ msgstr "使用 PayPal 安全付款。"
 
 #: public/templates/shopping-cart/checkout.php:135
 msgid "Turn on JavaScript in your browser to pay for your cart."
-msgstr "请在浏览器中启用 JavaScript，以便支付购物车中的商品。"
+msgstr "请在浏览器中启用 JavaScript，以支付购物车中的商品。"
 
 #: public/templates/shopping-cart/confirmation.php:21
 msgid ""
 "We are waiting for your payment. This page shows your order when the "
 "payment is complete."
-msgstr "我们正在等待您的付款。付款完成后，此页面将显示您的订单。"
+msgstr "我们正在等待您付款。付款完成后，此页面将显示您的订单。"
 
 #: public/templates/shopping-cart/drawer.php:10
 msgid "Close cart"

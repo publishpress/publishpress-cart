@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.1\n"
+"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-10-14T16:18:02+00:00\n"
-"PO-Revision-Date: 2026-11-30 09:46+0000\n"
+"PO-Revision-Date: 2026-12-07 09:23+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: publishpress-cart\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
@@ -36,9 +36,9 @@ msgstr ""
 "ฑ์ โปรแกรม และบริการดิจิทัล"
 
 #: publishpress-cart.php:21
-#: admin/class-ppcart-welcome.php:81
 #: admin/partials/settings-page/tabs/topbar.php:9
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:115
+#: admin/welcome/shell.php:20
 #. Author of the plugin
 msgid "PublishPress"
 msgstr "PublishPress"
@@ -58,7 +58,7 @@ msgstr[0] "รอยกเลิก <span class=\"count\">(%s)</span>"
 
 #: admin/class-ppcart-admin-reports.php:89
 #: admin/class-ppcart-admin-reports.php:90
-#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/ppcart-admin-page-settings.php:155
 #: admin/reports/templates/admin-reports-page.php:43
 msgid "Reports"
 msgstr "รายงาน"
@@ -93,7 +93,7 @@ msgstr "กำลังดึงค่าธรรมเนียม: สำเ�
 #. translators: 1: number of orders done, 2: number of orders that failed.
 #, php-format
 msgid "Finished: %1$s done, %2$s failed."
-msgstr "เสร็จสิ้น: สำเร็จ %1$s รายการ, ล้มเหลว %2$s รายการ"
+msgstr "เสร็จแล้ว: สำเร็จ %1$s รายการ, ล้มเหลว %2$s รายการ"
 
 #: admin/class-ppcart-admin-stripe-fees.php:32
 msgid ""
@@ -127,7 +127,7 @@ msgstr[0] "คำสั่งซื้อ Stripe %s รายการไม่�
 
 #: admin/class-ppcart-admin-stripe-fees.php:81
 msgid "You are not allowed to fetch Stripe fees."
-msgstr "คุณไม่ได้รับอนุญาตให้ดึงค่าธรรมเนียม Stripe"
+msgstr "คุณไม่มีสิทธิ์ดึงค่าธรรมเนียม Stripe"
 
 #: admin/class-ppcart-admin-stripe-import.php:33
 msgid ""
@@ -136,19 +136,19 @@ msgid ""
 "Stripe, and integrations don't run."
 msgstr ""
 "เพิ่มการสมัครสมาชิก Stripe ที่ไม่มีใน Cart "
-"โดยแต่ละรายการจะกลายเป็นการสมัครสมาชิก Cart "
+"แต่ละรายการจะกลายเป็นการสมัครสมาชิก Cart "
 "และใบแจ้งหนี้ที่ชำระแล้วจะกลายเป็นคำสั่งซื้อ ไม่มีการเปลี่ยนแปลงใดๆ ใน "
-"Stripe และการผสานการทำงานจะไม่ทำงาน"
+"Stripe และระบบจะไม่เรียกใช้การผสานการทำงาน"
 
 #: admin/class-ppcart-admin-stripe-import.php:37
 msgid "Stripe subscription IDs"
-msgstr "ID การสมัครสมาชิก Stripe"
+msgstr "รหัสการสมัครสมาชิก Stripe"
 
 #: admin/class-ppcart-admin-stripe-import.php:43
 #. translators: %d: maximum number of subscriptions
 #, php-format
 msgid "One per line, up to %d at a time."
-msgstr "หนึ่งรายการต่อบรรทัด สูงสุด %d รายการต่อครั้ง"
+msgstr "ป้อนหนึ่งรายการต่อบรรทัด สูงสุดครั้งละ %d รายการ"
 
 #: admin/class-ppcart-admin-stripe-import.php:49
 #: admin/class-ppcart-admin-stripe-import.php:124
@@ -172,7 +172,7 @@ msgstr "ค้นหาจากราคา Stripe"
 
 #: admin/class-ppcart-admin-stripe-import.php:57
 msgid "Choose a product when no Cart product sells the subscription's Stripe price."
-msgstr "เลือกสินค้าเมื่อไม่มีสินค้า Cart ใดขายในราคา Stripe ของการสมัครสมาชิกนี้"
+msgstr "เลือกสินค้าเมื่อไม่มีสินค้าใน Cart ที่จำหน่ายในราคา Stripe ของการสมัครสมาชิก"
 
 #: admin/class-ppcart-admin-stripe-import.php:61
 #: admin/class-ppcart-admin-stripe-import.php:72
@@ -182,28 +182,28 @@ msgstr "นำเข้าการสมัครสมาชิก"
 #: admin/class-ppcart-admin-stripe-import.php:68
 #: admin/class-ppcart-admin-stripe-import.php:263
 msgid "Enter at least one Stripe subscription ID."
-msgstr "ป้อน ID การสมัครสมาชิก Stripe อย่างน้อยหนึ่งรายการ"
+msgstr "ป้อนรหัสการสมัครสมาชิก Stripe อย่างน้อยหนึ่งรายการ"
 
 #: admin/class-ppcart-admin-stripe-import.php:69
 msgid "Importing. This can take a minute for subscriptions with many payments."
-msgstr "กำลังนำเข้า การสมัครสมาชิกที่มีการชำระเงินจำนวนมากอาจใช้เวลาสักครู่"
+msgstr "กำลังนำเข้า การสมัครสมาชิกที่มีการชำระเงินหลายครั้งอาจใช้เวลาสักครู่"
 
 #: admin/class-ppcart-admin-stripe-import.php:70
 msgid "The import failed. Try again with fewer subscriptions."
-msgstr "การนำเข้าล้มเหลว ลองอีกครั้งโดยลดจำนวนการสมัครสมาชิก"
+msgstr "นำเข้าไม่สำเร็จ ลองอีกครั้งโดยลดจำนวนการสมัครสมาชิก"
 
 #: admin/class-ppcart-admin-stripe-import.php:91
 msgid ""
 "Add a Stripe payment that has no invoice, such as a charge made in the "
 "Stripe Dashboard. Nothing changes in Stripe, and integrations don't run."
 msgstr ""
-"เพิ่มการชำระเงิน Stripe ที่ไม่มีใบแจ้งหนี้ เช่น การเรียกเก็บเงินที่ทำใน "
-"dashboard ของ Stripe ไม่มีการเปลี่ยนแปลงใดๆ ใน Stripe "
-"และการผสานการทำงานจะไม่ทำงาน"
+"เพิ่มการชำระเงิน Stripe ที่ไม่มีใบแจ้งหนี้ เช่น "
+"การเรียกเก็บเงินที่ทำในแดชบอร์ด Stripe ไม่มีการเปลี่ยนแปลงใดๆ ใน Stripe "
+"และระบบจะไม่เรียกใช้การผสานการทำงาน"
 
 #: admin/class-ppcart-admin-stripe-import.php:95
 msgid "Stripe payment ID"
-msgstr "ID การชำระเงิน Stripe"
+msgstr "รหัสการชำระเงิน Stripe"
 
 #: admin/class-ppcart-admin-stripe-import.php:101
 #: admin/class-ppcart-admin-stripe-import.php:104
@@ -224,7 +224,7 @@ msgstr "หมายเลขการสมัครสมาชิก"
 
 #: admin/class-ppcart-admin-stripe-import.php:120
 msgid "The payment must belong to the subscription's Stripe customer."
-msgstr "การชำระเงินต้องเป็นของลูกค้า Stripe ที่เชื่อมโยงกับการสมัครสมาชิก"
+msgstr "การชำระเงินต้องเป็นของลูกค้า Stripe ที่สมัครสมาชิกนี้"
 
 #: admin/class-ppcart-admin-stripe-import.php:127
 msgid "Choose a product"
@@ -238,7 +238,7 @@ msgstr "นำเข้าการชำระเงิน"
 #: admin/class-ppcart-admin-stripe-import.php:142
 #: admin/class-ppcart-admin-stripe-import.php:195
 msgid "Enter a Stripe payment ID."
-msgstr "ป้อน ID การชำระเงิน Stripe"
+msgstr "ป้อนรหัสการชำระเงิน Stripe"
 
 #: admin/class-ppcart-admin-stripe-import.php:143
 msgid "Choose a product."
@@ -255,11 +255,11 @@ msgstr "กำลังนำเข้าการชำระเงิน"
 
 #: admin/class-ppcart-admin-stripe-import.php:146
 msgid "The import failed. Try again."
-msgstr "การนำเข้าล้มเหลว ลองอีกครั้ง"
+msgstr "นำเข้าไม่สำเร็จ ลองอีกครั้ง"
 
 #: admin/class-ppcart-admin-stripe-import.php:187
 msgid "You are not allowed to import payments."
-msgstr "คุณไม่ได้รับอนุญาตให้นำเข้าการชำระเงิน"
+msgstr "คุณไม่มีสิทธิ์นำเข้าการชำระเงิน"
 
 #: admin/class-ppcart-admin-stripe-import.php:221
 #. translators: %d: subscription ID
@@ -273,7 +273,7 @@ msgstr "นำเข้าเป็นคำสั่งซื้อแบบค
 
 #: admin/class-ppcart-admin-stripe-import.php:254
 msgid "You are not allowed to import subscriptions."
-msgstr "คุณไม่ได้รับอนุญาตให้นำเข้าการสมัครสมาชิก"
+msgstr "คุณไม่มีสิทธิ์นำเข้าการสมัครสมาชิก"
 
 #: admin/class-ppcart-admin-stripe-import.php:287
 #. translators: %d: number of orders
@@ -330,9 +330,9 @@ msgstr "วันที่"
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:207
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:48
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:216
-#: admin/partials/ppcart-admin-page-settings.php:152
+#: admin/partials/ppcart-admin-page-settings.php:153
 #: admin/partials/settings-page/sections/email-notifications.php:10
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:53
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
 #: public/partials/csv-export.php:22
 #: public/partials/csv-export.php:141
 #: public/templates/functions/plan-coupon-fields.php:584
@@ -510,66 +510,21 @@ msgstr "สถานะ"
 msgid "Active"
 msgstr "ใช้งาน"
 
-#: admin/class-ppcart-welcome.php:45
-#: admin/class-ppcart-welcome.php:91
+#: admin/class-ppcart-welcome.php:47
 msgid "Welcome to Cart"
 msgstr "ยินดีต้อนรับสู่ตะกร้า"
 
-#: admin/class-ppcart-welcome.php:72
-#: admin/reports/templates/admin-reports-page.php:121
-#: includes/templates/post-types-create-custom-post-type.php:12
-msgid "Products"
-msgstr "ผลิตภัณฑ์"
+#: admin/class-ppcart-welcome.php:76
+msgid "Use the setup form to save this step."
+msgstr "ใช้แบบฟอร์มการตั้งค่าเพื่อบันทึกขั้นตอนนี้"
 
-#: admin/class-ppcart-welcome.php:72
-msgid "Add a digital product and set its price."
-msgstr "เพิ่มผลิตภัณฑ์ดิจิทัลและตั้งราคาของมัน"
+#: admin/class-ppcart-welcome.php:79
+msgid "You cannot manage store setup."
+msgstr "คุณไม่สามารถจัดการการตั้งค่าร้านค้าได้"
 
-#: admin/class-ppcart-welcome.php:73
-msgid "Payments"
-msgstr "การชำระเงิน"
-
-#: admin/class-ppcart-welcome.php:73
-msgid "Choose how customers pay at checkout."
-msgstr "เลือกวิธีการชำระเงินของลูกค้าในขั้นตอนการชำระเงิน"
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Getting started guide"
-msgstr "คู่มือเริ่มต้น"
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Learn how to publish and share a checkout page."
-msgstr "เรียนรู้วิธีการเผยแพร่และแชร์หน้าชำระเงิน"
-
-#: admin/class-ppcart-welcome.php:83
-#: admin/partials/ppcart-admin-page-settings.php:24
-#: admin/partials/settings-page/tabs/shortcodes.php:37
-#: admin/settings/traits/options/shop-cart-fields.php:18
-#: public/templates/shopping-cart/mini-cart.php:17
-msgid "Cart"
-msgstr "ตะกร้า"
-
-#: admin/class-ppcart-welcome.php:86
-msgid "Get support"
-msgstr "รับการสนับสนุน"
-
-#: admin/class-ppcart-welcome.php:92
-msgid "Start selling from your WordPress site"
-msgstr "เริ่มขายจากเว็บไซต์ WordPress ของคุณ"
-
-#: admin/class-ppcart-welcome.php:93
-msgid ""
-"Create a product, set its price, and share its checkout page with your "
-"customers."
-msgstr "สร้างผลิตภัณฑ์ ตั้งราคาของมัน และแชร์หน้าชำระเงินกับลูกค้าของคุณ"
-
-#: admin/class-ppcart-welcome.php:95
-msgid "Create your first product"
-msgstr "สร้างผลิตภัณฑ์แรกของคุณ"
-
-#: admin/class-ppcart-welcome.php:110
-msgid "Set up your store"
-msgstr "ตั้งค่าร้านค้า"
+#: admin/class-ppcart-welcome.php:85
+msgid "This setup step cannot be saved."
+msgstr "ไม่สามารถบันทึกขั้นตอนการตั้งค่านี้ได้"
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:49
 msgid "Studiocart custom tracking scripts are not available in PublishPress Cart."
@@ -753,14 +708,14 @@ msgstr[0] "ซิงค์คำสั่งซื้อ %s รายการ�
 #, php-format
 msgid "%s failed; see its order log for the reason."
 msgid_plural "%s failed; see their order logs for the reason."
-msgstr[0] "ล้มเหลว %s รายการ ดูบันทึกคำสั่งซื้อเพื่อดูสาเหตุ"
+msgstr[0] "%s รายการซิงค์ไม่สำเร็จ ดูบันทึกคำสั่งซื้อเพื่อดูสาเหตุ"
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:379
 #. translators: %s: number of orders skipped.
 #, php-format
 msgid "%s skipped because it has no Stripe payment to sync from."
 msgid_plural "%s skipped because they have no Stripe payment to sync from."
-msgstr[0] "ข้าม %s รายการเนื่องจากไม่มีการชำระเงินผ่าน Stripe ให้ซิงค์"
+msgstr[0] "ข้าม %s รายการ เนื่องจากไม่มีการชำระเงินผ่าน Stripe ให้ซิงค์"
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:389
 msgid ""
@@ -932,8 +887,8 @@ msgstr "คืนสินค้าที่คืนเงิน"
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:168
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:169
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:87
-#: admin/partials/settings-page/sections/payment-method.php:268
-#: admin/partials/settings-page/tabs/panels.php:457
+#: admin/partials/settings-page/sections/payment-method.php:276
+#: admin/partials/settings-page/tabs/panels.php:458
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:74
 #: public/templates/my-account/subscription-detail.php:56
 #: public/templates/my-account/tabs/user-profile.php:92
@@ -1129,7 +1084,7 @@ msgstr "ที่อยู่ในการเรียกเก็บเงิ
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:225
 #: admin/reports/templates/customer-report/page.php:258
 #: admin/traits/trait-ppcart-admin-profile.php:28
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:56
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:55
 #: public/partials/csv-export.php:142
 #: public/templates/my-account/tabs/user-profile.php:32
 #: public/templates/my-account/tabs/user-profile.php:33
@@ -1157,7 +1112,7 @@ msgstr "หมายเลข VAT"
 #: admin/controllers/order/templates/product-info-metabox.php:246
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:196
 #: admin/traits/trait-ppcart-admin-profile.php:22
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/templates/functions/payment-address.php:311
 #: public/templates/my-account/order-detail.php:35
 #: public/templates/my-account/tabs/user-profile.php:38
@@ -1178,7 +1133,7 @@ msgstr "ที่อยู่ 2"
 #: admin/partials/ppcart-admin-page-settings-tax.php:25
 #: admin/traits/templates/admin-assets-tax-rate-templates.php:39
 #: admin/traits/trait-ppcart-admin-profile.php:24
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:145
 #: public/templates/my-account/tabs/user-profile.php:48
 #: public/templates/my-account/tabs/user-profile.php:49
@@ -1188,7 +1143,7 @@ msgstr "เมือง"
 #: admin/controllers/order/templates/product-info-metabox.php:258
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:208
 #: admin/traits/trait-ppcart-admin-profile.php:25
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:146
 #: public/templates/my-account/tabs/user-profile.php:53
 #: public/templates/my-account/tabs/user-profile.php:54
@@ -1209,7 +1164,7 @@ msgstr "รหัสไปรษณีย์"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:129
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:297
 #: admin/traits/trait-ppcart-admin-profile.php:27
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:148
 #: public/templates/functions/payment-address.php:300
 #: public/templates/my-account/tabs/user-profile.php:63
@@ -1246,14 +1201,14 @@ msgid "Order status"
 msgstr "สถานะการสั่งซื้อ"
 
 #: admin/controllers/order/templates/product-info-metabox.php:297
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 #: public/templates/shopping-cart/summary.php:58
 msgid "Checkout"
 msgstr "ชำระเงิน"
 
 #: admin/controllers/order/templates/product-info-metabox.php:298
 msgid "Cart order"
-msgstr "คำสั่งซื้อในรถเข็น"
+msgstr "ลำดับสินค้าในรถเข็น"
 
 #: admin/controllers/order/templates/product-info-metabox.php:303
 #: public/partials/csv-export.php:158
@@ -1325,7 +1280,10 @@ msgstr "หมายเหตุการสั่งซื้อ"
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:103
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-render.php:26
 #: admin/partials/ppcart-admin-page-settings.php:37
-#: admin/traits/trait-ppcart-admin-profile.php:32, fuzzy
+#: admin/traits/trait-ppcart-admin-profile.php:32
+#: admin/welcome/shell.php:14
+#: admin/welcome/shell.php:55, fuzzy
+#. translators: %s: plugin name.
 msgid "PublishPress Cart"
 msgstr "PublishPress Cart"
 
@@ -1337,7 +1295,7 @@ msgstr ""
 
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:126
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:164
-#: admin/settings/traits/options/core-settings.php:187
+#: admin/settings/traits/options/core-settings.php:175
 msgid "None"
 msgstr "ไม่มี"
 
@@ -1545,11 +1503,11 @@ msgstr "การสมัครสมาชิกและใบแจ้งห
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:66
 msgid "Order synced from Stripe by admin. The refund needs a check."
-msgstr "admin ซิงค์คำสั่งซื้อจาก Stripe แล้ว ต้องตรวจสอบการคืนเงิน"
+msgstr "ผู้ดูแลระบบซิงค์คำสั่งซื้อจาก Stripe แล้ว ต้องตรวจสอบการคืนเงิน"
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:67
 msgid "Order synced from Stripe by admin"
-msgstr "admin ซิงค์คำสั่งซื้อจาก Stripe แล้ว"
+msgstr "ผู้ดูแลระบบซิงค์คำสั่งซื้อจาก Stripe แล้ว"
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:72
 #. translators: %s: error message.
@@ -1929,7 +1887,7 @@ msgid "Message"
 msgstr "ข้อความ"
 
 #: admin/metaboxes/field-groups/message-fields.php:31
-#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:31
+#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:35
 #: public/templates/functions/checkout-core.php:389
 msgid "Thank you. We've received your order."
 msgstr "ขอบคุณ. เราได้รับคำสั่งซื้อของคุณแล้ว."
@@ -2010,12 +1968,12 @@ msgstr "ป้ายการแจ้งเตือน"
 
 #: admin/metaboxes/field-groups/message-fields.php:158
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:30
-#: admin/settings/traits/options/core-settings.php:278
-#: admin/settings/traits/options/core-settings.php:336
-#: admin/settings/traits/options/core-settings.php:394
-#: admin/settings/traits/options/payment-fields.php:21
-#: admin/settings/traits/options/payment-fields.php:33
-#: admin/settings/traits/options/payment-fields.php:145
+#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:324
+#: admin/settings/traits/options/core-settings.php:382
+#: admin/settings/traits/options/payment-fields.php:29
+#: admin/settings/traits/options/payment-fields.php:41
+#: admin/settings/traits/options/payment-fields.php:153
 msgid "Enable"
 msgstr "เปิดใช้งาน"
 
@@ -2064,13 +2022,13 @@ msgid "Bcc"
 msgstr "Bcc"
 
 #: admin/metaboxes/field-groups/message-fields.php:266
-#: admin/settings/traits/options/core-settings.php:288
-#: admin/settings/traits/options/core-settings.php:346
-#: admin/settings/traits/options/core-settings.php:414
-#: admin/settings/traits/options/core-settings.php:457
-#: admin/settings/traits/options/core-settings.php:500
-#: admin/settings/traits/options/core-settings.php:543
-#: admin/settings/traits/options/core-settings.php:586
+#: admin/settings/traits/options/core-settings.php:276
+#: admin/settings/traits/options/core-settings.php:334
+#: admin/settings/traits/options/core-settings.php:402
+#: admin/settings/traits/options/core-settings.php:445
+#: admin/settings/traits/options/core-settings.php:488
+#: admin/settings/traits/options/core-settings.php:531
+#: admin/settings/traits/options/core-settings.php:574
 msgid "Subject"
 msgstr "หัวข้อ"
 
@@ -2181,7 +2139,7 @@ msgstr "ใช้การตั้งค่าเริ่มต้น"
 #: admin/partials/ppcart-admin-field-repeater.php:156
 #: admin/partials/settings-page/render-helpers.php:7
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:137
 msgid "Disabled"
 msgstr "ปิดการใช้งาน"
@@ -2271,6 +2229,18 @@ msgstr "แสดงราคาปกติที่ขีดฆ่าในร
 msgid "Show original price"
 msgstr "แสดงราคาต้นฉบับ"
 
+#: admin/metaboxes/field-groups/sales-payment-fields.php:17
+msgid "Stripe checkout experience"
+msgstr "ประสบการณ์การชำระเงินผ่าน Stripe"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:20
+msgid "Use store default"
+msgstr "ใช้ค่าเริ่มต้นของร้านค้า"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:21
+msgid "Stripe-hosted page:"
+msgstr "หน้าที่โฮสต์โดย Stripe:"
+
 #: admin/metaboxes/field-groups/sales-plan-fields.php:10
 msgid "Hide the plan list at checkout."
 msgstr "ซ่อนรายการแผนที่ชำระเงินเมื่อชำระเงิน."
@@ -2333,7 +2303,7 @@ msgid "Sale billing"
 msgstr "การเรียกเก็บเงินจากการขาย"
 
 #: admin/metaboxes/field-groups/sales-plan-fields.php:71
-#: admin/partials/ppcart-admin-page-settings.php:157
+#: admin/partials/ppcart-admin-page-settings.php:158
 #: admin/partials/settings-page/metadata.php:116
 msgid "Advanced"
 msgstr "ขั้นสูง"
@@ -2882,7 +2852,7 @@ msgstr "เพิ่มยอดขาย"
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:9
 #: admin/partials/ppcart-admin-page-settings.php:145
 #: admin/partials/settings-page/tabs/topbar.php:12
-#: admin/settings/traits/options/shop-cart-fields.php:9
+#: admin/settings/traits/options/shop-cart-fields.php:7
 msgid "General"
 msgstr "ทั่วไป"
 
@@ -2895,23 +2865,27 @@ msgid "Availability"
 msgstr "ความพร้อมใช้งาน"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:12
+msgid "Payments"
+msgstr "การชำระเงิน"
+
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
 #: admin/partials/settings-page/tabs/shortcodes.php:9
-#: admin/settings/traits/options/shop-cart-fields.php:30
+#: admin/settings/traits/options/shop-cart-fields.php:31
 msgid "Checkout form"
 msgstr "แบบฟอร์มชำระเงิน"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Confirmation"
 msgstr "การยืนยัน"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
 msgid "Emails"
 msgstr "อีเมล"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
-#: admin/partials/ppcart-admin-page-settings.php:153
-#: admin/partials/settings-page/tabs/panels.php:71
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:16
+#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/settings-page/tabs/panels.php:72
 msgid "Integrations"
 msgstr "การรวมระบบ"
 
@@ -2993,35 +2967,35 @@ msgstr "เมื่อการชำระเงินปิด"
 msgid "Before it opens, after it ends, or when stock runs out."
 msgstr "ก่อนที่มันจะเปิด, หลังจากที่มันสิ้นสุด, หรือเมื่อสินค้าหมด."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:60
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:65
 msgid "Form fields"
 msgstr "ฟิลด์ฟอร์ม"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:64
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:69
 msgid "Button and checkboxes"
 msgstr "ปุ่มและช่องทำเครื่องหมาย"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:80
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:85
 msgid "Opt-in checkbox"
 msgstr "ช่องทำเครื่องหมายยินยอม"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:81
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:86
 msgid "Ask for consent before customers join a mailing list."
 msgstr "ขอความยินยอมก่อนที่ลูกค้าจะเข้าร่วมรายชื่อจดหมาย."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:87
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
 msgid "Default emails"
 msgstr "อีเมลเริ่มต้น"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:88
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
 msgid "Turn an email off to skip it for this product only."
 msgstr "ปิดอีเมลเพื่อข้ามสำหรับผลิตภัณฑ์นี้เท่านั้น."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:97
 msgid "Custom notifications"
 msgstr "การแจ้งเตือนแบบกำหนดเอง"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:98
 msgid "Send more emails when someone buys this product."
 msgstr "ส่งอีเมลเพิ่มเติมเมื่อมีคนซื้อผลิตภัณฑ์นี้."
 
@@ -3093,7 +3067,7 @@ msgstr "เลือก"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:107
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:156
-#: admin/settings/traits/options/core-settings.php:253
+#: admin/settings/traits/options/core-settings.php:241
 msgid "-- Select --"
 msgstr "-- เลือก --"
 
@@ -3189,8 +3163,8 @@ msgid "Checkbox label"
 msgstr "ป้ายชื่อช่องทำเครื่องหมาย"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:143
-#: admin/settings/traits/options/core-settings.php:309
-#: admin/settings/traits/options/core-settings.php:367
+#: admin/settings/traits/options/core-settings.php:297
+#: admin/settings/traits/options/core-settings.php:355
 msgid "Headline"
 msgstr "หัวข้อ"
 
@@ -3340,10 +3314,10 @@ msgstr "การเปลี่ยนแปลงที่ยังไม่ไ
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:88
 #: admin/partials/settings-page/sections/email-notifications.php:121
 #: admin/partials/settings-page/sections/email-notifications.php:122
-#: admin/partials/settings-page/sections/payment-method.php:269
+#: admin/partials/settings-page/sections/payment-method.php:277
 #: admin/partials/settings-page/tabs/form-actions.php:7
 #: admin/partials/settings-page/tabs/form-actions.php:8
-#: admin/partials/settings-page/tabs/panels.php:458
+#: admin/partials/settings-page/tabs/panels.php:459
 #: admin/partials/settings-page/tabs/savebar.php:12
 msgid "Save changes"
 msgstr "บันทึกการเปลี่ยนแปลง"
@@ -3454,6 +3428,14 @@ msgstr "ส่งออกข้อมูล CSV"
 msgid "Loading&hellip;"
 msgstr "กำลังโหลด&hellip;"
 
+#: admin/partials/ppcart-admin-page-settings.php:24
+#: admin/partials/settings-page/tabs/shortcodes.php:37
+#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/welcome/shell.php:14
+#: public/templates/shopping-cart/mini-cart.php:17
+msgid "Cart"
+msgstr "ตะกร้า"
+
 #: admin/partials/ppcart-admin-page-settings.php:42
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:176
 #. translators: %s: plugin title.
@@ -3482,7 +3464,7 @@ msgid "Stripe webhook log cleared."
 msgstr "บันทึก webhook ของ Stripe ถูกล้างแล้ว"
 
 #: admin/partials/ppcart-admin-page-settings.php:146
-#: admin/settings/traits/options/shop-cart-fields.php:15
+#: admin/welcome/class-ppcart-welcome-steps.php:20
 msgid "Pages"
 msgstr "หน้า"
 
@@ -3495,30 +3477,34 @@ msgid "Payment Methods"
 msgstr "วิธีการชำระเงิน"
 
 #: admin/partials/ppcart-admin-page-settings.php:149
+msgid "Taxes"
+msgstr "ภาษี"
+
+#: admin/partials/ppcart-admin-page-settings.php:150
 msgid "Shop & Cart"
 msgstr "ร้านค้าและรถเข็น"
 
-#: admin/partials/ppcart-admin-page-settings.php:150
+#: admin/partials/ppcart-admin-page-settings.php:151
 msgid "Invoices"
 msgstr "ใบแจ้งหนี้"
 
-#: admin/partials/ppcart-admin-page-settings.php:151
+#: admin/partials/ppcart-admin-page-settings.php:152
 msgid "Downloads"
 msgstr "ดาวน์โหลด"
 
-#: admin/partials/ppcart-admin-page-settings.php:155
+#: admin/partials/ppcart-admin-page-settings.php:156
 msgid "Debug"
 msgstr "ดีบัก"
 
-#: admin/partials/ppcart-admin-page-settings.php:156
+#: admin/partials/ppcart-admin-page-settings.php:157
 msgid "Maintenance"
 msgstr "การบำรุงรักษา"
 
-#: admin/partials/ppcart-admin-page-settings.php:158
+#: admin/partials/ppcart-admin-page-settings.php:159
 msgid "Shortcodes"
 msgstr "shortcode"
 
-#: admin/partials/ppcart-admin-page-settings.php:173
+#: admin/partials/ppcart-admin-page-settings.php:174
 msgid "White Label"
 msgstr "โลโก้ส่วนตัว"
 
@@ -3531,18 +3517,20 @@ msgid "Move down"
 msgstr "เลื่อนลง"
 
 #: admin/partials/settings-page/metadata.php:9
-msgid ""
-"Turn the shopping cart on, choose its pages and set up the cart checkout "
-"form."
-msgstr "เปิดใช้รถเข็น เลือกหน้าที่ต้องการ และตั้งค่าแบบฟอร์มชำระเงินในรถเข็น"
+msgid "Turn the shopping cart on and configure checkout and post-payment behavior."
+msgstr "เปิดใช้รถเข็นช็อปปิงและกำหนดค่าการชำระเงินและการดำเนินการหลังชำระเงิน"
 
 #: admin/partials/settings-page/metadata.php:14
 msgid "Currency and pricing defaults for your store."
 msgstr "ค่าเริ่มต้นของสกุลเงินและราคาในร้านของคุณ。"
 
 #: admin/partials/settings-page/metadata.php:19
-msgid "Choose the customer account page and policy links."
-msgstr "เลือกหน้าบัญชีลูกค้าและลิงก์นโยบาย。"
+msgid ""
+"Create or select your store pages and set your policy links. Click Save "
+"changes to assign a selected page."
+msgstr ""
+"สร้างหรือเลือกหน้าร้านค้า แล้วตั้งค่าลิงก์นโยบายของคุณ "
+"คลิกบันทึกการเปลี่ยนแปลงเพื่อกำหนดหน้าที่เลือก"
 
 #: admin/partials/settings-page/metadata.php:24
 msgid "Set the company details and logo used across customer documents."
@@ -3599,7 +3587,7 @@ msgid ""
 "Copy a shortcode into a Shortcode block or a page builder. Replace example "
 "IDs with your own."
 msgstr ""
-"คัดลอก shortcode ไปวางในบล็อก Shortcode หรือเครื่องมือสร้างหน้า แทนที่ ID "
+"คัดลอก shortcode ไปยังบล็อก Shortcode หรือเครื่องมือสร้างหน้า แทนที่ ID "
 "ตัวอย่างด้วย ID ของคุณเอง"
 
 #: admin/partials/settings-page/metadata.php:89
@@ -3990,7 +3978,7 @@ msgid "Membership"
 msgstr "การเป็นสมาชิก"
 
 #: admin/partials/settings-page/metadata.php:490
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:110
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:116
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:30
 msgid "Security"
 msgstr "ความปลอดภัย"
@@ -4001,7 +3989,7 @@ msgstr "ผู้สร้าง"
 
 #: admin/partials/settings-page/metadata.php:496
 #: admin/reports/templates/admin-reports-page.php:371
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:34
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:40
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:56
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:176
 #: public/templates/functions/payment-address.php:74
@@ -4024,7 +4012,7 @@ msgid "Manage"
 msgstr "จัดการ"
 
 #: admin/partials/settings-page/metadata.php:503
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:35
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:41
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:57, fuzzy
 msgid "Stripe"
 msgstr "Stripe"
@@ -4039,7 +4027,7 @@ msgid "Accept credit cards and other payments securely via Stripe."
 msgstr "รับบัตรเครดิตและการชำระเงินอื่น ๆ อย่างปลอดภัยผ่าน Stripe."
 
 #: admin/partials/settings-page/metadata.php:511
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:36
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:42
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:58
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:173
 #: public/paypal/traits/trait-ppcart-paypal-settings.php:48
@@ -4109,7 +4097,7 @@ msgstr "ปรับแต่งการแจ้งเตือนทางอ
 
 #: admin/partials/settings-page/render-helpers.php:8
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:136
 msgid "Enabled"
 msgstr "เปิดใช้งาน"
@@ -4174,17 +4162,17 @@ msgid "Close payment method settings"
 msgstr "ปิดการตั้งค่าวิธีการชำระเงิน"
 
 #: admin/partials/settings-page/sections/payment-method.php:194
-#: admin/settings/traits/options/payment-fields.php:54
+#: admin/settings/traits/options/payment-fields.php:62
 msgid "Test"
 msgstr "ทดสอบ"
 
 #: admin/partials/settings-page/sections/payment-method.php:201
 #: admin/partials/settings-page/sections/payment-method.php:230
-#: admin/settings/traits/options/payment-fields.php:55
+#: admin/settings/traits/options/payment-fields.php:63
 msgid "Live"
 msgstr "ถ่ายทอดสด"
 
-#: admin/partials/settings-page/sections/payment-method.php:274
+#: admin/partials/settings-page/sections/payment-method.php:282
 #. translators: %s is the payment method name.
 #, php-format
 msgid "Save %s"
@@ -4198,103 +4186,103 @@ msgstr "ไม่สามารถหาการรวมที่คุณต
 msgid "Request an integration."
 msgstr "ขอการรวม"
 
-#: admin/partials/settings-page/tabs/panels.php:51
+#: admin/partials/settings-page/tabs/panels.php:52
 msgid "Payment methods"
 msgstr "วิธีการชำระเงิน"
 
-#: admin/partials/settings-page/tabs/panels.php:60
 #: admin/partials/settings-page/tabs/panels.php:61
+#: admin/partials/settings-page/tabs/panels.php:62
 msgid "Search integrations"
 msgstr "ค้นหาการรวม"
 
-#: admin/partials/settings-page/tabs/panels.php:63
+#: admin/partials/settings-page/tabs/panels.php:64
 msgid "Integration categories"
 msgstr "หมวดหมู่การรวม"
 
-#: admin/partials/settings-page/tabs/panels.php:172
+#: admin/partials/settings-page/tabs/panels.php:173
 msgid "Log file:"
 msgstr "ไฟล์บันทึก:"
 
-#: admin/partials/settings-page/tabs/panels.php:176
-#: admin/partials/settings-page/tabs/panels.php:190
+#: admin/partials/settings-page/tabs/panels.php:177
+#: admin/partials/settings-page/tabs/panels.php:191
 msgid "Size:"
 msgstr "ขนาด:"
 
-#: admin/partials/settings-page/tabs/panels.php:180
-#: admin/partials/settings-page/tabs/panels.php:194
+#: admin/partials/settings-page/tabs/panels.php:181
+#: admin/partials/settings-page/tabs/panels.php:195
 msgid "Last written:"
 msgstr "เขียนล่าสุด:"
 
-#: admin/partials/settings-page/tabs/panels.php:186
+#: admin/partials/settings-page/tabs/panels.php:187
 msgid "Stripe webhook file:"
 msgstr "ไฟล์เว็บฮุคของ Stripe:"
 
-#: admin/partials/settings-page/tabs/panels.php:202
+#: admin/partials/settings-page/tabs/panels.php:203
 msgid "Debug log"
 msgstr "บันทึกการดีบัก"
 
-#: admin/partials/settings-page/tabs/panels.php:204
-#: admin/partials/settings-page/tabs/panels.php:225
+#: admin/partials/settings-page/tabs/panels.php:205
+#: admin/partials/settings-page/tabs/panels.php:226
 msgid "View log"
 msgstr "ดูบันทึก"
 
-#: admin/partials/settings-page/tabs/panels.php:205
-#: admin/partials/settings-page/tabs/panels.php:226
+#: admin/partials/settings-page/tabs/panels.php:206
+#: admin/partials/settings-page/tabs/panels.php:227
 msgid "Download"
 msgstr "ดาวน์โหลด"
 
-#: admin/partials/settings-page/tabs/panels.php:206
-#: admin/partials/settings-page/tabs/panels.php:227
+#: admin/partials/settings-page/tabs/panels.php:207
+#: admin/partials/settings-page/tabs/panels.php:228
 msgid "Clear log"
 msgstr "ล้างบันทึก"
 
-#: admin/partials/settings-page/tabs/panels.php:212
+#: admin/partials/settings-page/tabs/panels.php:213
 msgid "Showing the latest log entries."
 msgstr "แสดงรายการบันทึกล่าสุด."
 
-#: admin/partials/settings-page/tabs/panels.php:217
+#: admin/partials/settings-page/tabs/panels.php:218
 msgid "No debug log entries yet."
 msgstr "ยังไม่มีรายการบันทึกการดีบัก."
 
-#: admin/partials/settings-page/tabs/panels.php:223
+#: admin/partials/settings-page/tabs/panels.php:224
 msgid "Stripe webhook log"
 msgstr "บันทึกเว็บฮุคของ Stripe"
 
-#: admin/partials/settings-page/tabs/panels.php:234
+#: admin/partials/settings-page/tabs/panels.php:235
 msgid "No Stripe webhook log entries yet."
 msgstr "ยังไม่มีรายการบันทึกเว็บฮุคของ Stripe."
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Configured"
 msgstr "กำหนดค่าแล้ว"
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Not configured"
 msgstr "ยังไม่ได้กำหนดค่า"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin active"
 msgstr "ปลั๊กอินทำงานอยู่"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin inactive"
 msgstr "ปลั๊กอินไม่ได้ทำงาน"
 
-#: admin/partials/settings-page/tabs/panels.php:397
+#: admin/partials/settings-page/tabs/panels.php:398
 msgid "Configure"
 msgstr "กำหนดค่า"
 
-#: admin/partials/settings-page/tabs/panels.php:422
+#: admin/partials/settings-page/tabs/panels.php:423
 msgid "Close integration settings"
 msgstr "ปิดการตั้งค่าการรวม"
 
-#: admin/partials/settings-page/tabs/panels.php:443
+#: admin/partials/settings-page/tabs/panels.php:444
 #. translators: %s is the integration name.
 #, php-format
 msgid "Learn more about %s"
 msgstr "เรียนรู้เพิ่มเติมเกี่ยวกับ %s"
 
-#: admin/partials/settings-page/tabs/panels.php:451
+#: admin/partials/settings-page/tabs/panels.php:452
 msgid "Configuration"
 msgstr "การกำหนดค่า"
 
@@ -4309,7 +4297,7 @@ msgstr "ละทิ้ง"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:11
 msgid "Embed checkout for a product. Replace 123 with the product ID."
-msgstr "ฝังหน้าชำระเงินสำหรับสินค้า แทนที่ 123 ด้วย ID ของสินค้า"
+msgstr "ฝังการชำระเงินสำหรับสินค้า แทนที่ 123 ด้วย ID สินค้า"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:16
 msgid "Product form"
@@ -4317,10 +4305,10 @@ msgstr "แบบฟอร์มสินค้า"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:18
 msgid "Display a product checkout using its configured template."
-msgstr "แสดงหน้าชำระเงินของสินค้าโดยใช้เทมเพลตที่กำหนดค่าไว้"
+msgstr "แสดงการชำระเงินสำหรับสินค้าโดยใช้เทมเพลตที่กำหนดค่าไว้"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:23
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop"
 msgstr "ร้านค้า"
 
@@ -4328,9 +4316,7 @@ msgstr "ร้านค้า"
 msgid ""
 "Put this on the Shop page. It lists the products that have Show in Shop "
 "Page turned on."
-msgstr ""
-"วาง shortcode นี้ในหน้าร้านค้า "
-"โดยจะแสดงรายการสินค้าที่เปิดใช้ตัวเลือกแสดงในหน้าร้านค้า"
+msgstr "วางรายการนี้ไว้ในหน้าร้านค้า โดยจะแสดงสินค้าที่เปิดใช้การแสดงในหน้าร้านค้า"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:30
 msgid "Mini cart"
@@ -4341,14 +4327,14 @@ msgid ""
 "Put this in the site header. It shows a cart icon with the item count and "
 "opens the cart drawer."
 msgstr ""
-"วาง shortcode นี้ในส่วนหัวของเว็บไซต์ โดยจะแสดงไอคอนรถเข็นพร้อมจำนวนสินค้า "
+"วางรายการนี้ไว้ในส่วนหัวของเว็บไซต์ โดยจะแสดงไอคอนรถเข็นพร้อมจำนวนสินค้า "
 "และเปิดแผงรถเข็น"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:39
 msgid ""
 "Put this on the Cart page. It shows the items in the cart and the order "
 "summary."
-msgstr "วาง shortcode นี้ในหน้ารถเข็น โดยจะแสดงสินค้าในรถเข็นและสรุปคำสั่งซื้อ"
+msgstr "วางรายการนี้ไว้ในหน้ารถเข็น โดยจะแสดงสินค้าในรถเข็นและสรุปคำสั่งซื้อ"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:44
 msgid "Cart checkout"
@@ -4359,12 +4345,12 @@ msgid ""
 "Put this on the Checkout page. It shows the checkout form that pays for the "
 "whole cart."
 msgstr ""
-"วาง shortcode นี้ในหน้าชำระเงิน "
+"วางส่วนนี้ไว้ในหน้าชำระเงิน "
 "โดยจะแสดงแบบฟอร์มชำระเงินสำหรับสินค้าทั้งหมดในรถเข็น"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:53
 msgid "Display the receipt for the current order on the confirmation page."
-msgstr "แสดงใบเสร็จของคำสั่งซื้อปัจจุบันในหน้ายืนยัน"
+msgstr "แสดงใบเสร็จของคำสั่งซื้อปัจจุบันในหน้าการยืนยัน"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:58
 msgid "Account"
@@ -4376,11 +4362,11 @@ msgstr "แสดงหน้าบัญชีลูกค้าแบบมา
 
 #: admin/partials/settings-page/tabs/shortcodes.php:65
 msgid "Account page builder"
-msgstr "เครื่องมือสร้างหน้าบัญชี"
+msgstr "ตัวสร้างหน้าบัญชี"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:67
 msgid "Display the account layout with navigation and its sections."
-msgstr "แสดงเค้าโครงบัญชีพร้อมเมนูนำทางและส่วนต่างๆ"
+msgstr "แสดงเลย์เอาต์บัญชีพร้อมเมนูนำทางและส่วนต่าง ๆ"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:72
 msgid "Account navigation"
@@ -4388,7 +4374,7 @@ msgstr "เมนูนำทางบัญชี"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:74
 msgid "Display tab navigation and its account sections."
-msgstr "แสดงแท็บนำทางและส่วนต่าง ๆ ของบัญชี"
+msgstr "แสดงเมนูนำทางแบบแท็บและส่วนต่าง ๆ ของบัญชี"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:79
 msgid "Account tab"
@@ -4399,7 +4385,7 @@ msgid ""
 "Display one account section. Use account-orders, account-subscriptions, "
 "account-payment-plans, account-profile, or account-downloads."
 msgstr ""
-"แสดงส่วนของบัญชีหนึ่งส่วน ใช้ account-orders, account-subscriptions, "
+"แสดงส่วนหนึ่งของบัญชี ใช้ account-orders, account-subscriptions, "
 "account-payment-plans, account-profile หรือ account-downloads"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:86
@@ -4412,11 +4398,11 @@ msgstr "แสดงส่วนคำสั่งซื้อในบัญช
 
 #: admin/partials/settings-page/tabs/shortcodes.php:93
 msgid "Account subscriptions"
-msgstr "การสมัครสมาชิกในบัญชี"
+msgstr "การสมัครใช้บริการในบัญชี"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:95
 msgid "Display the account subscriptions section."
-msgstr "แสดงส่วนการสมัครสมาชิกในบัญชี"
+msgstr "แสดงส่วนการสมัครใช้บริการในบัญชี"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:100
 msgid "Account payment plans"
@@ -4436,11 +4422,11 @@ msgstr "แสดงส่วนโปรไฟล์บัญชี"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:114
 msgid "Account login"
-msgstr "เข้าสู่ระบบบัญชี"
+msgstr "การเข้าสู่ระบบบัญชี"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:116
 msgid "Display the account login section."
-msgstr "แสดงส่วนเข้าสู่ระบบบัญชี"
+msgstr "แสดงส่วนการเข้าสู่ระบบบัญชี"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:121
 msgid "Account downloads"
@@ -4468,15 +4454,15 @@ msgstr "แสดงรายละเอียดคำสั่งซื้อ
 
 #: admin/partials/settings-page/tabs/shortcodes.php:142
 msgid "Subscription details"
-msgstr "รายละเอียดการสมัครสมาชิก"
+msgstr "รายละเอียดการสมัครใช้บริการ"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:144
 msgid "Display subscription details on the account page."
-msgstr "แสดงรายละเอียดการสมัครสมาชิกในหน้าบัญชี"
+msgstr "แสดงรายละเอียดการสมัครใช้บริการในหน้าบัญชี"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:149
 msgid "Order downloads"
-msgstr "รายการดาวน์โหลดของคำสั่งซื้อ"
+msgstr "ดาวน์โหลดคำสั่งซื้อ"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:151
 msgid "Display downloads for an order. Replace 123 with the order ID."
@@ -4484,7 +4470,7 @@ msgstr "แสดงรายการดาวน์โหลดสำหรั
 
 #: admin/partials/settings-page/tabs/shortcodes.php:156
 msgid "Checkout and receipts"
-msgstr "ชำระเงินและใบเสร็จ"
+msgstr "การชำระเงินและใบเสร็จ"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:157
 msgid "Shop and cart"
@@ -4492,7 +4478,7 @@ msgstr "ร้านค้าและรถเข็น"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:160
 msgid "Additional shortcodes"
-msgstr "ชอร์ตโค้ดเพิ่มเติม"
+msgstr "รหัสย่อเพิ่มเติม"
 
 #: admin/partials/settings-page/tabs/sidebar.php:6
 msgid "Settings sections"
@@ -4540,6 +4526,11 @@ msgstr "ผลิตภัณฑ์ทั้งหมด"
 #: admin/reports/templates/admin-reports-page.php:118
 msgid "Filters by the order or subscription's primary product"
 msgstr "กรองตามผลิตภัณฑ์หลักของคำสั่งซื้อหรือการสมัครสมาชิก"
+
+#: admin/reports/templates/admin-reports-page.php:121
+#: includes/templates/post-types-create-custom-post-type.php:12
+msgid "Products"
+msgstr "ผลิตภัณฑ์"
 
 #: admin/reports/templates/admin-reports-page.php:124
 #: admin/reports/templates/customer-report/page.php:83
@@ -4603,7 +4594,7 @@ msgstr "บวกค่าธรรมเนียมแพลตฟอร์ม
 
 #: admin/reports/templates/admin-reports-page.php:423
 msgid "Processing fees on Stripe payments"
-msgstr "ค่าธรรมเนียมการประมวลผลการชำระเงินผ่าน Stripe"
+msgstr "ค่าธรรมเนียมการประมวลผลสำหรับการชำระเงินผ่าน Stripe"
 
 #: admin/reports/templates/admin-reports-page.php:426
 #: admin/reports/templates/customer-report/page.php:111
@@ -4673,8 +4664,8 @@ msgid_plural ""
 "%s Stripe orders in this period have no fee data yet, so the fee totals are "
 "incomplete."
 msgstr[0] ""
-"คำสั่งซื้อ Stripe %s รายการในช่วงเวลานี้ยังไม่มีข้อมูลค่าธรรมเนียม "
-"ทำให้ยอดรวมค่าธรรมเนียมยังไม่ครบถ้วน"
+"คำสั่งซื้อผ่าน Stripe %s รายการในช่วงเวลานี้ยังไม่มีข้อมูลค่าธรรมเนียม "
+"จึงทำให้ยอดรวมค่าธรรมเนียมไม่ครบถ้วน"
 
 #: admin/reports/templates/admin-reports-page.php:499
 msgid "Revenue Trend"
@@ -4832,7 +4823,7 @@ msgstr "ช่วงวันที่รายงาน"
 #, php-format
 msgid "%s order not fetched yet"
 msgid_plural "%s orders not fetched yet"
-msgstr[0] "ยังไม่ได้ดึงข้อมูลคำสั่งซื้อ %s รายการ"
+msgstr[0] "ยังไม่ได้ดึงคำสั่งซื้อ %s รายการ"
 
 #: admin/reports/templates/customer-report/page.php:124
 msgid "Average Order"
@@ -5086,26 +5077,26 @@ msgstr "ไม่สามารถติดต่อ PayPal ได้"
 msgid "HTTP %d"
 msgstr "HTTP %d"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:16
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:15
 msgid "Use the Create missing pages button to create pages."
 msgstr "ใช้ปุ่มสร้างหน้าที่ขาดหายไปเพื่อสร้างหน้า"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:19
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:18
 msgid "You cannot create shop pages."
 msgstr "คุณไม่สามารถสร้างหน้าร้านค้าได้"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:23
-msgid "Shop, Cart and Checkout pages are ready."
-msgstr "หน้าร้านค้า รถเข็น และชำระเงินพร้อมใช้งานแล้ว"
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:22
+msgid "Shop, Cart, Checkout, My Account, and Confirmation pages are ready."
+msgstr "หน้า ร้านค้า ตะกร้าสินค้า ชำระเงิน บัญชีของฉัน และการยืนยัน พร้อมใช้งานแล้ว"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:44
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:43
 #. translators: %s: page title.
 #, php-format
-msgid "The page \"%s\" was empty, so its Shop & Cart block was added."
-msgstr "หน้า \"%s\" ว่างเปล่า จึงเพิ่มบล็อกร้านค้าและรถเข็นลงไปแล้ว"
+msgid "The page \"%s\" was empty, so its Cart content was added."
+msgstr "หน้า \"%s\" ว่างเปล่า จึงเพิ่มเนื้อหาตะกร้าสินค้าลงไปแล้ว"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:53
-#: admin/settings/traits/options/shop-cart-fields.php:20
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:52
+#: admin/settings/traits/options/shop-cart-fields.php:21
 msgid "Create missing pages"
 msgstr "สร้างหน้าที่ขาดหายไป"
 
@@ -5287,151 +5278,146 @@ msgstr ""
 "โทเค็นบัญชีที่เชื่อมต่อนี้ไม่สามารถจัดการ webhooks โดยอัตโนมัติได้ "
 "กรุณาสร้าง webhook ด้วยตนเองในแดชบอร์ด Stripe สำหรับโหมดที่ใช้งานอยู่."
 
-#: admin/settings/traits/options/core-settings.php:11
+#: admin/settings/traits/options/core-settings.php:9
 msgid "Currency"
 msgstr "สกุลเงิน"
 
-#: admin/settings/traits/options/core-settings.php:21
+#: admin/settings/traits/options/core-settings.php:19
 msgid "Default Country"
 msgstr "ประเทศเริ่มต้น"
 
-#: admin/settings/traits/options/core-settings.php:31
+#: admin/settings/traits/options/core-settings.php:29
 msgid "Currency Position"
 msgstr "ตำแหน่งสกุลเงิน"
 
-#: admin/settings/traits/options/core-settings.php:41
+#: admin/settings/traits/options/core-settings.php:39
 msgid "Thousand Separator"
 msgstr "ตัวคั่นพัน"
 
-#: admin/settings/traits/options/core-settings.php:52
+#: admin/settings/traits/options/core-settings.php:50
 msgid "Decimal Separator"
 msgstr "ตัวคั่นทศนิยม"
 
-#: admin/settings/traits/options/core-settings.php:63
+#: admin/settings/traits/options/core-settings.php:61
 msgid "Number of Decimals"
 msgstr "จำนวนหลักทศนิยม"
 
-#: admin/settings/traits/options/core-settings.php:69
+#: admin/settings/traits/options/core-settings.php:67
 msgid "The number of decimal points shown in prices."
 msgstr "จำนวนจุดทศนิยมที่แสดงในราคา。"
 
-#: admin/settings/traits/options/core-settings.php:74
-msgid "My Account Page"
-msgstr "หน้าโปรไฟล์ของฉัน"
-
-#: admin/settings/traits/options/core-settings.php:84
+#: admin/settings/traits/options/core-settings.php:72
 msgid "Hide free orders in My Account"
 msgstr "ซ่อนคำสั่งซื้อฟรีในหน้าโปรไฟล์ของฉัน"
 
-#: admin/settings/traits/options/core-settings.php:89
+#: admin/settings/traits/options/core-settings.php:77
 msgid "Turn on to hide free orders from the \"Orders\" tab in My Account"
 msgstr "เปิดใช้งานเพื่อซ่อนคำสั่งซื้อฟรีจากแท็บ \"คำสั่งซื้อ\" ในหน้าโปรไฟล์ของฉัน"
 
-#: admin/settings/traits/options/core-settings.php:94
+#: admin/settings/traits/options/core-settings.php:82
 msgid "When the buyer's email already has an account"
 msgstr "เมื่ออีเมลของผู้ซื้อมีบัญชีอยู่แล้ว"
 
-#: admin/settings/traits/options/core-settings.php:100
+#: admin/settings/traits/options/core-settings.php:88
 msgid "Do nothing"
-msgstr "ไม่ต้องทำอะไร"
+msgstr "ไม่ต้องดำเนินการใดๆ"
 
-#: admin/settings/traits/options/core-settings.php:101
+#: admin/settings/traits/options/core-settings.php:89
 msgid "Ask the buyer to log in or reset their password"
 msgstr "ขอให้ผู้ซื้อเข้าสู่ระบบหรือรีเซ็ตรหัสผ่าน"
 
-#: admin/settings/traits/options/core-settings.php:103
+#: admin/settings/traits/options/core-settings.php:91
 msgid ""
 "Applies to products that create or update a user account. The checkout then "
 "tells visitors whether an email is registered on this site."
 msgstr ""
 "ใช้กับสินค้าที่สร้างหรืออัปเดตบัญชีผู้ใช้ "
-"จากนั้นหน้าชำระเงินจะแจ้งให้ผู้เข้าชมทราบว่าอีเมลนั้นลงทะเบียนไว้บนเว็บไซต์น"
-"ี้หรือไม่"
+"ขั้นตอนชำระเงินจะแจ้งผู้เข้าชมว่าอีเมลได้ลงทะเบียนบนเว็บไซต์นี้แล้วหรือไม่"
 
-#: admin/settings/traits/options/core-settings.php:108
+#: admin/settings/traits/options/core-settings.php:96
 msgid "Terms and Conditions URL"
 msgstr "URL ข้อกำหนดและเงื่อนไข"
 
-#: admin/settings/traits/options/core-settings.php:118
+#: admin/settings/traits/options/core-settings.php:106
 msgid "Privacy Policy URL"
 msgstr "URL นโยบายความเป็นส่วนตัว"
 
-#: admin/settings/traits/options/core-settings.php:128
+#: admin/settings/traits/options/core-settings.php:116
 #: public/templates/functions/plan-coupon-fields.php:590
 msgid "Company Name"
 msgstr "ชื่อบริษัท"
 
-#: admin/settings/traits/options/core-settings.php:138
+#: admin/settings/traits/options/core-settings.php:126
 msgid "Company Address"
 msgstr "ที่อยู่บริษัท"
 
-#: admin/settings/traits/options/core-settings.php:148
+#: admin/settings/traits/options/core-settings.php:136
 msgid "Logo Image"
 msgstr "ภาพโลโก้"
 
-#: admin/settings/traits/options/core-settings.php:155
+#: admin/settings/traits/options/core-settings.php:143
 msgid "Remove Image"
 msgstr "ลบภาพ"
 
-#: admin/settings/traits/options/core-settings.php:156
+#: admin/settings/traits/options/core-settings.php:144
 msgid "Set Image"
 msgstr "ตั้งค่าภาพ"
 
-#: admin/settings/traits/options/core-settings.php:161
+#: admin/settings/traits/options/core-settings.php:149
 msgid "Enable product duplicate action"
 msgstr "เปิดใช้งานการทำซ้ำผลิตภัณฑ์"
 
-#: admin/settings/traits/options/core-settings.php:165
+#: admin/settings/traits/options/core-settings.php:153
 msgid "Show the Duplicate row action for products in wp-admin."
 msgstr "แสดงการทำซ้ำแถวสำหรับผลิตภัณฑ์ใน wp-admin。"
 
-#: admin/settings/traits/options/core-settings.php:172
+#: admin/settings/traits/options/core-settings.php:160
 msgid "Email reports and confirmations to"
 msgstr "ส่งรายงานและการยืนยันไปที่"
 
-#: admin/settings/traits/options/core-settings.php:175, fuzzy
+#: admin/settings/traits/options/core-settings.php:163, fuzzy
 msgid "admin@example.com, another@example.com"
 msgstr "admin@example.com, another@example.com"
 
-#: admin/settings/traits/options/core-settings.php:176
+#: admin/settings/traits/options/core-settings.php:164
 msgid "Recipients for sales reports and order confirmations. Comma-separated."
 msgstr "ผู้รับสำหรับรายงานการขายและการยืนยันคำสั่งซื้อ แยกด้วยเครื่องหมายจุลภาค。"
 
-#: admin/settings/traits/options/core-settings.php:183
+#: admin/settings/traits/options/core-settings.php:171
 msgid "Email Report Schedule"
 msgstr "กำหนดการส่งรายงานทางอีเมล"
 
-#: admin/settings/traits/options/core-settings.php:188
+#: admin/settings/traits/options/core-settings.php:176
 #: includes/schedule-event.php:46
 msgid "Daily"
 msgstr "รายวัน"
 
-#: admin/settings/traits/options/core-settings.php:189
+#: admin/settings/traits/options/core-settings.php:177
 #: includes/schedule-event.php:47
 msgid "Weekly"
 msgstr "รายสัปดาห์"
 
-#: admin/settings/traits/options/core-settings.php:190
+#: admin/settings/traits/options/core-settings.php:178
 msgid "Semi monthly"
 msgstr "สองครั้งต่อเดือน"
 
-#: admin/settings/traits/options/core-settings.php:192
+#: admin/settings/traits/options/core-settings.php:180
 msgid "How often summary reports should be emailed."
 msgstr "ความถี่ที่ควรส่งรายงานสรุปทางอีเมล。"
 
-#: admin/settings/traits/options/core-settings.php:200
+#: admin/settings/traits/options/core-settings.php:188
 msgid "\"From\" Name"
 msgstr "\"จาก\" ชื่อ"
 
-#: admin/settings/traits/options/core-settings.php:210
+#: admin/settings/traits/options/core-settings.php:198
 msgid "\"From\" Email"
 msgstr "\"จาก\" อีเมล"
 
-#: admin/settings/traits/options/core-settings.php:220
+#: admin/settings/traits/options/core-settings.php:208
 msgid "Reply-To Email"
 msgstr "อีเมลตอบกลับ"
 
-#: admin/settings/traits/options/core-settings.php:225
+#: admin/settings/traits/options/core-settings.php:213
 msgid ""
 "Optional reply address used by transactional emails and inherited by "
 "product notifications."
@@ -5439,88 +5425,88 @@ msgstr ""
 "ที่อยู่สำหรับตอบกลับที่ไม่บังคับซึ่งใช้โดยอีเมลเชิงธุรกรรมและสืบทอดโดยการแจ้"
 "งเตือนผลิตภัณฑ์."
 
-#: admin/settings/traits/options/core-settings.php:231
+#: admin/settings/traits/options/core-settings.php:219
 msgid "Footer text"
 msgstr "ข้อความส่วนท้าย"
 
-#: admin/settings/traits/options/core-settings.php:243
+#: admin/settings/traits/options/core-settings.php:231
 msgid "Test email"
 msgstr "ทดสอบอีเมล"
 
-#: admin/settings/traits/options/core-settings.php:254
+#: admin/settings/traits/options/core-settings.php:242
 msgid "Order Received"
 msgstr "รับคำสั่งซื้อแล้ว"
 
-#: admin/settings/traits/options/core-settings.php:255
+#: admin/settings/traits/options/core-settings.php:243
 msgid "New User Welcome"
 msgstr "ยินดีต้อนรับผู้ใช้ใหม่"
 
-#: admin/settings/traits/options/core-settings.php:256
+#: admin/settings/traits/options/core-settings.php:244
 msgid "Purchase Confirmation"
 msgstr "ยืนยันการซื้อ"
 
-#: admin/settings/traits/options/core-settings.php:257
+#: admin/settings/traits/options/core-settings.php:245
 msgid "Order Refunded"
 msgstr "คำสั่งซื้อคืนเงิน"
 
-#: admin/settings/traits/options/core-settings.php:258
+#: admin/settings/traits/options/core-settings.php:246
 msgid "Trial Ending Reminder"
 msgstr "เตือนความจำการสิ้นสุดการทดลอง"
 
-#: admin/settings/traits/options/core-settings.php:259
+#: admin/settings/traits/options/core-settings.php:247
 msgid "Upcoming Renewal Reminder"
 msgstr "เตือนความจำการต่ออายุที่กำลังจะมาถึง"
 
-#: admin/settings/traits/options/core-settings.php:260
+#: admin/settings/traits/options/core-settings.php:248
 msgid "Subscription Renewal Confirmation"
 msgstr "ยืนยันการต่ออายุการสมัครสมาชิก"
 
-#: admin/settings/traits/options/core-settings.php:261
+#: admin/settings/traits/options/core-settings.php:249
 msgid "Failed Renewal Payment"
 msgstr "ชำระเงินต่ออายุไม่สำเร็จ"
 
-#: admin/settings/traits/options/core-settings.php:262
+#: admin/settings/traits/options/core-settings.php:250
 msgid "Subscription Canceled Confirmation"
 msgstr "ยืนยันการยกเลิกการสมัครสมาชิก"
 
-#: admin/settings/traits/options/core-settings.php:263
+#: admin/settings/traits/options/core-settings.php:251
 msgid "Subscription Paused Confirmation"
 msgstr "ยืนยันการหยุดชั่วคราวการสมัครสมาชิก"
 
-#: admin/settings/traits/options/core-settings.php:265
+#: admin/settings/traits/options/core-settings.php:253
 msgid "Preview Email"
 msgstr "ดูตัวอย่างอีเมล"
 
-#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:254
 msgid "Send Test"
 msgstr "ส่งการทดสอบ"
 
-#: admin/settings/traits/options/core-settings.php:268
+#: admin/settings/traits/options/core-settings.php:256
 msgid "Preview and test emails use sample order data for personalization tags."
 msgstr ""
 "การดูตัวอย่างและทดสอบอีเมลจะใช้ข้อมูลคำสั่งซื้อแบบตัวอย่างสำหรับแท็กการปรับแ"
 "ต่ง."
 
-#: admin/settings/traits/options/core-settings.php:299
-#: admin/settings/traits/options/core-settings.php:357
-#: admin/settings/traits/options/core-settings.php:424
-#: admin/settings/traits/options/core-settings.php:467
-#: admin/settings/traits/options/core-settings.php:510
-#: admin/settings/traits/options/core-settings.php:553
-#: admin/settings/traits/options/core-settings.php:596
+#: admin/settings/traits/options/core-settings.php:287
+#: admin/settings/traits/options/core-settings.php:345
+#: admin/settings/traits/options/core-settings.php:412
+#: admin/settings/traits/options/core-settings.php:455
+#: admin/settings/traits/options/core-settings.php:498
+#: admin/settings/traits/options/core-settings.php:541
+#: admin/settings/traits/options/core-settings.php:584
 msgid "Send to admin?"
 msgstr "ส่งไปยังผู้ดูแลระบบ?"
 
-#: admin/settings/traits/options/core-settings.php:320
-#: admin/settings/traits/options/core-settings.php:378
+#: admin/settings/traits/options/core-settings.php:308
+#: admin/settings/traits/options/core-settings.php:366
 msgid "Body Text"
 msgstr "ข้อความในเนื้อหา"
 
-#: admin/settings/traits/options/core-settings.php:404
+#: admin/settings/traits/options/core-settings.php:392
 msgid "Use WordPress Default Notification"
 msgstr "ใช้การแจ้งเตือนเริ่มต้นของ WordPress"
 
-#: admin/settings/traits/options/core-settings.php:408
+#: admin/settings/traits/options/core-settings.php:396
 msgid ""
 "If enabled, WordPress default new user notification will be used instead of "
 "custom email template."
@@ -5528,21 +5514,21 @@ msgstr ""
 "หากเปิดใช้งาน การแจ้งเตือนผู้ใช้ใหม่เริ่มต้นของ WordPress "
 "จะถูกใช้แทนแม่แบบอีเมลแบบกำหนดเอง."
 
-#: admin/settings/traits/options/core-settings.php:434
-#: admin/settings/traits/options/core-settings.php:477
-#: admin/settings/traits/options/core-settings.php:520
-#: admin/settings/traits/options/core-settings.php:563
+#: admin/settings/traits/options/core-settings.php:422
+#: admin/settings/traits/options/core-settings.php:465
+#: admin/settings/traits/options/core-settings.php:508
+#: admin/settings/traits/options/core-settings.php:551
 msgid "Body"
 msgstr "เนื้อหา"
 
-#: admin/settings/traits/options/core-settings.php:447
-#: admin/settings/traits/options/core-settings.php:490
-#: admin/settings/traits/options/core-settings.php:533
-#: admin/settings/traits/options/core-settings.php:576
+#: admin/settings/traits/options/core-settings.php:435
+#: admin/settings/traits/options/core-settings.php:478
+#: admin/settings/traits/options/core-settings.php:521
+#: admin/settings/traits/options/core-settings.php:564
 msgid "Enable/Disable"
 msgstr "เปิดใช้งาน/ปิดใช้งาน"
 
-#: admin/settings/traits/options/core-settings.php:606
+#: admin/settings/traits/options/core-settings.php:594
 msgid "Subscription Canceled"
 msgstr "การสมัครใช้งานถูกยกเลิก"
 
@@ -5595,11 +5581,32 @@ msgstr "รูปแบบใบแจ้งหนี้"
 msgid "Current Invoice Number"
 msgstr "หมายเลขใบแจ้งหนี้ปัจจุบัน"
 
-#: admin/settings/traits/options/payment-fields.php:43, fuzzy
+#: admin/settings/traits/options/payment-fields.php:22
+msgid ""
+"Create the Client ID and Secret in the PayPal Developer Dashboard, under "
+"your app. Cart uses them for on-page checkout, refunds and subscription "
+"changes."
+msgstr ""
+"สร้าง Client ID และ Secret ใน PayPal Developer Dashboard ภายใต้แอปของคุณ "
+"Cart ใช้ข้อมูลเหล่านี้สำหรับการชำระเงินบนหน้าเว็บ การคืนเงิน "
+"และการเปลี่ยนแปลงการสมัครใช้บริการ"
+
+#: admin/settings/traits/options/payment-fields.php:23
+msgid ""
+"Optional. With this token, the confirmation page verifies the payment at "
+"once. Without it, PayPal confirms the payment in the background. Find the "
+"token in PayPal under Account Settings, Website payments, Website "
+"preferences."
+msgstr ""
+"ไม่บังคับ ใช้โทเค็นนี้เพื่อให้หน้ายืนยันตรวจสอบการชำระเงินได้ทันที "
+"หากไม่มีโทเค็นนี้ PayPal จะยืนยันการชำระเงินในเบื้องหลัง ดูโทเค็นได้ใน "
+"PayPal ที่การตั้งค่าบัญชี การชำระเงินบนเว็บไซต์ และการตั้งค่าเว็บไซต์"
+
+#: admin/settings/traits/options/payment-fields.php:51, fuzzy
 msgid "API"
 msgstr "API"
 
-#: admin/settings/traits/options/payment-fields.php:47
+#: admin/settings/traits/options/payment-fields.php:55
 msgid ""
 "GOING LIVE? Click the \"Update\" button on any subscription products "
 "created on the Test API after switching this setting to Live!"
@@ -5607,64 +5614,64 @@ msgstr ""
 "กำลังไปสด? คลิกที่ปุ่ม \"อัปเดต\" บนผลิตภัณฑ์การสมัครสมาชิกใด ๆ "
 "ที่สร้างขึ้นใน API ทดสอบหลังจากเปลี่ยนการตั้งค่านี้เป็นสด!"
 
-#: admin/settings/traits/options/payment-fields.php:49
+#: admin/settings/traits/options/payment-fields.php:57
 msgid "More Information"
 msgstr "ข้อมูลเพิ่มเติม"
 
-#: admin/settings/traits/options/payment-fields.php:62
+#: admin/settings/traits/options/payment-fields.php:70
 msgid "Connection Status"
 msgstr "สถานะการเชื่อมต่อ"
 
-#: admin/settings/traits/options/payment-fields.php:71
-#: admin/settings/traits/options/payment-fields.php:182
+#: admin/settings/traits/options/payment-fields.php:79
+#: admin/settings/traits/options/payment-fields.php:190
 msgid "Checkout experience"
 msgstr "ประสบการณ์การชำระเงิน"
 
-#: admin/settings/traits/options/payment-fields.php:80
+#: admin/settings/traits/options/payment-fields.php:88
 msgid "Express Payment"
 msgstr "การชำระเงินด่วน"
 
-#: admin/settings/traits/options/payment-fields.php:90
+#: admin/settings/traits/options/payment-fields.php:98
 msgid "Customer Portal"
 msgstr "พอร์ทัลลูกค้า"
 
-#: admin/settings/traits/options/payment-fields.php:101
+#: admin/settings/traits/options/payment-fields.php:109
 msgid "Hosted Checkout"
 msgstr "การชำระเงินที่โฮสต์"
 
-#: admin/settings/traits/options/payment-fields.php:111
+#: admin/settings/traits/options/payment-fields.php:119
 msgid "Payment Element"
 msgstr "องค์ประกอบการชำระเงิน"
 
-#: admin/settings/traits/options/payment-fields.php:121
+#: admin/settings/traits/options/payment-fields.php:129
 msgid "Statement Descriptor"
 msgstr "คำอธิบายรายการ"
 
-#: admin/settings/traits/options/payment-fields.php:125
+#: admin/settings/traits/options/payment-fields.php:133
 msgid "Required. 22 character maximum, no special characters"
 msgstr "จำเป็นต้องกรอก สูงสุด 22 ตัวอักษร ไม่มีอักขระพิเศษ"
 
-#: admin/settings/traits/options/payment-fields.php:132
+#: admin/settings/traits/options/payment-fields.php:140
 msgid "Update subscription payment status in webhook only"
 msgstr "อัปเดตสถานะการชำระเงินการสมัครสมาชิกใน webhook เท่านั้น"
 
-#: admin/settings/traits/options/payment-fields.php:155
+#: admin/settings/traits/options/payment-fields.php:163
 msgid "Enable Sandbox"
 msgstr "เปิดใช้งาน Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:160
+#: admin/settings/traits/options/payment-fields.php:168
 msgid "Yes"
 msgstr "ใช่"
 
-#: admin/settings/traits/options/payment-fields.php:161
+#: admin/settings/traits/options/payment-fields.php:169
 msgid "No"
 msgstr "ไม่"
 
-#: admin/settings/traits/options/payment-fields.php:168
+#: admin/settings/traits/options/payment-fields.php:176
 msgid "Verify SSL certificates"
 msgstr "ตรวจสอบใบรับรอง SSL"
 
-#: admin/settings/traits/options/payment-fields.php:172
+#: admin/settings/traits/options/payment-fields.php:180
 msgid ""
 "Verifies PayPal TLS certificates and hostname matches for server-side "
 "PayPal API requests."
@@ -5672,141 +5679,160 @@ msgstr ""
 "ตรวจสอบใบรับรอง PayPal TLS และชื่อโฮสต์ที่ตรงกันสำหรับคำขอ PayPal API "
 "ฝั่งเซิร์ฟเวอร์"
 
-#: admin/settings/traits/options/payment-fields.php:187
+#: admin/settings/traits/options/payment-fields.php:195
 msgid "Redirect to PayPal"
 msgstr "เปลี่ยนเส้นทางไปยัง PayPal"
 
-#: admin/settings/traits/options/payment-fields.php:188
+#: admin/settings/traits/options/payment-fields.php:196
 msgid "On this page (PayPal popup)"
 msgstr "ในหน้านี้ (หน้าต่างป๊อปอัพ PayPal)"
 
-#: admin/settings/traits/options/payment-fields.php:190
-msgid ""
-"On-page checkout needs the PayPal Email, Client ID and Secret of the "
-"selected mode. Without the Client ID and Secret the checkout redirects to "
-"PayPal."
-msgstr ""
-"การชำระเงินบนหน้าเว็บต้องการอีเมล PayPal, Client ID และ Secret "
-"ของโหมดที่เลือก หากไม่มี Client ID และ Secret "
-"การชำระเงินจะเปลี่ยนเส้นทางไปยัง PayPal"
+#: admin/settings/traits/options/payment-fields.php:201
+msgid "The buyer pays on PayPal, then comes back to your site."
+msgstr "ผู้ซื้อชำระเงินบน PayPal แล้วกลับมาที่เว็บไซต์ของคุณ"
 
-#: admin/settings/traits/options/payment-fields.php:197
+#: admin/settings/traits/options/payment-fields.php:202
+msgid "The buyer pays in a PayPal popup and stays on your site."
+msgstr "ผู้ซื้อชำระเงินในหน้าต่างป๊อปอัปของ PayPal และยังอยู่บนเว็บไซต์ของคุณ"
+
+#: admin/settings/traits/options/payment-fields.php:210
 msgid "PayPal Email"
 msgstr "อีเมล PayPal"
 
-#: admin/settings/traits/options/payment-fields.php:207
+#: admin/settings/traits/options/payment-fields.php:220
 msgid "Client ID"
 msgstr "รหัสลูกค้า"
 
-#: admin/settings/traits/options/payment-fields.php:217
+#: admin/settings/traits/options/payment-fields.php:230
 msgid "Secret"
 msgstr "ความลับ"
 
-#: admin/settings/traits/options/payment-fields.php:227, fuzzy
+#: admin/settings/traits/options/payment-fields.php:240, fuzzy
 msgid "PDT Token"
 msgstr "PDT Token"
 
-#: admin/settings/traits/options/payment-fields.php:237
+#: admin/settings/traits/options/payment-fields.php:250
 msgid "Sandbox Email"
 msgstr "อีเมล Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:247
+#: admin/settings/traits/options/payment-fields.php:260
 msgid "Sandbox Client ID"
 msgstr "รหัสลูกค้า Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:257
+#: admin/settings/traits/options/payment-fields.php:270
 msgid "Sandbox Secret"
 msgstr "ความลับ Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:267, fuzzy
+#: admin/settings/traits/options/payment-fields.php:280, fuzzy
 msgid "Sandbox PDT Token"
 msgstr "Sandbox PDT Token"
 
-#: admin/settings/traits/options/shop-cart-fields.php:11
+#: admin/settings/traits/options/shop-cart-fields.php:9
 msgid "Enable shopping cart"
-msgstr "เปิดใช้งานตะกร้าสินค้า"
+msgstr "เปิดใช้ตะกร้าสินค้า"
 
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:13
+msgid "Cart pages"
+msgstr "หน้าตะกร้าสินค้า"
+
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop page"
 msgstr "หน้าร้านค้า"
 
-#: admin/settings/traits/options/shop-cart-fields.php:18
+#: admin/settings/traits/options/shop-cart-fields.php:17
 msgid "Cart page"
 msgstr "หน้าตะกร้าสินค้า"
 
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 msgid "Checkout page"
 msgstr "หน้าชำระเงิน"
 
-#: admin/settings/traits/options/shop-cart-fields.php:24
-#: includes/shopping-cart/functions-shopping-cart.php:156
-#: public/templates/shopping-cart/shop-card.php:53
-msgid "Add to cart"
-msgstr "เพิ่มลงในตะกร้า"
+#: admin/settings/traits/options/shop-cart-fields.php:19
+msgid "My Account Page"
+msgstr "หน้าโปรไฟล์ของฉัน"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
-msgid "After add to cart"
-msgstr "หลังจากเพิ่มลงในตะกร้า"
+#: admin/settings/traits/options/shop-cart-fields.php:19
+#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
+msgid "My Account"
+msgstr "บัญชีของฉัน"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
-msgid "Open the mini cart"
-msgstr "เปิดตะกร้าสินค้าแบบย่อ"
-
-#: admin/settings/traits/options/shop-cart-fields.php:26
-msgid "Go to the Cart page"
-msgstr "ไปที่หน้าตะกร้าสินค้า"
-
-#: admin/settings/traits/options/shop-cart-fields.php:26
-msgid "Go to checkout"
-msgstr "ไปที่หน้าชำระเงิน"
-
-#: admin/settings/traits/options/shop-cart-fields.php:32
-msgid "Show phone field"
-msgstr "แสดงช่องหมายเลขโทรศัพท์"
-
-#: admin/settings/traits/options/shop-cart-fields.php:33
-msgid "Show address fields"
-msgstr "แสดงช่องที่อยู่"
-
-#: admin/settings/traits/options/shop-cart-fields.php:34
-msgid "Terms checkbox"
-msgstr "ช่องทำเครื่องหมายยอมรับข้อกำหนด"
-
-#: admin/settings/traits/options/shop-cart-fields.php:35
-msgid "Terms URL"
-msgstr "URL ข้อกำหนด"
-
-#: admin/settings/traits/options/shop-cart-fields.php:36
-msgid "Pay button text"
-msgstr "ข้อความบนปุ่มชำระเงิน"
-
-#: admin/settings/traits/options/shop-cart-fields.php:36
-msgid "Pay {total}"
-msgstr "ชำระ {total}"
-
-#: admin/settings/traits/options/shop-cart-fields.php:40
-msgid "After payment"
-msgstr "หลังชำระเงิน"
-
-#: admin/settings/traits/options/shop-cart-fields.php:42
-msgid "Show a message"
-msgstr "แสดงข้อความ"
-
-#: admin/settings/traits/options/shop-cart-fields.php:42
-msgid "Show a page"
-msgstr "แสดงหน้า"
-
-#: admin/settings/traits/options/shop-cart-fields.php:42
-msgid "Redirect to a URL"
-msgstr "เปลี่ยนเส้นทางไปยัง URL"
-
-#: admin/settings/traits/options/shop-cart-fields.php:43
+#: admin/settings/traits/options/shop-cart-fields.php:20
 msgid "Confirmation page"
 msgstr "หน้ายืนยัน"
 
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Used when Confirmation is set to Show a page in Shop & Cart."
+msgstr "ใช้เมื่อกำหนดให้การยืนยันแสดงหน้าในร้านค้าและตะกร้าสินค้า"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Order Confirmation"
+msgstr "การยืนยันคำสั่งซื้อ"
+
+#: admin/settings/traits/options/shop-cart-fields.php:25
+#: includes/shopping-cart/functions-shopping-cart.php:156
+#: public/templates/shopping-cart/shop-card.php:53
+msgid "Add to cart"
+msgstr "เพิ่มลงในตะกร้าสินค้า"
+
+#: admin/settings/traits/options/shop-cart-fields.php:27
+msgid "After add to cart"
+msgstr "หลังเพิ่มลงในตะกร้าสินค้า"
+
+#: admin/settings/traits/options/shop-cart-fields.php:27
+msgid "Open the mini cart"
+msgstr "เปิดตะกร้าสินค้าขนาดเล็ก"
+
+#: admin/settings/traits/options/shop-cart-fields.php:27
+msgid "Go to the Cart page"
+msgstr "ไปที่หน้าตะกร้าสินค้า"
+
+#: admin/settings/traits/options/shop-cart-fields.php:27
+msgid "Go to checkout"
+msgstr "ไปที่หน้าชำระเงิน"
+
+#: admin/settings/traits/options/shop-cart-fields.php:33
+msgid "Show phone field"
+msgstr "แสดงช่องหมายเลขโทรศัพท์"
+
+#: admin/settings/traits/options/shop-cart-fields.php:34
+msgid "Show address fields"
+msgstr "แสดงช่องที่อยู่"
+
+#: admin/settings/traits/options/shop-cart-fields.php:35
+msgid "Terms checkbox"
+msgstr "ช่องทำเครื่องหมายข้อกำหนดและเงื่อนไข"
+
+#: admin/settings/traits/options/shop-cart-fields.php:36
+msgid "Terms URL"
+msgstr "URL ข้อกำหนดและเงื่อนไข"
+
+#: admin/settings/traits/options/shop-cart-fields.php:37
+msgid "Pay button text"
+msgstr "ข้อความบนปุ่มชำระเงิน"
+
+#: admin/settings/traits/options/shop-cart-fields.php:37
+msgid "Pay {total}"
+msgstr "ชำระเงิน {total}"
+
+#: admin/settings/traits/options/shop-cart-fields.php:41
+msgid "After payment"
+msgstr "หลังชำระเงิน"
+
+#: admin/settings/traits/options/shop-cart-fields.php:43
+msgid "Show a message"
+msgstr "แสดงข้อความ"
+
+#: admin/settings/traits/options/shop-cart-fields.php:43
+msgid "Show a page"
+msgstr "แสดงหน้า"
+
+#: admin/settings/traits/options/shop-cart-fields.php:43
+msgid "Redirect to a URL"
+msgstr "เปลี่ยนเส้นทางไปยัง URL"
+
 #: admin/settings/traits/options/shop-cart-fields.php:44
 msgid "Confirmation URL"
-msgstr "URL หน้ายืนยัน"
+msgstr "URL ยืนยัน"
 
 #: admin/settings/traits/options/shop-cart-fields.php:45
 msgid "Confirmation message"
@@ -5814,7 +5840,7 @@ msgstr "ข้อความยืนยัน"
 
 #: admin/settings/traits/options/shop-cart-fields.php:45
 msgid "Thank you. Check your email for your receipt."
-msgstr "ขอบคุณ ตรวจสอบใบเสร็จในอีเมลของคุณ"
+msgstr "ขอบคุณ ตรวจสอบอีเมลของคุณเพื่อดูใบเสร็จ"
 
 #: admin/settings/traits/options/shop-cart-fields.php:49
 msgid "Storage"
@@ -5822,7 +5848,7 @@ msgstr "พื้นที่จัดเก็บ"
 
 #: admin/settings/traits/options/shop-cart-fields.php:51
 msgid "Keep carts for (days)"
-msgstr "เก็บตะกร้าสินค้าไว้เป็นเวลา (วัน)"
+msgstr "เก็บตะกร้าสินค้าไว้ (วัน)"
 
 #: admin/settings/traits/options/tax-fields.php:10
 msgid "Enable Tax"
@@ -6167,7 +6193,9 @@ msgid "Tags"
 msgstr "แท็ก"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:289
+#: admin/welcome/shell.php:55
 #. translators: %s: plugin title.
+#. translators: %s: plugin name.
 #, php-format
 msgid "Welcome to %s"
 msgstr "ยินดีต้อนรับสู่ %s"
@@ -6186,23 +6214,23 @@ msgstr ""
 msgid "Get Started!"
 msgstr "เริ่มต้น!"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:65
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:71
 msgid "Tax Options"
 msgstr "ตัวเลือกภาษี"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:85
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:91
 msgid "Invoice Options"
 msgstr "ตัวเลือกใบแจ้งหนี้"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:117
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:123
 msgid "Import Stripe subscriptions"
 msgstr "นำเข้าการสมัครใช้บริการ Stripe"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:124
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:130
 msgid "Import a Stripe payment"
 msgstr "นำเข้าการชำระเงิน Stripe"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:131
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:137
 msgid "Stripe fees"
 msgstr "ค่าธรรมเนียม Stripe"
 
@@ -6308,6 +6336,43 @@ msgstr "การเปิดใช้งาน Square Addon ล gesล้มเ
 msgid "Square Addon deactivation failed."
 msgstr "การปิดการใช้งาน Square Addon ล gesล้มเหลว."
 
+#: admin/templates/extensions-list.php:14
+msgid ""
+"Run referral, influencer, and affiliate programs effortlessly. Recruit "
+"partners, customize commission plans, and automate payouts. The trusted "
+"plugin to expand reach, boost sales, grow your brand, and maximize ROI."
+msgstr ""
+"ดำเนินโปรแกรมแนะนำ อินฟลูเอนเซอร์ และพันธมิตรได้อย่างง่ายดาย "
+"รับสมัครพาร์ทเนอร์ ปรับแต่งแผนค่าคอมมิชชัน และจ่ายเงินโดยอัตโนมัติ "
+"ปลั๊กอินที่ได้รับความไว้วางใจเพื่อขยายการเข้าถึง เพิ่มยอดขาย เติบโตแบรนด์ "
+"และเพิ่ม ROI ให้สูงสุด"
+
+#: admin/templates/extensions-list.php:23
+msgid ""
+"Offer global and local payment methods and get onboarded in minutes, with "
+"support in your language."
+msgstr ""
+"เสนอวิธีชำระเงินทั้งระดับโลกและท้องถิ่น พร้อมเริ่มต้นใช้งานได้ในไม่กี่นาที "
+"และรับการสนับสนุนเป็นภาษาของคุณ"
+
+#: admin/templates/extensions-list.php:32
+msgid ""
+"Accept payments in your PublishPress Cart store with Razorpay. Integration "
+"and online onboarding included."
+msgstr ""
+"รับชำระเงินในร้าน PublishPress Cart ของคุณด้วย Razorpay "
+"พร้อมการผสานการทำงานและการเริ่มต้นใช้งานออนไลน์"
+
+#: admin/templates/extensions-list.php:41
+msgid ""
+"Accepting payments is easy with Square. Clear rates, fast deposits (1-2 "
+"business days). Sell online and in person, and sync all payments, items and "
+"inventory."
+msgstr ""
+"รับชำระเงินได้ง่ายด้วย Square อัตราค่าบริการชัดเจน รับเงินรวดเร็ว (1-2 "
+"วันทำการ) ขายได้ทั้งออนไลน์และหน้าร้าน พร้อมซิงค์การชำระเงิน สินค้า "
+"และสินค้าคงคลังทั้งหมด"
+
 #: admin/templates/order-admin-save-post-ppcart-order.php:111
 #. translators: %1$s is replaced with "string"
 #, php-format
@@ -6393,7 +6458,9 @@ msgid "Encryption updated"
 msgstr "การเข้ารหัสอัปเดตแล้ว"
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:73
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:203
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:189
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:223
 msgid "Continue"
 msgstr "ดำเนินการต่อ"
 
@@ -6592,14 +6659,13 @@ msgstr "ข้อผิดพลาดในการซิงค์แท็ก
 #: public/controllers/checkout/traits/templates/checkout-validation-check-purchase-limit.php:16
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:14
 #: public/controllers/order/traits/templates/order-cart-ppcart-update-cart-amount.php:13
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:34
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:109
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:32
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:111
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:35
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:43
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:48
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:64
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:11
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:36
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:59
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:73
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:22
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:19
 #: public/controllers/payment/traits/trait-ppcart-public-payment-intent.php:30
@@ -6975,6 +7041,162 @@ msgstr "ผลิตภัณฑ์ถูกซ้ำแล้ว รหัส�
 msgid "Address Line 2"
 msgstr "ที่อยู่บรรทัดที่ 2"
 
+#: admin/welcome/class-ppcart-welcome-pages.php:10
+msgid "Customers browse your products."
+msgstr "ลูกค้าเลือกดูสินค้าของคุณ"
+
+#: admin/welcome/class-ppcart-welcome-pages.php:11
+msgid "Customers review what they selected."
+msgstr "ลูกค้าตรวจสอบรายการที่เลือก"
+
+#: admin/welcome/class-ppcart-welcome-pages.php:12
+msgid "Customers enter their details and pay."
+msgstr "ลูกค้ากรอกรายละเอียดและชำระเงิน"
+
+#: admin/welcome/class-ppcart-welcome-pages.php:13
+msgid "Customers find their orders and downloads."
+msgstr "ลูกค้าค้นหาคำสั่งซื้อและดาวน์โหลด"
+
+#: admin/welcome/class-ppcart-welcome-pages.php:14
+msgid "Customers see this page after they pay."
+msgstr "ลูกค้าจะเห็นหน้านี้หลังจากชำระเงิน"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:12
+#: admin/welcome/store.php:12
+msgid "Store name"
+msgstr "ชื่อร้านค้า"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:17
+msgid "Save and continue"
+msgstr "บันทึกและดำเนินการต่อ"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+msgid "Create pages"
+msgstr "สร้างหน้า"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:28
+msgid "Finish"
+msgstr "เสร็จสิ้น"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:41
+msgid "Enter a store name to continue."
+msgstr "ป้อนชื่อร้านค้าเพื่อดำเนินการต่อ"
+
+#: admin/welcome/finish.php:7
+msgid "Set up payments"
+msgstr "ตั้งค่าการชำระเงิน"
+
+#: admin/welcome/finish.php:7
+msgid "Choose how customers pay at checkout."
+msgstr "เลือกวิธีการชำระเงินของลูกค้าในขั้นตอนการชำระเงิน"
+
+#: admin/welcome/finish.php:8
+msgid "Getting started guide"
+msgstr "คู่มือเริ่มต้น"
+
+#: admin/welcome/finish.php:8
+msgid "Learn how to publish and share a checkout page."
+msgstr "เรียนรู้วิธีการเผยแพร่และแชร์หน้าชำระเงิน"
+
+#: admin/welcome/finish.php:9
+msgid "Dashboard"
+msgstr "dashboard"
+
+#: admin/welcome/finish.php:9
+msgid "See your orders and sales."
+msgstr "ดูคำสั่งซื้อและยอดขายของคุณ"
+
+#: admin/welcome/finish.php:12
+msgid "Your store is ready."
+msgstr "ร้านค้าของคุณพร้อมแล้ว"
+
+#: admin/welcome/finish.php:13
+msgid ""
+"Add a product and set its price. Then share its checkout page with your "
+"customers."
+msgstr "เพิ่มสินค้าและกำหนดราคา จากนั้นแชร์หน้าชำระเงินของสินค้านั้นให้ลูกค้าของคุณ"
+
+#: admin/welcome/finish.php:14
+msgid "Create your first product"
+msgstr "สร้างผลิตภัณฑ์แรกของคุณ"
+
+#: admin/welcome/finish.php:15
+msgid "Next steps"
+msgstr "ขั้นตอนถัดไป"
+
+#: admin/welcome/pages.php:6
+msgid "Create your store pages."
+msgstr "สร้างหน้าร้านค้าของคุณ"
+
+#: admin/welcome/pages.php:7
+msgid ""
+"Customers need these pages. We keep the pages you have and create the "
+"missing ones."
+msgstr ""
+"ลูกค้าจำเป็นต้องใช้หน้าเหล่านี้ "
+"เราจะเก็บหน้าที่คุณมีไว้และสร้างหน้าที่ยังขาดให้"
+
+#: admin/welcome/pages.php:15
+msgid "Ready"
+msgstr "พร้อมแล้ว"
+
+#: admin/welcome/pages.php:17
+msgid "Will be created"
+msgstr "จะสร้าง"
+
+#: admin/welcome/pages.php:22
+msgid "View page"
+msgstr "ดูหน้า"
+
+#: admin/welcome/shell.php:25
+msgid "Get Support"
+msgstr "รับความช่วยเหลือ"
+
+#: admin/welcome/shell.php:29
+msgid "Setup steps"
+msgstr "ขั้นตอนการตั้งค่า"
+
+#: admin/welcome/shell.php:38
+msgid "(completed)"
+msgstr "(เสร็จแล้ว)"
+
+#: admin/welcome/shell.php:44
+msgid "Exit setup"
+msgstr "ออกจากการตั้งค่า"
+
+#: admin/welcome/shell.php:58
+#. translators: 1: current step number, 2: number of steps.
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "ขั้นตอนที่ %1$d จาก %2$d"
+
+#: admin/welcome/shell.php:69
+#: public/templates/my-account/order-detail.php:13
+#: public/templates/my-account/slm-plan-detail.php:9
+#: public/templates/my-account/subscription-detail.php:9
+msgid "Back"
+msgstr "กลับ"
+
+#: admin/welcome/shell.php:72
+msgid "Skip this step"
+msgstr "ข้ามขั้นตอนนี้"
+
+#: admin/welcome/store.php:10
+msgid "Let’s set up your store."
+msgstr "มาตั้งค่าร้านค้าของคุณกัน"
+
+#: admin/welcome/store.php:11
+msgid ""
+"A few short steps and you are ready for your first customer. Start with "
+"your store name."
+msgstr ""
+"อีกเพียงไม่กี่ขั้นตอนสั้น ๆ ร้านค้าของคุณก็พร้อมต้อนรับลูกค้ารายแรก "
+"เริ่มจากตั้งชื่อร้านค้าของคุณ"
+
+#: admin/welcome/store.php:14
+msgid "Shown on invoices and emails. You can change it later in Settings."
+msgstr "แสดงบนใบแจ้งหนี้และอีเมล คุณเปลี่ยนได้ในภายหลังในการตั้งค่า"
+
 #: includes/schedule-event.php:28
 #: includes/scheduled-reports/report-email-template.php:25
 #. translators: %s: plugin title.
@@ -7325,11 +7547,11 @@ msgstr "การเข้ารหัสต้องการ AUTH_KEY หร�
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:35
 msgid "This product cannot be added to the cart."
-msgstr "ไม่สามารถเพิ่มสินค้านี้ลงในตะกร้าได้"
+msgstr "ไม่สามารถเพิ่มสินค้านี้ลงในรถเข็นได้"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:39
 msgid "This plan cannot be added to the cart."
-msgstr "ไม่สามารถเพิ่มแผนนี้ลงในตะกร้าได้"
+msgstr "ไม่สามารถเพิ่มแพ็กเกจนี้ลงในรถเข็นได้"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:87
 #. translators: %s: lowest plan price.
@@ -7358,45 +7580,45 @@ msgstr "ตะกร้าของคุณว่างเปล่า."
 #: includes/shopping-cart/class-ppcart-shopping-cart-priced.php:112
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:92
 msgid "Your cart changed. Review it, then try again."
-msgstr "ตะกร้าสินค้าของคุณมีการเปลี่ยนแปลง โปรดตรวจสอบ แล้วลองอีกครั้ง"
+msgstr "รถเข็นของคุณมีการเปลี่ยนแปลง ตรวจสอบรถเข็นแล้วลองอีกครั้ง"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-priced.php:127
 #. translators: %s: product name.
 #, php-format
 msgid "%s does not have enough stock for your cart."
-msgstr "%s มีสินค้าในสต็อกไม่เพียงพอสำหรับตะกร้าของคุณ"
+msgstr "%s มีสินค้าในสต็อกไม่เพียงพอสำหรับรถเข็นของคุณ"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-rest.php:110
 msgid "Your session expired. Please try again."
 msgstr "เซสชันของคุณหมดอายุแล้ว โปรดลองอีกครั้ง"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:50
 msgid "First name"
 msgstr "ชื่อ"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
 msgid "Last name"
 msgstr "นามสกุล"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Address line 2"
 msgstr "ที่อยู่บรรทัดที่ 2"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Postal code"
 msgstr "รหัสไปรษณีย์"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:65
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:64
 msgid "I agree to the terms and conditions"
 msgstr "ฉันยอมรับข้อกำหนดและเงื่อนไข"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:147
 msgid "The cart could not be saved. Please try again."
-msgstr "ไม่สามารถบันทึกตะกร้าสินค้าได้ โปรดลองอีกครั้ง"
+msgstr "บันทึกรถเข็นไม่ได้ โปรดลองอีกครั้ง"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:160
 msgid "Your cart changed at the same time. Please try again."
-msgstr "ตะกร้าสินค้าของคุณมีการเปลี่ยนแปลงในเวลาเดียวกัน โปรดลองอีกครั้ง"
+msgstr "รถเข็นของคุณมีการเปลี่ยนแปลงในเวลาเดียวกัน โปรดลองอีกครั้ง"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:53
 #. translators: 1: order ID, 2: number of items in the order.
@@ -7407,11 +7629,11 @@ msgstr[0] "คำสั่งซื้อ #%1$d (%2$d รายการ)"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:68
 #: public/controllers/checkout/traits/templates/checkout-upsell-ppcart-process-upsell.php:168
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:209
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:220
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:75
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:252
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:152
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:167
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:251
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:159
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:174
 msgid "This checkout could not be started. Please contact the site administrator."
 msgstr "ไม่สามารถเริ่มการชำระเงินนี้ได้ โปรดติดต่อผู้ดูแลระบบเว็บไซต์."
 
@@ -7424,37 +7646,37 @@ msgstr "การชำระเงินยังไม่เสร็จสม
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:56
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:40
 msgid "The shopping cart is not available."
-msgstr "ไม่สามารถใช้ตะกร้าสินค้าได้"
+msgstr "รถเข็นสินค้าไม่พร้อมใช้งาน"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:65
 msgid "This item is already in your cart."
-msgstr "สินค้านี้อยู่ในตะกร้าสินค้าของคุณแล้ว"
+msgstr "สินค้านี้อยู่ในรถเข็นของคุณแล้ว"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:69
 msgid "Your cart is full."
-msgstr "ตะกร้าสินค้าของคุณเต็มแล้ว"
+msgstr "รถเข็นของคุณเต็มแล้ว"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:97
 msgid "This item is not in your cart."
-msgstr "สินค้านี้ไม่ได้อยู่ในตะกร้าสินค้าของคุณ"
+msgstr "สินค้านี้ไม่ได้อยู่ในรถเข็นของคุณ"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:101
 msgid "This quantity is not available."
-msgstr "ไม่มีสินค้าจำนวนนี้"
+msgstr "ไม่มีจำนวนสินค้านี้ให้เลือก"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:110
 msgid "This cart meta key is reserved."
-msgstr "คีย์เมตาของตะกร้าสินค้านี้ถูกสงวนไว้"
+msgstr "คีย์เมตาของรถเข็นนี้ถูกสงวนไว้"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:211
 msgid "An item was removed from your cart because it is no longer available."
-msgstr "นำสินค้าออกจากตะกร้าสินค้าของคุณแล้ว เนื่องจากสินค้านี้ไม่มีจำหน่ายอีกต่อไป"
+msgstr "นำสินค้าออกจากรถเข็นของคุณแล้ว เนื่องจากไม่มีสินค้านี้จำหน่ายอีกต่อไป"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:214
 #. translators: %s: product name.
 #, php-format
 msgid "%s was removed from your cart because it is no longer available."
-msgstr "นำ %s ออกจากตะกร้าสินค้าของคุณแล้ว เนื่องจากสินค้านี้ไม่มีจำหน่ายอีกต่อไป"
+msgstr "นำ %s ออกจากรถเข็นของคุณแล้ว เนื่องจากไม่มีสินค้านี้จำหน่ายอีกต่อไป"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:224
 #. translators: 1: product name, 2: old price, 3: new price.
@@ -7465,15 +7687,15 @@ msgstr "ราคาของ %1$s เปลี่ยนจาก %2$s เป็
 #: includes/shopping-cart/functions-shopping-cart.php:157
 #: public/templates/shopping-cart/shop-card.php:53
 msgid "✓ In cart"
-msgstr "✓ อยู่ในตะกร้าสินค้า"
+msgstr "✓ อยู่ในรถเข็น"
 
 #: includes/shopping-cart/functions-shopping-cart.php:158
 msgid "Added to your cart."
-msgstr "เพิ่มลงในตะกร้าสินค้าของคุณแล้ว"
+msgstr "เพิ่มลงในรถเข็นแล้ว"
 
 #: includes/shopping-cart/functions-shopping-cart.php:159
 msgid "Removed from your cart."
-msgstr "นำออกจากตะกร้าสินค้าของคุณแล้ว"
+msgstr "นำออกจากรถเข็นแล้ว"
 
 #: includes/shopping-cart/functions-shopping-cart.php:160
 msgid "Quantity updated."
@@ -7481,11 +7703,11 @@ msgstr "อัปเดตจำนวนแล้ว"
 
 #: includes/shopping-cart/functions-shopping-cart.php:161
 msgid "Already in your cart."
-msgstr "อยู่ในตะกร้าสินค้าของคุณแล้ว"
+msgstr "อยู่ในรถเข็นของคุณแล้ว"
 
 #: includes/shopping-cart/functions-shopping-cart.php:162
 msgid "The cart could not be updated. Please try again."
-msgstr "ไม่สามารถอัปเดตตะกร้าสินค้าได้ โปรดลองอีกครั้ง"
+msgstr "อัปเดตรถเข็นไม่ได้ โปรดลองอีกครั้ง"
 
 #: includes/shopping-cart/functions-shopping-cart.php:244
 msgid "← Continue shopping"
@@ -7493,7 +7715,7 @@ msgstr "← เลือกซื้อสินค้าต่อ"
 
 #: includes/stripe-sync/traits/templates/stripe-sync-subscriptions-resume-subscription.php:19
 msgid "Canceled Stripe subscriptions cannot be resumed locally."
-msgstr "ไม่สามารถกลับมาใช้งานการสมัครสมาชิก Stripe ที่ยกเลิกแล้วจากภายในระบบนี้ได้"
+msgstr "ไม่สามารถกลับมาใช้งานการสมัครสมาชิก Stripe ที่ยกเลิกแล้วได้จากในระบบนี้"
 
 #: includes/stripe-sync/traits/templates/stripe-sync-subscriptions-sync-subscription-by-local.php:14
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:29
@@ -7519,7 +7741,7 @@ msgstr "คำสั่งซื้อการต่ออายุที่ห
 #. translators: 1: manual refund total, 2: Stripe refund IDs
 #, php-format
 msgid "Manual refund of %1$s matched to Stripe refund %2$s."
-msgstr "การคืนเงินด้วยตนเองจำนวน %1$s ตรงกับการคืนเงิน Stripe %2$s"
+msgstr "จับคู่การคืนเงินด้วยตนเองจำนวน %1$s กับการคืนเงิน Stripe %2$s แล้ว"
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:68
 #. translators: 1: manual refund total, 2: Stripe refund IDs
@@ -7538,9 +7760,8 @@ msgid ""
 "Stripe refund %1$s (%2$s) was not recorded because the manual refund total "
 "(%3$s) is different. Check the refunds in Stripe and update this order."
 msgstr ""
-"ไม่ได้บันทึกการคืนเงิน Stripe %1$s (%2$s) "
-"เนื่องจากยอดรวมการคืนเงินด้วยตนเอง (%3$s) แตกต่างกัน "
-"โปรดตรวจสอบการคืนเงินใน Stripe และอัปเดตคำสั่งซื้อนี้"
+"ไม่ได้บันทึกการคืนเงิน Stripe %1$s (%2$s) เนื่องจากยอดคืนเงินด้วยตนเอง "
+"(%3$s) แตกต่างกัน ตรวจสอบการคืนเงินใน Stripe แล้วอัปเดตคำสั่งซื้อนี้"
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:121
 #. translators: 1: manual refund total, 2: Stripe refund IDs
@@ -7554,7 +7775,7 @@ msgstr ""
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refunds.php:206
 msgid "Payment method set to Stripe by Stripe sync."
-msgstr "Stripe Sync ตั้งค่าวิธีการชำระเงินเป็น Stripe"
+msgstr "ตั้งค่าวิธีชำระเงินเป็น Stripe โดยการซิงค์ Stripe"
 
 #: includes/stripe/class-ppcart-stripe-checkout-customer.php:472
 #: public/controllers/traits/templates/subscription-create-create-subscription.php:73
@@ -7702,12 +7923,12 @@ msgstr "รวมอยู่ในราคา"
 msgid "accepted"
 msgstr "ได้รับการยอมรับ"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:290
+#: models/order/traits/trait-ppcart-order-invoices.php:329
 #: public/templates/my-account/slm-plan-detail.php:129
 msgid "Download Invoice"
 msgstr "ดาวน์โหลดใบแจ้งหนี้"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:324
+#: models/order/traits/trait-ppcart-order-invoices.php:363
 msgid "Download Receipt"
 msgstr "ดาวน์โหลดใบเสร็จ"
 
@@ -7715,7 +7936,7 @@ msgstr "ดาวน์โหลดใบเสร็จ"
 #. translators: 1: name of the first product in the order, 2: number of other products.
 #, php-format
 msgid "%1$s + %2$d more"
-msgstr "%1$s + อีก %2$d รายการ"
+msgstr "%1$s และอีก %2$d รายการ"
 
 #: models/order/traits/trait-ppcart-order-shopping-cart.php:53
 msgid ""
@@ -7801,11 +8022,11 @@ msgstr "บัตรเครดิต"
 
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:243
 msgid "Choose a payment method."
-msgstr "เลือกวิธีการชำระเงิน"
+msgstr "เลือกวิธีชำระเงิน"
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:45
 msgid "Your session expired. Reload the page and try again."
-msgstr "เซสชันของคุณหมดอายุแล้ว โหลดหน้าเว็บใหม่แล้วลองอีกครั้ง"
+msgstr "เซสชันของคุณหมดอายุแล้ว โหลดหน้าเว็บอีกครั้งแล้วลองใหม่"
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:50
 msgid "Choose a product and payment plan."
@@ -7813,11 +8034,11 @@ msgstr "เลือกสินค้าและแผนการชำระ
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:57
 msgid "Choose an item and a quantity."
-msgstr "เลือกรายการและจำนวน"
+msgstr "เลือกสินค้าและจำนวน"
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:64
 msgid "Choose an item to remove."
-msgstr "เลือกรายการที่จะนำออก"
+msgstr "เลือกสินค้าที่ต้องการนำออก"
 
 #: public/controllers/order/traits/templates/order-cart-ppcart-update-cart-amount.php:31
 #: public/templates/functions/checkout-core.php:186
@@ -7834,9 +8055,18 @@ msgstr "จำนวนเงินที่ต้องชำระ"
 msgid "Due Today"
 msgstr "ครบกำหนดวันนี้"
 
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:129
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:72
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:48
+msgid "This product is unavailable for checkout."
+msgstr "สินค้านี้ไม่พร้อมให้ชำระเงิน"
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:132
 msgid "No items added"
 msgstr "ไม่มีรายการที่เพิ่ม"
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:141
+msgid "This Stripe payment could not be matched to the checkout."
+msgstr "จับคู่การชำระเงินผ่าน Stripe นี้กับการชำระเงินที่หน้าชำระเงินไม่ได้"
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:25
 msgid "Authentication required."
@@ -7876,19 +8106,33 @@ msgstr ""
 msgid "The new card was saved, but the payment failed: "
 msgstr "บัตรใหม่ถูกบันทึกไว้ แต่การชำระเงินล้มเหลว: "
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:201
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:187
+msgid "Waiting for your payment"
+msgstr "กำลังรอการชำระเงินจากคุณ"
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:188
+msgid ""
+"We received your order. It is waiting for your payment. Follow the payment "
+"instructions you received, and we will email you when the payment is "
+"confirmed."
+msgstr ""
+"เราได้รับคำสั่งซื้อของคุณแล้ว และกำลังรอการชำระเงิน "
+"โปรดทำตามคำแนะนำการชำระเงินที่คุณได้รับ "
+"แล้วเราจะส่งอีเมลแจ้งเมื่อยืนยันการชำระเงินแล้ว"
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
 msgid "Processing payment…"
 msgstr "กำลังประมวลผลการชำระเงิน…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:202
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:222
 msgid "Your payment is being confirmed. This page will refresh automatically…"
 msgstr "การชำระเงินของคุณกำลังได้รับการยืนยัน หน้านี้จะรีเฟรชโดยอัตโนมัติ…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:218
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:238
 msgid "Payment processing"
 msgstr "กำลังประมวลผลการชำระเงิน"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:219
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:239
 msgid ""
 "We are still confirming your payment. You can leave this page open and "
 "refresh shortly, or check your email for a confirmation."
@@ -7897,7 +8141,7 @@ msgstr ""
 "คุณสามารถเปิดหน้านี้ทิ้งไว้และรีเฟรชในไม่ช้า "
 "หรือเช็คอีเมลของคุณเพื่อการยืนยัน."
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:241
 msgid "View order status"
 msgstr "ดูสถานะคำสั่งซื้อ"
 
@@ -7905,12 +8149,17 @@ msgstr "ดูสถานะคำสั่งซื้อ"
 msgid "Invalid request."
 msgstr "คำขอไม่ถูกต้อง。"
 
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:49
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:15
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:55
 msgid "Payment preparation is unavailable for this checkout."
 msgstr "การเตรียมการชำระเงินไม่สามารถใช้ได้สำหรับการชำระเงินนี้."
 
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:67
+msgid "This payment plan is unavailable for checkout."
+msgstr "แผนการชำระเงินนี้ไม่พร้อมให้ชำระเงิน"
+
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:77
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:119
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:118
 msgid "There was an error, please try again."
 msgstr "มีข้อผิดพลาดเกิดขึ้น โปรดลองอีกครั้ง."
 
@@ -7932,7 +8181,7 @@ msgstr "ส่วนเสริมแบบกำหนดเอง"
 msgid "Hosted Checkout is not enabled."
 msgstr "การชำระเงินแบบ Hosted Checkout ยังไม่ได้เปิดใช้งาน."
 
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:186
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:185
 msgid ""
 "This subscription is not ready for checkout, please contact the site "
 "administrator."
@@ -7948,9 +8197,10 @@ msgstr "คุณไม่มีสิทธิ์เข้าถึงคำส
 msgid "You do not have permission to access this subscription."
 msgstr "คุณไม่มีสิทธิ์เข้าถึงการสมัครสมาชิกนี้."
 
-#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
-msgid "My Account"
-msgstr "บัญชีของฉัน"
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:106
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:136
+msgid "This plan is not ready for checkout yet. Please contact the store."
+msgstr "แผนนี้ยังไม่พร้อมให้ชำระเงิน โปรดติดต่อร้านค้า"
 
 #: public/partials/csv-export.php:20
 #: public/partials/csv-export.php:139
@@ -8297,12 +8547,6 @@ msgstr "จำฉัน"
 msgid "Log In"
 msgstr "เข้าสู่ระบบ"
 
-#: public/templates/my-account/order-detail.php:13
-#: public/templates/my-account/slm-plan-detail.php:9
-#: public/templates/my-account/subscription-detail.php:9
-msgid "Back"
-msgstr "กลับ"
-
 #: public/templates/my-account/order-detail.php:46
 #: public/templates/my-account/slm-plan-detail.php:158
 msgid "No orders found."
@@ -8446,17 +8690,17 @@ msgstr "%s ต่อชิ้น"
 #: public/templates/shopping-cart/cart-item.php:30
 #, php-format
 msgid "Decrease the quantity of %s"
-msgstr "ลดจำนวนของ %s"
+msgstr "ลดจำนวน %s"
 
 #: public/templates/shopping-cart/cart-item.php:31
 #, php-format
 msgid "Quantity of %s"
-msgstr "จำนวนของ %s"
+msgstr "จำนวน %s"
 
 #: public/templates/shopping-cart/cart-item.php:32
 #, php-format
 msgid "Increase the quantity of %s"
-msgstr "เพิ่มจำนวนของ %s"
+msgstr "เพิ่มจำนวน %s"
 
 #: public/templates/shopping-cart/cart-item.php:38
 #: public/templates/shopping-cart/summary.php:41
@@ -8491,19 +8735,19 @@ msgstr "เพิ่มสินค้าจากร้านค้าเพื
 #: public/templates/shopping-cart/checkout.php:34
 #: public/templates/shopping-cart/drawer.php:32
 msgid "Browse the shop"
-msgstr "เลือกดูสินค้าในร้าน"
+msgstr "เลือกดูสินค้าในร้านค้า"
 
 #: public/templates/shopping-cart/checkout.php:86
 msgid "No payment method is available. Please contact the site administrator."
-msgstr "ไม่มีวิธีการชำระเงินที่พร้อมใช้งาน โปรดติดต่อผู้ดูแลเว็บไซต์"
+msgstr "ไม่มีวิธีชำระเงินที่ใช้งานได้ โปรดติดต่อผู้ดูแลเว็บไซต์"
 
 #: public/templates/shopping-cart/checkout.php:90
 msgid "Payment method"
-msgstr "วิธีการชำระเงิน"
+msgstr "วิธีชำระเงิน"
 
 #: public/templates/shopping-cart/checkout.php:105
 msgid "You pay when you receive your order."
-msgstr "คุณชำระเงินเมื่อได้รับคำสั่งซื้อ"
+msgstr "ชำระเงินเมื่อได้รับคำสั่งซื้อ"
 
 #: public/templates/shopping-cart/checkout.php:108
 msgid "Pay securely with PayPal."
@@ -8511,15 +8755,15 @@ msgstr "ชำระเงินอย่างปลอดภัยด้วย
 
 #: public/templates/shopping-cart/checkout.php:135
 msgid "Turn on JavaScript in your browser to pay for your cart."
-msgstr "เปิดใช้ JavaScript ในเบราว์เซอร์เพื่อชำระเงินสำหรับรถเข็นของคุณ"
+msgstr "เปิดใช้งาน JavaScript ในเบราว์เซอร์เพื่อชำระเงินสำหรับสินค้าในรถเข็น"
 
 #: public/templates/shopping-cart/confirmation.php:21
 msgid ""
 "We are waiting for your payment. This page shows your order when the "
 "payment is complete."
 msgstr ""
-"เรากำลังรอการชำระเงินของคุณ "
-"หน้านี้จะแสดงคำสั่งซื้อเมื่อชำระเงินเรียบร้อยแล้ว"
+"เรากำลังรอการชำระเงินจากคุณ "
+"หน้านี้จะแสดงคำสั่งซื้อของคุณเมื่อชำระเงินเสร็จสมบูรณ์"
 
 #: public/templates/shopping-cart/drawer.php:10
 msgid "Close cart"
@@ -8531,7 +8775,7 @@ msgstr "กำลังโหลดรถเข็นของคุณ"
 
 #: public/templates/shopping-cart/drawer.php:39
 msgid "View cart"
-msgstr "ดูรถเข็น"
+msgstr "ดูตะกร้าสินค้า"
 
 #: public/templates/shopping-cart/shop-card.php:24
 msgid "Purchased"
@@ -8578,11 +8822,11 @@ msgstr "สรุปคำสั่งซื้อ"
 
 #: public/templates/shopping-cart/summary.php:21
 msgid "Edit cart"
-msgstr "แก้ไขรถเข็น"
+msgstr "แก้ไขตะกร้าสินค้า"
 
 #: public/templates/shopping-cart/summary.php:26
 msgid "The items in the cart show here."
-msgstr "รายการสินค้าในรถเข็นจะแสดงที่นี่"
+msgstr "สินค้าในตะกร้าจะแสดงที่นี่"
 
 #: admin/reports/templates/customer-reports-page.php:48
 #. translators: 1: start date, 2: end date.

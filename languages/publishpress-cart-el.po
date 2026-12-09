@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.1\n"
+"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-11-19T14:02:15+00:00\n"
-"PO-Revision-Date: 2026-11-30 09:49+0000\n"
+"PO-Revision-Date: 2026-12-07 09:38+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: publishpress-cart\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -32,13 +32,13 @@ msgid ""
 "Create order pages and simplified sales flow creation that helps you sell "
 "digital products, programs, and services."
 msgstr ""
-"Δημιουργήστε σελίδες παραγγελιών και απλοποιημένη ροή πωλήσεων που σας "
-"βοηθά να πουλήσετε ψηφιακά προϊόντα, προγράμματα και υπηρεσίες."
+"Δημιουργήστε σελίδες παραγγελιών και απλοποιημένη ροή πωλήσεων που σας βοηθά "
+"να πουλήσετε ψηφιακά προϊόντα, προγράμματα και υπηρεσίες."
 
 #: publishpress-cart.php:21
-#: admin/class-ppcart-welcome.php:81
 #: admin/partials/settings-page/tabs/topbar.php:9
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:115
+#: admin/welcome/shell.php:20
 #. Author of the plugin
 msgid "PublishPress"
 msgstr "PublishPress"
@@ -59,7 +59,7 @@ msgstr[1] "Εκκρεμούν ακυρώσεις <span class=\"count\">(%s)</spa
 
 #: admin/class-ppcart-admin-reports.php:89
 #: admin/class-ppcart-admin-reports.php:90
-#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/ppcart-admin-page-settings.php:155
 #: admin/reports/templates/admin-reports-page.php:43
 msgid "Reports"
 msgstr "Αναφορές"
@@ -133,13 +133,13 @@ msgstr "Δεν έχετε δικαίωμα ανάκτησης προμηθειώ
 
 #: admin/class-ppcart-admin-stripe-import.php:33
 msgid ""
-"Add Stripe subscriptions that are missing from Cart. Each one becomes a "
-"Cart subscription, and its paid invoices become orders. Nothing changes in "
-"Stripe, and integrations don't run."
+"Add Stripe subscriptions that are missing from Cart. Each one becomes a Cart "
+"subscription, and its paid invoices become orders. Nothing changes in Stripe, "
+"and integrations don't run."
 msgstr ""
-"Προσθέστε συνδρομές Stripe που λείπουν από το Cart. Κάθε συνδρομή "
-"μετατρέπεται σε συνδρομή Cart και τα πληρωμένα τιμολόγιά της γίνονται "
-"παραγγελίες. Δεν αλλάζει τίποτα στο Stripe και δεν εκτελούνται ενσωματώσεις."
+"Προσθέστε συνδρομές Stripe που λείπουν από το Cart. Κάθε συνδρομή μετατρέπεται "
+"σε συνδρομή Cart και τα πληρωμένα τιμολόγιά της γίνονται παραγγελίες. Δεν "
+"αλλάζει τίποτα στο Stripe και δεν εκτελούνται ενσωματώσεις."
 
 #: admin/class-ppcart-admin-stripe-import.php:37
 msgid "Stripe subscription IDs"
@@ -190,8 +190,8 @@ msgstr "Εισαγάγετε τουλάχιστον ένα αναγνωριστ�
 #: admin/class-ppcart-admin-stripe-import.php:69
 msgid "Importing. This can take a minute for subscriptions with many payments."
 msgstr ""
-"Γίνεται εισαγωγή. Για συνδρομές με πολλές πληρωμές, αυτό μπορεί να "
-"διαρκέσει ένα λεπτό."
+"Γίνεται εισαγωγή. Για συνδρομές με πολλές πληρωμές, αυτό μπορεί να διαρκέσει "
+"ένα λεπτό."
 
 #: admin/class-ppcart-admin-stripe-import.php:70
 msgid "The import failed. Try again with fewer subscriptions."
@@ -199,8 +199,8 @@ msgstr "Η εισαγωγή απέτυχε. Δοκιμάστε ξανά με λ�
 
 #: admin/class-ppcart-admin-stripe-import.php:91
 msgid ""
-"Add a Stripe payment that has no invoice, such as a charge made in the "
-"Stripe Dashboard. Nothing changes in Stripe, and integrations don't run."
+"Add a Stripe payment that has no invoice, such as a charge made in the Stripe "
+"Dashboard. Nothing changes in Stripe, and integrations don't run."
 msgstr ""
 "Προσθέστε μια πληρωμή Stripe χωρίς τιμολόγιο, όπως μια χρέωση που έγινε στο "
 "dashboard του Stripe. Δεν αλλάζει τίποτα στο Stripe και δεν εκτελούνται "
@@ -336,9 +336,9 @@ msgstr "Ημερομηνία"
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:207
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:48
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:216
-#: admin/partials/ppcart-admin-page-settings.php:152
+#: admin/partials/ppcart-admin-page-settings.php:153
 #: admin/partials/settings-page/sections/email-notifications.php:10
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:53
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
 #: public/partials/csv-export.php:22
 #: public/partials/csv-export.php:141
 #: public/templates/functions/plan-coupon-fields.php:584
@@ -439,8 +439,8 @@ msgstr "Συλλογές"
 
 #: admin/class-ppcart-pro-menu-previews.php:11
 msgid ""
-"Collections combine multiple products in a single checkout. Add products to "
-"a collection and choose whether to use their existing prices or set custom "
+"Collections combine multiple products in a single checkout. Add products to a "
+"collection and choose whether to use their existing prices or set custom "
 "prices for the collection."
 msgstr ""
 "Οι συλλογές συνδυάζουν πολλαπλά προϊόντα σε μια μόνο ολοκλήρωση αγοράς. "
@@ -453,13 +453,13 @@ msgstr "Αναβαθμίσεις συνδρομής"
 
 #: admin/class-ppcart-pro-menu-previews.php:12
 msgid ""
-"Subscription upgrades let customers switch an existing subscription to "
-"another product or payment plan. Choose which products and payment plans "
-"are available for upgrades or downgrades."
+"Subscription upgrades let customers switch an existing subscription to another "
+"product or payment plan. Choose which products and payment plans are available "
+"for upgrades or downgrades."
 msgstr ""
-"Οι αναβαθμίσεις συνδρομής επιτρέπουν στους πελάτες να αλλάξουν μια "
-"υπάρχουσα συνδρομή σε άλλο προϊόν ή σχέδιο πληρωμής. Επιλέξτε ποια προϊόντα "
-"και σχέδια πληρωμής είναι διαθέσιμα για αναβαθμίσεις ή υποβαθμίσεις."
+"Οι αναβαθμίσεις συνδρομής επιτρέπουν στους πελάτες να αλλάξουν μια υπάρχουσα "
+"συνδρομή σε άλλο προϊόν ή σχέδιο πληρωμής. Επιλέξτε ποια προϊόντα και σχέδια "
+"πληρωμής είναι διαθέσιμα για αναβαθμίσεις ή υποβαθμίσεις."
 
 #: admin/class-ppcart-pro-menu-previews.php:13
 msgid "Coupons"
@@ -467,8 +467,8 @@ msgstr "Κουπόνια"
 
 #: admin/class-ppcart-pro-menu-previews.php:13
 msgid ""
-"Offer customers discounts across products using coupon codes. Set the "
-"discount amount or percentage and choose when each coupon can be used."
+"Offer customers discounts across products using coupon codes. Set the discount "
+"amount or percentage and choose when each coupon can be used."
 msgstr ""
 "Προσφέρετε στους πελάτες εκπτώσεις σε προϊόντα χρησιμοποιώντας κωδικούς "
 "κουπονιών. Ορίστε το ποσό ή το ποσοστό έκπτωσης και επιλέξτε πότε μπορεί να "
@@ -484,9 +484,9 @@ msgid ""
 "Let affiliates earn commissions for referring customers to your products. "
 "Choose whether affiliate sales are enabled and set the commission rules."
 msgstr ""
-"Επιτρέψτε στους συνεργάτες να κερδίζουν προμήθειες για την αναφορά πελατών "
-"στα προϊόντα σας. Επιλέξτε αν οι πωλήσεις συνεργατών είναι ενεργοποιημένες "
-"και ορίστε τους κανόνες προμήθειας."
+"Επιτρέψτε στους συνεργάτες να κερδίζουν προμήθειες για την αναφορά πελατών στα "
+"προϊόντα σας. Επιλέξτε αν οι πωλήσεις συνεργατών είναι ενεργοποιημένες και "
+"ορίστε τους κανόνες προμήθειας."
 
 #: admin/class-ppcart-pro-menu-previews.php:62
 msgid "Add new"
@@ -517,68 +517,21 @@ msgstr "Κατάσταση"
 msgid "Active"
 msgstr "Ενεργό"
 
-#: admin/class-ppcart-welcome.php:45
-#: admin/class-ppcart-welcome.php:91
+#: admin/class-ppcart-welcome.php:47
 msgid "Welcome to Cart"
 msgstr "Καλώς ήρθατε στο Cart"
 
-#: admin/class-ppcart-welcome.php:72
-#: admin/reports/templates/admin-reports-page.php:121
-#: includes/templates/post-types-create-custom-post-type.php:12
-msgid "Products"
-msgstr "Προϊόντα"
+#: admin/class-ppcart-welcome.php:76
+msgid "Use the setup form to save this step."
+msgstr "Χρησιμοποιήστε τη φόρμα ρύθμισης για να αποθηκεύσετε αυτό το βήμα."
 
-#: admin/class-ppcart-welcome.php:72
-msgid "Add a digital product and set its price."
-msgstr "Προσθέστε ένα ψηφιακό προϊόν και ορίστε την τιμή του."
+#: admin/class-ppcart-welcome.php:79
+msgid "You cannot manage store setup."
+msgstr "Δεν μπορείτε να διαχειριστείτε τη ρύθμιση του καταστήματος."
 
-#: admin/class-ppcart-welcome.php:73
-msgid "Payments"
-msgstr "Πληρωμές"
-
-#: admin/class-ppcart-welcome.php:73
-msgid "Choose how customers pay at checkout."
-msgstr "Επιλέξτε πώς πληρώνουν οι πελάτες κατά την ολοκλήρωση αγοράς."
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Getting started guide"
-msgstr "Οδηγός έναρξης"
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Learn how to publish and share a checkout page."
-msgstr "Μάθετε πώς να δημοσιεύσετε και να μοιραστείτε μια σελίδα ολοκλήρωσης αγοράς."
-
-#: admin/class-ppcart-welcome.php:83
-#: admin/partials/ppcart-admin-page-settings.php:24
-#: admin/partials/settings-page/tabs/shortcodes.php:37
-#: admin/settings/traits/options/shop-cart-fields.php:18
-#: public/templates/shopping-cart/mini-cart.php:17
-msgid "Cart"
-msgstr "Καλάθι"
-
-#: admin/class-ppcart-welcome.php:86
-msgid "Get support"
-msgstr "Λάβετε υποστήριξη"
-
-#: admin/class-ppcart-welcome.php:92
-msgid "Start selling from your WordPress site"
-msgstr "Ξεκινήστε να πουλάτε από την ιστοσελίδα WordPress σας"
-
-#: admin/class-ppcart-welcome.php:93
-msgid ""
-"Create a product, set its price, and share its checkout page with your "
-"customers."
-msgstr ""
-"Δημιουργήστε ένα προϊόν, ορίστε την τιμή του και μοιραστείτε τη σελίδα "
-"ολοκλήρωσης αγοράς με τους πελάτες σας."
-
-#: admin/class-ppcart-welcome.php:95
-msgid "Create your first product"
-msgstr "Δημιουργήστε το πρώτο σας προϊόν"
-
-#: admin/class-ppcart-welcome.php:110
-msgid "Set up your store"
-msgstr "Ρυθμίστε το κατάστημα σας"
+#: admin/class-ppcart-welcome.php:85
+msgid "This setup step cannot be saved."
+msgstr "Αυτό το βήμα ρύθμισης δεν μπορεί να αποθηκευτεί."
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:49
 msgid "Studiocart custom tracking scripts are not available in PublishPress Cart."
@@ -593,8 +546,8 @@ msgid ""
 "and is not executed."
 msgstr ""
 "Αντικαθίστανται από δομημένα γεγονότα Meta Pixel και Google Analytics. Ο "
-"κωδικός παρακολούθησης που έχει απομείνει σε αυτά τα προϊόντα διατηρείται "
-"στα μεταδεδομένα της ανάρτησης για αναφορά και δεν εκτελείται."
+"κωδικός παρακολούθησης που έχει απομείνει σε αυτά τα προϊόντα διατηρείται στα "
+"μεταδεδομένα της ανάρτησης για αναφορά και δεν εκτελείται."
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:51
 msgid "Affected products:"
@@ -748,8 +701,8 @@ msgstr[1] "%s απέτυχαν; δείτε τα αρχεία καταγραφή�
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:339
 msgid ""
-"Each run syncs a limited number of subscriptions. Select the rest and run "
-"it again to continue."
+"Each run syncs a limited number of subscriptions. Select the rest and run it "
+"again to continue."
 msgstr ""
 "Κάθε εκτέλεση συγχρονίζει έναν περιορισμένο αριθμό συνδρομών. Επιλέξτε τις "
 "υπόλοιπες και εκτελέστε το ξανά για να συνεχίσετε."
@@ -775,16 +728,16 @@ msgstr[1] "%s απέτυχαν· δείτε τα αρχεία καταγραφή
 #, php-format
 msgid "%s skipped because it has no Stripe payment to sync from."
 msgid_plural "%s skipped because they have no Stripe payment to sync from."
-msgstr[0] "%s παραλείφθηκε επειδή δεν έχει πληρωμή Stripe για συγχρονισμό."
-msgstr[1] "%s παραλείφθηκαν επειδή δεν έχουν πληρωμή Stripe για συγχρονισμό."
+msgstr[0] "Παραλείφθηκε %s, επειδή δεν έχει πληρωμή Stripe για συγχρονισμό."
+msgstr[1] "Παραλείφθηκαν %s, επειδή δεν έχουν πληρωμή Stripe για συγχρονισμό."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:389
 msgid ""
-"Each run syncs a limited number of orders. Select the rest and run it again "
-"to continue."
+"Each run syncs a limited number of orders. Select the rest and run it again to "
+"continue."
 msgstr ""
 "Κάθε εκτέλεση συγχρονίζει περιορισμένο αριθμό παραγγελιών. Επιλέξτε τις "
-"υπόλοιπες και εκτελέστε ξανά για να συνεχίσετε."
+"υπόλοιπες και εκτελέστε το ξανά για να συνεχίσετε."
 
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:44
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:51
@@ -936,8 +889,8 @@ msgstr "Κλείσιμο"
 #: admin/controllers/order/templates/product-form.php:398
 msgid "Refunds are processed using the payment method associated with this order."
 msgstr ""
-"Οι επιστροφές επεξεργάζονται χρησιμοποιώντας τη μέθοδο πληρωμής που "
-"σχετίζεται με αυτήν την παραγγελία."
+"Οι επιστροφές επεξεργάζονται χρησιμοποιώντας τη μέθοδο πληρωμής που σχετίζεται "
+"με αυτήν την παραγγελία."
 
 #: admin/controllers/order/templates/product-form.php:402
 msgid "Refund amount"
@@ -951,8 +904,8 @@ msgstr "Επαναφόρτωση επιστρεφόμενων αντικειμέ
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:168
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:169
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:87
-#: admin/partials/settings-page/sections/payment-method.php:268
-#: admin/partials/settings-page/tabs/panels.php:457
+#: admin/partials/settings-page/sections/payment-method.php:276
+#: admin/partials/settings-page/tabs/panels.php:458
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:74
 #: public/templates/my-account/subscription-detail.php:56
 #: public/templates/my-account/tabs/user-profile.php:92
@@ -1073,7 +1026,7 @@ msgstr "Αναπαραγωγή email"
 
 #: admin/controllers/order/templates/product-info-metabox.php:169
 msgid "Refresh payment and refund status from Stripe"
-msgstr "Ανανέωση της κατάστασης πληρωμής και επιστροφής χρημάτων από το Stripe"
+msgstr "Ανανέωση κατάστασης πληρωμής και επιστροφής χρημάτων από το Stripe"
 
 #: admin/controllers/order/templates/product-info-metabox.php:178
 msgid "Total paid"
@@ -1148,7 +1101,7 @@ msgstr "Διεύθυνση Τιμολόγησης"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:225
 #: admin/reports/templates/customer-report/page.php:258
 #: admin/traits/trait-ppcart-admin-profile.php:28
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:56
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:55
 #: public/partials/csv-export.php:142
 #: public/templates/my-account/tabs/user-profile.php:32
 #: public/templates/my-account/tabs/user-profile.php:33
@@ -1176,7 +1129,7 @@ msgstr "Αριθμός ΦΠΑ"
 #: admin/controllers/order/templates/product-info-metabox.php:246
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:196
 #: admin/traits/trait-ppcart-admin-profile.php:22
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/templates/functions/payment-address.php:311
 #: public/templates/my-account/order-detail.php:35
 #: public/templates/my-account/tabs/user-profile.php:38
@@ -1197,7 +1150,7 @@ msgstr "Διεύθυνση 2"
 #: admin/partials/ppcart-admin-page-settings-tax.php:25
 #: admin/traits/templates/admin-assets-tax-rate-templates.php:39
 #: admin/traits/trait-ppcart-admin-profile.php:24
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:145
 #: public/templates/my-account/tabs/user-profile.php:48
 #: public/templates/my-account/tabs/user-profile.php:49
@@ -1207,7 +1160,7 @@ msgstr "Πόλη"
 #: admin/controllers/order/templates/product-info-metabox.php:258
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:208
 #: admin/traits/trait-ppcart-admin-profile.php:25
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:146
 #: public/templates/my-account/tabs/user-profile.php:53
 #: public/templates/my-account/tabs/user-profile.php:54
@@ -1228,7 +1181,7 @@ msgstr "Ταχυδρομικός Κώδικας"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:129
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:297
 #: admin/traits/trait-ppcart-admin-profile.php:27
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:148
 #: public/templates/functions/payment-address.php:300
 #: public/templates/my-account/tabs/user-profile.php:63
@@ -1265,7 +1218,7 @@ msgid "Order status"
 msgstr "Κατάσταση παραγγελίας"
 
 #: admin/controllers/order/templates/product-info-metabox.php:297
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 #: public/templates/shopping-cart/summary.php:58
 msgid "Checkout"
 msgstr "Ολοκλήρωση αγοράς"
@@ -1346,19 +1299,22 @@ msgstr "Σημειώσεις Παραγγελίας"
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:103
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-render.php:26
 #: admin/partials/ppcart-admin-page-settings.php:37
-#: admin/traits/trait-ppcart-admin-profile.php:32, fuzzy
+#: admin/traits/trait-ppcart-admin-profile.php:32
+#: admin/welcome/shell.php:14
+#: admin/welcome/shell.php:55, fuzzy
+#. translators: %s: plugin name.
 msgid "PublishPress Cart"
 msgstr "PublishPress Cart"
 
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:120
 msgid "When this product's checkout closes, visitors to this page are redirected."
 msgstr ""
-"Όταν κλείσει η πληρωμή αυτού του προϊόντος, οι επισκέπτες σε αυτή τη σελίδα "
-"θα ανακατευθυνθούν."
+"Όταν κλείσει η πληρωμή αυτού του προϊόντος, οι επισκέπτες σε αυτή τη σελίδα θα "
+"ανακατευθυνθούν."
 
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:126
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:164
-#: admin/settings/traits/options/core-settings.php:187
+#: admin/settings/traits/options/core-settings.php:175
 msgid "None"
 msgstr "Κανένα"
 
@@ -1371,8 +1327,8 @@ msgstr "Δεν βρέθηκαν σημειώσεις"
 #, php-format
 msgid "Partially Refunded <span class=\"count\">(%s)</span>"
 msgid_plural "Partially Refunded <span class=\"count\">(%s)</span>"
-msgstr[0] "Μερικώς επιστραφείσα <span class=\"count\">(%s)</span>"
-msgstr[1] "Μερικώς επιστραφείσες <span class=\"count\">(%s)</span>"
+msgstr[0] "Μερική επιστροφή χρημάτων <span class=\"count\">(%s)</span>"
+msgstr[1] "Μερική επιστροφή χρημάτων <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:38
 #: public/templates/functions/plan-coupon-fields.php:525
@@ -1425,11 +1381,11 @@ msgstr "Λήγει στις %s"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:141
 msgid ""
-"Refresh status and next bill date from Stripe, and import any invoices "
-"missing from the order history"
+"Refresh status and next bill date from Stripe, and import any invoices missing "
+"from the order history"
 msgstr ""
-"Ανανεώστε την κατάσταση και την ημερομηνία επόμενης χρέωσης από το Stripe, "
-"και εισάγετε τυχόν τιμολόγια που λείπουν από την ιστορία παραγγελιών"
+"Ανανεώστε την κατάσταση και την ημερομηνία επόμενης χρέωσης από το Stripe, και "
+"εισάγετε τυχόν τιμολόγια που λείπουν από την ιστορία παραγγελιών"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:161
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:33
@@ -1598,8 +1554,8 @@ msgid ""
 "Stripe-backed order status was not changed locally. Sync from Stripe or "
 "perform the action in Stripe."
 msgstr ""
-"Η κατάσταση της παραγγελίας που υποστηρίζεται από το Stripe δεν άλλαξε "
-"τοπικά. Συγχρονίστε από το Stripe ή εκτελέστε την ενέργεια στο Stripe."
+"Η κατάσταση της παραγγελίας που υποστηρίζεται από το Stripe δεν άλλαξε τοπικά. "
+"Συγχρονίστε από το Stripe ή εκτελέστε την ενέργεια στο Stripe."
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:131
 msgid "Subscription resumed from Stripe by admin"
@@ -1967,7 +1923,7 @@ msgid "Message"
 msgstr "Μήνυμα"
 
 #: admin/metaboxes/field-groups/message-fields.php:31
-#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:31
+#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:35
 #: public/templates/functions/checkout-core.php:389
 msgid "Thank you. We've received your order."
 msgstr "Σας ευχαριστούμε. Έχουμε λάβει την παραγγελία σας."
@@ -1979,8 +1935,8 @@ msgstr "Οι πελάτες πηγαίνουν σε αυτή τη σελίδα �
 #: admin/metaboxes/field-groups/message-fields.php:44
 msgid "Add [ppcart_receipt] to the page to show the order details."
 msgstr ""
-"Προσθέστε [ppcart_receipt] στη σελίδα για να εμφανίσετε τις λεπτομέρειες "
-"της παραγγελίας."
+"Προσθέστε [ppcart_receipt] στη σελίδα για να εμφανίσετε τις λεπτομέρειες της "
+"παραγγελίας."
 
 #: admin/metaboxes/field-groups/message-fields.php:46
 msgid "Page"
@@ -1992,9 +1948,7 @@ msgstr "Οι πελάτες πηγαίνουν σε αυτή τη διεύθυν
 
 #: admin/metaboxes/field-groups/message-fields.php:62
 msgid "You can use tags such as {customer_email} in the URL."
-msgstr ""
-"Μπορείτε να χρησιμοποιήσετε ετικέτες όπως {customer_email} στη διεύθυνση "
-"URL."
+msgstr "Μπορείτε να χρησιμοποιήσετε ετικέτες όπως {customer_email} στη διεύθυνση URL."
 
 #: admin/metaboxes/field-groups/message-fields.php:64
 msgid "Thank-you page URL"
@@ -2052,12 +2006,12 @@ msgstr "Ετικέτα ειδοποίησης"
 
 #: admin/metaboxes/field-groups/message-fields.php:158
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:30
-#: admin/settings/traits/options/core-settings.php:278
-#: admin/settings/traits/options/core-settings.php:336
-#: admin/settings/traits/options/core-settings.php:394
-#: admin/settings/traits/options/payment-fields.php:21
-#: admin/settings/traits/options/payment-fields.php:33
-#: admin/settings/traits/options/payment-fields.php:145
+#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:324
+#: admin/settings/traits/options/core-settings.php:382
+#: admin/settings/traits/options/payment-fields.php:29
+#: admin/settings/traits/options/payment-fields.php:41
+#: admin/settings/traits/options/payment-fields.php:153
 msgid "Enable"
 msgstr "Ενεργοποίηση"
 
@@ -2106,13 +2060,13 @@ msgid "Bcc"
 msgstr "Bcc"
 
 #: admin/metaboxes/field-groups/message-fields.php:266
-#: admin/settings/traits/options/core-settings.php:288
-#: admin/settings/traits/options/core-settings.php:346
-#: admin/settings/traits/options/core-settings.php:414
-#: admin/settings/traits/options/core-settings.php:457
-#: admin/settings/traits/options/core-settings.php:500
-#: admin/settings/traits/options/core-settings.php:543
-#: admin/settings/traits/options/core-settings.php:586
+#: admin/settings/traits/options/core-settings.php:276
+#: admin/settings/traits/options/core-settings.php:334
+#: admin/settings/traits/options/core-settings.php:402
+#: admin/settings/traits/options/core-settings.php:445
+#: admin/settings/traits/options/core-settings.php:488
+#: admin/settings/traits/options/core-settings.php:531
+#: admin/settings/traits/options/core-settings.php:574
 msgid "Subject"
 msgstr "Θέμα"
 
@@ -2191,8 +2145,8 @@ msgstr "Εμφάνιση πεδίων διεύθυνσης"
 #: admin/metaboxes/field-groups/sales-checkout-fields.php:21
 msgid "Colors the order button and the active step in two-step checkout."
 msgstr ""
-"Χρωματίζει το κουμπί παραγγελίας και το ενεργό βήμα στη διαδικασία "
-"ολοκλήρωσης αγοράς δύο βημάτων."
+"Χρωματίζει το κουμπί παραγγελίας και το ενεργό βήμα στη διαδικασία ολοκλήρωσης "
+"αγοράς δύο βημάτων."
 
 #: admin/metaboxes/field-groups/sales-checkout-fields.php:23
 msgid "Primary color"
@@ -2212,8 +2166,8 @@ msgid ""
 "Default: a required Terms checkbox shows when a Terms URL is set in Cart "
 "settings > Pages."
 msgstr ""
-"Προεπιλογή: ένα υποχρεωτικό πλαίσιο ελέγχου Όροι εμφανίζεται όταν έχει "
-"οριστεί μια διεύθυνση URL Όρων στις ρυθμίσεις Καλαθιού > Σελίδες."
+"Προεπιλογή: ένα υποχρεωτικό πλαίσιο ελέγχου Όροι εμφανίζεται όταν έχει οριστεί "
+"μια διεύθυνση URL Όρων στις ρυθμίσεις Καλαθιού > Σελίδες."
 
 #: admin/metaboxes/field-groups/sales-checkout-fields.php:42
 msgid "Show terms checkbox"
@@ -2229,19 +2183,19 @@ msgstr "Χρήση προεπιλεγμένης ρύθμισης"
 #: admin/partials/ppcart-admin-field-repeater.php:156
 #: admin/partials/settings-page/render-helpers.php:7
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:137
 msgid "Disabled"
 msgstr "Απενεργοποιημένο"
 
 #: admin/metaboxes/field-groups/sales-checkout-fields.php:55
 msgid ""
-"Default: a required Privacy checkbox shows when a Privacy Policy URL is set "
-"in Cart settings > Pages."
+"Default: a required Privacy checkbox shows when a Privacy Policy URL is set in "
+"Cart settings > Pages."
 msgstr ""
-"Προεπιλογή: ένα υποχρεωτικό πλαίσιο ελέγχου Ιδιωτικότητα εμφανίζεται όταν "
-"έχει οριστεί μια διεύθυνση URL Πολιτικής Απορρήτου στις ρυθμίσεις Καλαθιού "
-"> Σελίδες."
+"Προεπιλογή: ένα υποχρεωτικό πλαίσιο ελέγχου Ιδιωτικότητα εμφανίζεται όταν έχει "
+"οριστεί μια διεύθυνση URL Πολιτικής Απορρήτου στις ρυθμίσεις Καλαθιού > "
+"Σελίδες."
 
 #: admin/metaboxes/field-groups/sales-checkout-fields.php:57
 msgid "Show privacy checkbox"
@@ -2319,6 +2273,18 @@ msgstr "Εμφάνιση της κανονικής τιμής διαγραμμέ
 msgid "Show original price"
 msgstr "Εμφάνιση αρχικής τιμής"
 
+#: admin/metaboxes/field-groups/sales-payment-fields.php:17
+msgid "Stripe checkout experience"
+msgstr "Εμπειρία ολοκλήρωσης αγοράς Stripe"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:20
+msgid "Use store default"
+msgstr "Χρήση της προεπιλογής του καταστήματος"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:21
+msgid "Stripe-hosted page:"
+msgstr "Σελίδα που φιλοξενείται από το Stripe:"
+
 #: admin/metaboxes/field-groups/sales-plan-fields.php:10
 msgid "Hide the plan list at checkout."
 msgstr "Απόκρυψη της λίστας σχεδίων κατά την ολοκλήρωση αγοράς."
@@ -2371,8 +2337,8 @@ msgstr "Δεν υπάρχουν σχέδια πληρωμής ακόμα"
 #: admin/metaboxes/field-groups/sales-plan-fields.php:50
 msgid "Add a plan to set the price customers pay for this product."
 msgstr ""
-"Προσθέστε ένα σχέδιο για να ορίσετε την τιμή που πληρώνουν οι πελάτες για "
-"αυτό το προϊόν."
+"Προσθέστε ένα σχέδιο για να ορίσετε την τιμή που πληρώνουν οι πελάτες για αυτό "
+"το προϊόν."
 
 #: admin/metaboxes/field-groups/sales-plan-fields.php:60
 msgid "Billing"
@@ -2383,7 +2349,7 @@ msgid "Sale billing"
 msgstr "Χρέωση προσφοράς"
 
 #: admin/metaboxes/field-groups/sales-plan-fields.php:71
-#: admin/partials/ppcart-admin-page-settings.php:157
+#: admin/partials/ppcart-admin-page-settings.php:158
 #: admin/partials/settings-page/metadata.php:116
 msgid "Advanced"
 msgstr "Προηγμένα"
@@ -2406,11 +2372,11 @@ msgstr "Υπόλοιπο ποσού"
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:13
 msgid ""
-"Used in links, shortcodes and plan rules. If you change it, existing links "
-"can break."
+"Used in links, shortcodes and plan rules. If you change it, existing links can "
+"break."
 msgstr ""
-"Χρησιμοποιείται σε συνδέσμους, shortcode και κανόνες σχεδίων. Αν το "
-"αλλάξετε, οι υπάρχοντες σύνδεσμοι μπορεί να σπάσουν."
+"Χρησιμοποιείται σε συνδέσμους, shortcode και κανόνες σχεδίων. Αν το αλλάξετε, "
+"οι υπάρχοντες σύνδεσμοι μπορεί να σπάσουν."
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:14
 msgid "Plan ID"
@@ -2433,18 +2399,18 @@ msgstr "Πληρώστε ό,τι θέλετε"
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:65
 msgid "Optional. Set a slug to preselect this plan from a checkout link."
 msgstr ""
-"Προαιρετικό. Ορίστε ένα slug για να επιλέξετε προεπιλεγμένο αυτό το σχέδιο "
-"από έναν σύνδεσμο πληρωμής."
+"Προαιρετικό. Ορίστε ένα slug για να επιλέξετε προεπιλεγμένο αυτό το σχέδιο από "
+"έναν σύνδεσμο πληρωμής."
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:66
 msgid ""
 "For example, enter annual and add ?ppcart-pay-plan=annual to the checkout "
-"link. Use letters, numbers, dashes or underscores. The slug must be unique "
-"for this product."
+"link. Use letters, numbers, dashes or underscores. The slug must be unique for "
+"this product."
 msgstr ""
 "Για παράδειγμα, εισάγετε annual και προσθέστε ?ppcart-pay-plan=annual στον "
-"σύνδεσμο πληρωμής. Χρησιμοποιήστε γράμματα, αριθμούς, παύλες ή κάτω παύλες. "
-"Το slug πρέπει να είναι μοναδικό για αυτό το προϊόν."
+"σύνδεσμο πληρωμής. Χρησιμοποιήστε γράμματα, αριθμούς, παύλες ή κάτω παύλες. Το "
+"slug πρέπει να είναι μοναδικό για αυτό το προϊόν."
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:68
 msgid "Checkout link slug"
@@ -2475,9 +2441,7 @@ msgid "e.g. One payment of $50 (that's 50% off!)"
 msgstr "π.χ. Μία πληρωμή των $50 (αυτό είναι 50% έκπτωση!)"
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:131
-msgid ""
-"Used while the sale is on. Turn the sale on in the Sale card below the "
-"plans."
+msgid "Used while the sale is on. Turn the sale on in the Sale card below the plans."
 msgstr ""
 "Χρησιμοποιείται κατά τη διάρκεια της πώλησης. Ενεργοποιήστε την πώληση στην "
 "κάρτα πώλησης κάτω από τα σχέδια."
@@ -2587,8 +2551,8 @@ msgid ""
 "Billing stops after this many payments. Otherwise it continues until the "
 "subscription is canceled."
 msgstr ""
-"Η χρέωση σταματά μετά από αυτόν τον αριθμό πληρωμών. Διαφορετικά, "
-"συνεχίζεται μέχρι να ακυρωθεί η συνδρομή."
+"Η χρέωση σταματά μετά από αυτόν τον αριθμό πληρωμών. Διαφορετικά, συνεχίζεται "
+"μέχρι να ακυρωθεί η συνδρομή."
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:267
 msgid "Number of payments"
@@ -2645,8 +2609,8 @@ msgstr "Αφήστε κενό για να εκτελείται για κάθε �
 #: admin/metaboxes/traits/templates/integration-fields/fields-01.php:47
 msgid "Run only when the order uses this payment plan or purchase type."
 msgstr ""
-"Εκτελείται μόνο όταν η παραγγελία χρησιμοποιεί αυτό το σχέδιο πληρωμής ή "
-"τύπο αγοράς."
+"Εκτελείται μόνο όταν η παραγγελία χρησιμοποιεί αυτό το σχέδιο πληρωμής ή τύπο "
+"αγοράς."
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-01.php:49
 msgid "Restrict by payment plan / purchase type"
@@ -2685,12 +2649,12 @@ msgstr "Χάρτης πεδίων"
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-01.php:151
 msgid ""
-"Put each field pair on a separate line and use a colon (\":\") to separate "
-"the field key from the field value. For example: field_key:ppcart_field_id"
+"Put each field pair on a separate line and use a colon (\":\") to separate the "
+"field key from the field value. For example: field_key:ppcart_field_id"
 msgstr ""
-"Τοποθετήστε κάθε ζεύγος πεδίων σε ξεχωριστή γραμμή και χρησιμοποιήστε άνω "
-"και κάτω τελεία (\":\") για να χωρίσετε το κλειδί του πεδίου από την τιμή "
-"του πεδίου. Για παράδειγμα: field_key:ppcart_field_id"
+"Τοποθετήστε κάθε ζεύγος πεδίων σε ξεχωριστή γραμμή και χρησιμοποιήστε άνω και "
+"κάτω τελεία (\":\") για να χωρίσετε το κλειδί του πεδίου από την τιμή του "
+"πεδίου. Για παράδειγμα: field_key:ppcart_field_id"
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-01.php:167
 #: admin/metaboxes/traits/templates/integration-fields/fields-03.php:86
@@ -2736,14 +2700,13 @@ msgstr "Ετικέτες ActiveCampaign"
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-02.php:73
 msgid ""
-"Put each field pair on a separate line and use a colon (\":\") to separate "
-"the ActiveCampaign personalization tag from the field value. For example: "
+"Put each field pair on a separate line and use a colon (\":\") to separate the "
+"ActiveCampaign personalization tag from the field value. For example: "
 "%TAG%:ppcart_field_id"
 msgstr ""
-"Τοποθετήστε κάθε ζεύγος πεδίων σε ξεχωριστή γραμμή και χρησιμοποιήστε άνω "
-"και κάτω τελεία (\":\") για να χωρίσετε την ετικέτα προσωποποίησης "
-"ActiveCampaign από την τιμή του πεδίου. Για παράδειγμα: "
-"%TAG%:ppcart_field_id"
+"Τοποθετήστε κάθε ζεύγος πεδίων σε ξεχωριστή γραμμή και χρησιμοποιήστε άνω και "
+"κάτω τελεία (\":\") για να χωρίσετε την ετικέτα προσωποποίησης ActiveCampaign "
+"από την τιμή του πεδίου. Για παράδειγμα: %TAG%:ppcart_field_id"
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-02.php:89
 msgid "SendFox list"
@@ -2940,7 +2903,7 @@ msgstr "Αύξηση πωλήσεων"
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:9
 #: admin/partials/ppcart-admin-page-settings.php:145
 #: admin/partials/settings-page/tabs/topbar.php:12
-#: admin/settings/traits/options/shop-cart-fields.php:9
+#: admin/settings/traits/options/shop-cart-fields.php:7
 msgid "General"
 msgstr "Γενικά"
 
@@ -2953,23 +2916,27 @@ msgid "Availability"
 msgstr "Διαθεσιμότητα"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:12
+msgid "Payments"
+msgstr "Πληρωμές"
+
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
 #: admin/partials/settings-page/tabs/shortcodes.php:9
-#: admin/settings/traits/options/shop-cart-fields.php:30
+#: admin/settings/traits/options/shop-cart-fields.php:31
 msgid "Checkout form"
 msgstr "Φόρμα ταμείου"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Confirmation"
 msgstr "Επιβεβαίωση"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14, fuzzy
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15, fuzzy
 msgid "Emails"
 msgstr "Emails"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
-#: admin/partials/ppcart-admin-page-settings.php:153
-#: admin/partials/settings-page/tabs/panels.php:71
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:16
+#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/settings-page/tabs/panels.php:72
 msgid "Integrations"
 msgstr "Ενσωματώσεις"
 
@@ -2987,8 +2954,8 @@ msgstr "Προεπισκόπηση email"
 #: admin/metaboxes/traits/templates/product-metabox-render-render-product-notification-modal.php:23
 msgid "This notification is currently disabled. Preview and test email still work."
 msgstr ""
-"Αυτή η ειδοποίηση είναι αυτή τη στιγμή απενεργοποιημένη. Η προεπισκόπηση "
-"και η δοκιμή του email λειτουργούν κανονικά."
+"Αυτή η ειδοποίηση είναι αυτή τη στιγμή απενεργοποιημένη. Η προεπισκόπηση και η "
+"δοκιμή του email λειτουργούν κανονικά."
 
 #: admin/metaboxes/traits/templates/product-metabox-render-render-product-notification-modal.php:32
 msgid "Send test to"
@@ -3008,13 +2975,13 @@ msgstr "Επικεφαλίδα σελίδας"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:24
 msgid ""
-"Customize the header on the default Cart product page. For the split "
-"layout, set a featured image on the product to change the background. Edit "
-"custom block templates in the Site Editor."
+"Customize the header on the default Cart product page. For the split layout, "
+"set a featured image on the product to change the background. Edit custom "
+"block templates in the Site Editor."
 msgstr ""
 "Προσαρμόστε την κεφαλίδα στη προεπιλεγμένη σελίδα προϊόντος Cart. Για την "
-"κατακόρυφη διάταξη, ορίστε μια επιλεγμένη εικόνα στο προϊόν για να αλλάξετε "
-"το φόντο. Επεξεργαστείτε τα πρότυπα προσαρμοσμένων μπλοκ στον Επεξεργαστή "
+"κατακόρυφη διάταξη, ορίστε μια επιλεγμένη εικόνα στο προϊόν για να αλλάξετε το "
+"φόντο. Επεξεργαστείτε τα πρότυπα προσαρμοσμένων μπλοκ στον Επεξεργαστή "
 "Ιστοσελίδας."
 
 #: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:31
@@ -3054,49 +3021,49 @@ msgstr "Όταν το ταμείο είναι κλειστό"
 msgid "Before it opens, after it ends, or when stock runs out."
 msgstr "Πριν ανοίξει, μετά το τέλος του, ή όταν εξαντληθεί το απόθεμα."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:60
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:65
 msgid "Form fields"
 msgstr "Πεδία φόρμας"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:64
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:69
 msgid "Button and checkboxes"
 msgstr "Κουμπί και κουτάκια επιλογής"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:80
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:85
 msgid "Opt-in checkbox"
 msgstr "Κουτάκι επιλογής συμμετοχής"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:81
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:86
 msgid "Ask for consent before customers join a mailing list."
 msgstr "Ζητήστε συγκατάθεση πριν οι πελάτες ενταχθούν σε μια λίστα αλληλογραφίας."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:87
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
 msgid "Default emails"
 msgstr "Προεπιλεγμένα emails"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:88
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
 msgid "Turn an email off to skip it for this product only."
 msgstr "Απενεργοποιήστε ένα email για να το παραλείψετε μόνο για αυτό το προϊόν."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:97
 msgid "Custom notifications"
 msgstr "Εξατομικευμένες ειδοποιήσεις"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:98
 msgid "Send more emails when someone buys this product."
 msgstr "Στείλτε περισσότερα emails όταν κάποιος αγοράσει αυτό το προϊόν."
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:18
 msgid ""
-"Use integrations to add customers to mailing lists or run actions in "
-"connected services when an order or subscription event occurs. Connect your "
-"services in Cart settings, then choose a service and trigger below."
+"Use integrations to add customers to mailing lists or run actions in connected "
+"services when an order or subscription event occurs. Connect your services in "
+"Cart settings, then choose a service and trigger below."
 msgstr ""
 "Χρησιμοποιήστε τις ενσωματώσεις για να προσθέσετε πελάτες σε λίστες "
 "ταχυδρομείου ή να εκτελέσετε ενέργειες σε συνδεδεμένες υπηρεσίες όταν "
-"συμβαίνει ένα γεγονός παραγγελίας ή συνδρομής. Συνδέστε τις υπηρεσίες σας "
-"στις ρυθμίσεις του Καλαθιού, στη συνέχεια επιλέξτε μια υπηρεσία και "
-"ενεργοποιήστε παρακάτω."
+"συμβαίνει ένα γεγονός παραγγελίας ή συνδρομής. Συνδέστε τις υπηρεσίες σας στις "
+"ρυθμίσεις του Καλαθιού, στη συνέχεια επιλέξτε μια υπηρεσία και ενεργοποιήστε "
+"παρακάτω."
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:24
 msgid "+ Add integration"
@@ -3119,12 +3086,10 @@ msgid "No integrations yet"
 msgstr "Δεν υπάρχουν ενσωματώσεις ακόμη"
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:35
-msgid ""
-"Add one to send customers to a mailing list or another service when they "
-"buy."
+msgid "Add one to send customers to a mailing list or another service when they buy."
 msgstr ""
-"Προσθέστε μία για να στείλετε πελάτες σε μια λίστα ταχυδρομείου ή σε μια "
-"άλλη υπηρεσία όταν αγοράζουν."
+"Προσθέστε μία για να στείλετε πελάτες σε μια λίστα ταχυδρομείου ή σε μια άλλη "
+"υπηρεσία όταν αγοράζουν."
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:44
 msgid "Refresh mailing lists"
@@ -3132,9 +3097,7 @@ msgstr "Ανανέωση λιστών ταχυδρομείου"
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:46
 msgid "Get new lists, groups and tags from your connected services."
-msgstr ""
-"Αποκτήστε νέες λίστες, ομάδες και ετικέτες από τις συνδεδεμένες υπηρεσίες "
-"σας."
+msgstr "Αποκτήστε νέες λίστες, ομάδες και ετικέτες από τις συνδεδεμένες υπηρεσίες σας."
 
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:13
 msgid "-- Select Membership Level --"
@@ -3157,7 +3120,7 @@ msgstr "Επιλέξτε"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:107
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:156
-#: admin/settings/traits/options/core-settings.php:253
+#: admin/settings/traits/options/core-settings.php:241
 msgid "-- Select --"
 msgstr "-- Επιλέξτε --"
 
@@ -3253,8 +3216,8 @@ msgid "Checkbox label"
 msgstr "Ετικέτα πλαισίου ελέγχου"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:143
-#: admin/settings/traits/options/core-settings.php:309
-#: admin/settings/traits/options/core-settings.php:367
+#: admin/settings/traits/options/core-settings.php:297
+#: admin/settings/traits/options/core-settings.php:355
 msgid "Headline"
 msgstr "Τίτλος"
 
@@ -3276,9 +3239,7 @@ msgstr "Απαιτείται συναίνεση"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:27
 msgid "Shown on the product page, orders, emails and Stripe payments."
-msgstr ""
-"Εμφανίζεται στη σελίδα προϊόντος, σε παραγγελίες, emails και πληρωμές "
-"Stripe."
+msgstr "Εμφανίζεται στη σελίδα προϊόντος, σε παραγγελίες, emails και πληρωμές Stripe."
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:29
 msgid "Public product name"
@@ -3380,19 +3341,19 @@ msgstr "Κατάσταση Παραγγελίας"
 #: admin/order-metaboxes/traits/templates/order-metabox-render-edit-section-before-fields.php:31
 #: admin/order-metaboxes/traits/templates/order-metabox-render-edit-section-before-fields.php:46
 msgid "Stripe fee"
-msgstr "Προμήθεια Stripe"
+msgstr "Χρέωση Stripe"
 
 #: admin/order-metaboxes/traits/templates/order-metabox-render-edit-section-before-fields.php:36
 msgid "Platform fee"
-msgstr "Προμήθεια πλατφόρμας"
+msgstr "Χρέωση πλατφόρμας"
 
 #: admin/order-metaboxes/traits/templates/order-metabox-render-edit-section-before-fields.php:41
 msgid "Net after fees"
-msgstr "Καθαρό ποσό μετά τις προμήθειες"
+msgstr "Καθαρό ποσό μετά τις χρεώσεις"
 
 #: admin/order-metaboxes/traits/templates/order-metabox-render-edit-section-before-fields.php:47
 msgid "Not fetched yet"
-msgstr "Δεν έχει ανακτηθεί ακόμα"
+msgstr "Δεν έχει ανακτηθεί ακόμη"
 
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:60
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:63
@@ -3406,10 +3367,10 @@ msgstr "Μη αποθηκευμένες αλλαγές"
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:88
 #: admin/partials/settings-page/sections/email-notifications.php:121
 #: admin/partials/settings-page/sections/email-notifications.php:122
-#: admin/partials/settings-page/sections/payment-method.php:269
+#: admin/partials/settings-page/sections/payment-method.php:277
 #: admin/partials/settings-page/tabs/form-actions.php:7
 #: admin/partials/settings-page/tabs/form-actions.php:8
-#: admin/partials/settings-page/tabs/panels.php:458
+#: admin/partials/settings-page/tabs/panels.php:459
 #: admin/partials/settings-page/tabs/savebar.php:12
 msgid "Save changes"
 msgstr "Αποθήκευση αλλαγών"
@@ -3453,9 +3414,7 @@ msgid "Custom Tax Rates"
 msgstr "Προσαρμοσμένοι Φόροι"
 
 #: admin/partials/ppcart-admin-page-settings-tax.php:10
-msgid ""
-"Define country, state, postcode, and city-specific rates used during "
-"checkout."
+msgid "Define country, state, postcode, and city-specific rates used during checkout."
 msgstr ""
 "Ορίστε τις τιμές φόρου που ισχύουν για συγκεκριμένες χώρες, πολιτείες, "
 "ταχυδρομικούς κωδικούς και πόλεις κατά τη διαδικασία ολοκλήρωσης αγοράς."
@@ -3522,6 +3481,14 @@ msgstr "Εξαγωγή CSV"
 msgid "Loading&hellip;"
 msgstr "Φόρτωση&hellip;"
 
+#: admin/partials/ppcart-admin-page-settings.php:24
+#: admin/partials/settings-page/tabs/shortcodes.php:37
+#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/welcome/shell.php:14
+#: public/templates/shopping-cart/mini-cart.php:17
+msgid "Cart"
+msgstr "Καλάθι"
+
 #: admin/partials/ppcart-admin-page-settings.php:42
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:176
 #. translators: %s: plugin title.
@@ -3550,7 +3517,7 @@ msgid "Stripe webhook log cleared."
 msgstr "Το αρχείο καταγραφής webhook του Stripe καθαρίστηκε."
 
 #: admin/partials/ppcart-admin-page-settings.php:146
-#: admin/settings/traits/options/shop-cart-fields.php:15
+#: admin/welcome/class-ppcart-welcome-steps.php:20
 msgid "Pages"
 msgstr "Σελίδες"
 
@@ -3563,30 +3530,34 @@ msgid "Payment Methods"
 msgstr "Μέθοδοι Πληρωμής"
 
 #: admin/partials/ppcart-admin-page-settings.php:149
+msgid "Taxes"
+msgstr "Φόροι"
+
+#: admin/partials/ppcart-admin-page-settings.php:150
 msgid "Shop & Cart"
 msgstr "Κατάστημα & Καλάθι"
 
-#: admin/partials/ppcart-admin-page-settings.php:150
+#: admin/partials/ppcart-admin-page-settings.php:151
 msgid "Invoices"
 msgstr "Τιμολόγια"
 
-#: admin/partials/ppcart-admin-page-settings.php:151
+#: admin/partials/ppcart-admin-page-settings.php:152
 msgid "Downloads"
 msgstr "Λήψεις"
 
-#: admin/partials/ppcart-admin-page-settings.php:155
+#: admin/partials/ppcart-admin-page-settings.php:156
 msgid "Debug"
 msgstr "Αποσφαλμάτωση"
 
-#: admin/partials/ppcart-admin-page-settings.php:156
+#: admin/partials/ppcart-admin-page-settings.php:157
 msgid "Maintenance"
 msgstr "Συντήρηση"
 
-#: admin/partials/ppcart-admin-page-settings.php:158
+#: admin/partials/ppcart-admin-page-settings.php:159
 msgid "Shortcodes"
 msgstr "shortcode"
 
-#: admin/partials/ppcart-admin-page-settings.php:173
+#: admin/partials/ppcart-admin-page-settings.php:174
 msgid "White Label"
 msgstr "Λευκή Ετικέτα"
 
@@ -3599,20 +3570,23 @@ msgid "Move down"
 msgstr "Μετακίνηση προς τα κάτω"
 
 #: admin/partials/settings-page/metadata.php:9
-msgid ""
-"Turn the shopping cart on, choose its pages and set up the cart checkout "
-"form."
+msgid "Turn the shopping cart on and configure checkout and post-payment behavior."
 msgstr ""
-"Ενεργοποιήστε το καλάθι αγορών, επιλέξτε τις σελίδες του και διαμορφώστε τη "
-"φόρμα ολοκλήρωσης παραγγελίας."
+"Ενεργοποιήστε το καλάθι αγορών και διαμορφώστε τη συμπεριφορά ολοκλήρωσης "
+"αγοράς και μετά την πληρωμή."
 
 #: admin/partials/settings-page/metadata.php:14
 msgid "Currency and pricing defaults for your store."
 msgstr "Νόμισμα και προεπιλογές τιμολόγησης για το κατάστημά σας."
 
 #: admin/partials/settings-page/metadata.php:19
-msgid "Choose the customer account page and policy links."
-msgstr "Επιλέξτε τη σελίδα λογαριασμού πελάτη και τους συνδέσμους πολιτικής."
+msgid ""
+"Create or select your store pages and set your policy links. Click Save "
+"changes to assign a selected page."
+msgstr ""
+"Δημιουργήστε ή επιλέξτε τις σελίδες του καταστήματός σας και ορίστε τους "
+"συνδέσμους πολιτικών. Κάντε κλικ στην επιλογή «Αποθήκευση αλλαγών» για να "
+"αντιστοιχίσετε μια επιλεγμένη σελίδα."
 
 #: admin/partials/settings-page/metadata.php:24
 msgid "Set the company details and logo used across customer documents."
@@ -3640,21 +3614,17 @@ msgstr "Ρυθμίστε την ασφαλή πρόσβαση σε λήψεις 
 
 #: admin/partials/settings-page/metadata.php:49
 msgid "Tune sender details, test messages and customer notifications."
-msgstr ""
-"Ρυθμίστε λεπτομέρειες αποστολέα, δοκιμαστικά μηνύματα και ειδοποιήσεις "
-"πελατών."
+msgstr "Ρυθμίστε λεπτομέρειες αποστολέα, δοκιμαστικά μηνύματα και ειδοποιήσεις πελατών."
 
 #: admin/partials/settings-page/metadata.php:54
 msgid "Connect your store with marketing, analytics and automation tools."
-msgstr ""
-"Συνδέστε το κατάστημά σας με εργαλεία μάρκετινγκ, ανάλυσης και "
-"αυτοματοποίησης."
+msgstr "Συνδέστε το κατάστημά σας με εργαλεία μάρκετινγκ, ανάλυσης και αυτοματοποίησης."
 
 #: admin/partials/settings-page/metadata.php:59
 msgid "Run a referral program with affiliate tracking, commissions, and payouts."
 msgstr ""
-"Εκτελέστε ένα πρόγραμμα παραπομπών με παρακολούθηση συνεργατών, προμήθειες "
-"και πληρωμές."
+"Εκτελέστε ένα πρόγραμμα παραπομπών με παρακολούθηση συνεργατών, προμήθειες και "
+"πληρωμές."
 
 #: admin/partials/settings-page/metadata.php:64
 msgid "Configure sales report recipients and email schedules."
@@ -3671,8 +3641,8 @@ msgstr ""
 #: admin/partials/settings-page/metadata.php:74
 msgid "Operational tools including security encryption and credential migration."
 msgstr ""
-"Λειτουργικά εργαλεία, συμπεριλαμβανομένης της κρυπτογράφησης ασφαλείας και "
-"της μετανάστευσης διαπιστευτηρίων."
+"Λειτουργικά εργαλεία, συμπεριλαμβανομένης της κρυπτογράφησης ασφαλείας και της "
+"μετανάστευσης διαπιστευτηρίων."
 
 #: admin/partials/settings-page/metadata.php:79
 msgid "Configure store options that do not belong in the main setup tabs."
@@ -3682,12 +3652,11 @@ msgstr ""
 
 #: admin/partials/settings-page/metadata.php:84
 msgid ""
-"Copy a shortcode into a Shortcode block or a page builder. Replace example "
-"IDs with your own."
+"Copy a shortcode into a Shortcode block or a page builder. Replace example IDs "
+"with your own."
 msgstr ""
-"Αντιγράψτε ένα shortcode σε ένα μπλοκ shortcode ή σε ένα πρόγραμμα "
-"δημιουργίας σελίδων. Αντικαταστήστε τα ενδεικτικά αναγνωριστικά με τα δικά "
-"σας."
+"Αντιγράψτε ένα shortcode σε ένα μπλοκ shortcode ή σε ένα εργαλείο δημιουργίας "
+"σελίδων. Αντικαταστήστε τα ενδεικτικά αναγνωριστικά με τα δικά σας."
 
 #: admin/partials/settings-page/metadata.php:89
 msgid "Configure plugin branding, menu labels and white-label documentation links."
@@ -3753,12 +3722,12 @@ msgstr "Facebook Ad Events"
 
 #: admin/partials/settings-page/metadata.php:168
 msgid ""
-"Send Cart events to an existing Meta Pixel or enter a Pixel ID to load it "
-"on checkout and paid confirmation pages."
+"Send Cart events to an existing Meta Pixel or enter a Pixel ID to load it on "
+"checkout and paid confirmation pages."
 msgstr ""
-"Στείλτε γεγονότα Cart σε μια υπάρχουσα εγκατάσταση Meta Pixel ή εισάγετε "
-"ένα Pixel ID για να το φορτώσετε στις σελίδες ολοκλήρωσης αγοράς και "
-"επιβεβαίωσης πληρωμής."
+"Στείλτε γεγονότα Cart σε μια υπάρχουσα εγκατάσταση Meta Pixel ή εισάγετε ένα "
+"Pixel ID για να το φορτώσετε στις σελίδες ολοκλήρωσης αγοράς και επιβεβαίωσης "
+"πληρωμής."
 
 #: admin/partials/settings-page/metadata.php:176, fuzzy
 msgid "Google Analytics"
@@ -3770,9 +3739,9 @@ msgid ""
 "installation. PublishPress Cart does not install or connect the analytics "
 "script."
 msgstr ""
-"Αποστολή γεγονότων καλαθιού σε υπάρχουσα εγκατάσταση Google Analytics ή "
-"Google Tag Manager. Το PublishPress Cart δεν εγκαθιστά ούτε συνδέει το "
-"σενάριο αναλύσεων."
+"Αποστολή γεγονότων καλαθιού σε υπάρχουσα εγκατάσταση Google Analytics ή Google "
+"Tag Manager. Το PublishPress Cart δεν εγκαθιστά ούτε συνδέει το σενάριο "
+"αναλύσεων."
 
 #: admin/partials/settings-page/metadata.php:185, fuzzy
 msgid "Google reCAPTCHA"
@@ -3998,9 +3967,7 @@ msgstr "Divi"
 
 #: admin/partials/settings-page/metadata.php:416
 msgid "Use PublishPress Cart order forms inside Divi layouts."
-msgstr ""
-"Χρησιμοποιήστε τις φόρμες παραγγελίας PublishPress Cart μέσα σε διάταξεις "
-"Divi."
+msgstr "Χρησιμοποιήστε τις φόρμες παραγγελίας PublishPress Cart μέσα σε διάταξεις Divi."
 
 #: admin/partials/settings-page/metadata.php:423, fuzzy
 msgid "Oxygen Builder"
@@ -4085,7 +4052,7 @@ msgid "Membership"
 msgstr "Συνδρομή"
 
 #: admin/partials/settings-page/metadata.php:490
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:110
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:116
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:30
 msgid "Security"
 msgstr "Ασφάλεια"
@@ -4096,7 +4063,7 @@ msgstr "Δημιουργοί"
 
 #: admin/partials/settings-page/metadata.php:496
 #: admin/reports/templates/admin-reports-page.php:371
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:34
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:40
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:56
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:176
 #: public/templates/functions/payment-address.php:74
@@ -4121,7 +4088,7 @@ msgid "Manage"
 msgstr "Διαχείριση"
 
 #: admin/partials/settings-page/metadata.php:503
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:35
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:41
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:57, fuzzy
 msgid "Stripe"
 msgstr "Stripe"
@@ -4136,7 +4103,7 @@ msgid "Accept credit cards and other payments securely via Stripe."
 msgstr "Αποδοχή πιστωτικών καρτών και άλλων πληρωμών με ασφάλεια μέσω Stripe."
 
 #: admin/partials/settings-page/metadata.php:511
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:36
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:42
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:58
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:173
 #: public/paypal/traits/trait-ppcart-paypal-settings.php:48
@@ -4206,7 +4173,7 @@ msgstr "Διαμορφώστε αυτήν την αυτοματοποιημέν�
 
 #: admin/partials/settings-page/render-helpers.php:8
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:136
 msgid "Enabled"
 msgstr "Ενεργοποιημένο"
@@ -4271,17 +4238,17 @@ msgid "Close payment method settings"
 msgstr "Κλείσιμο ρυθμίσεων μεθόδου πληρωμής"
 
 #: admin/partials/settings-page/sections/payment-method.php:194
-#: admin/settings/traits/options/payment-fields.php:54
+#: admin/settings/traits/options/payment-fields.php:62
 msgid "Test"
 msgstr "Δοκιμή"
 
 #: admin/partials/settings-page/sections/payment-method.php:201
 #: admin/partials/settings-page/sections/payment-method.php:230
-#: admin/settings/traits/options/payment-fields.php:55
+#: admin/settings/traits/options/payment-fields.php:63
 msgid "Live"
 msgstr "Ζωντανά"
 
-#: admin/partials/settings-page/sections/payment-method.php:274
+#: admin/partials/settings-page/sections/payment-method.php:282
 #. translators: %s is the payment method name.
 #, php-format
 msgid "Save %s"
@@ -4295,103 +4262,103 @@ msgstr "Δεν μπορείτε να βρείτε την ολοκλήρωση π
 msgid "Request an integration."
 msgstr "Ζητήστε μια ολοκλήρωση."
 
-#: admin/partials/settings-page/tabs/panels.php:51
+#: admin/partials/settings-page/tabs/panels.php:52
 msgid "Payment methods"
 msgstr "Μέθοδοι πληρωμής"
 
-#: admin/partials/settings-page/tabs/panels.php:60
 #: admin/partials/settings-page/tabs/panels.php:61
+#: admin/partials/settings-page/tabs/panels.php:62
 msgid "Search integrations"
 msgstr "Αναζήτηση ενσωματώσεων"
 
-#: admin/partials/settings-page/tabs/panels.php:63
+#: admin/partials/settings-page/tabs/panels.php:64
 msgid "Integration categories"
 msgstr "Κατηγορίες ενσωμάτωσης"
 
-#: admin/partials/settings-page/tabs/panels.php:172
+#: admin/partials/settings-page/tabs/panels.php:173
 msgid "Log file:"
 msgstr "Αρχείο καταγραφής:"
 
-#: admin/partials/settings-page/tabs/panels.php:176
-#: admin/partials/settings-page/tabs/panels.php:190
+#: admin/partials/settings-page/tabs/panels.php:177
+#: admin/partials/settings-page/tabs/panels.php:191
 msgid "Size:"
 msgstr "Μέγεθος:"
 
-#: admin/partials/settings-page/tabs/panels.php:180
-#: admin/partials/settings-page/tabs/panels.php:194
+#: admin/partials/settings-page/tabs/panels.php:181
+#: admin/partials/settings-page/tabs/panels.php:195
 msgid "Last written:"
 msgstr "Τελευταία εγγραφή:"
 
-#: admin/partials/settings-page/tabs/panels.php:186
+#: admin/partials/settings-page/tabs/panels.php:187
 msgid "Stripe webhook file:"
 msgstr "Αρχείο webhook Stripe:"
 
-#: admin/partials/settings-page/tabs/panels.php:202
+#: admin/partials/settings-page/tabs/panels.php:203
 msgid "Debug log"
 msgstr "Καταγραφή αποσφαλμάτωσης"
 
-#: admin/partials/settings-page/tabs/panels.php:204
-#: admin/partials/settings-page/tabs/panels.php:225
+#: admin/partials/settings-page/tabs/panels.php:205
+#: admin/partials/settings-page/tabs/panels.php:226
 msgid "View log"
 msgstr "Προβολή καταγραφής"
 
-#: admin/partials/settings-page/tabs/panels.php:205
-#: admin/partials/settings-page/tabs/panels.php:226
+#: admin/partials/settings-page/tabs/panels.php:206
+#: admin/partials/settings-page/tabs/panels.php:227
 msgid "Download"
 msgstr "Λήψη"
 
-#: admin/partials/settings-page/tabs/panels.php:206
-#: admin/partials/settings-page/tabs/panels.php:227
+#: admin/partials/settings-page/tabs/panels.php:207
+#: admin/partials/settings-page/tabs/panels.php:228
 msgid "Clear log"
 msgstr "Καθαρισμός καταγραφής"
 
-#: admin/partials/settings-page/tabs/panels.php:212
+#: admin/partials/settings-page/tabs/panels.php:213
 msgid "Showing the latest log entries."
 msgstr "Εμφάνιση των τελευταίων καταχωρήσεων καταγραφής."
 
-#: admin/partials/settings-page/tabs/panels.php:217
+#: admin/partials/settings-page/tabs/panels.php:218
 msgid "No debug log entries yet."
 msgstr "Δεν υπάρχουν ακόμη καταχωρήσεις καταγραφής αποσφαλμάτωσης."
 
-#: admin/partials/settings-page/tabs/panels.php:223
+#: admin/partials/settings-page/tabs/panels.php:224
 msgid "Stripe webhook log"
 msgstr "Καταγραφή webhook Stripe"
 
-#: admin/partials/settings-page/tabs/panels.php:234
+#: admin/partials/settings-page/tabs/panels.php:235
 msgid "No Stripe webhook log entries yet."
 msgstr "Δεν υπάρχουν ακόμη καταχωρήσεις καταγραφής webhook Stripe."
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Configured"
 msgstr "Διαμορφωμένο"
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Not configured"
 msgstr "Δεν έχει διαμορφωθεί"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin active"
-msgstr "Η προσθήκη είναι ενεργή"
+msgstr "Πρόσθετο ενεργό"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin inactive"
-msgstr "Το πρόσθετο είναι ανενεργό"
+msgstr "Πρόσθετο ανενεργό"
 
-#: admin/partials/settings-page/tabs/panels.php:397
+#: admin/partials/settings-page/tabs/panels.php:398
 msgid "Configure"
 msgstr "Ρύθμιση"
 
-#: admin/partials/settings-page/tabs/panels.php:422
+#: admin/partials/settings-page/tabs/panels.php:423
 msgid "Close integration settings"
 msgstr "Κλείσιμο ρυθμίσεων ολοκλήρωσης"
 
-#: admin/partials/settings-page/tabs/panels.php:443
+#: admin/partials/settings-page/tabs/panels.php:444
 #. translators: %s is the integration name.
 #, php-format
 msgid "Learn more about %s"
 msgstr "Μάθετε περισσότερα για το %s"
 
-#: admin/partials/settings-page/tabs/panels.php:451
+#: admin/partials/settings-page/tabs/panels.php:452
 msgid "Configuration"
 msgstr "Διαμόρφωση"
 
@@ -4407,8 +4374,8 @@ msgstr "Απόρριψη"
 #: admin/partials/settings-page/tabs/shortcodes.php:11
 msgid "Embed checkout for a product. Replace 123 with the product ID."
 msgstr ""
-"Ενσωματώστε τη διαδικασία ολοκλήρωσης αγοράς για ένα προϊόν. Αντικαταστήστε "
-"το 123 με το αναγνωριστικό προϊόντος."
+"Ενσωματώστε τη διαδικασία ολοκλήρωσης αγοράς για ένα προϊόν. Αντικαταστήστε το "
+"123 με το αναγνωριστικό του προϊόντος."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:16
 msgid "Product form"
@@ -4417,20 +4384,20 @@ msgstr "Φόρμα προϊόντος"
 #: admin/partials/settings-page/tabs/shortcodes.php:18
 msgid "Display a product checkout using its configured template."
 msgstr ""
-"Εμφανίστε τη διαδικασία ολοκλήρωσης αγοράς ενός προϊόντος χρησιμοποιώντας "
-"το διαμορφωμένο πρότυπό του."
+"Εμφανίστε τη διαδικασία ολοκλήρωσης αγοράς ενός προϊόντος χρησιμοποιώντας το "
+"διαμορφωμένο πρότυπό του."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:23
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop"
 msgstr "Κατάστημα"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:25
 msgid ""
-"Put this on the Shop page. It lists the products that have Show in Shop "
-"Page turned on."
+"Put this on the Shop page. It lists the products that have Show in Shop Page "
+"turned on."
 msgstr ""
-"Τοποθετήστε το στη σελίδα Καταστήματος. Εμφανίζει τα προϊόντα για τα οποία "
+"Τοποθετήστε το στη σελίδα καταστήματος. Εμφανίζει τα προϊόντα για τα οποία "
 "είναι ενεργοποιημένη η επιλογή «Εμφάνιση στη σελίδα καταστήματος»."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:30
@@ -4442,16 +4409,16 @@ msgid ""
 "Put this in the site header. It shows a cart icon with the item count and "
 "opens the cart drawer."
 msgstr ""
-"Τοποθετήστε το στην κεφαλίδα του ιστότοπου. Εμφανίζει ένα εικονίδιο "
-"καλαθιού με τον αριθμό των προϊόντων και ανοίγει το αναδυόμενο καλάθι."
+"Τοποθετήστε το στην κεφαλίδα του ιστοτόπου. Εμφανίζει ένα εικονίδιο καλαθιού "
+"με τον αριθμό των προϊόντων και ανοίγει το συρόμενο πλαίσιο του καλαθιού."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:39
 msgid ""
 "Put this on the Cart page. It shows the items in the cart and the order "
 "summary."
 msgstr ""
-"Τοποθετήστε το στη σελίδα του καλαθιού. Εμφανίζει τα προϊόντα στο καλάθι "
-"και τη σύνοψη της παραγγελίας."
+"Τοποθετήστε το στη σελίδα καλαθιού. Εμφανίζει τα προϊόντα στο καλάθι και τη "
+"σύνοψη της παραγγελίας."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:44
 msgid "Cart checkout"
@@ -4462,12 +4429,12 @@ msgid ""
 "Put this on the Checkout page. It shows the checkout form that pays for the "
 "whole cart."
 msgstr ""
-"Τοποθετήστε το στη σελίδα ολοκλήρωσης αγοράς. Εμφανίζει τη φόρμα "
-"ολοκλήρωσης αγοράς για ολόκληρο το καλάθι."
+"Τοποθετήστε το στη σελίδα ολοκλήρωσης αγοράς. Εμφανίζει τη φόρμα ολοκλήρωσης "
+"αγοράς, μέσω της οποίας πληρώνεται ολόκληρο το καλάθι."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:53
 msgid "Display the receipt for the current order on the confirmation page."
-msgstr "Εμφανίστε την απόδειξη της τρέχουσας παραγγελίας στη σελίδα επιβεβαίωσης."
+msgstr "Εμφάνιση της απόδειξης για την τρέχουσα παραγγελία στη σελίδα επιβεβαίωσης."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:58
 msgid "Account"
@@ -4475,15 +4442,15 @@ msgstr "Λογαριασμός"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:60
 msgid "Display the standard customer account page."
-msgstr "Εμφανίστε την τυπική σελίδα λογαριασμού πελάτη."
+msgstr "Εμφάνιση της τυπικής σελίδας λογαριασμού πελάτη."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:65
 msgid "Account page builder"
-msgstr "Δημιουργία σελίδας λογαριασμού"
+msgstr "Εργαλείο δημιουργίας σελίδας λογαριασμού"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:67
 msgid "Display the account layout with navigation and its sections."
-msgstr "Εμφανίστε τη διάταξη λογαριασμού με την πλοήγηση και τις ενότητές του."
+msgstr "Εμφάνιση της διάταξης λογαριασμού με την πλοήγηση και τις ενότητές της."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:72
 msgid "Account navigation"
@@ -4491,7 +4458,7 @@ msgstr "Πλοήγηση λογαριασμού"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:74
 msgid "Display tab navigation and its account sections."
-msgstr "Εμφανίστε την πλοήγηση με καρτέλες και τις ενότητες του λογαριασμού."
+msgstr "Εμφάνιση της πλοήγησης με καρτέλες και των ενοτήτων του λογαριασμού."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:79
 msgid "Account tab"
@@ -4502,7 +4469,7 @@ msgid ""
 "Display one account section. Use account-orders, account-subscriptions, "
 "account-payment-plans, account-profile, or account-downloads."
 msgstr ""
-"Εμφανίστε μία ενότητα λογαριασμού. Χρησιμοποιήστε account-orders, "
+"Εμφάνιση μίας ενότητας λογαριασμού. Χρησιμοποιήστε τα account-orders, "
 "account-subscriptions, account-payment-plans, account-profile ή "
 "account-downloads."
 
@@ -4512,7 +4479,7 @@ msgstr "Παραγγελίες λογαριασμού"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:88
 msgid "Display the account orders section."
-msgstr "Εμφάνιση της ενότητας παραγγελιών λογαριασμού."
+msgstr "Εμφάνιση της ενότητας παραγγελιών του λογαριασμού."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:93
 msgid "Account subscriptions"
@@ -4520,7 +4487,7 @@ msgstr "Συνδρομές λογαριασμού"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:95
 msgid "Display the account subscriptions section."
-msgstr "Εμφάνιση της ενότητας συνδρομών λογαριασμού."
+msgstr "Εμφάνιση της ενότητας συνδρομών του λογαριασμού."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:100
 msgid "Account payment plans"
@@ -4528,7 +4495,7 @@ msgstr "Προγράμματα πληρωμών λογαριασμού"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:102
 msgid "Display the account payment plans section."
-msgstr "Εμφάνιση της ενότητας προγραμμάτων πληρωμών λογαριασμού."
+msgstr "Εμφάνιση της ενότητας προγραμμάτων πληρωμών του λογαριασμού."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:107
 msgid "Account profile"
@@ -4536,15 +4503,15 @@ msgstr "Προφίλ λογαριασμού"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:109
 msgid "Display the account profile section."
-msgstr "Εμφάνιση της ενότητας προφίλ λογαριασμού."
+msgstr "Εμφάνιση της ενότητας προφίλ του λογαριασμού."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:114
 msgid "Account login"
-msgstr "Σύνδεση λογαριασμού"
+msgstr "Σύνδεση στον λογαριασμό"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:116
 msgid "Display the account login section."
-msgstr "Εμφάνιση της ενότητας σύνδεσης λογαριασμού."
+msgstr "Εμφάνιση της ενότητας σύνδεσης στον λογαριασμό."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:121
 msgid "Account downloads"
@@ -4552,7 +4519,7 @@ msgstr "Λήψεις λογαριασμού"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:123
 msgid "Display the account downloads section."
-msgstr "Εμφάνιση της ενότητας λήψεων λογαριασμού."
+msgstr "Εμφάνιση της ενότητας λήψεων του λογαριασμού."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:128
 msgid "Account link"
@@ -4564,19 +4531,19 @@ msgstr "Σύνδεσμος προς τη σελίδα λογαριασμού π�
 
 #: admin/partials/settings-page/tabs/shortcodes.php:135
 msgid "Order details"
-msgstr "Λεπτομέρειες παραγγελίας"
+msgstr "Στοιχεία παραγγελίας"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:137
 msgid "Display order details on the account page."
-msgstr "Εμφάνιση λεπτομερειών παραγγελίας στη σελίδα λογαριασμού."
+msgstr "Εμφάνιση των στοιχείων παραγγελίας στη σελίδα λογαριασμού."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:142
 msgid "Subscription details"
-msgstr "Λεπτομέρειες συνδρομής"
+msgstr "Στοιχεία συνδρομής"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:144
 msgid "Display subscription details on the account page."
-msgstr "Εμφάνιση λεπτομερειών συνδρομής στη σελίδα λογαριασμού."
+msgstr "Εμφάνιση των στοιχείων συνδρομής στη σελίδα λογαριασμού."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:149
 msgid "Order downloads"
@@ -4586,7 +4553,7 @@ msgstr "Λήψεις παραγγελίας"
 msgid "Display downloads for an order. Replace 123 with the order ID."
 msgstr ""
 "Εμφάνιση των λήψεων μιας παραγγελίας. Αντικαταστήστε το 123 με το "
-"αναγνωριστικό της παραγγελίας."
+"αναγνωριστικό παραγγελίας."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:156
 msgid "Checkout and receipts"
@@ -4647,6 +4614,11 @@ msgstr "Όλα τα προϊόντα"
 msgid "Filters by the order or subscription's primary product"
 msgstr "Φίλτρα κατά της παραγγελίας ή του κύριου προϊόντος της συνδρομής"
 
+#: admin/reports/templates/admin-reports-page.php:121
+#: includes/templates/post-types-create-custom-post-type.php:12
+msgid "Products"
+msgstr "Προϊόντα"
+
 #: admin/reports/templates/admin-reports-page.php:124
 #: admin/reports/templates/customer-report/page.php:83
 msgid "Apply"
@@ -4663,11 +4635,11 @@ msgstr "Εξαγωγή Παραγγελιών"
 
 #: admin/reports/templates/admin-reports-page.php:130
 msgid ""
-"The product filter matches the primary product on each order or "
-"subscription, not bump or upsell line items."
+"The product filter matches the primary product on each order or subscription, "
+"not bump or upsell line items."
 msgstr ""
-"Το φίλτρο προϊόντος αντιστοιχεί στο κύριο προϊόν κάθε παραγγελίας ή "
-"συνδρομής, όχι σε προϊόντα bump ή upsell."
+"Το φίλτρο προϊόντος αντιστοιχεί στο κύριο προϊόν κάθε παραγγελίας ή συνδρομής, "
+"όχι σε προϊόντα bump ή upsell."
 
 #: admin/reports/templates/admin-reports-page.php:390
 #. translators: %s: canceled subscription count.
@@ -4705,16 +4677,16 @@ msgstr "Προμήθειες Stripe"
 #. translators: %s: Stripe Connect platform fee total.
 #, php-format
 msgid "Plus %s platform fees"
-msgstr "Συν %s προμήθειες πλατφόρμας"
+msgstr "Συν %s σε προμήθειες πλατφόρμας"
 
 #: admin/reports/templates/admin-reports-page.php:423
 msgid "Processing fees on Stripe payments"
-msgstr "Προμήθειες επεξεργασίας πληρωμών μέσω Stripe"
+msgstr "Προμήθειες διεκπεραίωσης για πληρωμές Stripe"
 
 #: admin/reports/templates/admin-reports-page.php:426
 #: admin/reports/templates/customer-report/page.php:111
 msgid "Net After Fees"
-msgstr "Καθαρό ποσό μετά τις προμήθειες"
+msgstr "Καθαρά έσοδα μετά τις προμήθειες"
 
 #: admin/reports/templates/admin-reports-page.php:428
 msgid "Net revenue minus all Stripe fees"
@@ -4779,10 +4751,10 @@ msgid_plural ""
 "%s Stripe orders in this period have no fee data yet, so the fee totals are "
 "incomplete."
 msgstr[0] ""
-"%s παραγγελία μέσω Stripe σε αυτήν την περίοδο δεν έχει ακόμη δεδομένα "
-"προμηθειών, επομένως τα σύνολα προμηθειών είναι ελλιπή."
+"Δεν υπάρχουν ακόμη δεδομένα προμηθειών για %s παραγγελία Stripe σε αυτήν την "
+"περίοδο, επομένως τα σύνολα προμηθειών είναι ελλιπή."
 msgstr[1] ""
-"%s παραγγελίες μέσω Stripe σε αυτήν την περίοδο δεν έχουν ακόμη δεδομένα "
+"%s παραγγελίες Stripe σε αυτήν την περίοδο δεν έχουν ακόμη δεδομένα "
 "προμηθειών, επομένως τα σύνολα προμηθειών είναι ελλιπή."
 
 #: admin/reports/templates/admin-reports-page.php:499
@@ -4888,8 +4860,8 @@ msgstr "Δεν υπάρχουν συναλλαγές πύλης σε αυτή τ
 
 #: admin/reports/templates/admin-reports-page.php:649
 msgid ""
-"Paid transactions will be grouped by gateway here after checkout activity "
-"is recorded."
+"Paid transactions will be grouped by gateway here after checkout activity is "
+"recorded."
 msgstr ""
 "Οι πληρωμένες συναλλαγές θα ομαδοποιηθούν κατά πύλη εδώ αφού καταγραφεί η "
 "δραστηριότητα checkout."
@@ -4965,8 +4937,8 @@ msgstr "Χρονοδιάγραμμα Παραγγελιών"
 #: admin/reports/templates/customer-report/page.php:155
 msgid "Paid, refunded, upsell, downsell, and bump activity for the selected period."
 msgstr ""
-"Πληρωμένες, επιστραφείσες, αναβαθμίσεις, υποβαθμίσεις και δραστηριότητα "
-"bump για την επιλεγμένη περίοδο."
+"Πληρωμένες, επιστραφείσες, αναβαθμίσεις, υποβαθμίσεις και δραστηριότητα bump "
+"για την επιλεγμένη περίοδο."
 
 #: admin/reports/templates/customer-report/page.php:157
 msgid "Open Orders List"
@@ -4984,8 +4956,8 @@ msgstr "Δεν υπάρχουν παραγγελίες σε αυτό το εύρ
 #: admin/reports/templates/customer-report/page.php:192
 msgid "Try a broader date range or open the full orders list for this customer."
 msgstr ""
-"Δοκιμάστε ένα ευρύτερο εύρος ημερομηνιών ή ανοίξτε τη πλήρη λίστα "
-"παραγγελιών για αυτόν τον πελάτη."
+"Δοκιμάστε ένα ευρύτερο εύρος ημερομηνιών ή ανοίξτε τη πλήρη λίστα παραγγελιών "
+"για αυτόν τον πελάτη."
 
 #: admin/reports/templates/customer-report/page.php:203
 msgid ""
@@ -5024,9 +4996,7 @@ msgid "No subscriptions in this date range"
 msgstr "Δεν υπάρχουν συνδρομές σε αυτό το εύρος ημερομηνιών"
 
 #: admin/reports/templates/customer-report/page.php:239
-msgid ""
-"Try a broader date range or open the full subscriptions list for this "
-"customer."
+msgid "Try a broader date range or open the full subscriptions list for this customer."
 msgstr ""
 "Δοκιμάστε ένα ευρύτερο εύρος ημερομηνιών ή ανοίξτε τη πλήρη λίστα συνδρομών "
 "για αυτόν τον πελάτη."
@@ -5119,16 +5089,14 @@ msgstr "Δεν υπάρχει έσοδος σε αυτή την περίοδο"
 
 #: admin/reports/traits/templates/reports-render-render-revenue-chart.php:18
 msgid ""
-"Paid orders will appear in this chart after checkout activity is recorded "
-"for the selected date range."
+"Paid orders will appear in this chart after checkout activity is recorded for "
+"the selected date range."
 msgstr ""
-"Οι πληρωμένες παραγγελίες θα εμφανιστούν σε αυτό το γράφημα αφού καταγραφεί "
-"η δραστηριότητα του ταμείου για την επιλεγμένη χρονική περίοδο."
+"Οι πληρωμένες παραγγελίες θα εμφανιστούν σε αυτό το γράφημα αφού καταγραφεί η "
+"δραστηριότητα του ταμείου για την επιλεγμένη χρονική περίοδο."
 
 #: admin/reports/traits/templates/reports-render-render-revenue-chart.php:58
-msgid ""
-"Revenue trend chart. The revenue data table after the chart lists each "
-"period."
+msgid "Revenue trend chart. The revenue data table after the chart lists each period."
 msgstr ""
 "Γράφημα τάσης εσόδων. Ο πίνακας δεδομένων εσόδων μετά το γράφημα παραθέτει "
 "κάθε περίοδο."
@@ -5171,21 +5139,21 @@ msgstr "Το webhook του PayPal καταχωρήθηκε για %1$s λειτ
 #. translators: 1: live or sandbox, 2: PayPal error, 3: webhook URL, 4: event names.
 #, php-format
 msgid ""
-"PayPal refused the webhook for %1$s mode: %2$s. Add it yourself in your "
-"PayPal app (Developer Dashboard, your app, Webhooks) with the URL %3$s and "
-"these events: %4$s. Until then, the hourly check completes payments."
+"PayPal refused the webhook for %1$s mode: %2$s. Add it yourself in your PayPal "
+"app (Developer Dashboard, your app, Webhooks) with the URL %3$s and these "
+"events: %4$s. Until then, the hourly check completes payments."
 msgstr ""
 "Το PayPal απέρριψε το webhook για %1$s λειτουργία: %2$s. Προσθέστε το μόνοι "
-"σας στην εφαρμογή PayPal σας (Developer Dashboard, η εφαρμογή σας, "
-"Webhooks) με τη διεύθυνση URL %3$s και αυτά τα γεγονότα: %4$s. Μέχρι τότε, "
-"ο ωριαίος έλεγχος ολοκληρώνει τις πληρωμές."
+"σας στην εφαρμογή PayPal σας (Developer Dashboard, η εφαρμογή σας, Webhooks) "
+"με τη διεύθυνση URL %3$s και αυτά τα γεγονότα: %4$s. Μέχρι τότε, ο ωριαίος "
+"έλεγχος ολοκληρώνει τις πληρωμές."
 
 #: admin/settings/class-ppcart-admin-paypal-webhook.php:169
 #. translators: %s: webhook URL.
 #, php-format
 msgid ""
-"The PayPal webhook is registered when you save with Client ID and Secret "
-"set. URL: %s"
+"The PayPal webhook is registered when you save with Client ID and Secret set. "
+"URL: %s"
 msgstr ""
 "Το webhook του PayPal καταχωρείται όταν αποθηκεύετε με το Client ID και το "
 "Secret ρυθμισμένα. Διεύθυνση URL: %s"
@@ -5200,30 +5168,32 @@ msgstr "Δεν ήταν δυνατή η επικοινωνία με το PayPal.
 msgid "HTTP %d"
 msgstr "HTTP %d"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:16
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:15
 msgid "Use the Create missing pages button to create pages."
 msgstr ""
-"Χρησιμοποιήστε το κουμπί «Δημιουργία σελίδων που λείπουν» για να "
-"δημιουργήσετε σελίδες."
+"Χρησιμοποιήστε το κουμπί «Δημιουργία σελίδων που λείπουν» για να δημιουργήσετε "
+"σελίδες."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:19
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:18
 msgid "You cannot create shop pages."
 msgstr "Δεν μπορείτε να δημιουργήσετε σελίδες καταστήματος."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:23
-msgid "Shop, Cart and Checkout pages are ready."
-msgstr "Οι σελίδες Καταστήματος, Καλαθιού και Ολοκλήρωσης παραγγελίας είναι έτοιμες."
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:22
+msgid "Shop, Cart, Checkout, My Account, and Confirmation pages are ready."
+msgstr ""
+"Οι σελίδες Κατάστημα, Καλάθι, Ολοκλήρωση αγοράς, Ο λογαριασμός μου και "
+"Επιβεβαίωση είναι έτοιμες."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:44
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:43
 #. translators: %s: page title.
 #, php-format
-msgid "The page \"%s\" was empty, so its Shop & Cart block was added."
+msgid "The page \"%s\" was empty, so its Cart content was added."
 msgstr ""
-"Η σελίδα \"%s\" ήταν κενή, οπότε προστέθηκε το μπλοκ Καταστήματος & "
-"Καλαθιού."
+"Η σελίδα \"%s\" ήταν κενή, οπότε προστέθηκε σε αυτήν το περιεχόμενο της "
+"σελίδας Καλάθι."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:53
-#: admin/settings/traits/options/shop-cart-fields.php:20
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:52
+#: admin/settings/traits/options/shop-cart-fields.php:21
 msgid "Create missing pages"
 msgstr "Δημιουργία σελίδων που λείπουν"
 
@@ -5231,12 +5201,11 @@ msgstr "Δημιουργία σελίδων που λείπουν"
 #. translators: %s: the Stripe permission name, wrapped in strong tags.
 #, php-format
 msgid ""
-"Stripe needs a temporary restricted key with %s. We use it once, install "
-"the endpoint, and never store it."
+"Stripe needs a temporary restricted key with %s. We use it once, install the "
+"endpoint, and never store it."
 msgstr ""
-"Η Stripe χρειάζεται ένα προσωρινό περιορισμένο κλειδί με %s. Το "
-"χρησιμοποιούμε μία φορά, εγκαθιστούμε το endpoint και ποτέ δεν το "
-"αποθηκεύουμε."
+"Η Stripe χρειάζεται ένα προσωρινό περιορισμένο κλειδί με %s. Το χρησιμοποιούμε "
+"μία φορά, εγκαθιστούμε το endpoint και ποτέ δεν το αποθηκεύουμε."
 
 #: admin/settings/templates/stripe-webhook-settings-get-manual-setup-html.php:29
 msgid "Webhook endpoints: Write"
@@ -5290,22 +5259,20 @@ msgstr "Πρώτα προσθέστε ένα μυστικό κλειδί Stripe 
 #, php-format
 msgid "Stripe cannot reach a local address. Forward events with Stripe CLI to %s"
 msgstr ""
-"Η Stripe δεν μπορεί να φτάσει μια τοπική διεύθυνση. Προωθήστε τα γεγονότα "
-"με το Stripe CLI στο %s"
+"Η Stripe δεν μπορεί να φτάσει μια τοπική διεύθυνση. Προωθήστε τα γεγονότα με "
+"το Stripe CLI στο %s"
 
 #: admin/settings/templates/stripe-webhook-settings-get-webhook-state.php:90
 msgid "Some events are missing, so parts of your store will not update."
 msgstr ""
-"Ορισμένα γεγονότα λείπουν, επομένως ορισμένα μέρη του καταστήματός σας δεν "
-"θα ενημερωθούν."
+"Ορισμένα γεγονότα λείπουν, επομένως ορισμένα μέρη του καταστήματός σας δεν θα "
+"ενημερωθούν."
 
 #: admin/settings/templates/stripe-webhook-settings-get-webhook-state.php:103
-msgid ""
-"This account does not let us re-check the endpoint, so no live status is "
-"shown."
+msgid "This account does not let us re-check the endpoint, so no live status is shown."
 msgstr ""
-"Αυτός ο λογαριασμός δεν μας επιτρέπει να ελέγξουμε ξανά το endpoint, οπότε "
-"δεν εμφανίζεται καμία ζωντανή κατάσταση."
+"Αυτός ο λογαριασμός δεν μας επιτρέπει να ελέγξουμε ξανά το endpoint, οπότε δεν "
+"εμφανίζεται καμία ζωντανή κατάσταση."
 
 #: admin/settings/templates/stripe-webhook-settings-get-webhook-state.php:115
 #. translators: %s: error message from Stripe.
@@ -5328,31 +5295,31 @@ msgstr ""
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:44
 msgid ""
-"Webhook is active and the signing secret is saved. The key you pasted was "
-"not stored, so you can delete it in Stripe now."
+"Webhook is active and the signing secret is saved. The key you pasted was not "
+"stored, so you can delete it in Stripe now."
 msgstr ""
-"Το webhook είναι ενεργό και το μυστικό υπογραφής έχει αποθηκευτεί. Το "
-"κλειδί που επικολλήσατε δεν αποθηκεύτηκε, οπότε μπορείτε να το διαγράψετε "
-"στο Stripe τώρα."
+"Το webhook είναι ενεργό και το μυστικό υπογραφής έχει αποθηκευτεί. Το κλειδί "
+"που επικολλήσατε δεν αποθηκεύτηκε, οπότε μπορείτε να το διαγράψετε στο Stripe "
+"τώρα."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:49
 msgid ""
 "Webhook events were updated. The key you pasted was not stored, so you can "
 "delete it in Stripe now."
 msgstr ""
-"Τα γεγονότα webhook ενημερώθηκαν. Το κλειδί που επικολλήσατε δεν "
-"αποθηκεύτηκε, οπότε μπορείτε να το διαγράψετε στο Stripe τώρα."
+"Τα γεγονότα webhook ενημερώθηκαν. Το κλειδί που επικολλήσατε δεν αποθηκεύτηκε, "
+"οπότε μπορείτε να το διαγράψετε στο Stripe τώρα."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:56
 #: admin/settings/templates/stripe-webhook-settings-maybe-handle-stripe-webhook-setup.php:47
 msgid ""
 "That webhook endpoint already existed, so Stripe did not return a signing "
-"secret. Open the endpoint in your Stripe Dashboard, copy the signing "
-"secret, and paste it below."
+"secret. Open the endpoint in your Stripe Dashboard, copy the signing secret, "
+"and paste it below."
 msgstr ""
-"Αυτό το endpoint webhook υπήρχε ήδη, οπότε η Stripe δεν επέστρεψε ένα "
-"μυστικό υπογραφής. Ανοίξτε το endpoint στον πίνακα ελέγχου Stripe, "
-"αντιγράψτε το μυστικό υπογραφής και επικολλήστε το παρακάτω."
+"Αυτό το endpoint webhook υπήρχε ήδη, οπότε η Stripe δεν επέστρεψε ένα μυστικό "
+"υπογραφής. Ανοίξτε το endpoint στον πίνακα ελέγχου Stripe, αντιγράψτε το "
+"μυστικό υπογραφής και επικολλήστε το παρακάτω."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:69
 msgid ""
@@ -5364,8 +5331,8 @@ msgstr ""
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:77
 msgid ""
-"Signing secret saved. Send a test event from Stripe to confirm that your "
-"site accepts it."
+"Signing secret saved. Send a test event from Stripe to confirm that your site "
+"accepts it."
 msgstr ""
 "Το μυστικό υπογραφής αποθηκεύτηκε. Στείλτε ένα δοκιμαστικό γεγονός από τη "
 "Stripe για να επιβεβαιώσετε ότι ο ιστότοπός σας το αποδέχεται."
@@ -5377,12 +5344,12 @@ msgstr "Επικολλήστε ένα κλειδί Stripe ή ένα μυστικ
 #: admin/settings/templates/stripe-webhook-settings-maybe-handle-stripe-webhook-setup.php:30
 msgid ""
 "This connected account cannot update webhooks automatically. Paste a "
-"restricted key with Webhook endpoints: Write, or create the endpoint in "
-"Stripe yourself."
+"restricted key with Webhook endpoints: Write, or create the endpoint in Stripe "
+"yourself."
 msgstr ""
 "Αυτός ο συνδεδεμένος λογαριασμός δεν μπορεί να ενημερώσει τα webhooks "
-"αυτόματα. Επικολλήστε ένα περιορισμένο κλειδί με Webhook endpoints: Γράψτε, "
-"ή δημιουργήστε το endpoint στο Stripe μόνοι σας."
+"αυτόματα. Επικολλήστε ένα περιορισμένο κλειδί με Webhook endpoints: Γράψτε, ή "
+"δημιουργήστε το endpoint στο Stripe μόνοι σας."
 
 #: admin/settings/templates/stripe-webhook-settings-maybe-handle-stripe-webhook-setup.php:41
 msgid "Stripe webhook is configured for the selected mode."
@@ -5391,19 +5358,18 @@ msgstr "Το webhook Stripe είναι ρυθμισμένο για την επι
 #: admin/settings/templates/stripe-webhook-settings-sync-stripe-webhook-for-mode.php:9
 msgid "Cannot configure webhooks without a Stripe secret key for the active mode."
 msgstr ""
-"Δεν είναι δυνατή η ρύθμιση των webhooks χωρίς ένα μυστικό κλειδί Stripe για "
-"τη δραστήρια λειτουργία."
+"Δεν είναι δυνατή η ρύθμιση των webhooks χωρίς ένα μυστικό κλειδί Stripe για τη "
+"δραστήρια λειτουργία."
 
 #: admin/settings/templates/stripe-webhook-settings-sync-stripe-webhook-for-mode.php:14
 msgid ""
-"Stripe cannot reach local-only webhook URLs (like .test/.local). Use a "
-"public tunnel URL for webhook testing, or use Stripe CLI forwarding while "
-"testing locally."
+"Stripe cannot reach local-only webhook URLs (like .test/.local). Use a public "
+"tunnel URL for webhook testing, or use Stripe CLI forwarding while testing "
+"locally."
 msgstr ""
 "Η Stripe δεν μπορεί να προσεγγίσει URLs webhook που είναι μόνο τοπικά (όπως "
-".test/.local). Χρησιμοποιήστε ένα δημόσιο URL τούνελ για τη δοκιμή του "
-"webhook ή χρησιμοποιήστε το Stripe CLI forwarding κατά τη διάρκεια τοπικών "
-"δοκιμών."
+".test/.local). Χρησιμοποιήστε ένα δημόσιο URL τούνελ για τη δοκιμή του webhook "
+"ή χρησιμοποιήστε το Stripe CLI forwarding κατά τη διάρκεια τοπικών δοκιμών."
 
 #: admin/settings/templates/stripe-webhook-settings-sync-stripe-webhook-for-mode.php:83
 msgid ""
@@ -5411,249 +5377,243 @@ msgid ""
 "create the webhook manually in Stripe dashboard for the active mode."
 msgstr ""
 "Αυτό το διακριτικό συνδεδεμένου λογαριασμού δεν μπορεί να διαχειριστεί τα "
-"webhooks αυτόματα. Δημιουργήστε το webhook χειροκίνητα στον πίνακα ελέγχου "
-"της Stripe για τη δραστήρια λειτουργία."
+"webhooks αυτόματα. Δημιουργήστε το webhook χειροκίνητα στον πίνακα ελέγχου της "
+"Stripe για τη δραστήρια λειτουργία."
 
-#: admin/settings/traits/options/core-settings.php:11
+#: admin/settings/traits/options/core-settings.php:9
 msgid "Currency"
 msgstr "Νόμισμα"
 
-#: admin/settings/traits/options/core-settings.php:21
+#: admin/settings/traits/options/core-settings.php:19
 msgid "Default Country"
 msgstr "Προκαθορισμένη Χώρα"
 
-#: admin/settings/traits/options/core-settings.php:31
+#: admin/settings/traits/options/core-settings.php:29
 msgid "Currency Position"
 msgstr "Θέση Νομίσματος"
 
-#: admin/settings/traits/options/core-settings.php:41
+#: admin/settings/traits/options/core-settings.php:39
 msgid "Thousand Separator"
 msgstr "Διαχωριστικό Χιλιάδων"
 
-#: admin/settings/traits/options/core-settings.php:52
+#: admin/settings/traits/options/core-settings.php:50
 msgid "Decimal Separator"
 msgstr "Διαχωριστικό Δεκαδικών"
 
-#: admin/settings/traits/options/core-settings.php:63
+#: admin/settings/traits/options/core-settings.php:61
 msgid "Number of Decimals"
 msgstr "Αριθμός Δεκαδικών"
 
-#: admin/settings/traits/options/core-settings.php:69
+#: admin/settings/traits/options/core-settings.php:67
 msgid "The number of decimal points shown in prices."
 msgstr "Ο αριθμός των δεκαδικών σημείων που εμφανίζονται στις τιμές."
 
-#: admin/settings/traits/options/core-settings.php:74
-msgid "My Account Page"
-msgstr "Σελίδα Ο λογαριασμού μου"
-
-#: admin/settings/traits/options/core-settings.php:84
+#: admin/settings/traits/options/core-settings.php:72
 msgid "Hide free orders in My Account"
 msgstr "Απόκρυψη δωρεάν παραγγελιών στον Λογαριασμό μου"
 
-#: admin/settings/traits/options/core-settings.php:89
+#: admin/settings/traits/options/core-settings.php:77
 msgid "Turn on to hide free orders from the \"Orders\" tab in My Account"
 msgstr ""
 "Ενεργοποιήστε για να αποκρύψετε τις δωρεάν παραγγελίες από την καρτέλα "
 "\"Παραγγελίες\" στον Λογαριασμό μου"
 
-#: admin/settings/traits/options/core-settings.php:94
+#: admin/settings/traits/options/core-settings.php:82
 msgid "When the buyer's email already has an account"
 msgstr "Όταν το email του αγοραστή έχει ήδη λογαριασμό"
 
-#: admin/settings/traits/options/core-settings.php:100
+#: admin/settings/traits/options/core-settings.php:88
 msgid "Do nothing"
 msgstr "Καμία ενέργεια"
 
-#: admin/settings/traits/options/core-settings.php:101
+#: admin/settings/traits/options/core-settings.php:89
 msgid "Ask the buyer to log in or reset their password"
-msgstr ""
-"Ζητήστε από τον αγοραστή να συνδεθεί ή να επαναφέρει τον κωδικό πρόσβασής "
-"του"
+msgstr "Ζητήστε από τον αγοραστή να συνδεθεί ή να επαναφέρει τον κωδικό πρόσβασής του"
 
-#: admin/settings/traits/options/core-settings.php:103
+#: admin/settings/traits/options/core-settings.php:91
 msgid ""
 "Applies to products that create or update a user account. The checkout then "
 "tells visitors whether an email is registered on this site."
 msgstr ""
-"Ισχύει για προϊόντα που δημιουργούν ή ενημερώνουν έναν λογαριασμό χρήστη. "
-"Κατά την ολοκλήρωση της παραγγελίας, ο ιστότοπος ενημερώνει τους επισκέπτες "
-"αν ένα email είναι καταχωρισμένο σε αυτόν τον ιστότοπο."
+"Ισχύει για προϊόντα που δημιουργούν ή ενημερώνουν έναν λογαριασμό χρήστη. Κατά "
+"την ολοκλήρωση της παραγγελίας, ο ιστότοπος ενημερώνει τους επισκέπτες αν ένα "
+"email είναι καταχωρισμένο σε αυτόν τον ιστότοπο."
 
-#: admin/settings/traits/options/core-settings.php:108
+#: admin/settings/traits/options/core-settings.php:96
 msgid "Terms and Conditions URL"
 msgstr "URL Όρων και Προϋποθέσεων"
 
-#: admin/settings/traits/options/core-settings.php:118
+#: admin/settings/traits/options/core-settings.php:106
 msgid "Privacy Policy URL"
 msgstr "URL Πολιτικής Απορρήτου"
 
-#: admin/settings/traits/options/core-settings.php:128
+#: admin/settings/traits/options/core-settings.php:116
 #: public/templates/functions/plan-coupon-fields.php:590
 msgid "Company Name"
 msgstr "Όνομα Εταιρείας"
 
-#: admin/settings/traits/options/core-settings.php:138
+#: admin/settings/traits/options/core-settings.php:126
 msgid "Company Address"
 msgstr "Διεύθυνση Εταιρείας"
 
-#: admin/settings/traits/options/core-settings.php:148
+#: admin/settings/traits/options/core-settings.php:136
 msgid "Logo Image"
 msgstr "Εικόνα Λογότυπου"
 
-#: admin/settings/traits/options/core-settings.php:155
+#: admin/settings/traits/options/core-settings.php:143
 msgid "Remove Image"
 msgstr "Αφαίρεση Εικόνας"
 
-#: admin/settings/traits/options/core-settings.php:156
+#: admin/settings/traits/options/core-settings.php:144
 msgid "Set Image"
 msgstr "Ρύθμιση Εικόνας"
 
-#: admin/settings/traits/options/core-settings.php:161
+#: admin/settings/traits/options/core-settings.php:149
 msgid "Enable product duplicate action"
 msgstr "Ενεργοποίηση ενέργειας αντιγραφής προϊόντος"
 
-#: admin/settings/traits/options/core-settings.php:165
+#: admin/settings/traits/options/core-settings.php:153
 msgid "Show the Duplicate row action for products in wp-admin."
 msgstr "Εμφάνιση της ενέργειας αντιγραφής σειράς για προϊόντα στο wp-admin."
 
-#: admin/settings/traits/options/core-settings.php:172
+#: admin/settings/traits/options/core-settings.php:160
 msgid "Email reports and confirmations to"
 msgstr "Αναφέρετε τα email και τις επιβεβαιώσεις σε"
 
-#: admin/settings/traits/options/core-settings.php:175, fuzzy
+#: admin/settings/traits/options/core-settings.php:163, fuzzy
 msgid "admin@example.com, another@example.com"
 msgstr "admin@example.com, another@example.com"
 
-#: admin/settings/traits/options/core-settings.php:176
+#: admin/settings/traits/options/core-settings.php:164
 msgid "Recipients for sales reports and order confirmations. Comma-separated."
 msgstr ""
-"Παραλήπτες για αναφορές πωλήσεων και επιβεβαιώσεις παραγγελιών. "
-"Διαχωρισμένα με κόμμα."
+"Παραλήπτες για αναφορές πωλήσεων και επιβεβαιώσεις παραγγελιών. Διαχωρισμένα "
+"με κόμμα."
 
-#: admin/settings/traits/options/core-settings.php:183
+#: admin/settings/traits/options/core-settings.php:171
 msgid "Email Report Schedule"
 msgstr "Προγραμματισμός Αναφοράς Email"
 
-#: admin/settings/traits/options/core-settings.php:188
+#: admin/settings/traits/options/core-settings.php:176
 #: includes/schedule-event.php:46
 msgid "Daily"
 msgstr "Καθημερινά"
 
-#: admin/settings/traits/options/core-settings.php:189
+#: admin/settings/traits/options/core-settings.php:177
 #: includes/schedule-event.php:47
 msgid "Weekly"
 msgstr "Εβδομαδιαία"
 
-#: admin/settings/traits/options/core-settings.php:190
+#: admin/settings/traits/options/core-settings.php:178
 msgid "Semi monthly"
 msgstr "Ημιμηνιαίως"
 
-#: admin/settings/traits/options/core-settings.php:192
+#: admin/settings/traits/options/core-settings.php:180
 msgid "How often summary reports should be emailed."
 msgstr "Πόσο συχνά θα πρέπει να αποστέλλονται οι συνοπτικές αναφορές μέσω email."
 
-#: admin/settings/traits/options/core-settings.php:200
+#: admin/settings/traits/options/core-settings.php:188
 msgid "\"From\" Name"
 msgstr "\"Από\" Όνομα"
 
-#: admin/settings/traits/options/core-settings.php:210
+#: admin/settings/traits/options/core-settings.php:198
 msgid "\"From\" Email"
 msgstr "\"Από\" Email"
 
-#: admin/settings/traits/options/core-settings.php:220
+#: admin/settings/traits/options/core-settings.php:208
 msgid "Reply-To Email"
 msgstr "Email Απάντησης"
 
-#: admin/settings/traits/options/core-settings.php:225
+#: admin/settings/traits/options/core-settings.php:213
 msgid ""
-"Optional reply address used by transactional emails and inherited by "
-"product notifications."
+"Optional reply address used by transactional emails and inherited by product "
+"notifications."
 msgstr ""
-"Διεύθυνση απάντησης προαιρετική που χρησιμοποιείται από τα συναλλακτικά "
-"email και κληρονομείται από τις ειδοποιήσεις προϊόντων."
+"Διεύθυνση απάντησης προαιρετική που χρησιμοποιείται από τα συναλλακτικά email "
+"και κληρονομείται από τις ειδοποιήσεις προϊόντων."
 
-#: admin/settings/traits/options/core-settings.php:231
+#: admin/settings/traits/options/core-settings.php:219
 msgid "Footer text"
 msgstr "Κείμενο υποσέλιδου"
 
-#: admin/settings/traits/options/core-settings.php:243
+#: admin/settings/traits/options/core-settings.php:231
 msgid "Test email"
 msgstr "Δοκιμαστικό email"
 
-#: admin/settings/traits/options/core-settings.php:254
+#: admin/settings/traits/options/core-settings.php:242
 msgid "Order Received"
 msgstr "Παραγγελία Ληφθείσα"
 
-#: admin/settings/traits/options/core-settings.php:255
+#: admin/settings/traits/options/core-settings.php:243
 msgid "New User Welcome"
 msgstr "Καλωσόρισμα Νέου Χρήστη"
 
-#: admin/settings/traits/options/core-settings.php:256
+#: admin/settings/traits/options/core-settings.php:244
 msgid "Purchase Confirmation"
 msgstr "Επιβεβαίωση Αγοράς"
 
-#: admin/settings/traits/options/core-settings.php:257
+#: admin/settings/traits/options/core-settings.php:245
 msgid "Order Refunded"
 msgstr "Επιστροφή Παραγγελίας"
 
-#: admin/settings/traits/options/core-settings.php:258
+#: admin/settings/traits/options/core-settings.php:246
 msgid "Trial Ending Reminder"
 msgstr "Υπενθύμιση Λήξης Δοκιμής"
 
-#: admin/settings/traits/options/core-settings.php:259
+#: admin/settings/traits/options/core-settings.php:247
 msgid "Upcoming Renewal Reminder"
 msgstr "Υπενθύμιση Επερχόμενης Ανανέωσης"
 
-#: admin/settings/traits/options/core-settings.php:260
+#: admin/settings/traits/options/core-settings.php:248
 msgid "Subscription Renewal Confirmation"
 msgstr "Επιβεβαίωση Ανανεώσεως Συνδρομής"
 
-#: admin/settings/traits/options/core-settings.php:261
+#: admin/settings/traits/options/core-settings.php:249
 msgid "Failed Renewal Payment"
 msgstr "Αποτυχία Ανανεωμένης Πληρωμής"
 
-#: admin/settings/traits/options/core-settings.php:262
+#: admin/settings/traits/options/core-settings.php:250
 msgid "Subscription Canceled Confirmation"
 msgstr "Επιβεβαίωση Ακύρωσης Συνδρομής"
 
-#: admin/settings/traits/options/core-settings.php:263
+#: admin/settings/traits/options/core-settings.php:251
 msgid "Subscription Paused Confirmation"
 msgstr "Επιβεβαίωση Αναστολής Συνδρομής"
 
-#: admin/settings/traits/options/core-settings.php:265
+#: admin/settings/traits/options/core-settings.php:253
 msgid "Preview Email"
 msgstr "Προεπισκόπηση Email"
 
-#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:254
 msgid "Send Test"
 msgstr "Αποστολή Δοκιμής"
 
-#: admin/settings/traits/options/core-settings.php:268
+#: admin/settings/traits/options/core-settings.php:256
 msgid "Preview and test emails use sample order data for personalization tags."
 msgstr ""
 "Οι προεπισκοπήσεις και οι δοκιμές email χρησιμοποιούν δείγμα δεδομένων "
 "παραγγελίας για τις ετικέτες προσωποποίησης."
 
-#: admin/settings/traits/options/core-settings.php:299
-#: admin/settings/traits/options/core-settings.php:357
-#: admin/settings/traits/options/core-settings.php:424
-#: admin/settings/traits/options/core-settings.php:467
-#: admin/settings/traits/options/core-settings.php:510
-#: admin/settings/traits/options/core-settings.php:553
-#: admin/settings/traits/options/core-settings.php:596
+#: admin/settings/traits/options/core-settings.php:287
+#: admin/settings/traits/options/core-settings.php:345
+#: admin/settings/traits/options/core-settings.php:412
+#: admin/settings/traits/options/core-settings.php:455
+#: admin/settings/traits/options/core-settings.php:498
+#: admin/settings/traits/options/core-settings.php:541
+#: admin/settings/traits/options/core-settings.php:584
 msgid "Send to admin?"
 msgstr "Αποστολή στον διαχειριστή;"
 
-#: admin/settings/traits/options/core-settings.php:320
-#: admin/settings/traits/options/core-settings.php:378
+#: admin/settings/traits/options/core-settings.php:308
+#: admin/settings/traits/options/core-settings.php:366
 msgid "Body Text"
 msgstr "Κείμενο Σώματος"
 
-#: admin/settings/traits/options/core-settings.php:404
+#: admin/settings/traits/options/core-settings.php:392
 msgid "Use WordPress Default Notification"
 msgstr "Χρήση Προεπιλεγμένης Ειδοποίησης WordPress"
 
-#: admin/settings/traits/options/core-settings.php:408
+#: admin/settings/traits/options/core-settings.php:396
 msgid ""
 "If enabled, WordPress default new user notification will be used instead of "
 "custom email template."
@@ -5661,32 +5621,32 @@ msgstr ""
 "Εάν είναι ενεργοποιημένο, θα χρησιμοποιηθεί η προεπιλεγμένη ειδοποίηση νέου "
 "χρήστη του WordPress αντί για το προσαρμοσμένο πρότυπο email."
 
-#: admin/settings/traits/options/core-settings.php:434
-#: admin/settings/traits/options/core-settings.php:477
-#: admin/settings/traits/options/core-settings.php:520
-#: admin/settings/traits/options/core-settings.php:563
+#: admin/settings/traits/options/core-settings.php:422
+#: admin/settings/traits/options/core-settings.php:465
+#: admin/settings/traits/options/core-settings.php:508
+#: admin/settings/traits/options/core-settings.php:551
 msgid "Body"
 msgstr "Σώμα"
 
-#: admin/settings/traits/options/core-settings.php:447
-#: admin/settings/traits/options/core-settings.php:490
-#: admin/settings/traits/options/core-settings.php:533
-#: admin/settings/traits/options/core-settings.php:576
+#: admin/settings/traits/options/core-settings.php:435
+#: admin/settings/traits/options/core-settings.php:478
+#: admin/settings/traits/options/core-settings.php:521
+#: admin/settings/traits/options/core-settings.php:564
 msgid "Enable/Disable"
 msgstr "Ενεργοποίηση/Απενεργοποίηση"
 
-#: admin/settings/traits/options/core-settings.php:606
+#: admin/settings/traits/options/core-settings.php:594
 msgid "Subscription Canceled"
 msgstr "Συνδρομή Ακυρωμένη"
 
 #: admin/settings/traits/options/invoice-fields.php:10
 #. translators: Invoice prefix/suffix help: date tokens. Do not translate {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, or the example INV-{YYYY}{MM}{DD}.
 msgid ""
-"Use date tokens {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, "
-"and custom alphanumeric characters. Example: INV-{YYYY}{MM}{DD}."
+"Use date tokens {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, and "
+"custom alphanumeric characters. Example: INV-{YYYY}{MM}{DD}."
 msgstr ""
-"Χρησιμοποιήστε τους κωδικούς ημερομηνίας {D}, {DD}, {M}, {MM}, {YY}, "
-"{YYYY}, {H}, {HH}, {N}, {S} και προσαρμοσμένους αλφαριθμητικούς χαρακτήρες. "
+"Χρησιμοποιήστε τους κωδικούς ημερομηνίας {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, "
+"{H}, {HH}, {N}, {S} και προσαρμοσμένους αλφαριθμητικούς χαρακτήρες. "
 "Παράδειγμα: INV-{YYYY}{MM}{DD}."
 
 #: admin/settings/traits/options/invoice-fields.php:19
@@ -5729,215 +5689,258 @@ msgstr "Μορφή Τιμολογίου"
 msgid "Current Invoice Number"
 msgstr "Τρέχων Αριθμός Τιμολογίου"
 
-#: admin/settings/traits/options/payment-fields.php:43, fuzzy
+#: admin/settings/traits/options/payment-fields.php:22
+msgid ""
+"Create the Client ID and Secret in the PayPal Developer Dashboard, under your "
+"app. Cart uses them for on-page checkout, refunds and subscription changes."
+msgstr ""
+"Δημιουργήστε το Client ID και το Secret στο PayPal Developer dashboard, στην "
+"ενότητα της εφαρμογής σας. Το Cart τα χρησιμοποιεί για ολοκλήρωση αγοράς στη "
+"σελίδα, επιστροφές χρημάτων και αλλαγές συνδρομών."
+
+#: admin/settings/traits/options/payment-fields.php:23
+msgid ""
+"Optional. With this token, the confirmation page verifies the payment at once. "
+"Without it, PayPal confirms the payment in the background. Find the token in "
+"PayPal under Account Settings, Website payments, Website preferences."
+msgstr ""
+"Προαιρετικό. Με αυτό το διακριτικό, η σελίδα επιβεβαίωσης επαληθεύει αμέσως "
+"την πληρωμή. Χωρίς αυτό, το PayPal επιβεβαιώνει την πληρωμή στο παρασκήνιο. "
+"Βρείτε το διακριτικό στο PayPal, στις Ρυθμίσεις λογαριασμού, στις Πληρωμές "
+"μέσω ιστότοπου και στις Προτιμήσεις ιστότοπου."
+
+#: admin/settings/traits/options/payment-fields.php:51, fuzzy
 msgid "API"
 msgstr "API"
 
-#: admin/settings/traits/options/payment-fields.php:47
+#: admin/settings/traits/options/payment-fields.php:55
 msgid ""
-"GOING LIVE? Click the \"Update\" button on any subscription products "
-"created on the Test API after switching this setting to Live!"
+"GOING LIVE? Click the \"Update\" button on any subscription products created "
+"on the Test API after switching this setting to Live!"
 msgstr ""
 "ΠΡΟΕΤΟΙΜΑΣΤΕ ΝΑ ΖΗΣΕΤΕ; Κάντε κλικ στο κουμπί \"Ενημέρωση\" σε οποιαδήποτε "
-"προϊόντα συνδρομής δημιουργήθηκαν στο Test API αφού αλλάξετε αυτή τη "
-"ρύθμιση σε Live!"
+"προϊόντα συνδρομής δημιουργήθηκαν στο Test API αφού αλλάξετε αυτή τη ρύθμιση "
+"σε Live!"
 
-#: admin/settings/traits/options/payment-fields.php:49
+#: admin/settings/traits/options/payment-fields.php:57
 msgid "More Information"
 msgstr "Περισσότερες Πληροφορίες"
 
-#: admin/settings/traits/options/payment-fields.php:62
+#: admin/settings/traits/options/payment-fields.php:70
 msgid "Connection Status"
 msgstr "Κατάσταση Σύνδεσης"
 
-#: admin/settings/traits/options/payment-fields.php:71
-#: admin/settings/traits/options/payment-fields.php:182
+#: admin/settings/traits/options/payment-fields.php:79
+#: admin/settings/traits/options/payment-fields.php:190
 msgid "Checkout experience"
 msgstr "Εμπειρία Checkout"
 
-#: admin/settings/traits/options/payment-fields.php:80
+#: admin/settings/traits/options/payment-fields.php:88
 msgid "Express Payment"
 msgstr "Άμεση Πληρωμή"
 
-#: admin/settings/traits/options/payment-fields.php:90
+#: admin/settings/traits/options/payment-fields.php:98
 msgid "Customer Portal"
 msgstr "Πύλη Πελάτη"
 
-#: admin/settings/traits/options/payment-fields.php:101
+#: admin/settings/traits/options/payment-fields.php:109
 msgid "Hosted Checkout"
 msgstr "Φιλοξενούμενος Checkout"
 
-#: admin/settings/traits/options/payment-fields.php:111
+#: admin/settings/traits/options/payment-fields.php:119
 msgid "Payment Element"
 msgstr "Στοιχείο Πληρωμής"
 
-#: admin/settings/traits/options/payment-fields.php:121
+#: admin/settings/traits/options/payment-fields.php:129
 msgid "Statement Descriptor"
 msgstr "Περιγραφή Καταθέσεων"
 
-#: admin/settings/traits/options/payment-fields.php:125
+#: admin/settings/traits/options/payment-fields.php:133
 msgid "Required. 22 character maximum, no special characters"
 msgstr "Υποχρεωτικό. Μέγιστο 22 χαρακτήρες, χωρίς ειδικούς χαρακτήρες"
 
-#: admin/settings/traits/options/payment-fields.php:132
+#: admin/settings/traits/options/payment-fields.php:140
 msgid "Update subscription payment status in webhook only"
 msgstr "Ενημέρωση της κατάστασης πληρωμής συνδρομής μόνο στο webhook"
 
-#: admin/settings/traits/options/payment-fields.php:155
+#: admin/settings/traits/options/payment-fields.php:163
 msgid "Enable Sandbox"
 msgstr "Ενεργοποίηση Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:160
+#: admin/settings/traits/options/payment-fields.php:168
 msgid "Yes"
 msgstr "Ναι"
 
-#: admin/settings/traits/options/payment-fields.php:161
+#: admin/settings/traits/options/payment-fields.php:169
 msgid "No"
 msgstr "Όχι"
 
-#: admin/settings/traits/options/payment-fields.php:168
+#: admin/settings/traits/options/payment-fields.php:176
 msgid "Verify SSL certificates"
 msgstr "Επαλήθευση πιστοποιητικών SSL"
 
-#: admin/settings/traits/options/payment-fields.php:172
+#: admin/settings/traits/options/payment-fields.php:180
 msgid ""
-"Verifies PayPal TLS certificates and hostname matches for server-side "
-"PayPal API requests."
+"Verifies PayPal TLS certificates and hostname matches for server-side PayPal "
+"API requests."
 msgstr ""
-"Επαληθεύει τα πιστοποιητικά TLS PayPal και την αντιστοιχία ονόματος τομέα "
-"για αιτήματα PayPal API από την πλευρά του διακομιστή."
+"Επαληθεύει τα πιστοποιητικά TLS PayPal και την αντιστοιχία ονόματος τομέα για "
+"αιτήματα PayPal API από την πλευρά του διακομιστή."
 
-#: admin/settings/traits/options/payment-fields.php:187
+#: admin/settings/traits/options/payment-fields.php:195
 msgid "Redirect to PayPal"
 msgstr "Ανακατεύθυνση στο PayPal"
 
-#: admin/settings/traits/options/payment-fields.php:188
+#: admin/settings/traits/options/payment-fields.php:196
 msgid "On this page (PayPal popup)"
 msgstr "Σε αυτή τη σελίδα (αναδυόμενο παράθυρο PayPal)"
 
-#: admin/settings/traits/options/payment-fields.php:190
-msgid ""
-"On-page checkout needs the PayPal Email, Client ID and Secret of the "
-"selected mode. Without the Client ID and Secret the checkout redirects to "
-"PayPal."
-msgstr ""
-"Η πληρωμή στη σελίδα χρειάζεται το Email PayPal, το Client ID και το Secret "
-"της επιλεγμένης λειτουργίας. Χωρίς το Client ID και το Secret, η πληρωμή "
-"ανακατευθύνει στο PayPal."
+#: admin/settings/traits/options/payment-fields.php:201
+msgid "The buyer pays on PayPal, then comes back to your site."
+msgstr "Ο αγοραστής πληρώνει στο PayPal και μετά επιστρέφει στον ιστότοπό σας."
 
-#: admin/settings/traits/options/payment-fields.php:197
+#: admin/settings/traits/options/payment-fields.php:202
+msgid "The buyer pays in a PayPal popup and stays on your site."
+msgstr ""
+"Ο αγοραστής πληρώνει σε ένα αναδυόμενο παράθυρο του PayPal και παραμένει στον "
+"ιστότοπό σας."
+
+#: admin/settings/traits/options/payment-fields.php:210
 msgid "PayPal Email"
 msgstr "Email PayPal"
 
-#: admin/settings/traits/options/payment-fields.php:207, fuzzy
+#: admin/settings/traits/options/payment-fields.php:220, fuzzy
 msgid "Client ID"
 msgstr "Client ID"
 
-#: admin/settings/traits/options/payment-fields.php:217
+#: admin/settings/traits/options/payment-fields.php:230
 msgid "Secret"
 msgstr "Μυστικό"
 
-#: admin/settings/traits/options/payment-fields.php:227, fuzzy
+#: admin/settings/traits/options/payment-fields.php:240, fuzzy
 msgid "PDT Token"
 msgstr "PDT Token"
 
-#: admin/settings/traits/options/payment-fields.php:237
+#: admin/settings/traits/options/payment-fields.php:250
 msgid "Sandbox Email"
 msgstr "Email Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:247
+#: admin/settings/traits/options/payment-fields.php:260
 msgid "Sandbox Client ID"
 msgstr "Client ID Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:257
+#: admin/settings/traits/options/payment-fields.php:270
 msgid "Sandbox Secret"
 msgstr "Μυστικό Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:267
+#: admin/settings/traits/options/payment-fields.php:280
 msgid "Sandbox PDT Token"
 msgstr "PDT Token Sandbox"
 
-#: admin/settings/traits/options/shop-cart-fields.php:11
+#: admin/settings/traits/options/shop-cart-fields.php:9
 msgid "Enable shopping cart"
 msgstr "Ενεργοποίηση καλαθιού αγορών"
 
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:13
+msgid "Cart pages"
+msgstr "Σελίδες Καλαθιού"
+
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop page"
 msgstr "Σελίδα καταστήματος"
 
-#: admin/settings/traits/options/shop-cart-fields.php:18
+#: admin/settings/traits/options/shop-cart-fields.php:17
 msgid "Cart page"
 msgstr "Σελίδα καλαθιού"
 
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 msgid "Checkout page"
 msgstr "Σελίδα ολοκλήρωσης παραγγελίας"
 
-#: admin/settings/traits/options/shop-cart-fields.php:24
+#: admin/settings/traits/options/shop-cart-fields.php:19
+msgid "My Account Page"
+msgstr "Σελίδα Ο λογαριασμού μου"
+
+#: admin/settings/traits/options/shop-cart-fields.php:19
+#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
+msgid "My Account"
+msgstr "Ο Λογαριασμός Μου"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Confirmation page"
+msgstr "Σελίδα επιβεβαίωσης"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Used when Confirmation is set to Show a page in Shop & Cart."
+msgstr ""
+"Χρησιμοποιείται όταν η Επιβεβαίωση έχει οριστεί στην επιλογή Εμφάνιση σελίδας "
+"στις ρυθμίσεις Καταστήματος & Καλαθιού."
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Order Confirmation"
+msgstr "Επιβεβαίωση παραγγελίας"
+
+#: admin/settings/traits/options/shop-cart-fields.php:25
 #: includes/shopping-cart/functions-shopping-cart.php:156
 #: public/templates/shopping-cart/shop-card.php:53
 msgid "Add to cart"
 msgstr "Προσθήκη στο καλάθι"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "After add to cart"
 msgstr "Μετά την προσθήκη στο καλάθι"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Open the mini cart"
 msgstr "Άνοιγμα του μίνι καλαθιού"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to the Cart page"
 msgstr "Μετάβαση στη σελίδα του καλαθιού"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to checkout"
 msgstr "Μετάβαση στην ολοκλήρωση αγοράς"
 
-#: admin/settings/traits/options/shop-cart-fields.php:32
+#: admin/settings/traits/options/shop-cart-fields.php:33
 msgid "Show phone field"
 msgstr "Εμφάνιση πεδίου τηλεφώνου"
 
-#: admin/settings/traits/options/shop-cart-fields.php:33
+#: admin/settings/traits/options/shop-cart-fields.php:34
 msgid "Show address fields"
 msgstr "Εμφάνιση πεδίων διεύθυνσης"
 
-#: admin/settings/traits/options/shop-cart-fields.php:34
+#: admin/settings/traits/options/shop-cart-fields.php:35
 msgid "Terms checkbox"
 msgstr "Πλαίσιο επιλογής όρων"
 
-#: admin/settings/traits/options/shop-cart-fields.php:35
+#: admin/settings/traits/options/shop-cart-fields.php:36
 msgid "Terms URL"
 msgstr "URL όρων"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay button text"
 msgstr "Κείμενο κουμπιού πληρωμής"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay {total}"
 msgstr "Πληρωμή {total}"
 
-#: admin/settings/traits/options/shop-cart-fields.php:40
+#: admin/settings/traits/options/shop-cart-fields.php:41
 msgid "After payment"
 msgstr "Μετά την πληρωμή"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a message"
 msgstr "Εμφάνιση μηνύματος"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a page"
 msgstr "Εμφάνιση σελίδας"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Redirect to a URL"
 msgstr "Ανακατεύθυνση σε URL"
-
-#: admin/settings/traits/options/shop-cart-fields.php:43
-msgid "Confirmation page"
-msgstr "Σελίδα επιβεβαίωσης"
 
 #: admin/settings/traits/options/shop-cart-fields.php:44
 msgid "Confirmation URL"
@@ -5953,7 +5956,7 @@ msgstr "Ευχαριστούμε. Ελέγξτε το email σας για την
 
 #: admin/settings/traits/options/shop-cart-fields.php:49
 msgid "Storage"
-msgstr "Αποθήκευση"
+msgstr "Αποθηκευτικός χώρος"
 
 #: admin/settings/traits/options/shop-cart-fields.php:51
 msgid "Keep carts for (days)"
@@ -6024,9 +6027,7 @@ msgstr ""
 "μέσω του webhook."
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:58
-msgid ""
-"Your saved keys are not direct Stripe keys, so reconnect before you "
-"continue."
+msgid "Your saved keys are not direct Stripe keys, so reconnect before you continue."
 msgstr ""
 "Τα αποθηκευμένα κλειδιά σας δεν είναι άμεσα κλειδιά του Stripe, οπότε "
 "επανασυνδεθείτε πριν συνεχίσετε."
@@ -6076,12 +6077,12 @@ msgstr "Αντικαταστήστε το μυστικό υπογραφής webh
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:119
 msgid ""
 "Stripe rejects events with \"Invalid Stripe webhook signature\" when this "
-"secret does not match your endpoint. Paste the current signing secret from "
-"the endpoint in your Stripe Dashboard."
+"secret does not match your endpoint. Paste the current signing secret from the "
+"endpoint in your Stripe Dashboard."
 msgstr ""
-"Ο Stripe απορρίπτει τα γεγονότα με \"Μη έγκυρη υπογραφή webhook Stripe\" "
-"όταν αυτό το μυστικό δεν ταιριάζει με το endpoint σας. Επικολλήστε το "
-"τρέχον μυστικό υπογραφής από το endpoint στο πίνακα ελέγχου σας στο Stripe."
+"Ο Stripe απορρίπτει τα γεγονότα με \"Μη έγκυρη υπογραφή webhook Stripe\" όταν "
+"αυτό το μυστικό δεν ταιριάζει με το endpoint σας. Επικολλήστε το τρέχον "
+"μυστικό υπογραφής από το endpoint στο πίνακα ελέγχου σας στο Stripe."
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:130
 msgid "1. Stripe account connected"
@@ -6141,8 +6142,8 @@ msgstr "Κλειδί API SendFox"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:174
 msgid ""
-"MailPoet is active. Assign lists on each product’s Integrations settings — "
-"no API key is required."
+"MailPoet is active. Assign lists on each product’s Integrations settings — no "
+"API key is required."
 msgstr ""
 "Το MailPoet είναι ενεργό. Αναθέστε λίστες στις ρυθμίσεις ενσωμάτωσης κάθε "
 "προϊόντος — δεν απαιτείται κλειδί API."
@@ -6152,8 +6153,8 @@ msgid ""
 "Install and activate the MailPoet plugin to sync customers to lists. No API "
 "key is required."
 msgstr ""
-"Εγκαταστήστε και ενεργοποιήστε το πρόσθετο MailPoet για να συγχρονίσετε "
-"τους πελάτες με τις λίστες. Δεν απαιτείται κλειδί API."
+"Εγκαταστήστε και ενεργοποιήστε το πρόσθετο MailPoet για να συγχρονίσετε τους "
+"πελάτες με τις λίστες. Δεν απαιτείται κλειδί API."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:183, fuzzy
 msgid "Meta Pixel ID"
@@ -6165,8 +6166,8 @@ msgid ""
 "confirmation pages. Leave blank if your site already loads Meta Pixel."
 msgstr ""
 "Εισάγετε το αριθμητικό Pixel ID για να φορτώσετε το Meta Pixel στις σελίδες "
-"ολοκλήρωσης αγοράς και επιβεβαίωσης πληρωμής. Αφήστε κενό αν η ιστοσελίδα "
-"σας φορτώνει ήδη το Meta Pixel."
+"ολοκλήρωσης αγοράς και επιβεβαίωσης πληρωμής. Αφήστε κενό αν η ιστοσελίδα σας "
+"φορτώνει ήδη το Meta Pixel."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:193
 msgid "Initiate Checkout"
@@ -6177,8 +6178,8 @@ msgid ""
 "Sends an InitiateCheckout event to an existing Meta Pixel installation when "
 "the checkout form is displayed."
 msgstr ""
-"Στέλνει ένα γεγονός InitiateCheckout σε μια υπάρχουσα εγκατάσταση Meta "
-"Pixel όταν εμφανίζεται η φόρμα ολοκλήρωσης αγοράς."
+"Στέλνει ένα γεγονός InitiateCheckout σε μια υπάρχουσα εγκατάσταση Meta Pixel "
+"όταν εμφανίζεται η φόρμα ολοκλήρωσης αγοράς."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:203
 msgid "Add Payment Info"
@@ -6211,8 +6212,8 @@ msgstr "Ηγετικός Πελάτης Καταγεγραμμένος"
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:229
 msgid "Sends a Lead event when a two-step checkout captures customer details."
 msgstr ""
-"Στέλνει ένα γεγονός Lead όταν μια διαδικασία πληρωμής δύο βημάτων "
-"καταγράφει λεπτομέρειες πελάτη."
+"Στέλνει ένα γεγονός Lead όταν μια διαδικασία πληρωμής δύο βημάτων καταγράφει "
+"λεπτομέρειες πελάτη."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:242
 msgid ""
@@ -6225,16 +6226,14 @@ msgstr ""
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:243
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:254
 msgid ""
-"Requires Google Analytics, Google Tag Manager, or another plugin/theme to "
-"load ga, gtag, or dataLayer on the checkout page."
+"Requires Google Analytics, Google Tag Manager, or another plugin/theme to load "
+"ga, gtag, or dataLayer on the checkout page."
 msgstr ""
 "Απαιτείται Google Analytics, Google Tag Manager ή άλλο πρόσθετο/θέμα για να "
 "φορτώσει ga, gtag ή dataLayer στη σελίδα πληρωμής."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:253
-msgid ""
-"Sends a generate_lead event when a two-step checkout captures customer "
-"details."
+msgid "Sends a generate_lead event when a two-step checkout captures customer details."
 msgstr ""
 "Στέλνει ένα γεγονός generate_lead όταν μια διαδικασία πληρωμής δύο βημάτων "
 "καταγράφει λεπτομέρειες πελάτη."
@@ -6245,11 +6244,11 @@ msgstr "Τύπος"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:265
 msgid ""
-"Choose the event format that matches the analytics script already installed "
-"on this site."
+"Choose the event format that matches the analytics script already installed on "
+"this site."
 msgstr ""
-"Επιλέξτε τη μορφή γεγονότος που αντιστοιχεί στο σενάριο ανάλυσης που είναι "
-"ήδη εγκατεστημένο σε αυτή την ιστοσελίδα."
+"Επιλέξτε τη μορφή γεγονότος που αντιστοιχεί στο σενάριο ανάλυσης που είναι ήδη "
+"εγκατεστημένο σε αυτή την ιστοσελίδα."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:267, fuzzy
 msgid "analytics.js"
@@ -6310,42 +6309,44 @@ msgid "Tags"
 msgstr "Ετικέτες"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:289
+#: admin/welcome/shell.php:55
 #. translators: %s: plugin title.
+#. translators: %s: plugin name.
 #, php-format
 msgid "Welcome to %s"
 msgstr "Καλώς ήρθατε στο %s"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:290
 msgid ""
-"To get started, head over to the settings page to connect your Stripe "
-"account and select your currency. Once that's done, you'll be ready to "
-"create your first product!"
+"To get started, head over to the settings page to connect your Stripe account "
+"and select your currency. Once that's done, you'll be ready to create your "
+"first product!"
 msgstr ""
 "Για να ξεκινήσετε, μεταβείτε στη σελίδα ρυθμίσεων για να συνδέσετε τον "
-"λογαριασμό σας στο Stripe και να επιλέξετε το νόμισμά σας. Μόλις "
-"ολοκληρωθεί αυτό, θα είστε έτοιμοι να δημιουργήσετε το πρώτο σας προϊόν!"
+"λογαριασμό σας στο Stripe και να επιλέξετε το νόμισμά σας. Μόλις ολοκληρωθεί "
+"αυτό, θα είστε έτοιμοι να δημιουργήσετε το πρώτο σας προϊόν!"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:294
 msgid "Get Started!"
 msgstr "Ξεκινήστε!"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:65
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:71
 msgid "Tax Options"
 msgstr "Επιλογές Φόρου"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:85
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:91
 msgid "Invoice Options"
 msgstr "Επιλογές Τιμολογίου"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:117
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:123
 msgid "Import Stripe subscriptions"
 msgstr "Εισαγωγή συνδρομών Stripe"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:124
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:130
 msgid "Import a Stripe payment"
 msgstr "Εισαγωγή πληρωμής Stripe"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:131
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:137
 msgid "Stripe fees"
 msgstr "Προμήθειες Stripe"
 
@@ -6449,6 +6450,44 @@ msgstr "Η ενεργοποίηση της προσθήκης Square απέτυ�
 msgid "Square Addon deactivation failed."
 msgstr "Η απενεργοποίηση της προσθήκης Square απέτυχε."
 
+#: admin/templates/extensions-list.php:14
+msgid ""
+"Run referral, influencer, and affiliate programs effortlessly. Recruit "
+"partners, customize commission plans, and automate payouts. The trusted plugin "
+"to expand reach, boost sales, grow your brand, and maximize ROI."
+msgstr ""
+"Εκτελέστε εύκολα προγράμματα συστάσεων, influencer και συνεργατών. Προσελκύστε "
+"συνεργάτες, προσαρμόστε τα προγράμματα προμηθειών και αυτοματοποιήστε τις "
+"πληρωμές. Το αξιόπιστο πρόσθετο για να διευρύνετε την απήχησή σας, να αυξήσετε "
+"τις πωλήσεις, να αναπτύξετε την επωνυμία σας και να μεγιστοποιήσετε την "
+"απόδοση της επένδυσής σας."
+
+#: admin/templates/extensions-list.php:23
+msgid ""
+"Offer global and local payment methods and get onboarded in minutes, with "
+"support in your language."
+msgstr ""
+"Προσφέρετε διεθνείς και τοπικούς τρόπους πληρωμής και ολοκληρώστε την εγγραφή "
+"σας σε λίγα λεπτά, με υποστήριξη στη γλώσσα σας."
+
+#: admin/templates/extensions-list.php:32
+msgid ""
+"Accept payments in your PublishPress Cart store with Razorpay. Integration and "
+"online onboarding included."
+msgstr ""
+"Δεχτείτε πληρωμές στο κατάστημά σας PublishPress Cart με το Razorpay. "
+"Περιλαμβάνονται η ενσωμάτωση και η ηλεκτρονική εγγραφή."
+
+#: admin/templates/extensions-list.php:41
+msgid ""
+"Accepting payments is easy with Square. Clear rates, fast deposits (1-2 "
+"business days). Sell online and in person, and sync all payments, items and "
+"inventory."
+msgstr ""
+"Οι πληρωμές γίνονται εύκολα με το Square. Διαφανείς χρεώσεις, γρήγορες "
+"καταθέσεις (1-2 εργάσιμες ημέρες). Πουλήστε online και αυτοπροσώπως και "
+"συγχρονίστε όλες τις πληρωμές, τα είδη και το απόθεμά σας."
+
 #: admin/templates/order-admin-save-post-ppcart-order.php:111
 #. translators: %1$s is replaced with "string"
 #, php-format
@@ -6515,8 +6554,8 @@ msgid ""
 "migration from Settings → Maintenance to encrypt it."
 msgstr ""
 "Έχετε 1 αποθηκευμένο διαcredential σε καθαρό κείμενο. Μετά την ενεργοποίηση "
-"της κρυπτογράφησης, εκτελέστε τη μετανάστευση από Ρυθμίσεις → Συντήρηση για "
-"να το κρυπτογραφήσετε."
+"της κρυπτογράφησης, εκτελέστε τη μετανάστευση από Ρυθμίσεις → Συντήρηση για να "
+"το κρυπτογραφήσετε."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:71
 #. translators: %d: number of stored credentials.
@@ -6525,16 +6564,18 @@ msgid ""
 "You have %d stored credentials in plaintext. After enabling encryption, run "
 "migration from Settings → Maintenance to encrypt them."
 msgstr ""
-"Έχετε %d αποθηκευμένα διαπιστευτήρια σε καθαρό κείμενο. Μετά την "
-"ενεργοποίηση της κρυπτογράφησης, εκτελέστε τη μετανάστευση από Ρυθμίσεις → "
-"Συντήρηση για να τα κρυπτογραφήσετε."
+"Έχετε %d αποθηκευμένα διαπιστευτήρια σε καθαρό κείμενο. Μετά την ενεργοποίηση "
+"της κρυπτογράφησης, εκτελέστε τη μετανάστευση από Ρυθμίσεις → Συντήρηση για να "
+"τα κρυπτογραφήσετε."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:72
 msgid "Encryption updated"
 msgstr "Η κρυπτογράφηση ενημερώθηκε"
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:73
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:203
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:189
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:223
 msgid "Continue"
 msgstr "Συνέχεια"
 
@@ -6581,8 +6622,8 @@ msgstr "Δεν υπάρχουν αντίστοιχες ρυθμίσεις"
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:126
 msgid "Try a different keyword or clear the search to see all settings."
 msgstr ""
-"Δοκιμάστε μια διαφορετική λέξη-κλειδί ή καθαρίστε την αναζήτηση για να "
-"δείτε όλες τις ρυθμίσεις."
+"Δοκιμάστε μια διαφορετική λέξη-κλειδί ή καθαρίστε την αναζήτηση για να δείτε "
+"όλες τις ρυθμίσεις."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:127
 msgid "Discard your unsaved changes?"
@@ -6626,18 +6667,18 @@ msgid ""
 "Encrypt %d plaintext credential(s) in the database? Take a backup first and "
 "run this during a maintenance window."
 msgstr ""
-"Θα κρυπτογραφήσετε %d διαπιστευτήριο(α) σε καθαρό κείμενο στη βάση "
-"δεδομένων; Κάντε πρώτα ένα αντίγραφο ασφαλείας και εκτελέστε αυτό κατά τη "
-"διάρκεια ενός παραθύρου συντήρησης."
+"Θα κρυπτογραφήσετε %d διαπιστευτήριο(α) σε καθαρό κείμενο στη βάση δεδομένων; "
+"Κάντε πρώτα ένα αντίγραφο ασφαλείας και εκτελέστε αυτό κατά τη διάρκεια ενός "
+"παραθύρου συντήρησης."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:141
 msgid ""
-"Scan stored credentials and encrypt any plaintext values? Take a backup "
-"first and run this during a maintenance window."
+"Scan stored credentials and encrypt any plaintext values? Take a backup first "
+"and run this during a maintenance window."
 msgstr ""
-"Σάρωση αποθηκευμένων διαπιστευτηρίων και κρυπτογράφηση οποιασδήποτε τιμής "
-"σε καθαρό κείμενο; Κάντε πρώτα ένα αντίγραφο ασφαλείας και εκτελέστε αυτό "
-"κατά τη διάρκεια ενός παραθύρου συντήρησης."
+"Σάρωση αποθηκευμένων διαπιστευτηρίων και κρυπτογράφηση οποιασδήποτε τιμής σε "
+"καθαρό κείμενο; Κάντε πρώτα ένα αντίγραφο ασφαλείας και εκτελέστε αυτό κατά τη "
+"διάρκεια ενός παραθύρου συντήρησης."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:152
 msgid "Uploading file…"
@@ -6741,14 +6782,13 @@ msgstr "Σφάλμα συγχρονισμού ετικετών Mailchimp: %s"
 #: public/controllers/checkout/traits/templates/checkout-validation-check-purchase-limit.php:16
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:14
 #: public/controllers/order/traits/templates/order-cart-ppcart-update-cart-amount.php:13
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:34
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:109
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:32
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:111
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:35
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:43
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:48
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:64
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:11
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:36
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:59
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:73
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:22
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:19
 #: public/controllers/payment/traits/trait-ppcart-public-payment-intent.php:30
@@ -6778,13 +6818,13 @@ msgstr "%s σφάλμα ενσωμάτωσης."
 msgid ""
 "Unable to connect to the integration(s) listed below. Go to the %1$s <a "
 "href=\"%2$s\" rel=\"noreferrer noopener\" "
-"data-testid=\"ppcart-admin-notice-integration-settings\">settings page</a> "
-"to check your integration settings.</p>"
+"data-testid=\"ppcart-admin-notice-integration-settings\">settings page</a> to "
+"check your integration settings.</p>"
 msgstr ""
 "Αδύνατη η σύνδεση με την ενσωμάτωση(ες) που αναφέρονται παρακάτω. Μεταβείτε "
 "στη %1$s <a href=\"%2$s\" rel=\"noreferrer noopener\" "
-"data-testid=\"ppcart-admin-notice-integration-settings\">σελίδα "
-"ρυθμίσεων</a> για να ελέγξετε τις ρυθμίσεις σας για την ενσωμάτωση.</p>"
+"data-testid=\"ppcart-admin-notice-integration-settings\">σελίδα ρυθμίσεων</a> "
+"για να ελέγξετε τις ρυθμίσεις σας για την ενσωμάτωση.</p>"
 
 #: admin/traits/templates/notices-admin-notices.php:70
 msgid ""
@@ -6811,8 +6851,8 @@ msgid ""
 "Use a connected account ID that starts with acct_. Values like ca_ are not "
 "valid destinations."
 msgstr ""
-"Χρησιμοποιήστε ένα συνδεδεμένο ID λογαριασμού που ξεκινά με acct_. Τιμές "
-"όπως ca_ δεν είναι έγκυροι προορισμοί."
+"Χρησιμοποιήστε ένα συνδεδεμένο ID λογαριασμού που ξεκινά με acct_. Τιμές όπως "
+"ca_ δεν είναι έγκυροι προορισμοί."
 
 #: admin/traits/templates/notices-admin-notices.php:78
 #: admin/traits/templates/notices-admin-notices.php:82
@@ -6824,13 +6864,13 @@ msgid ""
 "Stripe keys are missing or not readable. Use Connect with Stripe to sync "
 "direct keys."
 msgstr ""
-"Οι κωδικοί Stripe λείπουν ή δεν είναι αναγνώσιμοι. Χρησιμοποιήστε τη "
-"Σύνδεση με Stripe για να συγχρονίσετε άμεσους κωδικούς."
+"Οι κωδικοί Stripe λείπουν ή δεν είναι αναγνώσιμοι. Χρησιμοποιήστε τη Σύνδεση "
+"με Stripe για να συγχρονίσετε άμεσους κωδικούς."
 
 #: admin/traits/templates/notices-admin-notices.php:83
 msgid ""
-"Stripe is using legacy credentials that are not stored as direct Stripe "
-"keys. Use Connect with Stripe before removing payment decryptor support."
+"Stripe is using legacy credentials that are not stored as direct Stripe keys. "
+"Use Connect with Stripe before removing payment decryptor support."
 msgstr ""
 "Η Stripe χρησιμοποιεί παλιά διαπιστευτήρια που δεν αποθηκεύονται ως άμεσες "
 "κλειδιά Stripe. Χρησιμοποιήστε τη σύνδεση με τη Stripe πριν αφαιρέσετε την "
@@ -6842,9 +6882,7 @@ msgstr "Λείπει το μυστικό κλειδί Stripe για την εν�
 
 #: admin/traits/templates/notices-admin-notices.php:87
 msgid "Connect status could not be verified without a Stripe secret key."
-msgstr ""
-"Η κατάσταση σύνδεσης δεν μπορεί να επαληθευτεί χωρίς ένα μυστικό κλειδί "
-"Stripe."
+msgstr "Η κατάσταση σύνδεσης δεν μπορεί να επαληθευτεί χωρίς ένα μυστικό κλειδί Stripe."
 
 #: admin/traits/templates/notices-admin-notices.php:109
 msgid "Stripe Connect status:"
@@ -6864,11 +6902,11 @@ msgstr "Η κατάσταση σύνδεσης Stripe απαιτεί προσο�
 #. translators: 1: charges enabled status, 2: payouts enabled status, 3: currently due count, 4: past due count.
 #, php-format
 msgid ""
-"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, "
-"past_due: %4$d."
+"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, past_due: "
+"%4$d."
 msgstr ""
-"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, "
-"past_due: %4$d."
+"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, past_due: "
+"%4$d."
 
 #: admin/traits/templates/notices-admin-notices.php:117
 msgid "Open connected account in Stripe"
@@ -6930,13 +6968,13 @@ msgstr "Υπήρξε πρόβλημα κατά την αφαίρεση του %1
 
 #: admin/traits/trait-ppcart-admin-privacy.php:193
 msgid ""
-"<p class=\"privacy-policy-tutorial\">This sample language includes the "
-"basics around what personal data your PublishPress Cart installation may be "
-"collecting, storing and sharing, as well as who may have access to that "
-"data. Depending on what settings are enabled and which additional plugins "
-"are used, the specific information shared by your site will vary. We "
-"recommend consulting with a lawyer when deciding what information to "
-"disclose on your privacy policy.</p>\n"
+"<p class=\"privacy-policy-tutorial\">This sample language includes the basics "
+"around what personal data your PublishPress Cart installation may be "
+"collecting, storing and sharing, as well as who may have access to that data. "
+"Depending on what settings are enabled and which additional plugins are used, "
+"the specific information shared by your site will vary. We recommend "
+"consulting with a lawyer when deciding what information to disclose on your "
+"privacy policy.</p>\n"
 "<h2>What we collect and store</h2>\n"
 "<p>We collect information about you during the checkout process as well as "
 "some basic activities such as the dates you make purchases, or cancel your "
@@ -6945,16 +6983,15 @@ msgid ""
 "<ul>\n"
 "   <li>— Products you’ve viewed:  we’ll use this to, for example, send you "
 "reminders about products you’ve recently viewed</li>\n"
-"   <li>— IP address: we’ll use this for purposes like tracking which "
-"products you've purchased and what discounts you’re eligible for</li>\n"
-"   <li>— Name, email and physical address: we’ll ask you to enter this so "
-"we can communicate with you about your order and deliver your order to "
-"you!</li>\n"
+"   <li>— IP address: we’ll use this for purposes like tracking which products "
+"you've purchased and what discounts you’re eligible for</li>\n"
+"   <li>— Name, email and physical address: we’ll ask you to enter this so we "
+"can communicate with you about your order and deliver your order to you!</li>\n"
 "</ul>\n"
-"<p>When you purchase from us, we’ll ask you to provide information "
-"including your name, billing/shipping address, email address, phone number, "
-"credit card/payment details and optional account information like username "
-"and password. We’ll use this information for purposes, such as, to:</p>\n"
+"<p>When you purchase from us, we’ll ask you to provide information including "
+"your name, billing/shipping address, email address, phone number, credit "
+"card/payment details and optional account information like username and "
+"password. We’ll use this information for purposes, such as, to:</p>\n"
 "<ul>\n"
 "   <li>— Send you information about your account and order</li>\n"
 "   <li>— Respond to your requests, including refunds and complaints</li>\n"
@@ -6963,20 +7000,19 @@ msgid ""
 "   <li>— Improve our store offerings</li>\n"
 "   <li>— Send you marketing messages, if you choose to receive them</li>\n"
 "</ul>\n"
-"<p>If you create an account, we will store your name, address, email and "
-"phone number, which will be used to populate the checkout for future "
-"orders.</p>\n"
+"<p>If you create an account, we will store your name, address, email and phone "
+"number, which will be used to populate the checkout for future orders.</p>\n"
 "<p>We generally store information about you for as long as we need the "
-"information for the purposes for which we collect and use it, and we are "
-"not legally required to continue to keep it. For example, we will store "
-"order information for XXX years for tax and accounting purposes. This "
-"includes your name, email address and billing/shipping address.</p>\n"
+"information for the purposes for which we collect and use it, and we are not "
+"legally required to continue to keep it. For example, we will store order "
+"information for XXX years for tax and accounting purposes. This includes your "
+"name, email address and billing/shipping address.</p>\n"
 "<h2>Who on our team has access</h2>\n"
 "<p>Members of our team have access to the information you provide us. For "
 "example, site Owner/Administrators can access:</p>\n"
 "<ul>\n"
-"   <li>— Order information like what was purchased, subscription "
-"information, payment dates and amounts, and</li>\n"
+"   <li>— Order information like what was purchased, subscription information, "
+"payment dates and amounts, and</li>\n"
 "   <li>— Customer information like your name, username / email address, and "
 "address information.</li>\n"
 "</ul>\n"
@@ -6984,28 +7020,26 @@ msgid ""
 "process refunds and support you.</p>\n"
 "<h2>What we share with others</h2>\n"
 "<p><em>\n"
-"  In this section you should list who you’re sharing data with, and for "
-"what purpose. This could include, but may not be limited to, "
-"analytics/reporting tools, marketing services (such as email services like "
-"MailChimp, ActiveCampaign or Kit), payment gateways, and third party "
-"embeds.\n"
+"  In this section you should list who you’re sharing data with, and for what "
+"purpose. This could include, but may not be limited to, analytics/reporting "
+"tools, marketing services (such as email services like MailChimp, "
+"ActiveCampaign or Kit), payment gateways, and third party embeds.\n"
 "</em></p>\n"
 "<p><em>\n"
-"We share information with third parties who help us provide additional "
-"contact services to you; for example – [enter your third party platforms "
-"such as Analytics, Email Marketing, or any others and short description of "
-"their purpose. If you have a DPA from that service, this would be a good "
-"place to include that also.]\n"
+"We share information with third parties who help us provide additional contact "
+"services to you; for example – [enter your third party platforms such as "
+"Analytics, Email Marketing, or any others and short description of their "
+"purpose. If you have a DPA from that service, this would be a good place to "
+"include that also.]\n"
 "</em></p>\n"
 "<h3>Payments</h3>\n"
-"<p class=\"privacy-policy-tutorial\">In this subsection you should list "
-"which third party payment processors you’re using to take payments on your "
-"store since these may handle customer data. We’ve included Stripe as an "
-"example, but you should remove this if you’re not using Stripe.</p>\n"
-"<p>We accept payments through Stripe. When processing payments, some of "
-"your data will be passed to Stripe, including information required to "
-"process or support the payment, such as the purchase total and billing "
-"information.</p>\n"
+"<p class=\"privacy-policy-tutorial\">In this subsection you should list which "
+"third party payment processors you’re using to take payments on your store "
+"since these may handle customer data. We’ve included Stripe as an example, but "
+"you should remove this if you’re not using Stripe.</p>\n"
+"<p>We accept payments through Stripe. When processing payments, some of your "
+"data will be passed to Stripe, including information required to process or "
+"support the payment, such as the purchase total and billing information.</p>\n"
 "<p>Please see the <a href=\"https://stripe.com/privacy\">Stripe Privacy "
 "Policy</a> for more details.</p>"
 msgstr ""
@@ -7015,30 +7049,27 @@ msgstr ""
 "μπορεί να έχει πρόσβαση σε αυτά τα δεδομένα. Ανάλογα με τις ρυθμίσεις που "
 "είναι ενεργοποιημένες και ποια πρόσθετα plugins χρησιμοποιούνται, οι "
 "συγκεκριμένες πληροφορίες που μοιράζεται ο ιστότοπός σας θα διαφέρουν. Σας "
-"προτείνουμε να συμβουλευτείτε έναν δικηγόρο όταν αποφασίζετε ποιες "
-"πληροφορίες να αποκαλύψετε στην πολιτική απορρήτου σας.</p>\r\n"
+"προτείνουμε να συμβουλευτείτε έναν δικηγόρο όταν αποφασίζετε ποιες πληροφορίες "
+"να αποκαλύψετε στην πολιτική απορρήτου σας.</p>\r\n"
 "<h2>Τι συλλέγουμε και αποθηκεύουμε</h2>\r\n"
-"<p>Συλλέγουμε πληροφορίες για εσάς κατά τη διαδικασία ολοκλήρωσης αγοράς "
-"καθώς και κάποιες βασικές δραστηριότητες όπως οι ημερομηνίες που κάνετε "
-"αγορές ή ακυρώνετε τις συνδρομές σας μαζί μας.</p>\r\n"
+"<p>Συλλέγουμε πληροφορίες για εσάς κατά τη διαδικασία ολοκλήρωσης αγοράς καθώς "
+"και κάποιες βασικές δραστηριότητες όπως οι ημερομηνίες που κάνετε αγορές ή "
+"ακυρώνετε τις συνδρομές σας μαζί μας.</p>\r\n"
 "<p>Ενώ επισκέπτεστε τον ιστότοπό μας, θα παρακολουθούμε:</p>\r\n"
 "<ul>\r\n"
-"   <li>— Προϊόντα που έχετε δει: θα το χρησιμοποιήσουμε για παράδειγμα, για "
-"να σας στείλουμε υπενθυμίσεις σχετικά με προϊόντα που έχετε δει "
-"πρόσφατα</li>\r\n"
-"   <li>— Διεύθυνση IP: θα το χρησιμοποιήσουμε για σκοπούς όπως η "
-"παρακολούθηση ποια προϊόντα έχετε αγοράσει και ποια εκπτώσεις είστε "
-"επιλέξιμοι</li>\r\n"
-"   <li>— Όνομα, email και φυσική διεύθυνση: θα σας ζητήσουμε να εισάγετε "
-"αυτά ώστε να μπορέσουμε να επικοινωνήσουμε μαζί σας σχετικά με την "
-"παραγγελία σας και να σας παραδώσουμε την παραγγελία σας!</li>\r\n"
+"   <li>— Προϊόντα που έχετε δει: θα το χρησιμοποιήσουμε για παράδειγμα, για να "
+"σας στείλουμε υπενθυμίσεις σχετικά με προϊόντα που έχετε δει πρόσφατα</li>\r\n"
+"   <li>— Διεύθυνση IP: θα το χρησιμοποιήσουμε για σκοπούς όπως η παρακολούθηση "
+"ποια προϊόντα έχετε αγοράσει και ποια εκπτώσεις είστε επιλέξιμοι</li>\r\n"
+"   <li>— Όνομα, email και φυσική διεύθυνση: θα σας ζητήσουμε να εισάγετε αυτά "
+"ώστε να μπορέσουμε να επικοινωνήσουμε μαζί σας σχετικά με την παραγγελία σας "
+"και να σας παραδώσουμε την παραγγελία σας!</li>\r\n"
 "</ul>\r\n"
 "<p>Όταν κάνετε μια αγορά από εμάς, θα σας ζητήσουμε να παρέχετε πληροφορίες "
-"που περιλαμβάνουν το όνομά σας, τη διεύθυνση χρέωσης/αποστολής, τη "
-"διεύθυνση email, τον αριθμό τηλεφώνου, λεπτομέρειες πιστωτικής "
-"κάρτας/πληρωμής και προαιρετικές πληροφορίες λογαριασμού όπως όνομα χρήστη "
-"και κωδικό πρόσβασης. Θα χρησιμοποιήσουμε αυτές τις πληροφορίες για "
-"σκοπούς, όπως, για:</p>\r\n"
+"που περιλαμβάνουν το όνομά σας, τη διεύθυνση χρέωσης/αποστολής, τη διεύθυνση "
+"email, τον αριθμό τηλεφώνου, λεπτομέρειες πιστωτικής κάρτας/πληρωμής και "
+"προαιρετικές πληροφορίες λογαριασμού όπως όνομα χρήστη και κωδικό πρόσβασης. "
+"Θα χρησιμοποιήσουμε αυτές τις πληροφορίες για σκοπούς, όπως, για:</p>\r\n"
 "<ul>\r\n"
 "   <li>— Να σας στείλουμε πληροφορίες σχετικά με τον λογαριασμό και την "
 "παραγγελία σας</li>\r\n"
@@ -7051,16 +7082,14 @@ msgstr ""
 "λάβετε</li>\r\n"
 "</ul>\r\n"
 "<p>Εάν δημιουργήσετε έναν λογαριασμό, θα αποθηκεύσουμε το όνομά σας, τη "
-"διεύθυνση, το email και τον αριθμό τηλεφώνου σας, τα οποία θα "
-"χρησιμοποιηθούν για να συμπληρώσουν την ολοκλήρωση αγοράς για μελλοντικές "
-"παραγγελίες.</p>\r\n"
+"διεύθυνση, το email και τον αριθμό τηλεφώνου σας, τα οποία θα χρησιμοποιηθούν "
+"για να συμπληρώσουν την ολοκλήρωση αγοράς για μελλοντικές παραγγελίες.</p>\r\n"
 "<p>Γενικά αποθηκεύουμε πληροφορίες για εσάς για όσο χρονικό διάστημα "
-"χρειαζόμαστε τις πληροφορίες για τους σκοπούς για τους οποίους τις "
-"συλλέγουμε και τις χρησιμοποιούμε, και δεν είμαστε νομικά υποχρεωμένοι να "
-"συνεχίσουμε να τις διατηρούμε. Για παράδειγμα, θα αποθηκεύσουμε πληροφορίες "
-"παραγγελίας για XXX χρόνια για φορολογικούς και λογιστικούς λόγους. Αυτό "
-"περιλαμβάνει το όνομά σας, τη διεύθυνση email και τη διεύθυνση "
-"χρέωσης/αποστολής.</p>\r\n"
+"χρειαζόμαστε τις πληροφορίες για τους σκοπούς για τους οποίους τις συλλέγουμε "
+"και τις χρησιμοποιούμε, και δεν είμαστε νομικά υποχρεωμένοι να συνεχίσουμε να "
+"τις διατηρούμε. Για παράδειγμα, θα αποθηκεύσουμε πληροφορίες παραγγελίας για "
+"XXX χρόνια για φορολογικούς και λογιστικούς λόγους. Αυτό περιλαμβάνει το όνομά "
+"σας, τη διεύθυνση email και τη διεύθυνση χρέωσης/αποστολής.</p>\r\n"
 "<h2>Ποιος στην ομάδα μας έχει πρόσβαση</h2>\r\n"
 "<p>Τα μέλη της ομάδας μας έχουν πρόσβαση στις πληροφορίες που μας παρέχετε. "
 "Για παράδειγμα, οι ιδιοκτήτες/διαχειριστές του ιστότοπου μπορούν να έχουν "
@@ -7072,31 +7101,30 @@ msgstr ""
 "email και πληροφορίες διεύθυνσης.</li>\r\n"
 "</ul>\r\n"
 "<p>Τα μέλη της ομάδας μας έχουν πρόσβαση σε αυτές τις πληροφορίες για να "
-"βοηθήσουν στην εκπλήρωση των παραγγελιών, την επεξεργασία επιστροφών "
-"χρημάτων και την υποστήριξή σας.</p>\r\n"
+"βοηθήσουν στην εκπλήρωση των παραγγελιών, την επεξεργασία επιστροφών χρημάτων "
+"και την υποστήριξή σας.</p>\r\n"
 "<h2>Τι μοιραζόμαστε με άλλους</h2>\r\n"
 "<p><em>\r\n"
-"  Σε αυτή την ενότητα θα πρέπει να αναφέρετε με ποιον μοιράζεστε δεδομένα "
-"και για ποιο σκοπό. Αυτό θα μπορούσε να περιλαμβάνει, αλλά δεν περιορίζεται "
-"σε, εργαλεία ανάλυσης/αναφοράς, υπηρεσίες μάρκετινγκ (όπως υπηρεσίες email "
-"όπως MailChimp, ActiveCampaign ή Kit), πύλες πληρωμών και ενσωματωμένα "
-"τρίτων.\r\n"
+"  Σε αυτή την ενότητα θα πρέπει να αναφέρετε με ποιον μοιράζεστε δεδομένα και "
+"για ποιο σκοπό. Αυτό θα μπορούσε να περιλαμβάνει, αλλά δεν περιορίζεται σε, "
+"εργαλεία ανάλυσης/αναφοράς, υπηρεσίες μάρκετινγκ (όπως υπηρεσίες email όπως "
+"MailChimp, ActiveCampaign ή Kit), πύλες πληρωμών και ενσωματωμένα τρίτων.\r\n"
 "</em></p>\r\n"
 "<p><em>\r\n"
 "Μοιραζόμαστε πληροφορίες με τρίτους που μας βοηθούν να παρέχουμε επιπλέον "
 "υπηρεσίες επικοινωνίας σε εσάς; για παράδειγμα – [εισάγετε τις τρίτες "
-"πλατφόρμες σας όπως Analytics, Email Marketing, ή οποιαδήποτε άλλη και "
-"σύντομη περιγραφή του σκοπού τους. Αν έχετε μια DPA από αυτή την υπηρεσία, "
-"αυτό θα ήταν ένα καλό μέρος για να το συμπεριλάβετε επίσης.]\r\n"
+"πλατφόρμες σας όπως Analytics, Email Marketing, ή οποιαδήποτε άλλη και σύντομη "
+"περιγραφή του σκοπού τους. Αν έχετε μια DPA από αυτή την υπηρεσία, αυτό θα "
+"ήταν ένα καλό μέρος για να το συμπεριλάβετε επίσης.]\r\n"
 "</em></p>\r\n"
 "<h3>Πληρωμές</h3>\r\n"
 "<p class=\"privacy-policy-tutorial\">Σε αυτή την υποενότητα θα πρέπει να "
-"αναφέρετε ποιους τρίτους επεξεργαστές πληρωμών χρησιμοποιείτε για να "
-"δέχεστε πληρωμές στο κατάστημά σας, καθώς αυτοί μπορεί να χειρίζονται "
-"δεδομένα πελατών. Έχουμε συμπεριλάβει το Stripe ως παράδειγμα, αλλά θα "
-"πρέπει να το αφαιρέσετε αν δεν χρησιμοποιείτε το Stripe.</p>\r\n"
-"<p>Δεχόμαστε πληρωμές μέσω του Stripe. Κατά την επεξεργασία πληρωμών, "
-"κάποια από τα δεδομένα σας θα περάσουν στο Stripe, συμπεριλαμβανομένων των "
+"αναφέρετε ποιους τρίτους επεξεργαστές πληρωμών χρησιμοποιείτε για να δέχεστε "
+"πληρωμές στο κατάστημά σας, καθώς αυτοί μπορεί να χειρίζονται δεδομένα "
+"πελατών. Έχουμε συμπεριλάβει το Stripe ως παράδειγμα, αλλά θα πρέπει να το "
+"αφαιρέσετε αν δεν χρησιμοποιείτε το Stripe.</p>\r\n"
+"<p>Δεχόμαστε πληρωμές μέσω του Stripe. Κατά την επεξεργασία πληρωμών, κάποια "
+"από τα δεδομένα σας θα περάσουν στο Stripe, συμπεριλαμβανομένων των "
 "πληροφοριών που απαιτούνται για την επεξεργασία ή υποστήριξη της πληρωμής, "
 "όπως το συνολικό ποσό αγοράς και οι πληροφορίες χρέωσης.</p>\r\n"
 "<p>Παρακαλούμε δείτε την <a href=\"https://stripe.com/privacy\">Πολιτική "
@@ -7139,6 +7167,166 @@ msgstr "Το προϊόν διπλασιάστηκε. Νέο ID προϊόντο
 #: public/templates/functions/payment-address.php:321
 msgid "Address Line 2"
 msgstr "Γραμμή διεύθυνσης 2"
+
+#: admin/welcome/class-ppcart-welcome-pages.php:10
+msgid "Customers browse your products."
+msgstr "Οι πελάτες περιηγούνται στα προϊόντα σας."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:11
+msgid "Customers review what they selected."
+msgstr "Οι πελάτες ελέγχουν τις επιλογές τους."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:12
+msgid "Customers enter their details and pay."
+msgstr "Οι πελάτες καταχωρίζουν τα στοιχεία τους και πληρώνουν."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:13
+msgid "Customers find their orders and downloads."
+msgstr "Οι πελάτες βρίσκουν τις παραγγελίες και τις λήψεις τους."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:14
+msgid "Customers see this page after they pay."
+msgstr "Οι πελάτες βλέπουν αυτή τη σελίδα μετά την πληρωμή."
+
+#: admin/welcome/class-ppcart-welcome-steps.php:12
+#: admin/welcome/store.php:12
+msgid "Store name"
+msgstr "Όνομα καταστήματος"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:17
+msgid "Save and continue"
+msgstr "Αποθήκευση και συνέχεια"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+msgid "Create pages"
+msgstr "Δημιουργία σελίδων"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:28
+msgid "Finish"
+msgstr "Τέλος"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:41
+msgid "Enter a store name to continue."
+msgstr "Εισαγάγετε ένα όνομα καταστήματος για να συνεχίσετε."
+
+#: admin/welcome/finish.php:7
+msgid "Set up payments"
+msgstr "Ρύθμιση πληρωμών"
+
+#: admin/welcome/finish.php:7
+msgid "Choose how customers pay at checkout."
+msgstr "Επιλέξτε πώς πληρώνουν οι πελάτες κατά την ολοκλήρωση αγοράς."
+
+#: admin/welcome/finish.php:8
+msgid "Getting started guide"
+msgstr "Οδηγός έναρξης"
+
+#: admin/welcome/finish.php:8
+msgid "Learn how to publish and share a checkout page."
+msgstr "Μάθετε πώς να δημοσιεύσετε και να μοιραστείτε μια σελίδα ολοκλήρωσης αγοράς."
+
+#: admin/welcome/finish.php:9
+msgid "Dashboard"
+msgstr "dashboard"
+
+#: admin/welcome/finish.php:9
+msgid "See your orders and sales."
+msgstr "Δείτε τις παραγγελίες και τις πωλήσεις σας."
+
+#: admin/welcome/finish.php:12
+msgid "Your store is ready."
+msgstr "Το κατάστημά σας είναι έτοιμο."
+
+#: admin/welcome/finish.php:13
+msgid ""
+"Add a product and set its price. Then share its checkout page with your "
+"customers."
+msgstr ""
+"Προσθέστε ένα προϊόν και ορίστε την τιμή του. Στη συνέχεια, κοινοποιήστε τη "
+"σελίδα πληρωμής στους πελάτες σας."
+
+#: admin/welcome/finish.php:14
+msgid "Create your first product"
+msgstr "Δημιουργήστε το πρώτο σας προϊόν"
+
+#: admin/welcome/finish.php:15
+msgid "Next steps"
+msgstr "Επόμενα βήματα"
+
+#: admin/welcome/pages.php:6
+msgid "Create your store pages."
+msgstr "Δημιουργήστε τις σελίδες του καταστήματός σας."
+
+#: admin/welcome/pages.php:7
+msgid ""
+"Customers need these pages. We keep the pages you have and create the missing "
+"ones."
+msgstr ""
+"Οι πελάτες χρειάζονται αυτές τις σελίδες. Διατηρούμε τις σελίδες που έχετε και "
+"δημιουργούμε όσες λείπουν."
+
+#: admin/welcome/pages.php:15
+msgid "Ready"
+msgstr "Έτοιμο"
+
+#: admin/welcome/pages.php:17
+msgid "Will be created"
+msgstr "Θα δημιουργηθεί"
+
+#: admin/welcome/pages.php:22
+msgid "View page"
+msgstr "Προβολή σελίδας"
+
+#: admin/welcome/shell.php:25
+msgid "Get Support"
+msgstr "Λήψη υποστήριξης"
+
+#: admin/welcome/shell.php:29
+msgid "Setup steps"
+msgstr "Βήματα ρύθμισης"
+
+#: admin/welcome/shell.php:38
+msgid "(completed)"
+msgstr "(ολοκληρώθηκε)"
+
+#: admin/welcome/shell.php:44
+msgid "Exit setup"
+msgstr "Έξοδος από τη ρύθμιση"
+
+#: admin/welcome/shell.php:58
+#. translators: 1: current step number, 2: number of steps.
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Βήμα %1$d από %2$d"
+
+#: admin/welcome/shell.php:69
+#: public/templates/my-account/order-detail.php:13
+#: public/templates/my-account/slm-plan-detail.php:9
+#: public/templates/my-account/subscription-detail.php:9
+msgid "Back"
+msgstr "Επιστροφή"
+
+#: admin/welcome/shell.php:72
+msgid "Skip this step"
+msgstr "Παράλειψη αυτού του βήματος"
+
+#: admin/welcome/store.php:10
+msgid "Let’s set up your store."
+msgstr "Ας ρυθμίσουμε το κατάστημά σας."
+
+#: admin/welcome/store.php:11
+msgid ""
+"A few short steps and you are ready for your first customer. Start with your "
+"store name."
+msgstr ""
+"Λίγα σύντομα βήματα και θα είστε έτοιμοι να εξυπηρετήσετε τον πρώτο σας "
+"πελάτη. Ξεκινήστε με το όνομα του καταστήματός σας."
+
+#: admin/welcome/store.php:14
+msgid "Shown on invoices and emails. You can change it later in Settings."
+msgstr ""
+"Εμφανίζεται σε τιμολόγια και email. Μπορείτε να το αλλάξετε αργότερα στις "
+"Ρυθμίσεις."
 
 #: includes/schedule-event.php:28
 #: includes/scheduled-reports/report-email-template.php:25
@@ -7232,8 +7420,8 @@ msgstr "Η κρυπτογράφηση είναι ενεργοποιημένη"
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:38
 msgid "Payment and integration credentials are encrypted at rest."
 msgstr ""
-"Τα διαπιστευτήρια πληρωμής και ενσωμάτωσης είναι κρυπτογραφημένα σε "
-"κατάσταση ηρεμίας."
+"Τα διαπιστευτήρια πληρωμής και ενσωμάτωσης είναι κρυπτογραφημένα σε κατάσταση "
+"ηρεμίας."
 
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:40
 msgid "New credentials will be encrypted when saved."
@@ -7249,8 +7437,8 @@ msgid ""
 "encryption to reduce risk if your database is exposed."
 msgstr ""
 "Τα κλειδιά πληρωμής και ενσωμάτωσης αποθηκεύονται σε καθαρό κείμενο από "
-"προεπιλογή. Ενεργοποιήστε την κρυπτογράφηση για να μειώσετε τον κίνδυνο εάν "
-"η βάση δεδομένων σας είναι εκτεθειμένη."
+"προεπιλογή. Ενεργοποιήστε την κρυπτογράφηση για να μειώσετε τον κίνδυνο εάν η "
+"βάση δεδομένων σας είναι εκτεθειμένη."
 
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:58
 msgid "Enable encryption"
@@ -7283,11 +7471,11 @@ msgstr "Κρυπτογράφηση"
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:31
 msgid ""
-"Controlled by PPCART_ENCRYPT_SECRETS in wp-config.php. The database setting "
-"is ignored."
+"Controlled by PPCART_ENCRYPT_SECRETS in wp-config.php. The database setting is "
+"ignored."
 msgstr ""
-"Ελέγχεται από το PPCART_ENCRYPT_SECRETS στο wp-config.php. Η ρύθμιση της "
-"βάσης δεδομένων αγνοείται."
+"Ελέγχεται από το PPCART_ENCRYPT_SECRETS στο wp-config.php. Η ρύθμιση της βάσης "
+"δεδομένων αγνοείται."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:44
 msgid "Encrypt payment and integration credentials in the database"
@@ -7296,16 +7484,16 @@ msgstr "Κρυπτογραφήστε τα διαπιστευτήρια πληρ�
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:48
 msgid "For production sites, you can lock this in wp-config.php instead:"
 msgstr ""
-"Για τους παραγωγικούς ιστότοπους, μπορείτε να το κλειδώσετε στο "
-"wp-config.php αντί για αυτό:"
+"Για τους παραγωγικούς ιστότοπους, μπορείτε να το κλειδώσετε στο wp-config.php "
+"αντί για αυτό:"
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:52
 msgid ""
 "When that constant is defined, it takes precedence and this checkbox is "
 "ignored."
 msgstr ""
-"Όταν καθοριστεί αυτή η σταθερά, έχει προτεραιότητα και αυτό το πλαίσιο "
-"ελέγχου αγνοείται."
+"Όταν καθοριστεί αυτή η σταθερά, έχει προτεραιότητα και αυτό το πλαίσιο ελέγχου "
+"αγνοείται."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:68
 #. translators: %s: encryption key source label.
@@ -7344,22 +7532,21 @@ msgid ""
 "continues to read them normally."
 msgstr ""
 "Ενώ η κρυπτογράφηση είναι απενεργοποιημένη, τα νέα και ενημερωμένα "
-"διαπιστευτήρια αποθηκεύονται σε καθαρό κείμενο. Οι υπάρχουσες "
-"κρυπτογραφημένες τιμές δεν ξαναγράφονται αυτόματα; το Καλάθι συνεχίζει να "
-"τις διαβάζει κανονικά."
+"διαπιστευτήρια αποθηκεύονται σε καθαρό κείμενο. Οι υπάρχουσες κρυπτογραφημένες "
+"τιμές δεν ξαναγράφονται αυτόματα; το Καλάθι συνεχίζει να τις διαβάζει κανονικά."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:99
 #. translators: %d: number of encrypted credentials.
 #, php-format
 msgid ""
-"%d credential remains encrypted in the database until you re-save it or "
-"enable encryption again."
+"%d credential remains encrypted in the database until you re-save it or enable "
+"encryption again."
 msgid_plural ""
 "%d credentials remain encrypted in the database until you re-save them or "
 "enable encryption again."
 msgstr[0] ""
-"%d διαπιστευτήριο παραμένει κρυπτογραφημένο στη βάση δεδομένων έως ότου το "
-"ξανα-αποθηκεύσετε ή ενεργοποιήσετε ξανά την κρυπτογράφηση."
+"%d διαπιστευτήριο παραμένει κρυπτογραφημένο στη βάση δεδομένων μέχρι να το "
+"αποθηκεύσετε ξανά ή να ενεργοποιήσετε ξανά την κρυπτογράφηση."
 msgstr[1] ""
 "%d διαπιστευτήρια παραμένουν κρυπτογραφημένα στη βάση δεδομένων έως ότου τα "
 "ξανα-αποθηκεύσετε ή ενεργοποιήσετε ξανά την κρυπτογράφηση."
@@ -7381,8 +7568,8 @@ msgstr "Τελευταία μετανάστευση: %s"
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:138
 msgid "Enable encryption above or in wp-config.php before running migration."
 msgstr ""
-"Ενεργοποιήστε την κρυπτογράφηση παραπάνω ή στο wp-config.php πριν "
-"εκτελέσετε τη μετανάστευση."
+"Ενεργοποιήστε την κρυπτογράφηση παραπάνω ή στο wp-config.php πριν εκτελέσετε "
+"τη μετανάστευση."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:156
 msgid ""
@@ -7407,20 +7594,20 @@ msgstr ""
 
 #: includes/secrets/traits/templates/secrets-render-render-migration-admin-notice.php:48
 msgid ""
-"Do not change AUTH_KEY or PPCART_SECRETS_KEY without re-entering payment "
-"and integration keys in Cart settings."
+"Do not change AUTH_KEY or PPCART_SECRETS_KEY without re-entering payment and "
+"integration keys in Cart settings."
 msgstr ""
 "Μη αλλάξετε το AUTH_KEY ή το PPCART_SECRETS_KEY χωρίς να ξαναεισάγετε τα "
 "κλειδιά πληρωμής και ενσωμάτωσης στις ρυθμίσεις του Καλαθιού."
 
 #: includes/secrets/traits/templates/secrets-render-render-migration-admin-notice.php:52
 msgid ""
-"Some credentials could not be encrypted. Re-run migration from Cart → "
-"Settings → Maintenance or re-save keys manually."
+"Some credentials could not be encrypted. Re-run migration from Cart → Settings "
+"→ Maintenance or re-save keys manually."
 msgstr ""
 "Ορισμένα διαπιστευτήρια δεν μπόρεσαν να κρυπτογραφηθούν. Επαναλάβετε τη "
-"μετανάστευση από Καλάθι → Ρυθμίσεις → Συντήρηση ή ξανα-αποθηκεύστε τα "
-"κλειδιά χειροκίνητα."
+"μετανάστευση από Καλάθι → Ρυθμίσεις → Συντήρηση ή ξανα-αποθηκεύστε τα κλειδιά "
+"χειροκίνητα."
 
 #: includes/secrets/traits/trait-ppcart-secrets-ajax.php:20
 msgid "You do not have permission to change security encryption settings."
@@ -7442,8 +7629,8 @@ msgid ""
 "stored credentials in Maintenance to retry failures."
 msgstr ""
 "Κρυπτογραφημένα %1$d αποθηκευμένα διαπιστευτήρια (%2$d παραλείφθηκαν, %3$d "
-"απέτυχαν). Χρησιμοποιήστε την Κρυπτογράφηση αποθηκευμένων διαπιστευτηρίων "
-"στη Συντήρηση για να επαναλάβετε τις αποτυχίες."
+"απέτυχαν). Χρησιμοποιήστε την Κρυπτογράφηση αποθηκευμένων διαπιστευτηρίων στη "
+"Συντήρηση για να επαναλάβετε τις αποτυχίες."
 
 #: includes/secrets/traits/trait-ppcart-secrets-ajax.php:100
 #. translators: 1: migrated count, 2: skipped count.
@@ -7476,18 +7663,24 @@ msgid ""
 msgid_plural ""
 "Encryption is enabled but %d stored credentials are still in plaintext. Use "
 "Encrypt stored credentials to retry."
-msgstr[0] "Η κρυπτογράφηση είναι ενεργοποιημένη, αλλά %d αποθηκευμένο διαπιστευτήριο παραμένει σε απλό κείμενο. Χρησιμοποιήστε την επιλογή «Κρυπτογράφηση αποθηκευμένων διαπιστευτηρίων» για να δοκιμάσετε ξανά."
+msgstr[0] ""
+"Η κρυπτογράφηση είναι ενεργοποιημένη, αλλά %d αποθηκευμένο διαπιστευτήριο "
+"παραμένει σε απλό κείμενο. Χρησιμοποιήστε την επιλογή «Κρυπτογράφηση "
+"αποθηκευμένων διαπιστευτηρίων» για να δοκιμάσετε ξανά."
 msgstr[1] ""
+"Η κρυπτογράφηση είναι ενεργή. Πλήθος αποθηκευμένων διαπιστευτηρίων σε απλό "
+"κείμενο: %d. Χρησιμοποιήστε την επιλογή Κρυπτογράφηση αποθηκευμένων "
+"διαπιστευτηρίων για νέα προσπάθεια."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:94
 #. translators: %d: number of plaintext credentials.
 #, php-format
 msgid ""
-"You have %d stored credential in plaintext. Enabling encryption will "
-"encrypt it automatically."
+"You have %d stored credential in plaintext. Enabling encryption will encrypt "
+"it automatically."
 msgid_plural ""
-"You have %d stored credentials in plaintext. Enabling encryption will "
-"encrypt them automatically."
+"You have %d stored credentials in plaintext. Enabling encryption will encrypt "
+"them automatically."
 msgstr[0] ""
 "Έχετε %d αποθηκευμένο διαπιστευτήριο σε απλό κείμενο. Η ενεργοποίηση της "
 "κρυπτογράφησης θα το κρυπτογραφήσει αυτόματα."
@@ -7497,8 +7690,8 @@ msgstr[1] ""
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:115
 msgid ""
-"Encryption is not enabled. Enable it in Cart → Settings → Maintenance or "
-"add define( 'PPCART_ENCRYPT_SECRETS', true ); to wp-config.php."
+"Encryption is not enabled. Enable it in Cart → Settings → Maintenance or add "
+"define( 'PPCART_ENCRYPT_SECRETS', true ); to wp-config.php."
 msgstr ""
 "Η κρυπτογράφηση δεν είναι ενεργοποιημένη. Ενεργοποιήστε την στο Καλάθι → "
 "Ρυθμίσεις → Συντήρηση ή προσθέστε define( 'PPCART_ENCRYPT_SECRETS', true ); "
@@ -7549,29 +7742,29 @@ msgstr "Το καλάθι σας άλλαξε. Ελέγξτε το και δοκ
 #. translators: %s: product name.
 #, php-format
 msgid "%s does not have enough stock for your cart."
-msgstr "Δεν υπάρχει αρκετό απόθεμα για το %s για το καλάθι σας."
+msgstr "Δεν υπάρχει αρκετό απόθεμα για το καλάθι σας για το προϊόν %s."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-rest.php:110
 msgid "Your session expired. Please try again."
 msgstr "Η συνεδρία σας έληξε. Δοκιμάστε ξανά."
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:50
 msgid "First name"
 msgstr "Όνομα"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
 msgid "Last name"
 msgstr "Επώνυμο"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Address line 2"
 msgstr "Γραμμή διεύθυνσης 2"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Postal code"
 msgstr "Ταχυδρομικός κώδικας"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:65
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:64
 msgid "I agree to the terms and conditions"
 msgstr "Συμφωνώ με τους όρους και τις προϋποθέσεις"
 
@@ -7593,11 +7786,11 @@ msgstr[1] "Παραγγελία #%1$d (%2$d προϊόντα)"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:68
 #: public/controllers/checkout/traits/templates/checkout-upsell-ppcart-process-upsell.php:168
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:209
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:220
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:75
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:252
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:152
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:167
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:251
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:159
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:174
 msgid "This checkout could not be started. Please contact the site administrator."
 msgstr ""
 "Αυτή η ολοκλήρωση δεν μπόρεσε να ξεκινήσει. Παρακαλώ επικοινωνήστε με τον "
@@ -7636,13 +7829,13 @@ msgstr "Αυτό το μετα-κλειδί καλαθιού είναι δεσμ
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:211
 msgid "An item was removed from your cart because it is no longer available."
-msgstr "Ένα προϊόν αφαιρέθηκε από το καλάθι σας, επειδή δεν είναι πλέον διαθέσιμο."
+msgstr "Ένα προϊόν αφαιρέθηκε από το καλάθι σας επειδή δεν είναι πλέον διαθέσιμο."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:214
 #. translators: %s: product name.
 #, php-format
 msgid "%s was removed from your cart because it is no longer available."
-msgstr "Το %s αφαιρέθηκε από το καλάθι σας, επειδή δεν είναι πλέον διαθέσιμο."
+msgstr "Το %s αφαιρέθηκε από το καλάθι σας επειδή δεν είναι πλέον διαθέσιμο."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:224
 #. translators: 1: product name, 2: old price, 3: new price.
@@ -7681,7 +7874,7 @@ msgstr "← Συνέχεια αγορών"
 
 #: includes/stripe-sync/traits/templates/stripe-sync-subscriptions-resume-subscription.php:19
 msgid "Canceled Stripe subscriptions cannot be resumed locally."
-msgstr "Οι ακυρωμένες συνδρομές Stripe δεν μπορούν να επανεκκινηθούν τοπικά."
+msgstr "Οι ακυρωμένες συνδρομές Stripe δεν μπορούν να επανενεργοποιηθούν τοπικά."
 
 #: includes/stripe-sync/traits/templates/stripe-sync-subscriptions-sync-subscription-by-local.php:14
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:29
@@ -7697,7 +7890,7 @@ msgstr "Η συνδρομή Stripe δεν είναι συνδεδεμένη με
 #. translators: %d: order ID
 #, php-format
 msgid "This payment is already order #%d."
-msgstr "Αυτή η πληρωμή είναι ήδη η παραγγελία #%d."
+msgstr "Αυτή η πληρωμή αντιστοιχεί ήδη στην παραγγελία #%d."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-reconciliation.php:179
 msgid "Missing renewal orders imported from Stripe by the background sync"
@@ -7710,7 +7903,7 @@ msgstr ""
 #, php-format
 msgid "Manual refund of %1$s matched to Stripe refund %2$s."
 msgstr ""
-"Η μη αυτόματη επιστροφή χρημάτων %1$s αντιστοιχίστηκε στην επιστροφή "
+"Η μη αυτόματη επιστροφή χρημάτων ύψους %1$s αντιστοιχίστηκε με την επιστροφή "
 "χρημάτων Stripe %2$s."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:68
@@ -7720,7 +7913,7 @@ msgid ""
 "Manual refund of %1$s replaced by Stripe refund %2$s, because Stripe fully "
 "refunded this payment."
 msgstr ""
-"Η μη αυτόματη επιστροφή χρημάτων %1$s αντικαταστάθηκε από την επιστροφή "
+"Η μη αυτόματη επιστροφή χρημάτων ύψους %1$s αντικαταστάθηκε από την επιστροφή "
 "χρημάτων Stripe %2$s, επειδή η Stripe επέστρεψε πλήρως το ποσό αυτής της "
 "πληρωμής."
 
@@ -7732,22 +7925,20 @@ msgid ""
 "(%3$s) is different. Check the refunds in Stripe and update this order."
 msgstr ""
 "Η επιστροφή χρημάτων Stripe %1$s (%2$s) δεν καταγράφηκε, επειδή το συνολικό "
-"ποσό μη αυτόματων επιστροφών χρημάτων (%3$s) είναι διαφορετικό. Ελέγξτε τις "
-"επιστροφές χρημάτων στη Stripe και ενημερώστε αυτήν την παραγγελία."
+"ποσό μη αυτόματων επιστροφών χρημάτων (%3$s) διαφέρει. Ελέγξτε τις επιστροφές "
+"χρημάτων στο Stripe και ενημερώστε αυτήν την παραγγελία."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:121
 #. translators: 1: manual refund total, 2: Stripe refund IDs
 #, php-format
-msgid ""
-"Manual refund of %1$s removed, because Stripe refund %2$s already records "
-"it."
+msgid "Manual refund of %1$s removed, because Stripe refund %2$s already records it."
 msgstr ""
-"Η μη αυτόματη επιστροφή χρημάτων %1$s καταργήθηκε, επειδή η επιστροφή "
+"Η μη αυτόματη επιστροφή χρημάτων ύψους %1$s αφαιρέθηκε, επειδή η επιστροφή "
 "χρημάτων Stripe %2$s την έχει ήδη καταγράψει."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refunds.php:206
 msgid "Payment method set to Stripe by Stripe sync."
-msgstr "Ο τρόπος πληρωμής ορίστηκε σε Stripe μέσω συγχρονισμού με τη Stripe."
+msgstr "Η μέθοδος πληρωμής ορίστηκε σε Stripe από τον συγχρονισμό του Stripe."
 
 #: includes/stripe/class-ppcart-stripe-checkout-customer.php:472
 #: public/controllers/traits/templates/subscription-create-create-subscription.php:73
@@ -7758,15 +7949,15 @@ msgstr ""
 
 #: includes/stripe/class-ppcart-stripe-fees.php:149
 msgid "This order has no Stripe payment."
-msgstr "Αυτή η παραγγελία δεν έχει πληρωμή Stripe."
+msgstr "Αυτή η παραγγελία δεν έχει πληρωμή μέσω Stripe."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:166
 msgid "The Stripe payment has not succeeded."
-msgstr "Η πληρωμή μέσω Stripe δεν ήταν επιτυχής."
+msgstr "Η πληρωμή μέσω Stripe δεν ολοκληρώθηκε με επιτυχία."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:170
 msgid "Stripe has no balance transaction for this payment yet."
-msgstr "Η Stripe δεν έχει ακόμη συναλλαγή υπολοίπου για αυτήν την πληρωμή."
+msgstr "Το Stripe δεν έχει ακόμη συναλλαγή υπολοίπου για αυτήν την πληρωμή."
 
 #: includes/stripe/templates/order-save.php:109
 #. translators: %s: order status.
@@ -7897,12 +8088,12 @@ msgstr "Συμπεριλαμβάνεται στην τιμή"
 msgid "accepted"
 msgstr "εγκεκριμένο"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:290
+#: models/order/traits/trait-ppcart-order-invoices.php:329
 #: public/templates/my-account/slm-plan-detail.php:129
 msgid "Download Invoice"
 msgstr "Λήψη Τιμολογίου"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:324
+#: models/order/traits/trait-ppcart-order-invoices.php:363
 msgid "Download Receipt"
 msgstr "Λήψη Απόδειξης"
 
@@ -7913,9 +8104,7 @@ msgid "%1$s + %2$d more"
 msgstr "%1$s + %2$d ακόμη"
 
 #: models/order/traits/trait-ppcart-order-shopping-cart.php:53
-msgid ""
-"The ppcart_shopping_cart_order_loaded filter must return the order it "
-"received."
+msgid "The ppcart_shopping_cart_order_loaded filter must return the order it received."
 msgstr ""
 "Το φίλτρο ppcart_shopping_cart_order_loaded πρέπει να επιστρέφει την "
 "παραγγελία που έλαβε."
@@ -7969,12 +8158,10 @@ msgid "Enter a valid email"
 msgstr "Καταχωρίστε μια έγκυρη διεύθυνση email"
 
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:180
-msgid ""
-"There was a problem with your submission, please check your info and try "
-"again:"
+msgid "There was a problem with your submission, please check your info and try again:"
 msgstr ""
-"Υπήρξε ένα πρόβλημα με την υποβολή σας, παρακαλώ ελέγξτε τις πληροφορίες "
-"σας και δοκιμάστε ξανά:"
+"Υπήρξε ένα πρόβλημα με την υποβολή σας, παρακαλώ ελέγξτε τις πληροφορίες σας "
+"και δοκιμάστε ξανά:"
 
 #: public/controllers/checkout/traits/trait-ppcart-public-checkout-connect.php:110
 #: public/controllers/class-ppcart-public-hosted-checkout-controller.php:56
@@ -7993,7 +8180,7 @@ msgstr "Ξεχάσατε τον κωδικό σας;"
 
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:104
 msgid "This order was not found."
-msgstr "Δεν βρέθηκε αυτή η παραγγελία."
+msgstr "Αυτή η παραγγελία δεν βρέθηκε."
 
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:170
 #: public/templates/functions/payment-address.php:62
@@ -8035,9 +8222,20 @@ msgstr "Οφειλόμενο Ποσό"
 msgid "Due Today"
 msgstr "Οφειλή Σήμερα"
 
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:129
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:72
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:48
+msgid "This product is unavailable for checkout."
+msgstr "Αυτό το προϊόν δεν είναι διαθέσιμο για αγορά."
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:132
 msgid "No items added"
 msgstr "Δεν προστέθηκαν αντικείμενα"
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:141
+msgid "This Stripe payment could not be matched to the checkout."
+msgstr ""
+"Δεν ήταν δυνατή η αντιστοίχιση αυτής της πληρωμής Stripe με την ολοκλήρωση της "
+"αγοράς."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:25
 msgid "Authentication required."
@@ -8058,9 +8256,7 @@ msgid "Payment processor is unavailable. Please try again later."
 msgstr "Η περιορισμένη ταχύτητα υπερβλήθηκε. Παρακαλώ δοκιμάστε ξανά αργότερα."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:68
-msgid ""
-"Unable to save the new card. Please check your payment details and try "
-"again."
+msgid "Unable to save the new card. Please check your payment details and try again."
 msgstr ""
 "Αδυναμία αποθήκευσης της νέας κάρτας. Παρακαλώ ελέγξτε τις λεπτομέρειες "
 "πληρωμής σας και προσπαθήστε ξανά."
@@ -8077,28 +8273,40 @@ msgstr ""
 msgid "The new card was saved, but the payment failed: "
 msgstr "Η νέα κάρτα αποθηκεύτηκε, αλλά η πληρωμή απέτυχε: "
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:201
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:187
+msgid "Waiting for your payment"
+msgstr "Αναμονή για την πληρωμή σας"
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:188
+msgid ""
+"We received your order. It is waiting for your payment. Follow the payment "
+"instructions you received, and we will email you when the payment is confirmed."
+msgstr ""
+"Λάβαμε την παραγγελία σας. Αναμένει την πληρωμή σας. Ακολουθήστε τις οδηγίες "
+"πληρωμής που λάβατε και θα σας στείλουμε email όταν επιβεβαιωθεί η πληρωμή."
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
 msgid "Processing payment…"
 msgstr "Επεξεργασία πληρωμής…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:202
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:222
 msgid "Your payment is being confirmed. This page will refresh automatically…"
 msgstr "Η πληρωμή σας επιβεβαιώνεται. Αυτή η σελίδα θα ανανεωθεί αυτόματα…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:218
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:238
 msgid "Payment processing"
 msgstr "Επεξεργασία πληρωμής"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:219
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:239
 msgid ""
-"We are still confirming your payment. You can leave this page open and "
-"refresh shortly, or check your email for a confirmation."
+"We are still confirming your payment. You can leave this page open and refresh "
+"shortly, or check your email for a confirmation."
 msgstr ""
 "Ακόμα επιβεβαιώνουμε την πληρωμή σας. Μπορείτε να αφήσετε αυτή τη σελίδα "
 "ανοιχτή και να ανανεώσετε σύντομα, ή να ελέγξετε το email σας για μια "
 "επιβεβαίωση."
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:241
 msgid "View order status"
 msgstr "Δείτε την κατάσταση της παραγγελίας"
 
@@ -8106,12 +8314,17 @@ msgstr "Δείτε την κατάσταση της παραγγελίας"
 msgid "Invalid request."
 msgstr "Μη έγκυρη αίτηση."
 
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:49
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:15
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:55
 msgid "Payment preparation is unavailable for this checkout."
 msgstr "Η προετοιμασία πληρωμής δεν είναι διαθέσιμη για αυτή τη διαδικασία αγοράς."
 
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:67
+msgid "This payment plan is unavailable for checkout."
+msgstr "Αυτό το πρόγραμμα πληρωμής δεν είναι διαθέσιμο για αγορά."
+
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:77
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:119
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:118
 msgid "There was an error, please try again."
 msgstr "Υπήρξε σφάλμα, παρακαλώ δοκιμάστε ξανά."
 
@@ -8133,13 +8346,13 @@ msgstr "Προσαρμοσμένο πρόσθετο"
 msgid "Hosted Checkout is not enabled."
 msgstr "Η φιλοξενούμενη ολοκλήρωση δεν είναι ενεργοποιημένη."
 
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:186
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:185
 msgid ""
 "This subscription is not ready for checkout, please contact the site "
 "administrator."
 msgstr ""
-"Αυτή η συνδρομή δεν είναι έτοιμη για ολοκλήρωση, παρακαλώ επικοινωνήστε με "
-"τον διαχειριστή της ιστοσελίδας."
+"Αυτή η συνδρομή δεν είναι έτοιμη για ολοκλήρωση, παρακαλώ επικοινωνήστε με τον "
+"διαχειριστή της ιστοσελίδας."
 
 #: public/controllers/traits/templates/account-shortcodes-my-account-page-shortcode.php:37
 #: public/controllers/traits/templates/account-shortcodes-my-account-page-shortcode.php:96
@@ -8151,9 +8364,12 @@ msgstr "Δεν έχετε άδεια πρόσβασης σε αυτή την π�
 msgid "You do not have permission to access this subscription."
 msgstr "Δεν έχετε άδεια πρόσβασης σε αυτή τη συνδρομή."
 
-#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
-msgid "My Account"
-msgstr "Ο Λογαριασμός Μου"
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:106
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:136
+msgid "This plan is not ready for checkout yet. Please contact the store."
+msgstr ""
+"Αυτό το πρόγραμμα δεν είναι ακόμη έτοιμο για αγορά. Επικοινωνήστε με το "
+"κατάστημα."
 
 #: public/partials/csv-export.php:20
 #: public/partials/csv-export.php:139
@@ -8216,17 +8432,17 @@ msgstr "Μη εξουσιοδοτημένο"
 
 #: public/paypal/class-ppcart-paypal-onpage.php:182
 msgid ""
-"Your PayPal payment is being processed. You will receive a confirmation "
-"email when it completes."
+"Your PayPal payment is being processed. You will receive a confirmation email "
+"when it completes."
 msgstr ""
-"Η πληρωμή σας μέσω PayPal επεξεργάζεται. Θα λάβετε ένα email επιβεβαίωσης "
-"όταν ολοκληρωθεί."
+"Η πληρωμή σας μέσω PayPal επεξεργάζεται. Θα λάβετε ένα email επιβεβαίωσης όταν "
+"ολοκληρωθεί."
 
 #: public/paypal/class-ppcart-paypal-onpage.php:183
 msgid "We could not complete your PayPal payment. Please try again."
 msgstr ""
-"Δεν μπορέσαμε να ολοκληρώσουμε την πληρωμή σας μέσω PayPal. Παρακαλώ "
-"δοκιμάστε ξανά."
+"Δεν μπορέσαμε να ολοκληρώσουμε την πληρωμή σας μέσω PayPal. Παρακαλώ δοκιμάστε "
+"ξανά."
 
 #: public/paypal/class-ppcart-paypal-onpage.php:184
 msgid "PayPal checkout was cancelled."
@@ -8241,9 +8457,7 @@ msgstr ""
 #: public/paypal/class-ppcart-paypal-onpage.php:205
 #: public/paypal/class-ppcart-paypal-onpage.php:277
 msgid "PayPal could not start this payment. Please try again."
-msgstr ""
-"Το PayPal δεν μπόρεσε να ξεκινήσει αυτή την πληρωμή. Παρακαλώ δοκιμάστε "
-"ξανά."
+msgstr "Το PayPal δεν μπόρεσε να ξεκινήσει αυτή την πληρωμή. Παρακαλώ δοκιμάστε ξανά."
 
 #: public/paypal/class-ppcart-paypal-onpage.php:220
 #: public/paypal/class-ppcart-paypal-onpage.php:293
@@ -8255,9 +8469,7 @@ msgstr "Παρουσιάστηκε σφάλμα, παρακαλώ ανανεώσ
 
 #: public/paypal/class-ppcart-paypal-onpage.php:267
 msgid "PayPal could not start this subscription. Please try again."
-msgstr ""
-"Το PayPal δεν μπόρεσε να ξεκινήσει αυτή τη συνδρομή. Παρακαλώ δοκιμάστε "
-"ξανά."
+msgstr "Το PayPal δεν μπόρεσε να ξεκινήσει αυτή τη συνδρομή. Παρακαλώ δοκιμάστε ξανά."
 
 #: public/paypal/class-ppcart-paypal-onpage.php:325
 msgid "PayPal did not complete this payment. Please try again."
@@ -8278,7 +8490,7 @@ msgstr "Σύνδεση"
 
 #: public/templates/checkout/existing-account-notice.php:26
 msgid "reset your password"
-msgstr "επαναφέρετε τον κωδικό πρόσβασής σας"
+msgstr "επαναφορά του κωδικού πρόσβασής σας"
 
 #: public/templates/checkout/existing-account-notice.php:34
 #. translators: 1: "Log in" button, 2: "reset your password" link.
@@ -8324,8 +8536,8 @@ msgstr "Πληροφορίες Πελάτη"
 #, php-format
 msgid ""
 "TEST MODE ENABLED: To make a test (US) purchase, use Credit Card Number "
-"\"4242424242424242\" with any CVC and a valid expiration date. <a "
-"href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\" "
+"\"4242424242424242\" with any CVC and a valid expiration date. <a href=\"%s\" "
+"target=\"_blank\" rel=\"noopener noreferrer\" "
 "data-testid=\"ppcart-checkout-stripe-test-card-link\">Find a test card for "
 "another country</a>."
 msgstr ""
@@ -8333,8 +8545,8 @@ msgstr ""
 "αγορά, χρησιμοποιήστε τον αριθμό πιστωτικής κάρτας \"4242424242424242\" με "
 "οποιοδήποτε CVC και μια έγκυρη ημερομηνία λήξης. <a href=\"%s\" "
 "target=\"_blank\" rel=\"noopener noreferrer\" "
-"data-testid=\"ppcart-checkout-stripe-test-card-link\">Βρείτε μια κάρτα "
-"δοκιμής για άλλη χώρα</a>."
+"data-testid=\"ppcart-checkout-stripe-test-card-link\">Βρείτε μια κάρτα δοκιμής "
+"για άλλη χώρα</a>."
 
 #: public/templates/functions/payment-address.php:86
 #: public/templates/shopping-cart/checkout.php:84
@@ -8343,8 +8555,8 @@ msgstr "Πληροφορίες Πληρωμής"
 
 #: public/templates/functions/payment-address.php:106
 msgid ""
-"Sorry, it seems that there are no payment methods available. Please contact "
-"us for assistance."
+"Sorry, it seems that there are no payment methods available. Please contact us "
+"for assistance."
 msgstr ""
 "Λυπάμαι, φαίνεται ότι δεν υπάρχουν διαθέσιμες μέθοδοι πληρωμής. Παρακαλούμε "
 "επικοινωνήστε μαζί μας για βοήθεια."
@@ -8485,8 +8697,8 @@ msgstr "Επιστροφή στην Είσοδο"
 
 #: public/templates/my-account/forms/login-form.php:64
 msgid ""
-"Please enter your username or email address. You will receive an email "
-"message with instructions on how to reset your password."
+"Please enter your username or email address. You will receive an email message "
+"with instructions on how to reset your password."
 msgstr ""
 "Παρακαλώ εισάγετε το όνομα χρήστη ή τη διεύθυνση email σας. Θα λάβετε ένα "
 "μήνυμα email με οδηγίες για το πώς να επαναφέρετε τον κωδικό σας."
@@ -8510,12 +8722,6 @@ msgstr "Θυμήσου με"
 #: public/templates/my-account/forms/login-form.php:113
 msgid "Log In"
 msgstr "Σύνδεση"
-
-#: public/templates/my-account/order-detail.php:13
-#: public/templates/my-account/slm-plan-detail.php:9
-#: public/templates/my-account/subscription-detail.php:9
-msgid "Back"
-msgstr "Επιστροφή"
 
 #: public/templates/my-account/order-detail.php:46
 #: public/templates/my-account/slm-plan-detail.php:158
@@ -8655,12 +8861,12 @@ msgstr "Σημειώσεις / Όροι"
 #. translators: %s: price of one item.
 #, php-format
 msgid "%s each"
-msgstr "%s ανά τεμάχιο"
+msgstr "%s το καθένα"
 
 #: public/templates/shopping-cart/cart-item.php:30
 #, php-format
 msgid "Decrease the quantity of %s"
-msgstr "Μειώστε την ποσότητα του %s"
+msgstr "Μείωση της ποσότητας του %s"
 
 #: public/templates/shopping-cart/cart-item.php:31
 #, php-format
@@ -8670,7 +8876,7 @@ msgstr "Ποσότητα του %s"
 #: public/templates/shopping-cart/cart-item.php:32
 #, php-format
 msgid "Increase the quantity of %s"
-msgstr "Αυξήστε την ποσότητα του %s"
+msgstr "Αύξηση της ποσότητας του %s"
 
 #: public/templates/shopping-cart/cart-item.php:38
 #: public/templates/shopping-cart/summary.php:41
@@ -8683,7 +8889,7 @@ msgstr "Ποσότητα: %d"
 #: public/templates/shopping-cart/cart-item.php:48
 #, php-format
 msgid "Remove %s"
-msgstr "Αφαιρέστε το %s"
+msgstr "Αφαίρεση του %s"
 
 #: public/templates/shopping-cart/cart-item.php:48
 msgid "Remove"
@@ -8710,8 +8916,8 @@ msgstr "Περιηγηθείτε στο κατάστημα"
 #: public/templates/shopping-cart/checkout.php:86
 msgid "No payment method is available. Please contact the site administrator."
 msgstr ""
-"Δεν υπάρχει διαθέσιμος τρόπος πληρωμής. Επικοινωνήστε με τον διαχειριστή "
-"του ιστότοπου."
+"Δεν υπάρχει διαθέσιμος τρόπος πληρωμής. Επικοινωνήστε με τον διαχειριστή του "
+"ιστότοπου."
 
 #: public/templates/shopping-cart/checkout.php:90
 msgid "Payment method"
@@ -8728,13 +8934,13 @@ msgstr "Πληρώστε με ασφάλεια μέσω PayPal."
 #: public/templates/shopping-cart/checkout.php:135
 msgid "Turn on JavaScript in your browser to pay for your cart."
 msgstr ""
-"Ενεργοποιήστε τη JavaScript στο πρόγραμμα περιήγησής σας για να πληρώσετε "
-"για το καλάθι σας."
+"Ενεργοποιήστε τη JavaScript στο πρόγραμμα περιήγησής σας για να πληρώσετε για "
+"το καλάθι σας."
 
 #: public/templates/shopping-cart/confirmation.php:21
 msgid ""
-"We are waiting for your payment. This page shows your order when the "
-"payment is complete."
+"We are waiting for your payment. This page shows your order when the payment "
+"is complete."
 msgstr ""
 "Αναμένουμε την πληρωμή σας. Αυτή η σελίδα θα εμφανίσει την παραγγελία σας "
 "μόλις ολοκληρωθεί η πληρωμή."
@@ -8745,7 +8951,7 @@ msgstr "Κλείσιμο καλαθιού"
 
 #: public/templates/shopping-cart/drawer.php:21
 msgid "Loading your cart."
-msgstr "Γίνεται φόρτωση του καλαθιού σας."
+msgstr "Φόρτωση του καλαθιού σας."
 
 #: public/templates/shopping-cart/drawer.php:39
 msgid "View cart"
@@ -8800,7 +9006,7 @@ msgstr "Επεξεργασία καλαθιού"
 
 #: public/templates/shopping-cart/summary.php:26
 msgid "The items in the cart show here."
-msgstr "Τα προϊόντα του καλαθιού εμφανίζονται εδώ."
+msgstr "Τα είδη του καλαθιού εμφανίζονται εδώ."
 
 #: admin/reports/templates/customer-reports-page.php:48
 #. translators: 1: start date, 2: end date.

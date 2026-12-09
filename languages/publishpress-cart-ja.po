@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.1\n"
+"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-10-14T16:18:02+00:00\n"
-"PO-Revision-Date: 2026-11-30 09:46+0000\n"
+"PO-Revision-Date: 2026-12-07 09:17+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: publishpress-cart\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
@@ -34,9 +34,9 @@ msgid ""
 msgstr "デジタル商品、プログラム、サービスを販売するのに役立つ注文ページと簡素化された販売フローの作成。"
 
 #: publishpress-cart.php:21
-#: admin/class-ppcart-welcome.php:81
 #: admin/partials/settings-page/tabs/topbar.php:9
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:115
+#: admin/welcome/shell.php:20
 #. Author of the plugin
 msgid "PublishPress"
 msgstr "PublishPress"
@@ -55,7 +55,7 @@ msgstr[0] "キャンセル待ち <span class=\"count\">(%s)</span>"
 
 #: admin/class-ppcart-admin-reports.php:89
 #: admin/class-ppcart-admin-reports.php:90
-#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/ppcart-admin-page-settings.php:155
 #: admin/reports/templates/admin-reports-page.php:43
 msgid "Reports"
 msgstr "レポート"
@@ -84,13 +84,13 @@ msgstr "ナレッジベースを見る"
 #. translators: 1: number of orders done, 2: number of orders that failed.
 #, php-format
 msgid "Fetching fees: %1$s done, %2$s failed."
-msgstr "手数料を取得中: %1$s件完了、%2$s件失敗"
+msgstr "手数料を取得中: 完了 %1$s 件、失敗 %2$s 件。"
 
 #: admin/class-ppcart-admin-stripe-fees.php:30
 #. translators: 1: number of orders done, 2: number of orders that failed.
 #, php-format
 msgid "Finished: %1$s done, %2$s failed."
-msgstr "完了: %1$s件完了、%2$s件失敗"
+msgstr "完了: %1$s 件、失敗 %2$s 件。"
 
 #: admin/class-ppcart-admin-stripe-fees.php:32
 msgid ""
@@ -98,8 +98,8 @@ msgid ""
 "have them yet. New orders get their fees automatically. Nothing changes in "
 "Stripe."
 msgstr ""
-"Stripeの注文のうち、手数料データがまだない注文について、Stripeの決済手数料と純額を取得します。新しい注文の手数料は自動的に取得されます。St"
-"ripe側に変更は加えられません。"
+"Stripe の注文のうち、手数料と純額がまだ登録されていないものについて、Stripe "
+"の処理手数料と純額を取得します。新しい注文の手数料は自動的に取得されます。Stripe 側に変更はありません。"
 
 #: admin/class-ppcart-admin-stripe-fees.php:36
 msgid "Fetch fees"
@@ -112,18 +112,18 @@ msgstr "リクエストに失敗しました。続行するには、もう一度
 #: admin/class-ppcart-admin-stripe-fees.php:48
 #: admin/reports/templates/admin-reports-page.php:491
 msgid "Fetch Stripe fees"
-msgstr "Stripeの手数料を取得"
+msgstr "Stripe の手数料を取得"
 
 #: admin/class-ppcart-admin-stripe-fees.php:54
 #. translators: %s: number of orders.
 #, php-format
 msgid "%s Stripe order has no fee data."
 msgid_plural "%s Stripe orders have no fee data."
-msgstr[0] "%s件のStripe注文に手数料データがありません。"
+msgstr[0] "手数料データがない Stripe の注文が %s 件あります。"
 
 #: admin/class-ppcart-admin-stripe-fees.php:81
 msgid "You are not allowed to fetch Stripe fees."
-msgstr "Stripeの手数料を取得する権限がありません。"
+msgstr "Stripe の手数料を取得する権限がありません。"
 
 #: admin/class-ppcart-admin-stripe-import.php:33
 msgid ""
@@ -131,18 +131,18 @@ msgid ""
 "Cart subscription, and its paid invoices become orders. Nothing changes in "
 "Stripe, and integrations don't run."
 msgstr ""
-"CartにないStripeのサブスクリプションを追加します。各サブスクリプションはCartのサブスクリプションになり、支払い済みの請求書は注文になります"
-"。Stripe側に変更は加えられず、連携機能も実行されません。"
+"Cart に登録されていない Stripe サブスクリプションを追加します。それぞれが Cart "
+"のサブスクリプションになり、支払い済みの請求書は注文になります。Stripe 側に変更はなく、連携機能も実行されません。"
 
 #: admin/class-ppcart-admin-stripe-import.php:37
 msgid "Stripe subscription IDs"
-msgstr "StripeサブスクリプションID"
+msgstr "Stripe サブスクリプション ID"
 
 #: admin/class-ppcart-admin-stripe-import.php:43
 #. translators: %d: maximum number of subscriptions
 #, php-format
 msgid "One per line, up to %d at a time."
-msgstr "1行に1件ずつ入力してください。一度に最大%d件まで入力できます。"
+msgstr "1 行に 1 件ずつ入力してください。一度に最大 %d 件まで指定できます。"
 
 #: admin/class-ppcart-admin-stripe-import.php:49
 #: admin/class-ppcart-admin-stripe-import.php:124
@@ -162,11 +162,11 @@ msgstr "商品"
 
 #: admin/class-ppcart-admin-stripe-import.php:52
 msgid "Find it from the Stripe price"
-msgstr "Stripeの価格から見つける"
+msgstr "Stripe の価格から検索"
 
 #: admin/class-ppcart-admin-stripe-import.php:57
 msgid "Choose a product when no Cart product sells the subscription's Stripe price."
-msgstr "サブスクリプションのStripe価格を販売するCartの商品がない場合に、商品を選択してください。"
+msgstr "サブスクリプションの Stripe 価格を販売する Cart 商品がない場合は、商品を選択してください。"
 
 #: admin/class-ppcart-admin-stripe-import.php:61
 #: admin/class-ppcart-admin-stripe-import.php:72
@@ -176,11 +176,11 @@ msgstr "サブスクリプションをインポート"
 #: admin/class-ppcart-admin-stripe-import.php:68
 #: admin/class-ppcart-admin-stripe-import.php:263
 msgid "Enter at least one Stripe subscription ID."
-msgstr "StripeのサブスクリプションIDを1つ以上入力してください。"
+msgstr "Stripe サブスクリプション ID を 1 つ以上入力してください。"
 
 #: admin/class-ppcart-admin-stripe-import.php:69
 msgid "Importing. This can take a minute for subscriptions with many payments."
-msgstr "インポート中です。支払い回数の多いサブスクリプションは、完了までに1分ほどかかることがあります。"
+msgstr "インポート中です。支払い回数の多いサブスクリプションでは、完了まで 1 分ほどかかることがあります。"
 
 #: admin/class-ppcart-admin-stripe-import.php:70
 msgid "The import failed. Try again with fewer subscriptions."
@@ -191,21 +191,21 @@ msgid ""
 "Add a Stripe payment that has no invoice, such as a charge made in the "
 "Stripe Dashboard. Nothing changes in Stripe, and integrations don't run."
 msgstr ""
-"請求書のないStripeの支払いを追加します。Stripeダッシュボードで行われた請求などが該当します。Stripe側に変更は加えられず、連携機能も実行"
-"されません。"
+"Stripe ダッシュボードで作成した請求書のない請求など、請求書に紐づいていない Stripe の支払いを追加します。Stripe "
+"側に変更はなく、連携機能も実行されません。"
 
 #: admin/class-ppcart-admin-stripe-import.php:95
 msgid "Stripe payment ID"
-msgstr "Stripeの支払いID"
+msgstr "Stripe 支払い ID"
 
 #: admin/class-ppcart-admin-stripe-import.php:101
 #: admin/class-ppcart-admin-stripe-import.php:104
 msgid "Add it as"
-msgstr "次の形式で追加"
+msgstr "追加方法"
 
 #: admin/class-ppcart-admin-stripe-import.php:107
 msgid "An order of a Cart subscription"
-msgstr "Cartサブスクリプションの注文"
+msgstr "Cart サブスクリプションの注文"
 
 #: admin/class-ppcart-admin-stripe-import.php:111
 msgid "A one-time order of a product"
@@ -217,7 +217,7 @@ msgstr "サブスクリプション番号"
 
 #: admin/class-ppcart-admin-stripe-import.php:120
 msgid "The payment must belong to the subscription's Stripe customer."
-msgstr "この支払いは、サブスクリプションのStripe顧客に属している必要があります。"
+msgstr "この支払いは、サブスクリプションの Stripe 顧客に紐づいている必要があります。"
 
 #: admin/class-ppcart-admin-stripe-import.php:127
 msgid "Choose a product"
@@ -231,7 +231,7 @@ msgstr "支払いをインポート"
 #: admin/class-ppcart-admin-stripe-import.php:142
 #: admin/class-ppcart-admin-stripe-import.php:195
 msgid "Enter a Stripe payment ID."
-msgstr "Stripeの支払いIDを入力してください。"
+msgstr "Stripe 支払い ID を入力してください。"
 
 #: admin/class-ppcart-admin-stripe-import.php:143
 msgid "Choose a product."
@@ -240,11 +240,11 @@ msgstr "商品を選択してください。"
 #: admin/class-ppcart-admin-stripe-import.php:144
 #: admin/class-ppcart-admin-stripe-import.php:198
 msgid "Enter the Cart subscription number, for example 1234."
-msgstr "カートの定期購入番号を入力してください（例：1234）。"
+msgstr "Cart サブスクリプション番号を入力してください（例: 1234）。"
 
 #: admin/class-ppcart-admin-stripe-import.php:145
 msgid "Importing the payment."
-msgstr "決済をインポートしています。"
+msgstr "支払いをインポートしています。"
 
 #: admin/class-ppcart-admin-stripe-import.php:146
 msgid "The import failed. Try again."
@@ -252,13 +252,13 @@ msgstr "インポートに失敗しました。もう一度お試しください
 
 #: admin/class-ppcart-admin-stripe-import.php:187
 msgid "You are not allowed to import payments."
-msgstr "決済をインポートする権限がありません。"
+msgstr "支払いをインポートする権限がありません。"
 
 #: admin/class-ppcart-admin-stripe-import.php:221
 #. translators: %d: subscription ID
 #, php-format
 msgid "Imported as an order of subscription #%d."
-msgstr "定期購入 #%d の注文としてインポートしました。"
+msgstr "サブスクリプション #%d の注文としてインポートしました。"
 
 #: admin/class-ppcart-admin-stripe-import.php:222
 msgid "Imported as a one-time order."
@@ -266,7 +266,7 @@ msgstr "単発注文としてインポートしました。"
 
 #: admin/class-ppcart-admin-stripe-import.php:254
 msgid "You are not allowed to import subscriptions."
-msgstr "定期購入をインポートする権限がありません。"
+msgstr "サブスクリプションをインポートする権限がありません。"
 
 #: admin/class-ppcart-admin-stripe-import.php:287
 #. translators: %d: number of orders
@@ -323,9 +323,9 @@ msgstr "日付"
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:207
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:48
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:216
-#: admin/partials/ppcart-admin-page-settings.php:152
+#: admin/partials/ppcart-admin-page-settings.php:153
 #: admin/partials/settings-page/sections/email-notifications.php:10
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:53
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
 #: public/partials/csv-export.php:22
 #: public/partials/csv-export.php:141
 #: public/templates/functions/plan-coupon-fields.php:584
@@ -498,66 +498,21 @@ msgstr "ステータス"
 msgid "Active"
 msgstr "アクティブ"
 
-#: admin/class-ppcart-welcome.php:45
-#: admin/class-ppcart-welcome.php:91
+#: admin/class-ppcart-welcome.php:47
 msgid "Welcome to Cart"
 msgstr "カートへようこそ"
 
-#: admin/class-ppcart-welcome.php:72
-#: admin/reports/templates/admin-reports-page.php:121
-#: includes/templates/post-types-create-custom-post-type.php:12
-msgid "Products"
-msgstr "製品"
+#: admin/class-ppcart-welcome.php:76
+msgid "Use the setup form to save this step."
+msgstr "この手順を保存するには、設定フォームを使用してください。"
 
-#: admin/class-ppcart-welcome.php:72
-msgid "Add a digital product and set its price."
-msgstr "デジタル製品を追加し、その価格を設定します。"
+#: admin/class-ppcart-welcome.php:79
+msgid "You cannot manage store setup."
+msgstr "ストアの設定を管理する権限がありません。"
 
-#: admin/class-ppcart-welcome.php:73
-msgid "Payments"
-msgstr "支払い"
-
-#: admin/class-ppcart-welcome.php:73
-msgid "Choose how customers pay at checkout."
-msgstr "チェックアウト時に顧客が支払う方法を選択します。"
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Getting started guide"
-msgstr "始め方ガイド"
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Learn how to publish and share a checkout page."
-msgstr "チェックアウトページを公開し、共有する方法を学びます。"
-
-#: admin/class-ppcart-welcome.php:83
-#: admin/partials/ppcart-admin-page-settings.php:24
-#: admin/partials/settings-page/tabs/shortcodes.php:37
-#: admin/settings/traits/options/shop-cart-fields.php:18
-#: public/templates/shopping-cart/mini-cart.php:17
-msgid "Cart"
-msgstr "カート"
-
-#: admin/class-ppcart-welcome.php:86
-msgid "Get support"
-msgstr "サポートを受ける"
-
-#: admin/class-ppcart-welcome.php:92
-msgid "Start selling from your WordPress site"
-msgstr "あなたのWordPressサイトから販売を開始する"
-
-#: admin/class-ppcart-welcome.php:93
-msgid ""
-"Create a product, set its price, and share its checkout page with your "
-"customers."
-msgstr "製品を作成し、その価格を設定し、顧客とチェックアウトページを共有します。"
-
-#: admin/class-ppcart-welcome.php:95
-msgid "Create your first product"
-msgstr "最初の製品を作成する"
-
-#: admin/class-ppcart-welcome.php:110
-msgid "Set up your store"
-msgstr "ストアを設定する"
+#: admin/class-ppcart-welcome.php:85
+msgid "This setup step cannot be saved."
+msgstr "この設定手順は保存できません。"
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:49
 msgid "Studiocart custom tracking scripts are not available in PublishPress Cart."
@@ -731,27 +686,27 @@ msgstr "各実行は、限られた数のサブスクリプションを同期し
 #, php-format
 msgid "%s order synced from Stripe."
 msgid_plural "%s orders synced from Stripe."
-msgstr[0] "Stripe から %s 件の注文を同期しました。"
+msgstr[0] "Stripeから%s件の注文を同期しました。"
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:366
 #. translators: %s: number of orders that failed to sync.
 #, php-format
 msgid "%s failed; see its order log for the reason."
 msgid_plural "%s failed; see their order logs for the reason."
-msgstr[0] "%s 件の同期に失敗しました。理由については各注文のログをご確認ください。"
+msgstr[0] "%s件の同期に失敗しました。理由については注文ログをご確認ください。"
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:379
 #. translators: %s: number of orders skipped.
 #, php-format
 msgid "%s skipped because it has no Stripe payment to sync from."
 msgid_plural "%s skipped because they have no Stripe payment to sync from."
-msgstr[0] "%s件は同期元となるStripeの決済がないためスキップされました。"
+msgstr[0] "同期元となるStripeの支払いがないため、%s件をスキップしました。"
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:389
 msgid ""
 "Each run syncs a limited number of orders. Select the rest and run it again "
 "to continue."
-msgstr "1回の実行で同期される注文数には上限があります。残りを選択して、もう一度実行すると続行できます。"
+msgstr "1回の実行で同期できる注文数には上限があります。残りを選択して、再度実行してください。"
 
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:44
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:51
@@ -915,8 +870,8 @@ msgstr "返金されたアイテムを再入荷する"
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:168
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:169
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:87
-#: admin/partials/settings-page/sections/payment-method.php:268
-#: admin/partials/settings-page/tabs/panels.php:457
+#: admin/partials/settings-page/sections/payment-method.php:276
+#: admin/partials/settings-page/tabs/panels.php:458
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:74
 #: public/templates/my-account/subscription-detail.php:56
 #: public/templates/my-account/tabs/user-profile.php:92
@@ -1037,7 +992,7 @@ msgstr "メールを再送信"
 
 #: admin/controllers/order/templates/product-info-metabox.php:169
 msgid "Refresh payment and refund status from Stripe"
-msgstr "Stripeから決済と返金のステータスを更新"
+msgstr "Stripeから支払い状況と返金状況を更新"
 
 #: admin/controllers/order/templates/product-info-metabox.php:178
 msgid "Total paid"
@@ -1112,7 +1067,7 @@ msgstr "請求先住所"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:225
 #: admin/reports/templates/customer-report/page.php:258
 #: admin/traits/trait-ppcart-admin-profile.php:28
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:56
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:55
 #: public/partials/csv-export.php:142
 #: public/templates/my-account/tabs/user-profile.php:32
 #: public/templates/my-account/tabs/user-profile.php:33
@@ -1140,7 +1095,7 @@ msgstr "VAT番号"
 #: admin/controllers/order/templates/product-info-metabox.php:246
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:196
 #: admin/traits/trait-ppcart-admin-profile.php:22
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/templates/functions/payment-address.php:311
 #: public/templates/my-account/order-detail.php:35
 #: public/templates/my-account/tabs/user-profile.php:38
@@ -1161,7 +1116,7 @@ msgstr "住所2"
 #: admin/partials/ppcart-admin-page-settings-tax.php:25
 #: admin/traits/templates/admin-assets-tax-rate-templates.php:39
 #: admin/traits/trait-ppcart-admin-profile.php:24
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:145
 #: public/templates/my-account/tabs/user-profile.php:48
 #: public/templates/my-account/tabs/user-profile.php:49
@@ -1171,7 +1126,7 @@ msgstr "市"
 #: admin/controllers/order/templates/product-info-metabox.php:258
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:208
 #: admin/traits/trait-ppcart-admin-profile.php:25
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:146
 #: public/templates/my-account/tabs/user-profile.php:53
 #: public/templates/my-account/tabs/user-profile.php:54
@@ -1192,7 +1147,7 @@ msgstr "郵便番号"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:129
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:297
 #: admin/traits/trait-ppcart-admin-profile.php:27
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:148
 #: public/templates/functions/payment-address.php:300
 #: public/templates/my-account/tabs/user-profile.php:63
@@ -1229,7 +1184,7 @@ msgid "Order status"
 msgstr "注文状況"
 
 #: admin/controllers/order/templates/product-info-metabox.php:297
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 #: public/templates/shopping-cart/summary.php:58
 msgid "Checkout"
 msgstr "チェックアウト"
@@ -1309,6 +1264,9 @@ msgstr "注文メモ"
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-render.php:26
 #: admin/partials/ppcart-admin-page-settings.php:37
 #: admin/traits/trait-ppcart-admin-profile.php:32
+#: admin/welcome/shell.php:14
+#: admin/welcome/shell.php:55
+#. translators: %s: plugin name.
 msgid "PublishPress Cart"
 msgstr "PublishPress カート"
 
@@ -1318,7 +1276,7 @@ msgstr "この商品のチェックアウトが終了すると、このページ
 
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:126
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:164
-#: admin/settings/traits/options/core-settings.php:187
+#: admin/settings/traits/options/core-settings.php:175
 msgid "None"
 msgstr "なし"
 
@@ -1380,7 +1338,7 @@ msgstr "キャンセル保留中"
 #. translators: %s: date the subscription ends.
 #, php-format
 msgid "Ends on %s"
-msgstr "%sに終了"
+msgstr "終了日: %s"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:141
 msgid ""
@@ -1524,17 +1482,17 @@ msgstr "定期購読と請求書は正常に同期されました。"
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:66
 msgid "Order synced from Stripe by admin. The refund needs a check."
-msgstr "adminによってStripeから同期された注文です。返金内容を確認してください。"
+msgstr "注文はadminによってStripeから同期されました。返金状況を確認してください。"
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:67
 msgid "Order synced from Stripe by admin"
-msgstr "adminによってStripeから同期された注文"
+msgstr "注文はadminによってStripeから同期されました"
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:72
 #. translators: %s: error message.
 #, php-format
 msgid "Error syncing order from Stripe! Message: %s"
-msgstr "Stripeからの注文の同期中にエラーが発生しました！メッセージ: %s"
+msgstr "Stripeからの注文の同期中にエラーが発生しました。メッセージ: %s"
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:86
 msgid "Subscription synced from Stripe by admin"
@@ -1903,7 +1861,7 @@ msgid "Message"
 msgstr "メッセージ"
 
 #: admin/metaboxes/field-groups/message-fields.php:31
-#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:31
+#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:35
 #: public/templates/functions/checkout-core.php:389
 msgid "Thank you. We've received your order."
 msgstr "ありがとうございます。ご注文を受け付けました。"
@@ -1982,12 +1940,12 @@ msgstr "通知ラベル"
 
 #: admin/metaboxes/field-groups/message-fields.php:158
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:30
-#: admin/settings/traits/options/core-settings.php:278
-#: admin/settings/traits/options/core-settings.php:336
-#: admin/settings/traits/options/core-settings.php:394
-#: admin/settings/traits/options/payment-fields.php:21
-#: admin/settings/traits/options/payment-fields.php:33
-#: admin/settings/traits/options/payment-fields.php:145
+#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:324
+#: admin/settings/traits/options/core-settings.php:382
+#: admin/settings/traits/options/payment-fields.php:29
+#: admin/settings/traits/options/payment-fields.php:41
+#: admin/settings/traits/options/payment-fields.php:153
 msgid "Enable"
 msgstr "有効"
 
@@ -2036,13 +1994,13 @@ msgid "Bcc"
 msgstr "Bcc"
 
 #: admin/metaboxes/field-groups/message-fields.php:266
-#: admin/settings/traits/options/core-settings.php:288
-#: admin/settings/traits/options/core-settings.php:346
-#: admin/settings/traits/options/core-settings.php:414
-#: admin/settings/traits/options/core-settings.php:457
-#: admin/settings/traits/options/core-settings.php:500
-#: admin/settings/traits/options/core-settings.php:543
-#: admin/settings/traits/options/core-settings.php:586
+#: admin/settings/traits/options/core-settings.php:276
+#: admin/settings/traits/options/core-settings.php:334
+#: admin/settings/traits/options/core-settings.php:402
+#: admin/settings/traits/options/core-settings.php:445
+#: admin/settings/traits/options/core-settings.php:488
+#: admin/settings/traits/options/core-settings.php:531
+#: admin/settings/traits/options/core-settings.php:574
 msgid "Subject"
 msgstr "件名"
 
@@ -2151,7 +2109,7 @@ msgstr "デフォルト設定を使用"
 #: admin/partials/ppcart-admin-field-repeater.php:156
 #: admin/partials/settings-page/render-helpers.php:7
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:137
 msgid "Disabled"
 msgstr "無効"
@@ -2238,6 +2196,18 @@ msgstr "セール中に通常価格を取り消し線で表示します。"
 msgid "Show original price"
 msgstr "元の価格を表示"
 
+#: admin/metaboxes/field-groups/sales-payment-fields.php:17
+msgid "Stripe checkout experience"
+msgstr "Stripeのチェックアウト画面"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:20
+msgid "Use store default"
+msgstr "ストアのデフォルトを使用"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:21
+msgid "Stripe-hosted page:"
+msgstr "Stripeがホストするページ:"
+
 #: admin/metaboxes/field-groups/sales-plan-fields.php:10
 msgid "Hide the plan list at checkout."
 msgstr "チェックアウト時にプランリストを非表示にします。"
@@ -2300,7 +2270,7 @@ msgid "Sale billing"
 msgstr "セール請求"
 
 #: admin/metaboxes/field-groups/sales-plan-fields.php:71
-#: admin/partials/ppcart-admin-page-settings.php:157
+#: admin/partials/ppcart-admin-page-settings.php:158
 #: admin/partials/settings-page/metadata.php:116
 msgid "Advanced"
 msgstr "詳細設定"
@@ -2843,7 +2813,7 @@ msgstr "販売を増やす"
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:9
 #: admin/partials/ppcart-admin-page-settings.php:145
 #: admin/partials/settings-page/tabs/topbar.php:12
-#: admin/settings/traits/options/shop-cart-fields.php:9
+#: admin/settings/traits/options/shop-cart-fields.php:7
 msgid "General"
 msgstr "一般"
 
@@ -2856,23 +2826,27 @@ msgid "Availability"
 msgstr "利用可能性"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:12
+msgid "Payments"
+msgstr "支払い"
+
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
 #: admin/partials/settings-page/tabs/shortcodes.php:9
-#: admin/settings/traits/options/shop-cart-fields.php:30
+#: admin/settings/traits/options/shop-cart-fields.php:31
 msgid "Checkout form"
 msgstr "チェックアウトフォーム"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Confirmation"
 msgstr "確認"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
 msgid "Emails"
 msgstr "メール"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
-#: admin/partials/ppcart-admin-page-settings.php:153
-#: admin/partials/settings-page/tabs/panels.php:71
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:16
+#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/settings-page/tabs/panels.php:72
 msgid "Integrations"
 msgstr "統合"
 
@@ -2953,35 +2927,35 @@ msgstr "チェックアウトが閉じているとき"
 msgid "Before it opens, after it ends, or when stock runs out."
 msgstr "開く前、終了後、または在庫が切れたとき。"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:60
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:65
 msgid "Form fields"
 msgstr "フォームフィールド"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:64
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:69
 msgid "Button and checkboxes"
 msgstr "ボタンとチェックボックス"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:80
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:85
 msgid "Opt-in checkbox"
 msgstr "オプトインチェックボックス"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:81
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:86
 msgid "Ask for consent before customers join a mailing list."
 msgstr "顧客がメーリングリストに参加する前に同意を求めます。"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:87
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
 msgid "Default emails"
 msgstr "デフォルトのメール"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:88
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
 msgid "Turn an email off to skip it for this product only."
 msgstr "この商品については、メールをオフにしてスキップできます。"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:97
 msgid "Custom notifications"
 msgstr "カスタム通知"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:98
 msgid "Send more emails when someone buys this product."
 msgstr "誰かがこの商品を購入したときに、より多くのメールを送信します。"
 
@@ -3049,7 +3023,7 @@ msgstr "選択"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:107
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:156
-#: admin/settings/traits/options/core-settings.php:253
+#: admin/settings/traits/options/core-settings.php:241
 msgid "-- Select --"
 msgstr "-- 選択 --"
 
@@ -3145,8 +3119,8 @@ msgid "Checkbox label"
 msgstr "チェックボックスのラベル"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:143
-#: admin/settings/traits/options/core-settings.php:309
-#: admin/settings/traits/options/core-settings.php:367
+#: admin/settings/traits/options/core-settings.php:297
+#: admin/settings/traits/options/core-settings.php:355
 msgid "Headline"
 msgstr "見出し"
 
@@ -3296,10 +3270,10 @@ msgstr "保存されていない変更"
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:88
 #: admin/partials/settings-page/sections/email-notifications.php:121
 #: admin/partials/settings-page/sections/email-notifications.php:122
-#: admin/partials/settings-page/sections/payment-method.php:269
+#: admin/partials/settings-page/sections/payment-method.php:277
 #: admin/partials/settings-page/tabs/form-actions.php:7
 #: admin/partials/settings-page/tabs/form-actions.php:8
-#: admin/partials/settings-page/tabs/panels.php:458
+#: admin/partials/settings-page/tabs/panels.php:459
 #: admin/partials/settings-page/tabs/savebar.php:12
 msgid "Save changes"
 msgstr "変更を保存"
@@ -3410,6 +3384,14 @@ msgstr "CSVをエクスポート"
 msgid "Loading&hellip;"
 msgstr "読み込み中&hellip;"
 
+#: admin/partials/ppcart-admin-page-settings.php:24
+#: admin/partials/settings-page/tabs/shortcodes.php:37
+#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/welcome/shell.php:14
+#: public/templates/shopping-cart/mini-cart.php:17
+msgid "Cart"
+msgstr "カート"
+
 #: admin/partials/ppcart-admin-page-settings.php:42
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:176
 #. translators: %s: plugin title.
@@ -3438,7 +3420,7 @@ msgid "Stripe webhook log cleared."
 msgstr "Stripe ウェブフックログがクリアされました。"
 
 #: admin/partials/ppcart-admin-page-settings.php:146
-#: admin/settings/traits/options/shop-cart-fields.php:15
+#: admin/welcome/class-ppcart-welcome-steps.php:20
 msgid "Pages"
 msgstr "ページ"
 
@@ -3451,30 +3433,34 @@ msgid "Payment Methods"
 msgstr "支払い方法"
 
 #: admin/partials/ppcart-admin-page-settings.php:149
+msgid "Taxes"
+msgstr "税金"
+
+#: admin/partials/ppcart-admin-page-settings.php:150
 msgid "Shop & Cart"
 msgstr "ショップとカート"
 
-#: admin/partials/ppcart-admin-page-settings.php:150
+#: admin/partials/ppcart-admin-page-settings.php:151
 msgid "Invoices"
 msgstr "請求書"
 
-#: admin/partials/ppcart-admin-page-settings.php:151
+#: admin/partials/ppcart-admin-page-settings.php:152
 msgid "Downloads"
 msgstr "ダウンロード"
 
-#: admin/partials/ppcart-admin-page-settings.php:155
+#: admin/partials/ppcart-admin-page-settings.php:156
 msgid "Debug"
 msgstr "デバッグ"
 
-#: admin/partials/ppcart-admin-page-settings.php:156
+#: admin/partials/ppcart-admin-page-settings.php:157
 msgid "Maintenance"
 msgstr "メンテナンス"
 
-#: admin/partials/ppcart-admin-page-settings.php:158
+#: admin/partials/ppcart-admin-page-settings.php:159
 msgid "Shortcodes"
 msgstr "shortcode"
 
-#: admin/partials/ppcart-admin-page-settings.php:173
+#: admin/partials/ppcart-admin-page-settings.php:174
 msgid "White Label"
 msgstr "ホワイトラベル"
 
@@ -3487,18 +3473,18 @@ msgid "Move down"
 msgstr "下に移動"
 
 #: admin/partials/settings-page/metadata.php:9
-msgid ""
-"Turn the shopping cart on, choose its pages and set up the cart checkout "
-"form."
-msgstr "ショッピングカートを有効にし、カートのページを選択して、カートのチェックアウトフォームを設定します。"
+msgid "Turn the shopping cart on and configure checkout and post-payment behavior."
+msgstr "ショッピングカートを有効にし、チェックアウトと支払い後の動作を設定します。"
 
 #: admin/partials/settings-page/metadata.php:14
 msgid "Currency and pricing defaults for your store."
 msgstr "あなたの店舗の通貨と価格のデフォルト。"
 
 #: admin/partials/settings-page/metadata.php:19
-msgid "Choose the customer account page and policy links."
-msgstr "顧客アカウントページとポリシーリンクを選択してください。"
+msgid ""
+"Create or select your store pages and set your policy links. Click Save "
+"changes to assign a selected page."
+msgstr "ストアページを作成または選択し、ポリシーへのリンクを設定します。「変更を保存」をクリックすると、選択したページが割り当てられます。"
 
 #: admin/partials/settings-page/metadata.php:24
 msgid "Set the company details and logo used across customer documents."
@@ -3552,7 +3538,7 @@ msgstr "メイン設定タブに含まれないストアオプションを設定
 msgid ""
 "Copy a shortcode into a Shortcode block or a page builder. Replace example "
 "IDs with your own."
-msgstr "shortcodeをショートコードブロックまたはページビルダーにコピーします。サンプルIDを独自のIDに置き換えてください。"
+msgstr "shortcodeをshortcodeブロックまたはページビルダーにコピーします。サンプルのIDを独自のIDに置き換えてください。"
 
 #: admin/partials/settings-page/metadata.php:89
 msgid "Configure plugin branding, menu labels and white-label documentation links."
@@ -3940,7 +3926,7 @@ msgid "Membership"
 msgstr "メンバーシップ"
 
 #: admin/partials/settings-page/metadata.php:490
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:110
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:116
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:30
 msgid "Security"
 msgstr "セキュリティ"
@@ -3951,7 +3937,7 @@ msgstr "ビルダー"
 
 #: admin/partials/settings-page/metadata.php:496
 #: admin/reports/templates/admin-reports-page.php:371
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:34
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:40
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:56
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:176
 #: public/templates/functions/payment-address.php:74
@@ -3974,7 +3960,7 @@ msgid "Manage"
 msgstr "管理"
 
 #: admin/partials/settings-page/metadata.php:503
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:35
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:41
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:57, fuzzy
 msgid "Stripe"
 msgstr "Stripe"
@@ -3989,7 +3975,7 @@ msgid "Accept credit cards and other payments securely via Stripe."
 msgstr "Stripeを介してクレジットカードやその他の支払いを安全に受け入れます。"
 
 #: admin/partials/settings-page/metadata.php:511
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:36
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:42
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:58
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:173
 #: public/paypal/traits/trait-ppcart-paypal-settings.php:48
@@ -4057,7 +4043,7 @@ msgstr "この自動メール通知を設定します。"
 
 #: admin/partials/settings-page/render-helpers.php:8
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:136
 msgid "Enabled"
 msgstr "有効"
@@ -4122,17 +4108,17 @@ msgid "Close payment method settings"
 msgstr "支払い方法設定を閉じる"
 
 #: admin/partials/settings-page/sections/payment-method.php:194
-#: admin/settings/traits/options/payment-fields.php:54
+#: admin/settings/traits/options/payment-fields.php:62
 msgid "Test"
 msgstr "テスト"
 
 #: admin/partials/settings-page/sections/payment-method.php:201
 #: admin/partials/settings-page/sections/payment-method.php:230
-#: admin/settings/traits/options/payment-fields.php:55
+#: admin/settings/traits/options/payment-fields.php:63
 msgid "Live"
 msgstr "ライブ"
 
-#: admin/partials/settings-page/sections/payment-method.php:274
+#: admin/partials/settings-page/sections/payment-method.php:282
 #. translators: %s is the payment method name.
 #, php-format
 msgid "Save %s"
@@ -4146,103 +4132,103 @@ msgstr "必要な統合が見つかりませんか？"
 msgid "Request an integration."
 msgstr "統合をリクエストします。"
 
-#: admin/partials/settings-page/tabs/panels.php:51
+#: admin/partials/settings-page/tabs/panels.php:52
 msgid "Payment methods"
 msgstr "支払い方法"
 
-#: admin/partials/settings-page/tabs/panels.php:60
 #: admin/partials/settings-page/tabs/panels.php:61
+#: admin/partials/settings-page/tabs/panels.php:62
 msgid "Search integrations"
 msgstr "検索統合"
 
-#: admin/partials/settings-page/tabs/panels.php:63
+#: admin/partials/settings-page/tabs/panels.php:64
 msgid "Integration categories"
 msgstr "統合カテゴリ"
 
-#: admin/partials/settings-page/tabs/panels.php:172
+#: admin/partials/settings-page/tabs/panels.php:173
 msgid "Log file:"
 msgstr "ログファイル:"
 
-#: admin/partials/settings-page/tabs/panels.php:176
-#: admin/partials/settings-page/tabs/panels.php:190
+#: admin/partials/settings-page/tabs/panels.php:177
+#: admin/partials/settings-page/tabs/panels.php:191
 msgid "Size:"
 msgstr "サイズ:"
 
-#: admin/partials/settings-page/tabs/panels.php:180
-#: admin/partials/settings-page/tabs/panels.php:194
+#: admin/partials/settings-page/tabs/panels.php:181
+#: admin/partials/settings-page/tabs/panels.php:195
 msgid "Last written:"
 msgstr "最終書き込み:"
 
-#: admin/partials/settings-page/tabs/panels.php:186
+#: admin/partials/settings-page/tabs/panels.php:187
 msgid "Stripe webhook file:"
 msgstr "Stripeウェブフックファイル:"
 
-#: admin/partials/settings-page/tabs/panels.php:202
+#: admin/partials/settings-page/tabs/panels.php:203
 msgid "Debug log"
 msgstr "デバッグログ"
 
-#: admin/partials/settings-page/tabs/panels.php:204
-#: admin/partials/settings-page/tabs/panels.php:225
+#: admin/partials/settings-page/tabs/panels.php:205
+#: admin/partials/settings-page/tabs/panels.php:226
 msgid "View log"
 msgstr "ログを表示"
 
-#: admin/partials/settings-page/tabs/panels.php:205
-#: admin/partials/settings-page/tabs/panels.php:226
+#: admin/partials/settings-page/tabs/panels.php:206
+#: admin/partials/settings-page/tabs/panels.php:227
 msgid "Download"
 msgstr "ダウンロード"
 
-#: admin/partials/settings-page/tabs/panels.php:206
-#: admin/partials/settings-page/tabs/panels.php:227
+#: admin/partials/settings-page/tabs/panels.php:207
+#: admin/partials/settings-page/tabs/panels.php:228
 msgid "Clear log"
 msgstr "ログをクリア"
 
-#: admin/partials/settings-page/tabs/panels.php:212
+#: admin/partials/settings-page/tabs/panels.php:213
 msgid "Showing the latest log entries."
 msgstr "最新のログエントリを表示しています。"
 
-#: admin/partials/settings-page/tabs/panels.php:217
+#: admin/partials/settings-page/tabs/panels.php:218
 msgid "No debug log entries yet."
 msgstr "まだデバッグログエントリはありません。"
 
-#: admin/partials/settings-page/tabs/panels.php:223
+#: admin/partials/settings-page/tabs/panels.php:224
 msgid "Stripe webhook log"
 msgstr "Stripeウェブフックログ"
 
-#: admin/partials/settings-page/tabs/panels.php:234
+#: admin/partials/settings-page/tabs/panels.php:235
 msgid "No Stripe webhook log entries yet."
 msgstr "まだStripeウェブフックログエントリはありません。"
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Configured"
 msgstr "設定済み"
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Not configured"
 msgstr "未設定"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin active"
 msgstr "プラグインは有効です"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin inactive"
 msgstr "プラグインは無効です"
 
-#: admin/partials/settings-page/tabs/panels.php:397
+#: admin/partials/settings-page/tabs/panels.php:398
 msgid "Configure"
 msgstr "設定"
 
-#: admin/partials/settings-page/tabs/panels.php:422
+#: admin/partials/settings-page/tabs/panels.php:423
 msgid "Close integration settings"
 msgstr "統合設定を閉じる"
 
-#: admin/partials/settings-page/tabs/panels.php:443
+#: admin/partials/settings-page/tabs/panels.php:444
 #. translators: %s is the integration name.
 #, php-format
 msgid "Learn more about %s"
 msgstr "%sについての詳細"
 
-#: admin/partials/settings-page/tabs/panels.php:451
+#: admin/partials/settings-page/tabs/panels.php:452
 msgid "Configuration"
 msgstr "設定"
 
@@ -4257,7 +4243,7 @@ msgstr "破棄"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:11
 msgid "Embed checkout for a product. Replace 123 with the product ID."
-msgstr "商品のチェックアウトを埋め込みます。123を商品IDに置き換えてください。"
+msgstr "商品用のチェックアウトを埋め込みます。123を商品IDに置き換えてください。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:16
 msgid "Product form"
@@ -4265,10 +4251,10 @@ msgstr "商品フォーム"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:18
 msgid "Display a product checkout using its configured template."
-msgstr "設定済みのテンプレートを使って商品チェックアウトを表示します。"
+msgstr "設定済みのテンプレートを使用して、商品チェックアウトを表示します。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:23
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop"
 msgstr "ショップ"
 
@@ -4276,7 +4262,7 @@ msgstr "ショップ"
 msgid ""
 "Put this on the Shop page. It lists the products that have Show in Shop "
 "Page turned on."
-msgstr "ショップページに配置します。「ショップページに表示」が有効な商品を一覧表示します。"
+msgstr "これをショップページに配置します。「ショップページに表示」が有効になっている商品が一覧表示されます。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:30
 msgid "Mini cart"
@@ -4286,23 +4272,23 @@ msgstr "ミニカート"
 msgid ""
 "Put this in the site header. It shows a cart icon with the item count and "
 "opens the cart drawer."
-msgstr "サイトのヘッダーに配置します。商品数付きのカートアイコンを表示し、カートのドロワーを開きます。"
+msgstr "サイトのヘッダーに配置します。商品数付きのカートアイコンが表示され、カートドロワーが開きます。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:39
 msgid ""
 "Put this on the Cart page. It shows the items in the cart and the order "
 "summary."
-msgstr "カートページに配置します。カート内の商品と注文概要を表示します。"
+msgstr "これをカートページに配置します。カート内の商品と注文概要が表示されます。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:44
 msgid "Cart checkout"
-msgstr "カートのチェックアウト"
+msgstr "カートの購入手続き"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:46
 msgid ""
 "Put this on the Checkout page. It shows the checkout form that pays for the "
 "whole cart."
-msgstr "チェックアウトページに配置します。カート全体の支払いを行うチェックアウトフォームを表示します。"
+msgstr "購入手続きページに配置します。カート全体の支払いを行う購入手続きフォームが表示されます。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:53
 msgid "Display the receipt for the current order on the confirmation page."
@@ -4330,7 +4316,7 @@ msgstr "アカウントナビゲーション"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:74
 msgid "Display tab navigation and its account sections."
-msgstr "タブナビゲーションとアカウントセクションを表示します。"
+msgstr "タブナビゲーションとアカウントの各セクションを表示します。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:79
 msgid "Account tab"
@@ -4341,7 +4327,7 @@ msgid ""
 "Display one account section. Use account-orders, account-subscriptions, "
 "account-payment-plans, account-profile, or account-downloads."
 msgstr ""
-"アカウントセクションを1つ表示します。account-orders、account-subscriptions、account-payment-"
+"アカウントのセクションを1つ表示します。account-orders、account-subscriptions、account-payment-"
 "plans、account-profile、またはaccount-downloadsを使用してください。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:86
@@ -4374,7 +4360,7 @@ msgstr "アカウントプロフィール"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:109
 msgid "Display the account profile section."
-msgstr "アカウントプロフィールセクションを表示します。"
+msgstr "アカウントのプロフィールセクションを表示します。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:114
 msgid "Account login"
@@ -4382,7 +4368,7 @@ msgstr "アカウントログイン"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:116
 msgid "Display the account login section."
-msgstr "アカウントログインセクションを表示します。"
+msgstr "アカウントのログインセクションを表示します。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:121
 msgid "Account downloads"
@@ -4398,7 +4384,7 @@ msgstr "アカウントリンク"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:130
 msgid "Link to the customer account page."
-msgstr "顧客アカウントページへのリンク。"
+msgstr "顧客アカウントページへのリンクです。"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:135
 msgid "Order details"
@@ -4426,7 +4412,7 @@ msgstr "注文のダウンロードを表示します。123を注文IDに置き�
 
 #: admin/partials/settings-page/tabs/shortcodes.php:156
 msgid "Checkout and receipts"
-msgstr "チェックアウトと領収書"
+msgstr "購入手続きと領収書"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:157
 msgid "Shop and cart"
@@ -4483,6 +4469,11 @@ msgstr "すべての商品"
 msgid "Filters by the order or subscription's primary product"
 msgstr "注文またはサブスクリプションの主要製品によるフィルタ"
 
+#: admin/reports/templates/admin-reports-page.php:121
+#: includes/templates/post-types-create-custom-post-type.php:12
+msgid "Products"
+msgstr "製品"
+
 #: admin/reports/templates/admin-reports-page.php:124
 #: admin/reports/templates/customer-report/page.php:83
 msgid "Apply"
@@ -4533,13 +4524,13 @@ msgstr "返金前の総額 %s"
 #: admin/reports/templates/admin-reports-page.php:415
 #: admin/reports/templates/customer-report/page.php:94
 msgid "Stripe Fees"
-msgstr "Stripe手数料"
+msgstr "Stripeの手数料"
 
 #: admin/reports/templates/admin-reports-page.php:420
 #. translators: %s: Stripe Connect platform fee total.
 #, php-format
 msgid "Plus %s platform fees"
-msgstr "プラットフォーム手数料として%sを加算"
+msgstr "プラットフォーム手数料として%sを追加"
 
 #: admin/reports/templates/admin-reports-page.php:423
 msgid "Processing fees on Stripe payments"
@@ -4548,11 +4539,11 @@ msgstr "Stripe決済の処理手数料"
 #: admin/reports/templates/admin-reports-page.php:426
 #: admin/reports/templates/customer-report/page.php:111
 msgid "Net After Fees"
-msgstr "手数料差引後の純額"
+msgstr "手数料差引後の純収益"
 
 #: admin/reports/templates/admin-reports-page.php:428
 msgid "Net revenue minus all Stripe fees"
-msgstr "Stripeのすべての手数料を差し引いた純収益"
+msgstr "すべてのStripe手数料を差し引いた純収益"
 
 #: admin/reports/templates/admin-reports-page.php:432
 msgid "Customer Lifetime Value"
@@ -4612,7 +4603,7 @@ msgid ""
 msgid_plural ""
 "%s Stripe orders in this period have no fee data yet, so the fee totals are "
 "incomplete."
-msgstr[0] "この期間のStripeの注文%s件はまだ手数料データがないため、手数料の合計は不完全です。"
+msgstr[0] "この期間のStripe注文は%s件ありますが、手数料データがまだないため、手数料の合計は不完全です。"
 
 #: admin/reports/templates/admin-reports-page.php:499
 msgid "Revenue Trend"
@@ -5005,26 +4996,26 @@ msgstr "PayPal に到達できませんでした。"
 msgid "HTTP %d"
 msgstr "HTTP %d"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:16
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:15
 msgid "Use the Create missing pages button to create pages."
 msgstr "「不足しているページを作成」ボタンを使用してページを作成してください。"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:19
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:18
 msgid "You cannot create shop pages."
 msgstr "ショップページは作成できません。"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:23
-msgid "Shop, Cart and Checkout pages are ready."
-msgstr "ショップ、カート、チェックアウトのページは準備できています。"
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:22
+msgid "Shop, Cart, Checkout, My Account, and Confirmation pages are ready."
+msgstr "ショップ、カート、チェックアウト、マイアカウント、確認ページは準備できています。"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:44
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:43
 #. translators: %s: page title.
 #, php-format
-msgid "The page \"%s\" was empty, so its Shop & Cart block was added."
-msgstr "ページ「%s」は空だったため、「ショップ＆カート」ブロックが追加されました。"
+msgid "The page \"%s\" was empty, so its Cart content was added."
+msgstr "ページ「%s」は空だったため、カートのコンテンツが追加されました。"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:53
-#: admin/settings/traits/options/shop-cart-fields.php:20
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:52
+#: admin/settings/traits/options/shop-cart-fields.php:21
 msgid "Create missing pages"
 msgstr "不足しているページを作成"
 
@@ -5186,253 +5177,249 @@ msgstr ""
 "この接続されたアカウントトークンはWebhookを自動的に管理できません。アクティブモードのためにStripeダッシュボードでWebhookを手動で作成"
 "してください。"
 
-#: admin/settings/traits/options/core-settings.php:11
+#: admin/settings/traits/options/core-settings.php:9
 msgid "Currency"
 msgstr "通貨"
 
-#: admin/settings/traits/options/core-settings.php:21
+#: admin/settings/traits/options/core-settings.php:19
 msgid "Default Country"
 msgstr "デフォルトの国"
 
-#: admin/settings/traits/options/core-settings.php:31
+#: admin/settings/traits/options/core-settings.php:29
 msgid "Currency Position"
 msgstr "通貨の位置"
 
-#: admin/settings/traits/options/core-settings.php:41
+#: admin/settings/traits/options/core-settings.php:39
 msgid "Thousand Separator"
 msgstr "千の区切り文字"
 
-#: admin/settings/traits/options/core-settings.php:52
+#: admin/settings/traits/options/core-settings.php:50
 msgid "Decimal Separator"
 msgstr "小数点の区切り文字"
 
-#: admin/settings/traits/options/core-settings.php:63
+#: admin/settings/traits/options/core-settings.php:61
 msgid "Number of Decimals"
 msgstr "小数の桁数"
 
-#: admin/settings/traits/options/core-settings.php:69
+#: admin/settings/traits/options/core-settings.php:67
 msgid "The number of decimal points shown in prices."
 msgstr "価格に表示される小数点の数。"
 
-#: admin/settings/traits/options/core-settings.php:74
-msgid "My Account Page"
-msgstr "マイアカウントページ"
-
-#: admin/settings/traits/options/core-settings.php:84
+#: admin/settings/traits/options/core-settings.php:72
 msgid "Hide free orders in My Account"
 msgstr "マイアカウントでの無料注文を非表示にする"
 
-#: admin/settings/traits/options/core-settings.php:89
+#: admin/settings/traits/options/core-settings.php:77
 msgid "Turn on to hide free orders from the \"Orders\" tab in My Account"
 msgstr "マイアカウントの「注文」タブから無料注文を非表示にするにはオンにします"
 
-#: admin/settings/traits/options/core-settings.php:94
+#: admin/settings/traits/options/core-settings.php:82
 msgid "When the buyer's email already has an account"
 msgstr "購入者のメールアドレスにすでにアカウントがある場合"
 
-#: admin/settings/traits/options/core-settings.php:100
+#: admin/settings/traits/options/core-settings.php:88
 msgid "Do nothing"
 msgstr "何もしない"
 
-#: admin/settings/traits/options/core-settings.php:101
+#: admin/settings/traits/options/core-settings.php:89
 msgid "Ask the buyer to log in or reset their password"
-msgstr "購入者にログインするか、パスワードをリセットするよう促す"
+msgstr "購入者にログインするか、パスワードをリセットするよう求める"
 
-#: admin/settings/traits/options/core-settings.php:103
+#: admin/settings/traits/options/core-settings.php:91
 msgid ""
 "Applies to products that create or update a user account. The checkout then "
 "tells visitors whether an email is registered on this site."
-msgstr "ユーザーアカウントを作成または更新する商品に適用されます。チェックアウト時に、メールアドレスがこのサイトに登録されているかどうかを訪問者に知らせます。"
+msgstr "ユーザーアカウントを作成または更新する商品に適用されます。チェックアウト時に、このサイトにメールアドレスが登録されているかどうかを訪問者に知らせます。"
 
-#: admin/settings/traits/options/core-settings.php:108
+#: admin/settings/traits/options/core-settings.php:96
 msgid "Terms and Conditions URL"
 msgstr "利用規約のURL"
 
-#: admin/settings/traits/options/core-settings.php:118
+#: admin/settings/traits/options/core-settings.php:106
 msgid "Privacy Policy URL"
 msgstr "プライバシーポリシーのURL"
 
-#: admin/settings/traits/options/core-settings.php:128
+#: admin/settings/traits/options/core-settings.php:116
 #: public/templates/functions/plan-coupon-fields.php:590
 msgid "Company Name"
 msgstr "会社名"
 
-#: admin/settings/traits/options/core-settings.php:138
+#: admin/settings/traits/options/core-settings.php:126
 msgid "Company Address"
 msgstr "会社住所"
 
-#: admin/settings/traits/options/core-settings.php:148
+#: admin/settings/traits/options/core-settings.php:136
 msgid "Logo Image"
 msgstr "ロゴ画像"
 
-#: admin/settings/traits/options/core-settings.php:155
+#: admin/settings/traits/options/core-settings.php:143
 msgid "Remove Image"
 msgstr "画像を削除"
 
-#: admin/settings/traits/options/core-settings.php:156
+#: admin/settings/traits/options/core-settings.php:144
 msgid "Set Image"
 msgstr "画像を設定"
 
-#: admin/settings/traits/options/core-settings.php:161
+#: admin/settings/traits/options/core-settings.php:149
 msgid "Enable product duplicate action"
 msgstr "商品重複アクションを有効にする"
 
-#: admin/settings/traits/options/core-settings.php:165
+#: admin/settings/traits/options/core-settings.php:153
 msgid "Show the Duplicate row action for products in wp-admin."
 msgstr "wp-adminの製品に対して重複行アクションを表示します。"
 
-#: admin/settings/traits/options/core-settings.php:172
+#: admin/settings/traits/options/core-settings.php:160
 msgid "Email reports and confirmations to"
 msgstr "レポートと確認をメールで送信"
 
-#: admin/settings/traits/options/core-settings.php:175, fuzzy
+#: admin/settings/traits/options/core-settings.php:163, fuzzy
 msgid "admin@example.com, another@example.com"
 msgstr "admin@example.com, another@example.com"
 
-#: admin/settings/traits/options/core-settings.php:176
+#: admin/settings/traits/options/core-settings.php:164
 msgid "Recipients for sales reports and order confirmations. Comma-separated."
 msgstr "販売レポートと注文確認の受取人。カンマ区切り。"
 
-#: admin/settings/traits/options/core-settings.php:183
+#: admin/settings/traits/options/core-settings.php:171
 msgid "Email Report Schedule"
 msgstr "レポートのスケジュール"
 
-#: admin/settings/traits/options/core-settings.php:188
+#: admin/settings/traits/options/core-settings.php:176
 #: includes/schedule-event.php:46
 msgid "Daily"
 msgstr "日次"
 
-#: admin/settings/traits/options/core-settings.php:189
+#: admin/settings/traits/options/core-settings.php:177
 #: includes/schedule-event.php:47
 msgid "Weekly"
 msgstr "週次"
 
-#: admin/settings/traits/options/core-settings.php:190
+#: admin/settings/traits/options/core-settings.php:178
 msgid "Semi monthly"
 msgstr "半月ごと"
 
-#: admin/settings/traits/options/core-settings.php:192
+#: admin/settings/traits/options/core-settings.php:180
 msgid "How often summary reports should be emailed."
 msgstr "サマリーレポートがメールで送信される頻度。"
 
-#: admin/settings/traits/options/core-settings.php:200
+#: admin/settings/traits/options/core-settings.php:188
 msgid "\"From\" Name"
 msgstr "\"From\" 名"
 
-#: admin/settings/traits/options/core-settings.php:210
+#: admin/settings/traits/options/core-settings.php:198
 msgid "\"From\" Email"
 msgstr "\"From\" メール"
 
-#: admin/settings/traits/options/core-settings.php:220
+#: admin/settings/traits/options/core-settings.php:208
 msgid "Reply-To Email"
 msgstr "返信先メール"
 
-#: admin/settings/traits/options/core-settings.php:225
+#: admin/settings/traits/options/core-settings.php:213
 msgid ""
 "Optional reply address used by transactional emails and inherited by "
 "product notifications."
 msgstr "トランザクションメールによって使用され、製品通知によって継承されるオプションの返信先アドレス。"
 
-#: admin/settings/traits/options/core-settings.php:231
+#: admin/settings/traits/options/core-settings.php:219
 msgid "Footer text"
 msgstr "フッターテキスト"
 
-#: admin/settings/traits/options/core-settings.php:243
+#: admin/settings/traits/options/core-settings.php:231
 msgid "Test email"
 msgstr "テストメール"
 
-#: admin/settings/traits/options/core-settings.php:254
+#: admin/settings/traits/options/core-settings.php:242
 msgid "Order Received"
 msgstr "注文を受け取りました"
 
-#: admin/settings/traits/options/core-settings.php:255
+#: admin/settings/traits/options/core-settings.php:243
 msgid "New User Welcome"
 msgstr "新しいユーザーを歓迎します"
 
-#: admin/settings/traits/options/core-settings.php:256
+#: admin/settings/traits/options/core-settings.php:244
 msgid "Purchase Confirmation"
 msgstr "購入確認"
 
-#: admin/settings/traits/options/core-settings.php:257
+#: admin/settings/traits/options/core-settings.php:245
 msgid "Order Refunded"
 msgstr "注文が返金されました"
 
-#: admin/settings/traits/options/core-settings.php:258
+#: admin/settings/traits/options/core-settings.php:246
 msgid "Trial Ending Reminder"
 msgstr "トライアル終了のお知らせ"
 
-#: admin/settings/traits/options/core-settings.php:259
+#: admin/settings/traits/options/core-settings.php:247
 msgid "Upcoming Renewal Reminder"
 msgstr "次回更新のお知らせ"
 
-#: admin/settings/traits/options/core-settings.php:260
+#: admin/settings/traits/options/core-settings.php:248
 msgid "Subscription Renewal Confirmation"
 msgstr "サブスクリプション更新確認"
 
-#: admin/settings/traits/options/core-settings.php:261
+#: admin/settings/traits/options/core-settings.php:249
 msgid "Failed Renewal Payment"
 msgstr "更新支払い失敗"
 
-#: admin/settings/traits/options/core-settings.php:262
+#: admin/settings/traits/options/core-settings.php:250
 msgid "Subscription Canceled Confirmation"
 msgstr "サブスクリプションキャンセル確認"
 
-#: admin/settings/traits/options/core-settings.php:263
+#: admin/settings/traits/options/core-settings.php:251
 msgid "Subscription Paused Confirmation"
 msgstr "サブスクリプション一時停止確認"
 
-#: admin/settings/traits/options/core-settings.php:265
+#: admin/settings/traits/options/core-settings.php:253
 msgid "Preview Email"
 msgstr "メールのプレビュー"
 
-#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:254
 msgid "Send Test"
 msgstr "テスト送信"
 
-#: admin/settings/traits/options/core-settings.php:268
+#: admin/settings/traits/options/core-settings.php:256
 msgid "Preview and test emails use sample order data for personalization tags."
 msgstr "プレビューとテストメールは、パーソナライズタグのためにサンプル注文データを使用します。"
 
-#: admin/settings/traits/options/core-settings.php:299
-#: admin/settings/traits/options/core-settings.php:357
-#: admin/settings/traits/options/core-settings.php:424
-#: admin/settings/traits/options/core-settings.php:467
-#: admin/settings/traits/options/core-settings.php:510
-#: admin/settings/traits/options/core-settings.php:553
-#: admin/settings/traits/options/core-settings.php:596
+#: admin/settings/traits/options/core-settings.php:287
+#: admin/settings/traits/options/core-settings.php:345
+#: admin/settings/traits/options/core-settings.php:412
+#: admin/settings/traits/options/core-settings.php:455
+#: admin/settings/traits/options/core-settings.php:498
+#: admin/settings/traits/options/core-settings.php:541
+#: admin/settings/traits/options/core-settings.php:584
 msgid "Send to admin?"
 msgstr "管理者に送信しますか？"
 
-#: admin/settings/traits/options/core-settings.php:320
-#: admin/settings/traits/options/core-settings.php:378
+#: admin/settings/traits/options/core-settings.php:308
+#: admin/settings/traits/options/core-settings.php:366
 msgid "Body Text"
 msgstr "本文テキスト"
 
-#: admin/settings/traits/options/core-settings.php:404
+#: admin/settings/traits/options/core-settings.php:392
 msgid "Use WordPress Default Notification"
 msgstr "WordPressのデフォルト通知を使用"
 
-#: admin/settings/traits/options/core-settings.php:408
+#: admin/settings/traits/options/core-settings.php:396
 msgid ""
 "If enabled, WordPress default new user notification will be used instead of "
 "custom email template."
 msgstr "有効にすると、カスタムメールテンプレートの代わりにWordPressのデフォルトの新規ユーザー通知が使用されます。"
 
-#: admin/settings/traits/options/core-settings.php:434
-#: admin/settings/traits/options/core-settings.php:477
-#: admin/settings/traits/options/core-settings.php:520
-#: admin/settings/traits/options/core-settings.php:563
+#: admin/settings/traits/options/core-settings.php:422
+#: admin/settings/traits/options/core-settings.php:465
+#: admin/settings/traits/options/core-settings.php:508
+#: admin/settings/traits/options/core-settings.php:551
 msgid "Body"
 msgstr "本文"
 
-#: admin/settings/traits/options/core-settings.php:447
-#: admin/settings/traits/options/core-settings.php:490
-#: admin/settings/traits/options/core-settings.php:533
-#: admin/settings/traits/options/core-settings.php:576
+#: admin/settings/traits/options/core-settings.php:435
+#: admin/settings/traits/options/core-settings.php:478
+#: admin/settings/traits/options/core-settings.php:521
+#: admin/settings/traits/options/core-settings.php:564
 msgid "Enable/Disable"
 msgstr "有効/無効"
 
-#: admin/settings/traits/options/core-settings.php:606
+#: admin/settings/traits/options/core-settings.php:594
 msgid "Subscription Canceled"
 msgstr "サブスクリプションがキャンセルされました"
 
@@ -5485,209 +5472,248 @@ msgstr "請求書の形式"
 msgid "Current Invoice Number"
 msgstr "現在の請求書番号"
 
-#: admin/settings/traits/options/payment-fields.php:43, fuzzy
+#: admin/settings/traits/options/payment-fields.php:22
+msgid ""
+"Create the Client ID and Secret in the PayPal Developer Dashboard, under "
+"your app. Cart uses them for on-page checkout, refunds and subscription "
+"changes."
+msgstr ""
+"PayPal Developer Dashboardでアプリを選択し、Client "
+"IDとSecretを作成します。Cartでは、ページ内チェックアウト、返金、サブスクリプションの変更に使用します。"
+
+#: admin/settings/traits/options/payment-fields.php:23
+msgid ""
+"Optional. With this token, the confirmation page verifies the payment at "
+"once. Without it, PayPal confirms the payment in the background. Find the "
+"token in PayPal under Account Settings, Website payments, Website "
+"preferences."
+msgstr ""
+"任意。このトークンを設定すると、確認ページで支払いをすぐに検証できます。設定しない場合、PayPalはバックグラウンドで支払いを確認します。トークンはP"
+"ayPalの「アカウント設定」>「ウェブサイトの支払い」>「ウェブサイトの設定」で確認できます。"
+
+#: admin/settings/traits/options/payment-fields.php:51, fuzzy
 msgid "API"
 msgstr "API"
 
-#: admin/settings/traits/options/payment-fields.php:47
+#: admin/settings/traits/options/payment-fields.php:55
 msgid ""
 "GOING LIVE? Click the \"Update\" button on any subscription products "
 "created on the Test API after switching this setting to Live!"
 msgstr "ライブに移行しますか？この設定をライブに切り替えた後、テストAPIで作成されたサブスクリプション製品の「更新」ボタンをクリックしてください！"
 
-#: admin/settings/traits/options/payment-fields.php:49
+#: admin/settings/traits/options/payment-fields.php:57
 msgid "More Information"
 msgstr "詳細情報"
 
-#: admin/settings/traits/options/payment-fields.php:62
+#: admin/settings/traits/options/payment-fields.php:70
 msgid "Connection Status"
 msgstr "接続ステータス"
 
-#: admin/settings/traits/options/payment-fields.php:71
-#: admin/settings/traits/options/payment-fields.php:182
+#: admin/settings/traits/options/payment-fields.php:79
+#: admin/settings/traits/options/payment-fields.php:190
 msgid "Checkout experience"
 msgstr "チェックアウト体験"
 
-#: admin/settings/traits/options/payment-fields.php:80
+#: admin/settings/traits/options/payment-fields.php:88
 msgid "Express Payment"
 msgstr "エクスプレス決済"
 
-#: admin/settings/traits/options/payment-fields.php:90
+#: admin/settings/traits/options/payment-fields.php:98
 msgid "Customer Portal"
 msgstr "顧客ポータル"
 
-#: admin/settings/traits/options/payment-fields.php:101
+#: admin/settings/traits/options/payment-fields.php:109
 msgid "Hosted Checkout"
 msgstr "ホスティングされたチェックアウト"
 
-#: admin/settings/traits/options/payment-fields.php:111
+#: admin/settings/traits/options/payment-fields.php:119
 msgid "Payment Element"
 msgstr "支払い要素"
 
-#: admin/settings/traits/options/payment-fields.php:121
+#: admin/settings/traits/options/payment-fields.php:129
 msgid "Statement Descriptor"
 msgstr "明細記述子"
 
-#: admin/settings/traits/options/payment-fields.php:125
+#: admin/settings/traits/options/payment-fields.php:133
 msgid "Required. 22 character maximum, no special characters"
 msgstr "必須。最大22文字、特殊文字は使用できません"
 
-#: admin/settings/traits/options/payment-fields.php:132
+#: admin/settings/traits/options/payment-fields.php:140
 msgid "Update subscription payment status in webhook only"
 msgstr "Webhookでのみサブスクリプションの支払いステータスを更新"
 
-#: admin/settings/traits/options/payment-fields.php:155
+#: admin/settings/traits/options/payment-fields.php:163
 msgid "Enable Sandbox"
 msgstr "サンドボックスを有効にする"
 
-#: admin/settings/traits/options/payment-fields.php:160
+#: admin/settings/traits/options/payment-fields.php:168
 msgid "Yes"
 msgstr "はい"
 
-#: admin/settings/traits/options/payment-fields.php:161
+#: admin/settings/traits/options/payment-fields.php:169
 msgid "No"
 msgstr "いいえ"
 
-#: admin/settings/traits/options/payment-fields.php:168
+#: admin/settings/traits/options/payment-fields.php:176
 msgid "Verify SSL certificates"
 msgstr "SSL証明書を確認"
 
-#: admin/settings/traits/options/payment-fields.php:172
+#: admin/settings/traits/options/payment-fields.php:180
 msgid ""
 "Verifies PayPal TLS certificates and hostname matches for server-side "
 "PayPal API requests."
 msgstr "サーバー側のPayPal APIリクエスト用にPayPal TLS証明書とホスト名の一致を確認します。"
 
-#: admin/settings/traits/options/payment-fields.php:187
+#: admin/settings/traits/options/payment-fields.php:195
 msgid "Redirect to PayPal"
 msgstr "PayPal にリダイレクト"
 
-#: admin/settings/traits/options/payment-fields.php:188
+#: admin/settings/traits/options/payment-fields.php:196
 msgid "On this page (PayPal popup)"
 msgstr "このページで (PayPal ポップアップ)"
 
-#: admin/settings/traits/options/payment-fields.php:190
-msgid ""
-"On-page checkout needs the PayPal Email, Client ID and Secret of the "
-"selected mode. Without the Client ID and Secret the checkout redirects to "
-"PayPal."
-msgstr ""
-"オンページチェックアウトには、選択したモードの PayPal メール、クライアント ID、およびシークレットが必要です。クライアント ID "
-"とシークレットがない場合、チェックアウトは PayPal にリダイレクトされます。"
+#: admin/settings/traits/options/payment-fields.php:201
+msgid "The buyer pays on PayPal, then comes back to your site."
+msgstr "購入者はPayPalで支払い、その後サイトに戻ります。"
 
-#: admin/settings/traits/options/payment-fields.php:197
+#: admin/settings/traits/options/payment-fields.php:202
+msgid "The buyer pays in a PayPal popup and stays on your site."
+msgstr "購入者はPayPalのポップアップで支払い、サイトにとどまります。"
+
+#: admin/settings/traits/options/payment-fields.php:210
 msgid "PayPal Email"
 msgstr "PayPalメール"
 
-#: admin/settings/traits/options/payment-fields.php:207
+#: admin/settings/traits/options/payment-fields.php:220
 msgid "Client ID"
 msgstr "クライアントID"
 
-#: admin/settings/traits/options/payment-fields.php:217
+#: admin/settings/traits/options/payment-fields.php:230
 msgid "Secret"
 msgstr "シークレット"
 
-#: admin/settings/traits/options/payment-fields.php:227
+#: admin/settings/traits/options/payment-fields.php:240
 msgid "PDT Token"
 msgstr "PDTトークン"
 
-#: admin/settings/traits/options/payment-fields.php:237
+#: admin/settings/traits/options/payment-fields.php:250
 msgid "Sandbox Email"
 msgstr "サンドボックスメール"
 
-#: admin/settings/traits/options/payment-fields.php:247
+#: admin/settings/traits/options/payment-fields.php:260
 msgid "Sandbox Client ID"
 msgstr "サンドボックスクライアントID"
 
-#: admin/settings/traits/options/payment-fields.php:257
+#: admin/settings/traits/options/payment-fields.php:270
 msgid "Sandbox Secret"
 msgstr "サンドボックスシークレット"
 
-#: admin/settings/traits/options/payment-fields.php:267
+#: admin/settings/traits/options/payment-fields.php:280
 msgid "Sandbox PDT Token"
 msgstr "サンドボックスPDTトークン"
 
-#: admin/settings/traits/options/shop-cart-fields.php:11
+#: admin/settings/traits/options/shop-cart-fields.php:9
 msgid "Enable shopping cart"
 msgstr "ショッピングカートを有効にする"
 
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:13
+msgid "Cart pages"
+msgstr "カートページ"
+
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop page"
 msgstr "ショップページ"
 
-#: admin/settings/traits/options/shop-cart-fields.php:18
+#: admin/settings/traits/options/shop-cart-fields.php:17
 msgid "Cart page"
 msgstr "カートページ"
 
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 msgid "Checkout page"
 msgstr "チェックアウトページ"
 
-#: admin/settings/traits/options/shop-cart-fields.php:24
+#: admin/settings/traits/options/shop-cart-fields.php:19
+msgid "My Account Page"
+msgstr "マイアカウントページ"
+
+#: admin/settings/traits/options/shop-cart-fields.php:19
+#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
+msgid "My Account"
+msgstr "マイアカウント"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Confirmation page"
+msgstr "確認ページ"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Used when Confirmation is set to Show a page in Shop & Cart."
+msgstr "「ショップ＆カート」で「確認」を「ページを表示」に設定した場合に使用されます。"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Order Confirmation"
+msgstr "注文確認"
+
+#: admin/settings/traits/options/shop-cart-fields.php:25
 #: includes/shopping-cart/functions-shopping-cart.php:156
 #: public/templates/shopping-cart/shop-card.php:53
 msgid "Add to cart"
 msgstr "カートに追加"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "After add to cart"
 msgstr "カートに追加した後"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Open the mini cart"
 msgstr "ミニカートを開く"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to the Cart page"
 msgstr "カートページに移動"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to checkout"
 msgstr "チェックアウトに進む"
 
-#: admin/settings/traits/options/shop-cart-fields.php:32
+#: admin/settings/traits/options/shop-cart-fields.php:33
 msgid "Show phone field"
 msgstr "電話番号欄を表示"
 
-#: admin/settings/traits/options/shop-cart-fields.php:33
+#: admin/settings/traits/options/shop-cart-fields.php:34
 msgid "Show address fields"
 msgstr "住所欄を表示"
 
-#: admin/settings/traits/options/shop-cart-fields.php:34
+#: admin/settings/traits/options/shop-cart-fields.php:35
 msgid "Terms checkbox"
 msgstr "利用規約のチェックボックス"
 
-#: admin/settings/traits/options/shop-cart-fields.php:35
+#: admin/settings/traits/options/shop-cart-fields.php:36
 msgid "Terms URL"
 msgstr "利用規約のURL"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay button text"
 msgstr "支払いボタンのテキスト"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay {total}"
 msgstr "{total}を支払う"
 
-#: admin/settings/traits/options/shop-cart-fields.php:40
+#: admin/settings/traits/options/shop-cart-fields.php:41
 msgid "After payment"
 msgstr "支払い後"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a message"
 msgstr "メッセージを表示"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a page"
 msgstr "ページを表示"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Redirect to a URL"
 msgstr "URLにリダイレクト"
-
-#: admin/settings/traits/options/shop-cart-fields.php:43
-msgid "Confirmation page"
-msgstr "確認ページ"
 
 #: admin/settings/traits/options/shop-cart-fields.php:44
 msgid "Confirmation URL"
@@ -5699,7 +5725,7 @@ msgstr "確認メッセージ"
 
 #: admin/settings/traits/options/shop-cart-fields.php:45
 msgid "Thank you. Check your email for your receipt."
-msgstr "ありがとうございます。領収書はメールをご確認ください。"
+msgstr "ありがとうございます。領収書をメールでご確認ください。"
 
 #: admin/settings/traits/options/shop-cart-fields.php:49
 msgid "Storage"
@@ -5707,7 +5733,7 @@ msgstr "ストレージ"
 
 #: admin/settings/traits/options/shop-cart-fields.php:51
 msgid "Keep carts for (days)"
-msgstr "カートを保持する期間（日数）"
+msgstr "カートを保持する日数"
 
 #: admin/settings/traits/options/tax-fields.php:10
 msgid "Enable Tax"
@@ -6036,7 +6062,9 @@ msgid "Tags"
 msgstr "タグ"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:289
+#: admin/welcome/shell.php:55
 #. translators: %s: plugin title.
+#. translators: %s: plugin name.
 #, php-format
 msgid "Welcome to %s"
 msgstr "%sへようこそ"
@@ -6052,23 +6080,23 @@ msgstr "開始するには、設定ページに移動してStripeアカウント
 msgid "Get Started!"
 msgstr "始める！"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:65
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:71
 msgid "Tax Options"
 msgstr "税オプション"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:85
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:91
 msgid "Invoice Options"
 msgstr "請求書オプション"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:117
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:123
 msgid "Import Stripe subscriptions"
 msgstr "Stripeのサブスクリプションをインポート"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:124
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:130
 msgid "Import a Stripe payment"
 msgstr "Stripeの支払いをインポート"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:131
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:137
 msgid "Stripe fees"
 msgstr "Stripeの手数料"
 
@@ -6168,6 +6196,36 @@ msgstr "Squareアドオンの有効化に失敗しました。"
 msgid "Square Addon deactivation failed."
 msgstr "Squareアドオンの無効化に失敗しました。"
 
+#: admin/templates/extensions-list.php:14
+msgid ""
+"Run referral, influencer, and affiliate programs effortlessly. Recruit "
+"partners, customize commission plans, and automate payouts. The trusted "
+"plugin to expand reach, boost sales, grow your brand, and maximize ROI."
+msgstr ""
+"紹介、インフルエンサー、アフィリエイトのプログラムを簡単に運営できます。パートナーを募集し、コミッションプランをカスタマイズして、支払いを自動化しましょ"
+"う。信頼できるプラグインでリーチを拡大し、売上を伸ばし、ブランドを成長させ、ROIを最大化できます。"
+
+#: admin/templates/extensions-list.php:23
+msgid ""
+"Offer global and local payment methods and get onboarded in minutes, with "
+"support in your language."
+msgstr "世界各地および地域の決済方法に対応。お使いの言語でサポートを受けながら、数分で利用を開始できます。"
+
+#: admin/templates/extensions-list.php:32
+msgid ""
+"Accept payments in your PublishPress Cart store with Razorpay. Integration "
+"and online onboarding included."
+msgstr "Razorpayを使って、PublishPress Cartストアで決済を受け付けられます。連携とオンラインでの利用開始手続きが含まれています。"
+
+#: admin/templates/extensions-list.php:41
+msgid ""
+"Accepting payments is easy with Square. Clear rates, fast deposits (1-2 "
+"business days). Sell online and in person, and sync all payments, items and "
+"inventory."
+msgstr ""
+"Squareなら簡単に決済を受け付けられます。明確な料金設定と迅速な入金（1～2"
+"営業日）。オンラインと対面の両方で販売でき、すべての決済、商品、在庫を同期できます。"
+
 #: admin/templates/order-admin-save-post-ppcart-order.php:111
 #. translators: %1$s is replaced with "string"
 #, php-format
@@ -6247,7 +6305,9 @@ msgid "Encryption updated"
 msgstr "暗号化が更新されました"
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:73
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:203
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:189
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:223
 msgid "Continue"
 msgstr "続行"
 
@@ -6442,14 +6502,13 @@ msgstr "Mailchimp タグの同期エラー: %s"
 #: public/controllers/checkout/traits/templates/checkout-validation-check-purchase-limit.php:16
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:14
 #: public/controllers/order/traits/templates/order-cart-ppcart-update-cart-amount.php:13
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:34
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:109
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:32
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:111
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:35
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:43
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:48
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:64
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:11
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:36
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:59
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:73
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:22
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:19
 #: public/controllers/payment/traits/trait-ppcart-public-payment-intent.php:30
@@ -6786,6 +6845,158 @@ msgstr "商品が重複しました。新しい商品ID: %d。"
 #: public/templates/functions/payment-address.php:321
 msgid "Address Line 2"
 msgstr "住所ライン2"
+
+#: admin/welcome/class-ppcart-welcome-pages.php:10
+msgid "Customers browse your products."
+msgstr "お客様が商品を閲覧します。"
+
+#: admin/welcome/class-ppcart-welcome-pages.php:11
+msgid "Customers review what they selected."
+msgstr "お客様が選択した商品を確認します。"
+
+#: admin/welcome/class-ppcart-welcome-pages.php:12
+msgid "Customers enter their details and pay."
+msgstr "お客様が詳細を入力して支払います。"
+
+#: admin/welcome/class-ppcart-welcome-pages.php:13
+msgid "Customers find their orders and downloads."
+msgstr "お客様が注文やダウンロードを確認します。"
+
+#: admin/welcome/class-ppcart-welcome-pages.php:14
+msgid "Customers see this page after they pay."
+msgstr "お客様には支払い後にこのページが表示されます。"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:12
+#: admin/welcome/store.php:12
+msgid "Store name"
+msgstr "ストア名"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:17
+msgid "Save and continue"
+msgstr "保存して続行"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+msgid "Create pages"
+msgstr "ページを作成"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:28
+msgid "Finish"
+msgstr "完了"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:41
+msgid "Enter a store name to continue."
+msgstr "続行するにはストア名を入力してください。"
+
+#: admin/welcome/finish.php:7
+msgid "Set up payments"
+msgstr "決済を設定"
+
+#: admin/welcome/finish.php:7
+msgid "Choose how customers pay at checkout."
+msgstr "チェックアウト時に顧客が支払う方法を選択します。"
+
+#: admin/welcome/finish.php:8
+msgid "Getting started guide"
+msgstr "始め方ガイド"
+
+#: admin/welcome/finish.php:8
+msgid "Learn how to publish and share a checkout page."
+msgstr "チェックアウトページを公開し、共有する方法を学びます。"
+
+#: admin/welcome/finish.php:9
+msgid "Dashboard"
+msgstr "dashboard"
+
+#: admin/welcome/finish.php:9
+msgid "See your orders and sales."
+msgstr "注文と売上を確認できます。"
+
+#: admin/welcome/finish.php:12
+msgid "Your store is ready."
+msgstr "ストアの準備ができました。"
+
+#: admin/welcome/finish.php:13
+msgid ""
+"Add a product and set its price. Then share its checkout page with your "
+"customers."
+msgstr "商品を追加して価格を設定しましょう。その後、チェックアウトページをお客様に共有してください。"
+
+#: admin/welcome/finish.php:14
+msgid "Create your first product"
+msgstr "最初の製品を作成する"
+
+#: admin/welcome/finish.php:15
+msgid "Next steps"
+msgstr "次のステップ"
+
+#: admin/welcome/pages.php:6
+msgid "Create your store pages."
+msgstr "ストアのページを作成します。"
+
+#: admin/welcome/pages.php:7
+msgid ""
+"Customers need these pages. We keep the pages you have and create the "
+"missing ones."
+msgstr "お客様にはこれらのページが必要です。既存のページはそのまま残し、不足しているページを作成します。"
+
+#: admin/welcome/pages.php:15
+msgid "Ready"
+msgstr "準備完了"
+
+#: admin/welcome/pages.php:17
+msgid "Will be created"
+msgstr "作成予定"
+
+#: admin/welcome/pages.php:22
+msgid "View page"
+msgstr "ページを表示"
+
+#: admin/welcome/shell.php:25
+msgid "Get Support"
+msgstr "サポートを受ける"
+
+#: admin/welcome/shell.php:29
+msgid "Setup steps"
+msgstr "セットアップ手順"
+
+#: admin/welcome/shell.php:38
+msgid "(completed)"
+msgstr "(完了)"
+
+#: admin/welcome/shell.php:44
+msgid "Exit setup"
+msgstr "セットアップを終了"
+
+#: admin/welcome/shell.php:58
+#. translators: 1: current step number, 2: number of steps.
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "全%2$dステップ中%1$dステップ"
+
+#: admin/welcome/shell.php:69
+#: public/templates/my-account/order-detail.php:13
+#: public/templates/my-account/slm-plan-detail.php:9
+#: public/templates/my-account/subscription-detail.php:9
+msgid "Back"
+msgstr "戻る"
+
+#: admin/welcome/shell.php:72
+msgid "Skip this step"
+msgstr "このステップをスキップ"
+
+#: admin/welcome/store.php:10
+msgid "Let’s set up your store."
+msgstr "ストアを設定しましょう。"
+
+#: admin/welcome/store.php:11
+msgid ""
+"A few short steps and you are ready for your first customer. Start with "
+"your store name."
+msgstr "いくつかの簡単な手順で、最初のお客様を迎える準備が整います。まずはストア名を設定しましょう。"
+
+#: admin/welcome/store.php:14
+msgid "Shown on invoices and emails. You can change it later in Settings."
+msgstr "請求書やメールに表示されます。後で設定から変更できます。"
 
 #: includes/schedule-event.php:28
 #: includes/scheduled-reports/report-email-template.php:25
@@ -7133,7 +7344,7 @@ msgstr "%sから"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-checkout-input.php:46
 msgid "Check the highlighted fields, then try again."
-msgstr "強調表示された項目を確認して、もう一度お試しください。"
+msgstr "ハイライト表示された項目を確認して、もう一度お試しください。"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-priced.php:99
 #: public/templates/email/order-table.php:121
@@ -7152,35 +7363,35 @@ msgstr "カートは空です。"
 #: includes/shopping-cart/class-ppcart-shopping-cart-priced.php:112
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:92
 msgid "Your cart changed. Review it, then try again."
-msgstr "カートの内容が変更されました。内容を確認して、もう一度お試しください。"
+msgstr "カートの内容が変更されました。確認してから、もう一度お試しください。"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-priced.php:127
 #. translators: %s: product name.
 #, php-format
 msgid "%s does not have enough stock for your cart."
-msgstr "%sの在庫が不足しているため、カートに追加できません。"
+msgstr "%sの在庫がカート内の数量に足りません。"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-rest.php:110
 msgid "Your session expired. Please try again."
 msgstr "セッションの有効期限が切れました。もう一度お試しください。"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:50
 msgid "First name"
 msgstr "名"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
 msgid "Last name"
 msgstr "姓"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Address line 2"
-msgstr "住所2"
+msgstr "住所（2行目）"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Postal code"
 msgstr "郵便番号"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:65
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:64
 msgid "I agree to the terms and conditions"
 msgstr "利用規約に同意します"
 
@@ -7190,22 +7401,22 @@ msgstr "カートを保存できませんでした。もう一度お試しくだ
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:160
 msgid "Your cart changed at the same time. Please try again."
-msgstr "同時にカートが変更されました。もう一度お試しください。"
+msgstr "同時にカートの内容が変更されました。もう一度お試しください。"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:53
 #. translators: 1: order ID, 2: number of items in the order.
 #, php-format
 msgid "Order #%1$d (%2$d item)"
 msgid_plural "Order #%1$d (%2$d items)"
-msgstr[0] "注文 #%1$d（%2$d 点）"
+msgstr[0] "注文 #%1$d（%2$d点）"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:68
 #: public/controllers/checkout/traits/templates/checkout-upsell-ppcart-process-upsell.php:168
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:209
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:220
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:75
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:252
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:152
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:167
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:251
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:159
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:174
 msgid "This checkout could not be started. Please contact the site administrator."
 msgstr "このチェックアウトを開始できませんでした。サイト管理者にお問い合わせください。"
 
@@ -7242,13 +7453,13 @@ msgstr "このカートのメタキーは予約されています。"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:211
 msgid "An item was removed from your cart because it is no longer available."
-msgstr "この商品は利用できなくなったため、カートから削除されました。"
+msgstr "購入できなくなったため、商品がカートから削除されました。"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:214
 #. translators: %s: product name.
 #, php-format
 msgid "%s was removed from your cart because it is no longer available."
-msgstr "%sは利用できなくなったため、カートから削除されました。"
+msgstr "購入できなくなったため、%sがカートから削除されました。"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:224
 #. translators: 1: product name, 2: old price, 3: new price.
@@ -7263,15 +7474,15 @@ msgstr "✓ カートに入っています"
 
 #: includes/shopping-cart/functions-shopping-cart.php:158
 msgid "Added to your cart."
-msgstr "カートに追加しました。"
+msgstr "カートに追加されました。"
 
 #: includes/shopping-cart/functions-shopping-cart.php:159
 msgid "Removed from your cart."
-msgstr "カートから削除しました。"
+msgstr "カートから削除されました。"
 
 #: includes/shopping-cart/functions-shopping-cart.php:160
 msgid "Quantity updated."
-msgstr "数量を更新しました。"
+msgstr "数量が更新されました。"
 
 #: includes/shopping-cart/functions-shopping-cart.php:161
 msgid "Already in your cart."
@@ -7287,7 +7498,7 @@ msgstr "← 買い物を続ける"
 
 #: includes/stripe-sync/traits/templates/stripe-sync-subscriptions-resume-subscription.php:19
 msgid "Canceled Stripe subscriptions cannot be resumed locally."
-msgstr "キャンセル済みのStripeサブスクリプションは、ローカルで再開できません。"
+msgstr "キャンセルされたStripeサブスクリプションは、ローカルでは再開できません。"
 
 #: includes/stripe-sync/traits/templates/stripe-sync-subscriptions-sync-subscription-by-local.php:14
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:29
@@ -7313,7 +7524,7 @@ msgstr "バックグラウンド同期によってStripeからインポートさ
 #. translators: 1: manual refund total, 2: Stripe refund IDs
 #, php-format
 msgid "Manual refund of %1$s matched to Stripe refund %2$s."
-msgstr "%1$sの手動返金がStripeの返金%2$sと照合されました。"
+msgstr "%1$sの手動返金がStripeの返金%2$sと一致しました。"
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:68
 #. translators: 1: manual refund total, 2: Stripe refund IDs
@@ -7321,7 +7532,7 @@ msgstr "%1$sの手動返金がStripeの返金%2$sと照合されました。"
 msgid ""
 "Manual refund of %1$s replaced by Stripe refund %2$s, because Stripe fully "
 "refunded this payment."
-msgstr "Stripeでこの支払いが全額返金されたため、%1$sの手動返金はStripeの返金%2$sに置き換えられました。"
+msgstr "Stripeがこの支払いを全額返金したため、%1$sの手動返金はStripeの返金%2$sに置き換えられました。"
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:75
 #. translators: 1: Stripe refund IDs, 2: Stripe refund total, 3: manual refund total
@@ -7330,7 +7541,7 @@ msgid ""
 "Stripe refund %1$s (%2$s) was not recorded because the manual refund total "
 "(%3$s) is different. Check the refunds in Stripe and update this order."
 msgstr ""
-"手動返金の合計（%3$s）と異なるため、Stripeの返金%1$s（%2$"
+"手動返金の合計（%3$s）が異なるため、Stripeの返金%1$s（%2$"
 "s）は記録されませんでした。Stripeで返金を確認し、この注文を更新してください。"
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:121
@@ -7343,7 +7554,7 @@ msgstr "Stripeの返金%2$sにすでに記録されているため、%1$sの手�
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refunds.php:206
 msgid "Payment method set to Stripe by Stripe sync."
-msgstr "Stripe同期により、お支払い方法がStripeに設定されました。"
+msgstr "Stripe同期により、支払い方法がStripeに設定されました。"
 
 #: includes/stripe/class-ppcart-stripe-checkout-customer.php:472
 #: public/controllers/traits/templates/subscription-create-create-subscription.php:73
@@ -7356,11 +7567,11 @@ msgstr "この注文にはStripeの支払いがありません。"
 
 #: includes/stripe/class-ppcart-stripe-fees.php:166
 msgid "The Stripe payment has not succeeded."
-msgstr "Stripeの支払いは成功していません。"
+msgstr "Stripeの支払いは完了していません。"
 
 #: includes/stripe/class-ppcart-stripe-fees.php:170
 msgid "Stripe has no balance transaction for this payment yet."
-msgstr "この支払いの残高取引はまだStripeにありません。"
+msgstr "この支払いの残高取引は、Stripeにまだありません。"
 
 #: includes/stripe/templates/order-save.php:109
 #. translators: %s: order status.
@@ -7491,12 +7702,12 @@ msgstr "価格に含まれています"
 msgid "accepted"
 msgstr "受け入れられました"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:290
+#: models/order/traits/trait-ppcart-order-invoices.php:329
 #: public/templates/my-account/slm-plan-detail.php:129
 msgid "Download Invoice"
 msgstr "請求書をダウンロード"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:324
+#: models/order/traits/trait-ppcart-order-invoices.php:363
 msgid "Download Receipt"
 msgstr "領収書をダウンロード"
 
@@ -7504,7 +7715,7 @@ msgstr "領収書をダウンロード"
 #. translators: 1: name of the first product in the order, 2: number of other products.
 #, php-format
 msgid "%1$s + %2$d more"
-msgstr "%1$s + ほか %2$d 件"
+msgstr "%1$s + %2$d件"
 
 #: models/order/traits/trait-ppcart-order-shopping-cart.php:53
 msgid ""
@@ -7588,7 +7799,7 @@ msgstr "クレジットカード"
 
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:243
 msgid "Choose a payment method."
-msgstr "お支払い方法を選択してください。"
+msgstr "支払い方法を選択してください。"
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:45
 msgid "Your session expired. Reload the page and try again."
@@ -7621,9 +7832,18 @@ msgstr "支払う金額"
 msgid "Due Today"
 msgstr "本日支払い期限"
 
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:129
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:72
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:48
+msgid "This product is unavailable for checkout."
+msgstr "この商品は購入手続きに利用できません。"
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:132
 msgid "No items added"
 msgstr "アイテムが追加されていません"
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:141
+msgid "This Stripe payment could not be matched to the checkout."
+msgstr "このStripeの支払いは購入手続きと照合できませんでした。"
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:25
 msgid "Authentication required."
@@ -7657,25 +7877,36 @@ msgstr "新しいカードは保存されましたが、他のいくつかのサ
 msgid "The new card was saved, but the payment failed: "
 msgstr "新しいカードは保存されましたが、支払いに失敗しました："
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:201
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:187
+msgid "Waiting for your payment"
+msgstr "お支払いをお待ちしています"
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:188
+msgid ""
+"We received your order. It is waiting for your payment. Follow the payment "
+"instructions you received, and we will email you when the payment is "
+"confirmed."
+msgstr "ご注文を受け付けました。お支払いをお待ちしています。お受け取りになった支払い手順に従ってください。お支払いが確認され次第、メールでお知らせします。"
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
 msgid "Processing payment…"
 msgstr "支払い処理中…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:202
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:222
 msgid "Your payment is being confirmed. This page will refresh automatically…"
 msgstr "お支払いを確認中です。このページは自動的に更新されます…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:218
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:238
 msgid "Payment processing"
 msgstr "支払い処理中"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:219
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:239
 msgid ""
 "We are still confirming your payment. You can leave this page open and "
 "refresh shortly, or check your email for a confirmation."
 msgstr "お支払いを確認中です。このページを開いたままにして短時間で更新するか、確認メールをチェックしてください。"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:241
 msgid "View order status"
 msgstr "注文状況を表示"
 
@@ -7683,12 +7914,17 @@ msgstr "注文状況を表示"
 msgid "Invalid request."
 msgstr "無効なリクエストです。"
 
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:49
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:15
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:55
 msgid "Payment preparation is unavailable for this checkout."
 msgstr "このチェックアウトに対する支払い準備は利用できません。"
 
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:67
+msgid "This payment plan is unavailable for checkout."
+msgstr "この支払いプランは購入手続きに利用できません。"
+
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:77
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:119
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:118
 msgid "There was an error, please try again."
 msgstr "エラーが発生しました。もう一度お試しください。"
 
@@ -7710,7 +7946,7 @@ msgstr "カスタムアドオン"
 msgid "Hosted Checkout is not enabled."
 msgstr "ホスティングチェックアウトは有効になっていません。"
 
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:186
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:185
 msgid ""
 "This subscription is not ready for checkout, please contact the site "
 "administrator."
@@ -7726,9 +7962,10 @@ msgstr "この注文にアクセスする権限がありません。"
 msgid "You do not have permission to access this subscription."
 msgstr "このサブスクリプションにアクセスする権限がありません。"
 
-#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
-msgid "My Account"
-msgstr "マイアカウント"
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:106
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:136
+msgid "This plan is not ready for checkout yet. Please contact the store."
+msgstr "このプランはまだ購入手続きに利用できません。ストアにお問い合わせください。"
 
 #: public/partials/csv-export.php:20
 #: public/partials/csv-export.php:139
@@ -7849,7 +8086,7 @@ msgstr "パスワードをリセット"
 #. translators: 1: "Log in" button, 2: "reset your password" link.
 #, php-format
 msgid "You already have an account with this email. %1$s to continue, or %2$s."
-msgstr "このメールアドレスのアカウントはすでに存在します。続行するには%1$sするか、%2$sしてください。"
+msgstr "このメールアドレスのアカウントはすでに登録されています。続行するには%1$sするか、%2$sしてください。"
 
 #: public/templates/checkout/existing-account-notice.php:41
 #: public/templates/my-account/forms/login-form.php:111
@@ -8068,12 +8305,6 @@ msgstr "ログイン情報を記憶する"
 msgid "Log In"
 msgstr "ログイン"
 
-#: public/templates/my-account/order-detail.php:13
-#: public/templates/my-account/slm-plan-detail.php:9
-#: public/templates/my-account/subscription-detail.php:9
-msgid "Back"
-msgstr "戻る"
-
 #: public/templates/my-account/order-detail.php:46
 #: public/templates/my-account/slm-plan-detail.php:158
 msgid "No orders found."
@@ -8212,7 +8443,7 @@ msgstr "ノート / 条件"
 #. translators: %s: price of one item.
 #, php-format
 msgid "%s each"
-msgstr "1個あたり%s"
+msgstr "%s（1点あたり）"
 
 #: public/templates/shopping-cart/cart-item.php:30
 #, php-format
@@ -8235,7 +8466,7 @@ msgstr "%sの数量を増やす"
 #. translators: %d: quantity of one cart item.
 #, php-format
 msgid "Quantity: %d"
-msgstr "数量: %d"
+msgstr "数量：%d"
 
 #: public/templates/shopping-cart/cart-item.php:48
 #, php-format
@@ -8312,7 +8543,7 @@ msgstr "購読する"
 
 #: public/templates/shopping-cart/shop-card.php:56
 msgid "View"
-msgstr "見る"
+msgstr "表示"
 
 #: public/templates/shopping-cart/shop-pagination.php:15
 msgid "Load more products"

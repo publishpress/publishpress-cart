@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.1\n"
+"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-10-14T16:18:02+00:00\n"
-"PO-Revision-Date: 2026-11-30 09:49+0000\n"
+"PO-Revision-Date: 2026-12-07 09:38+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: publishpress-cart\n"
 "Plural-Forms: nplurals=3; plural=(n == 1) ? 0 : (n >= 2 && n <= 4) ? 1 : 2;\n"
@@ -36,9 +36,9 @@ msgstr ""
 "pomůže prodávat digitální produkty, programy a služby."
 
 #: publishpress-cart.php:21
-#: admin/class-ppcart-welcome.php:81
 #: admin/partials/settings-page/tabs/topbar.php:9
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:115
+#: admin/welcome/shell.php:20
 #. Author of the plugin
 msgid "PublishPress"
 msgstr "PublishPress"
@@ -60,7 +60,7 @@ msgstr[2] "Čeká na zrušení <span class=\"count\">(%s)</span>"
 
 #: admin/class-ppcart-admin-reports.php:89
 #: admin/class-ppcart-admin-reports.php:90
-#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/ppcart-admin-page-settings.php:155
 #: admin/reports/templates/admin-reports-page.php:43
 msgid "Reports"
 msgstr "Zprávy"
@@ -103,9 +103,9 @@ msgid ""
 "have them yet. New orders get their fees automatically. Nothing changes in "
 "Stripe."
 msgstr ""
-"Získejte poplatek za zpracování a čistou částku Stripe pro objednávky "
-"Stripe, u kterých tyto údaje zatím chybí. Nové objednávky získají své "
-"poplatky automaticky. Ve Stripe se nic nezmění."
+"Získejte poplatek za zpracování a čistou částku Stripe pro objednávky Stripe, "
+"u kterých tyto údaje zatím chybí. Nové objednávky získají své poplatky "
+"automaticky. Ve Stripe se nic nezmění."
 
 #: admin/class-ppcart-admin-stripe-fees.php:36
 msgid "Fetch fees"
@@ -135,13 +135,13 @@ msgstr "Nemáte oprávnění načítat poplatky Stripe."
 
 #: admin/class-ppcart-admin-stripe-import.php:33
 msgid ""
-"Add Stripe subscriptions that are missing from Cart. Each one becomes a "
-"Cart subscription, and its paid invoices become orders. Nothing changes in "
-"Stripe, and integrations don't run."
+"Add Stripe subscriptions that are missing from Cart. Each one becomes a Cart "
+"subscription, and its paid invoices become orders. Nothing changes in Stripe, "
+"and integrations don't run."
 msgstr ""
 "Přidejte předplatná Stripe, která v Cart chybí. Každé z nich se změní na "
-"předplatné Cart a jeho zaplacené faktury se změní na objednávky. Ve Stripe "
-"se nic nezmění a integrace se nespustí."
+"předplatné Cart a jeho zaplacené faktury se změní na objednávky. Ve Stripe se "
+"nic nezmění a integrace se nespustí."
 
 #: admin/class-ppcart-admin-stripe-import.php:37
 msgid "Stripe subscription IDs"
@@ -176,8 +176,8 @@ msgstr "Najděte ho u ceny Stripe"
 #: admin/class-ppcart-admin-stripe-import.php:57
 msgid "Choose a product when no Cart product sells the subscription's Stripe price."
 msgstr ""
-"Vyberte produkt, pokud žádný produkt v Cart neprodává předplatné za danou "
-"cenu Stripe."
+"Vyberte produkt, pokud žádný produkt v Cart neprodává předplatné za danou cenu "
+"Stripe."
 
 #: admin/class-ppcart-admin-stripe-import.php:61
 #: admin/class-ppcart-admin-stripe-import.php:72
@@ -199,8 +199,8 @@ msgstr "Import se nezdařil. Zkuste to znovu s menším počtem předplatných."
 
 #: admin/class-ppcart-admin-stripe-import.php:91
 msgid ""
-"Add a Stripe payment that has no invoice, such as a charge made in the "
-"Stripe Dashboard. Nothing changes in Stripe, and integrations don't run."
+"Add a Stripe payment that has no invoice, such as a charge made in the Stripe "
+"Dashboard. Nothing changes in Stripe, and integrations don't run."
 msgstr ""
 "Přidejte platbu Stripe, která nemá fakturu, například platbu vytvořenou v "
 "dashboardu Stripe. Ve Stripe se nic nezmění a integrace se nespustí."
@@ -336,9 +336,9 @@ msgstr "Datum"
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:207
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:48
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:216
-#: admin/partials/ppcart-admin-page-settings.php:152
+#: admin/partials/ppcart-admin-page-settings.php:153
 #: admin/partials/settings-page/sections/email-notifications.php:10
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:53
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
 #: public/partials/csv-export.php:22
 #: public/partials/csv-export.php:141
 #: public/templates/functions/plan-coupon-fields.php:584
@@ -439,8 +439,8 @@ msgstr "Kolekce"
 
 #: admin/class-ppcart-pro-menu-previews.php:11
 msgid ""
-"Collections combine multiple products in a single checkout. Add products to "
-"a collection and choose whether to use their existing prices or set custom "
+"Collections combine multiple products in a single checkout. Add products to a "
+"collection and choose whether to use their existing prices or set custom "
 "prices for the collection."
 msgstr ""
 "Kolekce kombinují více produktů do jedné pokladny. Přidejte produkty do "
@@ -453,13 +453,13 @@ msgstr "Vylepšení předplatného"
 
 #: admin/class-ppcart-pro-menu-previews.php:12
 msgid ""
-"Subscription upgrades let customers switch an existing subscription to "
-"another product or payment plan. Choose which products and payment plans "
-"are available for upgrades or downgrades."
+"Subscription upgrades let customers switch an existing subscription to another "
+"product or payment plan. Choose which products and payment plans are available "
+"for upgrades or downgrades."
 msgstr ""
 "Vylepšení předplatného umožňuje zákazníkům přepnout stávající předplatné na "
-"jiný produkt nebo platební plán. Vyberte, které produkty a platební plány "
-"jsou k dispozici pro vylepšení nebo snížení."
+"jiný produkt nebo platební plán. Vyberte, které produkty a platební plány jsou "
+"k dispozici pro vylepšení nebo snížení."
 
 #: admin/class-ppcart-pro-menu-previews.php:13
 msgid "Coupons"
@@ -467,11 +467,11 @@ msgstr "Kupóny"
 
 #: admin/class-ppcart-pro-menu-previews.php:13
 msgid ""
-"Offer customers discounts across products using coupon codes. Set the "
-"discount amount or percentage and choose when each coupon can be used."
+"Offer customers discounts across products using coupon codes. Set the discount "
+"amount or percentage and choose when each coupon can be used."
 msgstr ""
-"Nabídněte zákazníkům slevy na produkty pomocí kupónových kódů. Nastavte "
-"částku slevy nebo procento a vyberte, kdy může být každý kupón použit."
+"Nabídněte zákazníkům slevy na produkty pomocí kupónových kódů. Nastavte částku "
+"slevy nebo procento a vyberte, kdy může být každý kupón použit."
 
 #: admin/class-ppcart-pro-menu-previews.php:14
 #: admin/partials/settings-page/tabs/shortcodes.php:159
@@ -483,9 +483,8 @@ msgid ""
 "Let affiliates earn commissions for referring customers to your products. "
 "Choose whether affiliate sales are enabled and set the commission rules."
 msgstr ""
-"Umožněte partnerům vydělávat provize za doporučení zákazníků na vaše "
-"produkty. Vyberte, zda jsou prodeje partnerů povoleny a nastavte pravidla "
-"pro provize."
+"Umožněte partnerům vydělávat provize za doporučení zákazníků na vaše produkty. "
+"Vyberte, zda jsou prodeje partnerů povoleny a nastavte pravidla pro provize."
 
 #: admin/class-ppcart-pro-menu-previews.php:62
 msgid "Add new"
@@ -516,68 +515,21 @@ msgstr "Stav"
 msgid "Active"
 msgstr "Aktivní"
 
-#: admin/class-ppcart-welcome.php:45
-#: admin/class-ppcart-welcome.php:91
+#: admin/class-ppcart-welcome.php:47
 msgid "Welcome to Cart"
 msgstr "Vítejte v košíku"
 
-#: admin/class-ppcart-welcome.php:72
-#: admin/reports/templates/admin-reports-page.php:121
-#: includes/templates/post-types-create-custom-post-type.php:12
-msgid "Products"
-msgstr "Produkty"
+#: admin/class-ppcart-welcome.php:76
+msgid "Use the setup form to save this step."
+msgstr "K uložení tohoto kroku použijte formulář nastavení."
 
-#: admin/class-ppcart-welcome.php:72
-msgid "Add a digital product and set its price."
-msgstr "Přidejte digitální produkt a nastavte jeho cenu."
+#: admin/class-ppcart-welcome.php:79
+msgid "You cannot manage store setup."
+msgstr "Nastavení obchodu nemůžete spravovat."
 
-#: admin/class-ppcart-welcome.php:73
-msgid "Payments"
-msgstr "Platby"
-
-#: admin/class-ppcart-welcome.php:73
-msgid "Choose how customers pay at checkout."
-msgstr "Vyberte, jak zákazníci platí při pokladně."
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Getting started guide"
-msgstr "Průvodce pro začátečníky"
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Learn how to publish and share a checkout page."
-msgstr "Naučte se, jak publikovat a sdílet stránku pokladny."
-
-#: admin/class-ppcart-welcome.php:83
-#: admin/partials/ppcart-admin-page-settings.php:24
-#: admin/partials/settings-page/tabs/shortcodes.php:37
-#: admin/settings/traits/options/shop-cart-fields.php:18
-#: public/templates/shopping-cart/mini-cart.php:17
-msgid "Cart"
-msgstr "Košík"
-
-#: admin/class-ppcart-welcome.php:86
-msgid "Get support"
-msgstr "Získat podporu"
-
-#: admin/class-ppcart-welcome.php:92
-msgid "Start selling from your WordPress site"
-msgstr "Začněte prodávat ze svého webu WordPress"
-
-#: admin/class-ppcart-welcome.php:93
-msgid ""
-"Create a product, set its price, and share its checkout page with your "
-"customers."
-msgstr ""
-"Vytvořte produkt, nastavte jeho cenu a sdílejte jeho stránku pokladny se "
-"svými zákazníky."
-
-#: admin/class-ppcart-welcome.php:95
-msgid "Create your first product"
-msgstr "Vytvořte svůj první produkt"
-
-#: admin/class-ppcart-welcome.php:110
-msgid "Set up your store"
-msgstr "Nastavte svůj obchod"
+#: admin/class-ppcart-welcome.php:85
+msgid "This setup step cannot be saved."
+msgstr "Tento krok nastavení nelze uložit."
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:49
 msgid "Studiocart custom tracking scripts are not available in PublishPress Cart."
@@ -591,9 +543,9 @@ msgid ""
 "Leftover tracking code on these products is kept in post meta for reference "
 "and is not executed."
 msgstr ""
-"Jsou nahrazeny strukturovanými událostmi Meta Pixel a Google Analytics. "
-"Zbylý sledovací kód na těchto produktech je uchováván v meta příspěvku pro "
-"referenci a není vykonáván."
+"Jsou nahrazeny strukturovanými událostmi Meta Pixel a Google Analytics. Zbylý "
+"sledovací kód na těchto produktech je uchováván v meta příspěvku pro referenci "
+"a není vykonáván."
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:51
 msgid "Affected products:"
@@ -736,7 +688,7 @@ msgid "%s subscription synced from Stripe."
 msgid_plural "%s subscriptions synced from Stripe."
 msgstr[0] "%s předplatné synchronizováno ze Stripe."
 msgstr[1] "%s předplatná synchronizována ze Stripe."
-msgstr[2] ""
+msgstr[2] "Počet předplatných synchronizovaných ze Stripe: %s."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:329
 #. translators: %s: number of subscriptions that failed to sync.
@@ -745,15 +697,15 @@ msgid "%s failed; see its subscription log for the reason."
 msgid_plural "%s failed; see their subscription logs for the reason."
 msgstr[0] "%s selhalo; podívejte se do jeho protokolu předplatného pro důvod."
 msgstr[1] "%s selhala; podívejte se do jejich protokolů předplatného pro důvod."
-msgstr[2] ""
+msgstr[2] "Počet selhání: %s. Důvod najdete v protokolech předplatných."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:339
 msgid ""
-"Each run syncs a limited number of subscriptions. Select the rest and run "
-"it again to continue."
+"Each run syncs a limited number of subscriptions. Select the rest and run it "
+"again to continue."
 msgstr ""
-"Každý běh synchronizuje omezený počet předplatných. Vyberte zbytek a "
-"spusťte to znovu, abyste pokračovali."
+"Každý běh synchronizuje omezený počet předplatných. Vyberte zbytek a spusťte "
+"to znovu, abyste pokračovali."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:354
 #. translators: %s: number of orders synced.
@@ -769,13 +721,9 @@ msgstr[2] "Ze Stripe synchronizováno %s objednávek."
 #, php-format
 msgid "%s failed; see its order log for the reason."
 msgid_plural "%s failed; see their order logs for the reason."
-msgstr[0] "%s objednávka se nepodařila synchronizovat; důvod najdete v jejím protokolu."
-msgstr[1] ""
-"%s objednávky se nepodařilo synchronizovat; důvod najdete v jejich "
-"protokolech."
-msgstr[2] ""
-"%s objednávek se nepodařilo synchronizovat; důvod najdete v jejich "
-"protokolech."
+msgstr[0] "Synchronizace %s objednávky se nezdařila; důvod najdete v jejím protokolu."
+msgstr[1] "Synchronizace %s objednávek se nezdařila; důvod najdete v jejich protokolech."
+msgstr[2] "Synchronizace %s objednávek se nezdařila; důvod najdete v jejich protokolech."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:379
 #. translators: %s: number of orders skipped.
@@ -783,22 +731,22 @@ msgstr[2] ""
 msgid "%s skipped because it has no Stripe payment to sync from."
 msgid_plural "%s skipped because they have no Stripe payment to sync from."
 msgstr[0] ""
-"%s objednávka přeskočena, protože z ní nelze synchronizovat žádnou platbu "
-"Stripe."
+"Přeskočena %s objednávka, protože neobsahuje platbu Stripe, kterou lze "
+"synchronizovat."
 msgstr[1] ""
-"%s objednávky přeskočeny, protože z nich nelze synchronizovat žádnou platbu "
-"Stripe."
+"Přeskočeny %s objednávky, protože neobsahují platbu Stripe, kterou lze "
+"synchronizovat."
 msgstr[2] ""
-"%s objednávek přeskočeno, protože z nich nelze synchronizovat žádnou platbu "
-"Stripe."
+"Přeskočeno %s objednávek, protože neobsahují platbu Stripe, kterou lze "
+"synchronizovat."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:389
 msgid ""
-"Each run syncs a limited number of orders. Select the rest and run it again "
-"to continue."
+"Each run syncs a limited number of orders. Select the rest and run it again to "
+"continue."
 msgstr ""
-"Každé spuštění synchronizuje omezený počet objednávek. Vyberte zbývající "
-"objednávky a spusťte synchronizaci znovu."
+"Při každém spuštění se synchronizuje omezený počet objednávek. Vyberte "
+"zbývající objednávky a spusťte synchronizaci znovu."
 
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:44
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:51
@@ -950,9 +898,7 @@ msgstr "Zavřít"
 
 #: admin/controllers/order/templates/product-form.php:398
 msgid "Refunds are processed using the payment method associated with this order."
-msgstr ""
-"Vrácení jsou zpracovávána pomocí platební metody spojené s touto "
-"objednávkou."
+msgstr "Vrácení jsou zpracovávána pomocí platební metody spojené s touto objednávkou."
 
 #: admin/controllers/order/templates/product-form.php:402
 msgid "Refund amount"
@@ -966,8 +912,8 @@ msgstr "Vrátit vrácené položky"
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:168
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:169
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:87
-#: admin/partials/settings-page/sections/payment-method.php:268
-#: admin/partials/settings-page/tabs/panels.php:457
+#: admin/partials/settings-page/sections/payment-method.php:276
+#: admin/partials/settings-page/tabs/panels.php:458
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:74
 #: public/templates/my-account/subscription-detail.php:56
 #: public/templates/my-account/tabs/user-profile.php:92
@@ -1088,7 +1034,7 @@ msgstr "Znovu odeslat e-mail"
 
 #: admin/controllers/order/templates/product-info-metabox.php:169
 msgid "Refresh payment and refund status from Stripe"
-msgstr "Aktualizovat stav platby a vrácení peněz ze Stripe"
+msgstr "Aktualizovat stav plateb a vrácení peněz ze Stripe"
 
 #: admin/controllers/order/templates/product-info-metabox.php:178
 msgid "Total paid"
@@ -1163,7 +1109,7 @@ msgstr "Fakturační adresa"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:225
 #: admin/reports/templates/customer-report/page.php:258
 #: admin/traits/trait-ppcart-admin-profile.php:28
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:56
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:55
 #: public/partials/csv-export.php:142
 #: public/templates/my-account/tabs/user-profile.php:32
 #: public/templates/my-account/tabs/user-profile.php:33
@@ -1191,7 +1137,7 @@ msgstr "DIČ"
 #: admin/controllers/order/templates/product-info-metabox.php:246
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:196
 #: admin/traits/trait-ppcart-admin-profile.php:22
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/templates/functions/payment-address.php:311
 #: public/templates/my-account/order-detail.php:35
 #: public/templates/my-account/tabs/user-profile.php:38
@@ -1212,7 +1158,7 @@ msgstr "Adresa 2"
 #: admin/partials/ppcart-admin-page-settings-tax.php:25
 #: admin/traits/templates/admin-assets-tax-rate-templates.php:39
 #: admin/traits/trait-ppcart-admin-profile.php:24
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:145
 #: public/templates/my-account/tabs/user-profile.php:48
 #: public/templates/my-account/tabs/user-profile.php:49
@@ -1222,7 +1168,7 @@ msgstr "Město"
 #: admin/controllers/order/templates/product-info-metabox.php:258
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:208
 #: admin/traits/trait-ppcart-admin-profile.php:25
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:146
 #: public/templates/my-account/tabs/user-profile.php:53
 #: public/templates/my-account/tabs/user-profile.php:54
@@ -1243,7 +1189,7 @@ msgstr "PSČ"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:129
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:297
 #: admin/traits/trait-ppcart-admin-profile.php:27
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:148
 #: public/templates/functions/payment-address.php:300
 #: public/templates/my-account/tabs/user-profile.php:63
@@ -1280,7 +1226,7 @@ msgid "Order status"
 msgstr "Stav objednávky"
 
 #: admin/controllers/order/templates/product-info-metabox.php:297
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 #: public/templates/shopping-cart/summary.php:58
 msgid "Checkout"
 msgstr "Pokladna"
@@ -1359,7 +1305,10 @@ msgstr "Poznámky k objednávce"
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:103
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-render.php:26
 #: admin/partials/ppcart-admin-page-settings.php:37
-#: admin/traits/trait-ppcart-admin-profile.php:32, fuzzy
+#: admin/traits/trait-ppcart-admin-profile.php:32
+#: admin/welcome/shell.php:14
+#: admin/welcome/shell.php:55, fuzzy
+#. translators: %s: plugin name.
 msgid "PublishPress Cart"
 msgstr "PublishPress Cart"
 
@@ -1371,7 +1320,7 @@ msgstr ""
 
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:126
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:164
-#: admin/settings/traits/options/core-settings.php:187
+#: admin/settings/traits/options/core-settings.php:175
 msgid "None"
 msgstr "Žádné"
 
@@ -1384,9 +1333,9 @@ msgstr "Žádné poznámky nenalezeny"
 #, php-format
 msgid "Partially Refunded <span class=\"count\">(%s)</span>"
 msgid_plural "Partially Refunded <span class=\"count\">(%s)</span>"
-msgstr[0] "Částečně refundovaná <span class=\"count\">(%s)</span>"
-msgstr[1] "Částečně refundované <span class=\"count\">(%s)</span>"
-msgstr[2] "Částečně refundovaných <span class=\"count\">(%s)</span>"
+msgstr[0] "Částečně vráceno <span class=\"count\">(%s)</span>"
+msgstr[1] "Částečně vráceno <span class=\"count\">(%s)</span>"
+msgstr[2] "Částečně vráceno <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:38
 #: public/templates/functions/plan-coupon-fields.php:525
@@ -1439,8 +1388,8 @@ msgstr "Končí dne %s"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:141
 msgid ""
-"Refresh status and next bill date from Stripe, and import any invoices "
-"missing from the order history"
+"Refresh status and next bill date from Stripe, and import any invoices missing "
+"from the order history"
 msgstr ""
 "Obnovte stav a datum další faktury ze Stripe a importujte jakékoli faktury "
 "chybějící v historii objednávek"
@@ -1473,9 +1422,7 @@ msgstr "Refundovat poslední zaplacenou fakturu"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:193
 msgid "Stripe records this refund as a credit note on the latest paid invoice."
-msgstr ""
-"Stripe zaznamenává tuto refundaci jako dobropis na poslední zaplacené "
-"faktuře."
+msgstr "Stripe zaznamenává tuto refundaci jako dobropis na poslední zaplacené faktuře."
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:198
 msgid "Don't cancel"
@@ -1584,12 +1531,12 @@ msgstr "Předplatné a faktury byly úspěšně synchronizovány."
 #: admin/controllers/templates/order-list-bulk-action-handler.php:66
 msgid "Order synced from Stripe by admin. The refund needs a check."
 msgstr ""
-"Objednávku synchronizoval ze Stripe admin. Vrácení peněz je třeba "
+"Objednávka synchronizována ze Stripe uživatelem admin. Vrácení peněz je třeba "
 "zkontrolovat."
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:67
 msgid "Order synced from Stripe by admin"
-msgstr "Objednávku synchronizoval ze Stripe admin"
+msgstr "Objednávka synchronizována ze Stripe uživatelem admin"
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:72
 #. translators: %s: error message.
@@ -1612,8 +1559,8 @@ msgid ""
 "Stripe-backed order status was not changed locally. Sync from Stripe or "
 "perform the action in Stripe."
 msgstr ""
-"Stav objednávky podložené Stripe nebyl místně změněn. Synchronizujte ze "
-"Stripe nebo proveďte akci ve Stripe."
+"Stav objednávky podložené Stripe nebyl místně změněn. Synchronizujte ze Stripe "
+"nebo proveďte akci ve Stripe."
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:131
 msgid "Subscription resumed from Stripe by admin"
@@ -1630,8 +1577,8 @@ msgid ""
 "Stripe-backed subscription was not marked completed locally. Stripe state "
 "remains authoritative."
 msgstr ""
-"Předplatné podložené Stripe nebylo místně označeno jako dokončené. Stav "
-"Stripe zůstává autoritativní."
+"Předplatné podložené Stripe nebylo místně označeno jako dokončené. Stav Stripe "
+"zůstává autoritativní."
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:158
 msgid "Subscription canceled by admin"
@@ -1655,7 +1602,7 @@ msgid "Pending <span class=\"count\">(%s)</span>"
 msgid_plural "Pending <span class=\"count\">(%s)</span>"
 msgstr[0] "Čekající <span class=\"count\">(%s)</span>"
 msgstr[1] "Čekající <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Čekající <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:20
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:158
@@ -1669,7 +1616,7 @@ msgid "Paid <span class=\"count\">(%s)</span>"
 msgid_plural "Paid <span class=\"count\">(%s)</span>"
 msgstr[0] "Zaplaceno <span class=\"count\">(%s)</span>"
 msgstr[1] "Zaplaceno <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Zaplaceno <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:38
 #. translators: %s: number of posts.
@@ -1678,7 +1625,7 @@ msgid "Refunded <span class=\"count\">(%s)</span>"
 msgid_plural "Refunded <span class=\"count\">(%s)</span>"
 msgstr[0] "Vráceno <span class=\"count\">(%s)</span>"
 msgstr[1] "Vráceno <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Vráceno <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:42
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:160
@@ -1692,7 +1639,7 @@ msgid "Failed <span class=\"count\">(%s)</span>"
 msgid_plural "Failed <span class=\"count\">(%s)</span>"
 msgstr[0] "Selhalo <span class=\"count\">(%s)</span>"
 msgstr[1] "Selhalo <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Selhalo <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:53
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:26
@@ -1706,7 +1653,7 @@ msgid "Past Due <span class=\"count\">(%s)</span>"
 msgid_plural "Past Due <span class=\"count\">(%s)</span>"
 msgstr[0] "Po splatnosti <span class=\"count\">(%s)</span>"
 msgstr[1] "Po splatnosti <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Po splatnosti <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:64
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:162
@@ -1720,7 +1667,7 @@ msgid "Uncollectible <span class=\"count\">(%s)</span>"
 msgid_plural "Uncollectible <span class=\"count\">(%s)</span>"
 msgstr[0] "Nevymahatelné <span class=\"count\">(%s)</span>"
 msgstr[1] "Nevymahatelné <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Nevymahatelné <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:82
 #. translators: %s: number of posts.
@@ -1729,7 +1676,7 @@ msgid "Active <span class=\"count\">(%s)</span>"
 msgid_plural "Active <span class=\"count\">(%s)</span>"
 msgstr[0] "Aktivní <span class=\"count\">(%s)</span>"
 msgstr[1] "Aktivní <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Aktivní <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:86
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:27
@@ -1743,7 +1690,7 @@ msgid "Unpaid <span class=\"count\">(%s)</span>"
 msgid_plural "Unpaid <span class=\"count\">(%s)</span>"
 msgstr[0] "Nezaplaceno <span class=\"count\">(%s)</span>"
 msgstr[1] "Nezaplaceno <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Nezaplaceno <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:97
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:28
@@ -1758,7 +1705,7 @@ msgid "Paused <span class=\"count\">(%s)</span>"
 msgid_plural "Paused <span class=\"count\">(%s)</span>"
 msgstr[0] "Pozastaveno <span class=\"count\">(%s)</span>"
 msgstr[1] "Pozastaveno <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Pozastaveno <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:115
 #. translators: %s: number of posts.
@@ -1767,7 +1714,7 @@ msgid "Canceled <span class=\"count\">(%s)</span>"
 msgid_plural "Canceled <span class=\"count\">(%s)</span>"
 msgstr[0] "Zrušeno <span class=\"count\">(%s)</span>"
 msgstr[1] "Zrušeno <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Zrušeno <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:119
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:159
@@ -1782,7 +1729,7 @@ msgid "Completed <span class=\"count\">(%s)</span>"
 msgid_plural "Completed <span class=\"count\">(%s)</span>"
 msgstr[0] "Dokončeno <span class=\"count\">(%s)</span>"
 msgstr[1] "Dokončeno <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Dokončeno <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:130
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:23
@@ -1796,7 +1743,7 @@ msgid "Incomplete <span class=\"count\">(%s)</span>"
 msgid_plural "Incomplete <span class=\"count\">(%s)</span>"
 msgstr[0] "Nedokončeno <span class=\"count\">(%s)</span>"
 msgstr[1] "Nedokončeno <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Nedokončeno <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:141
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:24
@@ -1810,7 +1757,7 @@ msgid "Trialing <span class=\"count\">(%s)</span>"
 msgid_plural "Trialing <span class=\"count\">(%s)</span>"
 msgstr[0] "Zkušební <span class=\"count\">(%s)</span>"
 msgstr[1] "Zkušební <span class=\"count\">(%s)</span>"
-msgstr[2] ""
+msgstr[2] "Zkušební <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-subscription-column.php:36
 #: public/templates/my-account/slm-plan-detail.php:74
@@ -1994,7 +1941,7 @@ msgid "Message"
 msgstr "Zpráva"
 
 #: admin/metaboxes/field-groups/message-fields.php:31
-#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:31
+#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:35
 #: public/templates/functions/checkout-core.php:389
 msgid "Thank you. We've received your order."
 msgstr "Děkujeme. Vaši objednávku jsme přijali."
@@ -2005,9 +1952,7 @@ msgstr "Zákazníci přejdou na tuto stránku poté, co zaplatí."
 
 #: admin/metaboxes/field-groups/message-fields.php:44
 msgid "Add [ppcart_receipt] to the page to show the order details."
-msgstr ""
-"Přidejte [ppcart_receipt] na stránku, aby se zobrazily podrobnosti "
-"objednávky."
+msgstr "Přidejte [ppcart_receipt] na stránku, aby se zobrazily podrobnosti objednávky."
 
 #: admin/metaboxes/field-groups/message-fields.php:46
 msgid "Page"
@@ -2068,8 +2013,8 @@ msgstr "Zatím žádná vlastná oznámení"
 #: admin/metaboxes/field-groups/message-fields.php:138
 msgid "Add one to email you, your team, or the customer when this product sells."
 msgstr ""
-"Přidejte jedno, abyste zaslali email vám, vašemu týmu nebo zákazníkovi, "
-"když se tento produkt prodá."
+"Přidejte jedno, abyste zaslali email vám, vašemu týmu nebo zákazníkovi, když "
+"se tento produkt prodá."
 
 #: admin/metaboxes/field-groups/message-fields.php:146
 msgid "Notification label"
@@ -2077,12 +2022,12 @@ msgstr "Štítek oznámení"
 
 #: admin/metaboxes/field-groups/message-fields.php:158
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:30
-#: admin/settings/traits/options/core-settings.php:278
-#: admin/settings/traits/options/core-settings.php:336
-#: admin/settings/traits/options/core-settings.php:394
-#: admin/settings/traits/options/payment-fields.php:21
-#: admin/settings/traits/options/payment-fields.php:33
-#: admin/settings/traits/options/payment-fields.php:145
+#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:324
+#: admin/settings/traits/options/core-settings.php:382
+#: admin/settings/traits/options/payment-fields.php:29
+#: admin/settings/traits/options/payment-fields.php:41
+#: admin/settings/traits/options/payment-fields.php:153
 msgid "Enable"
 msgstr "Povolit"
 
@@ -2131,13 +2076,13 @@ msgid "Bcc"
 msgstr "Skrytá kopie"
 
 #: admin/metaboxes/field-groups/message-fields.php:266
-#: admin/settings/traits/options/core-settings.php:288
-#: admin/settings/traits/options/core-settings.php:346
-#: admin/settings/traits/options/core-settings.php:414
-#: admin/settings/traits/options/core-settings.php:457
-#: admin/settings/traits/options/core-settings.php:500
-#: admin/settings/traits/options/core-settings.php:543
-#: admin/settings/traits/options/core-settings.php:586
+#: admin/settings/traits/options/core-settings.php:276
+#: admin/settings/traits/options/core-settings.php:334
+#: admin/settings/traits/options/core-settings.php:402
+#: admin/settings/traits/options/core-settings.php:445
+#: admin/settings/traits/options/core-settings.php:488
+#: admin/settings/traits/options/core-settings.php:531
+#: admin/settings/traits/options/core-settings.php:574
 msgid "Subject"
 msgstr "Předmět"
 
@@ -2248,18 +2193,18 @@ msgstr "Použít výchozí nastavení"
 #: admin/partials/ppcart-admin-field-repeater.php:156
 #: admin/partials/settings-page/render-helpers.php:7
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:137
 msgid "Disabled"
 msgstr "Zakázáno"
 
 #: admin/metaboxes/field-groups/sales-checkout-fields.php:55
 msgid ""
-"Default: a required Privacy checkbox shows when a Privacy Policy URL is set "
-"in Cart settings > Pages."
+"Default: a required Privacy checkbox shows when a Privacy Policy URL is set in "
+"Cart settings > Pages."
 msgstr ""
-"Výchozí: povinné zaškrtávací políčko pro ochranu soukromí se zobrazuje, "
-"když je v nastavení košíku > Stránky nastavena URL pro ochranu soukromí."
+"Výchozí: povinné zaškrtávací políčko pro ochranu soukromí se zobrazuje, když "
+"je v nastavení košíku > Stránky nastavena URL pro ochranu soukromí."
 
 #: admin/metaboxes/field-groups/sales-checkout-fields.php:57
 msgid "Show privacy checkbox"
@@ -2337,6 +2282,18 @@ msgstr "Zobrazit běžnou cenu přeškrtnutou během akce."
 msgid "Show original price"
 msgstr "Zobrazit původní cenu"
 
+#: admin/metaboxes/field-groups/sales-payment-fields.php:17
+msgid "Stripe checkout experience"
+msgstr "Průběh platby přes Stripe"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:20
+msgid "Use store default"
+msgstr "Použít výchozí nastavení obchodu"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:21
+msgid "Stripe-hosted page:"
+msgstr "Stránka hostovaná službou Stripe:"
+
 #: admin/metaboxes/field-groups/sales-plan-fields.php:10
 msgid "Hide the plan list at checkout."
 msgstr "Skrýt seznam plánů při platbě."
@@ -2399,7 +2356,7 @@ msgid "Sale billing"
 msgstr "Fakturace prodeje"
 
 #: admin/metaboxes/field-groups/sales-plan-fields.php:71
-#: admin/partials/ppcart-admin-page-settings.php:157
+#: admin/partials/ppcart-admin-page-settings.php:158
 #: admin/partials/settings-page/metadata.php:116
 msgid "Advanced"
 msgstr "Pokročilé"
@@ -2422,11 +2379,11 @@ msgstr "Zbývající částka"
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:13
 msgid ""
-"Used in links, shortcodes and plan rules. If you change it, existing links "
-"can break."
+"Used in links, shortcodes and plan rules. If you change it, existing links can "
+"break."
 msgstr ""
-"Používá se v odkazech, zkrácených kódech a pravidlech plánu. Pokud to "
-"změníte, stávající odkazy se mohou rozbít."
+"Používá se v odkazech, zkrácených kódech a pravidlech plánu. Pokud to změníte, "
+"stávající odkazy se mohou rozbít."
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:14
 msgid "Plan ID"
@@ -2453,8 +2410,8 @@ msgstr "Volitelné. Nastavte slug pro předvybrání tohoto plánu z odkazu na p
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:66
 msgid ""
 "For example, enter annual and add ?ppcart-pay-plan=annual to the checkout "
-"link. Use letters, numbers, dashes or underscores. The slug must be unique "
-"for this product."
+"link. Use letters, numbers, dashes or underscores. The slug must be unique for "
+"this product."
 msgstr ""
 "Například zadejte annual a přidejte ?ppcart-pay-plan=annual k odkazu na "
 "pokladnu. Používejte písmena, čísla, pomlčky nebo podtržítka. Slug musí být "
@@ -2489,12 +2446,8 @@ msgid "e.g. One payment of $50 (that's 50% off!)"
 msgstr "např. Jedna platba 50 $ (to je 50 % sleva!)"
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:131
-msgid ""
-"Used while the sale is on. Turn the sale on in the Sale card below the "
-"plans."
-msgstr ""
-"Používá se, když je prodej aktivní. Aktivujte prodej v kartě Prodej pod "
-"plány."
+msgid "Used while the sale is on. Turn the sale on in the Sale card below the plans."
+msgstr "Používá se, když je prodej aktivní. Aktivujte prodej v kartě Prodej pod plány."
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:133
 msgid "Sale price"
@@ -2699,8 +2652,8 @@ msgstr "Mapa polí"
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-01.php:151
 msgid ""
-"Put each field pair on a separate line and use a colon (\":\") to separate "
-"the field key from the field value. For example: field_key:ppcart_field_id"
+"Put each field pair on a separate line and use a colon (\":\") to separate the "
+"field key from the field value. For example: field_key:ppcart_field_id"
 msgstr ""
 "Umístěte každý pár polí na samostatný řádek a použijte dvojtečku (\":\") k "
 "oddělení klíče pole od hodnoty pole. Například: field_key:ppcart_field_id"
@@ -2749,8 +2702,8 @@ msgstr "Štítky ActiveCampaign"
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-02.php:73
 msgid ""
-"Put each field pair on a separate line and use a colon (\":\") to separate "
-"the ActiveCampaign personalization tag from the field value. For example: "
+"Put each field pair on a separate line and use a colon (\":\") to separate the "
+"ActiveCampaign personalization tag from the field value. For example: "
 "%TAG%:ppcart_field_id"
 msgstr ""
 "Umístěte každý pár polí na samostatný řádek a použijte dvojtečku (\":\") k "
@@ -2952,7 +2905,7 @@ msgstr "Zvýšit prodeje"
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:9
 #: admin/partials/ppcart-admin-page-settings.php:145
 #: admin/partials/settings-page/tabs/topbar.php:12
-#: admin/settings/traits/options/shop-cart-fields.php:9
+#: admin/settings/traits/options/shop-cart-fields.php:7
 msgid "General"
 msgstr "Obecné"
 
@@ -2965,23 +2918,27 @@ msgid "Availability"
 msgstr "Dostupnost"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:12
+msgid "Payments"
+msgstr "Platby"
+
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
 #: admin/partials/settings-page/tabs/shortcodes.php:9
-#: admin/settings/traits/options/shop-cart-fields.php:30
+#: admin/settings/traits/options/shop-cart-fields.php:31
 msgid "Checkout form"
 msgstr "Formulář pokladny"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Confirmation"
 msgstr "Potvrzení"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
 msgid "Emails"
 msgstr "E-maily"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
-#: admin/partials/ppcart-admin-page-settings.php:153
-#: admin/partials/settings-page/tabs/panels.php:71
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:16
+#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/settings-page/tabs/panels.php:72
 msgid "Integrations"
 msgstr "Integrace"
 
@@ -3018,9 +2975,9 @@ msgstr "Záhlaví stránky"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:24
 msgid ""
-"Customize the header on the default Cart product page. For the split "
-"layout, set a featured image on the product to change the background. Edit "
-"custom block templates in the Site Editor."
+"Customize the header on the default Cart product page. For the split layout, "
+"set a featured image on the product to change the background. Edit custom "
+"block templates in the Site Editor."
 msgstr ""
 "Přizpůsobte hlavičku na výchozí stránce produktu Košíku. Pro rozdělené "
 "rozložení nastavte vybraný obrázek na produkt pro změnu pozadí. Upravte "
@@ -3063,43 +3020,43 @@ msgstr "Když je pokladna uzavřena"
 msgid "Before it opens, after it ends, or when stock runs out."
 msgstr "Před jejím otevřením, po jejím skončení nebo když dojde zásoba."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:60
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:65
 msgid "Form fields"
 msgstr "Pole formuláře"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:64
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:69
 msgid "Button and checkboxes"
 msgstr "Tlačítko a zaškrtávací políčka"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:80
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:85
 msgid "Opt-in checkbox"
 msgstr "Zaškrtávací políčko pro souhlas"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:81
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:86
 msgid "Ask for consent before customers join a mailing list."
 msgstr "Požádejte o souhlas předtím, než se zákazníci připojí k mailing listu."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:87
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
 msgid "Default emails"
 msgstr "Výchozí e-maily"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:88
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
 msgid "Turn an email off to skip it for this product only."
 msgstr "Vypněte e-mail, aby se pro tento produkt přeskočil."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:97
 msgid "Custom notifications"
 msgstr "Vlastní upozornění"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:98
 msgid "Send more emails when someone buys this product."
 msgstr "Posílejte více e-mailů, když si někdo zakoupí tento produkt."
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:18
 msgid ""
-"Use integrations to add customers to mailing lists or run actions in "
-"connected services when an order or subscription event occurs. Connect your "
-"services in Cart settings, then choose a service and trigger below."
+"Use integrations to add customers to mailing lists or run actions in connected "
+"services when an order or subscription event occurs. Connect your services in "
+"Cart settings, then choose a service and trigger below."
 msgstr ""
 "Použijte integrace k přidání zákazníků na mailingové seznamy nebo provádění "
 "akcí v propojených službách, když dojde k události objednávky nebo "
@@ -3127,9 +3084,7 @@ msgid "No integrations yet"
 msgstr "Zatím žádné integrace"
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:35
-msgid ""
-"Add one to send customers to a mailing list or another service when they "
-"buy."
+msgid "Add one to send customers to a mailing list or another service when they buy."
 msgstr ""
 "Přidejte jednu, abyste zákazníky posílali na mailingový seznam nebo jinou "
 "službu, když zakoupí."
@@ -3163,7 +3118,7 @@ msgstr "Vybrat"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:107
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:156
-#: admin/settings/traits/options/core-settings.php:253
+#: admin/settings/traits/options/core-settings.php:241
 msgid "-- Select --"
 msgstr "-- Vybrat --"
 
@@ -3259,8 +3214,8 @@ msgid "Checkbox label"
 msgstr "Popiska zaškrtávacího políčka"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:143
-#: admin/settings/traits/options/core-settings.php:309
-#: admin/settings/traits/options/core-settings.php:367
+#: admin/settings/traits/options/core-settings.php:297
+#: admin/settings/traits/options/core-settings.php:355
 msgid "Headline"
 msgstr "Nadpis"
 
@@ -3410,10 +3365,10 @@ msgstr "Neuložené změny"
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:88
 #: admin/partials/settings-page/sections/email-notifications.php:121
 #: admin/partials/settings-page/sections/email-notifications.php:122
-#: admin/partials/settings-page/sections/payment-method.php:269
+#: admin/partials/settings-page/sections/payment-method.php:277
 #: admin/partials/settings-page/tabs/form-actions.php:7
 #: admin/partials/settings-page/tabs/form-actions.php:8
-#: admin/partials/settings-page/tabs/panels.php:458
+#: admin/partials/settings-page/tabs/panels.php:459
 #: admin/partials/settings-page/tabs/savebar.php:12
 msgid "Save changes"
 msgstr "Uložit změny"
@@ -3457,12 +3412,8 @@ msgid "Custom Tax Rates"
 msgstr "Vlastní sazby daně"
 
 #: admin/partials/ppcart-admin-page-settings-tax.php:10
-msgid ""
-"Define country, state, postcode, and city-specific rates used during "
-"checkout."
-msgstr ""
-"Definujte sazby specifické pro zemi, stát, PSČ a město používané při "
-"pokladně."
+msgid "Define country, state, postcode, and city-specific rates used during checkout."
+msgstr "Definujte sazby specifické pro zemi, stát, PSČ a město používané při pokladně."
 
 #: admin/partials/ppcart-admin-page-settings-tax.php:13
 msgid "Search tax rates"
@@ -3526,6 +3477,14 @@ msgstr "Exportovat CSV"
 msgid "Loading&hellip;"
 msgstr "Načítání&hellip;"
 
+#: admin/partials/ppcart-admin-page-settings.php:24
+#: admin/partials/settings-page/tabs/shortcodes.php:37
+#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/welcome/shell.php:14
+#: public/templates/shopping-cart/mini-cart.php:17
+msgid "Cart"
+msgstr "Košík"
+
 #: admin/partials/ppcart-admin-page-settings.php:42
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:176
 #. translators: %s: plugin title.
@@ -3554,7 +3513,7 @@ msgid "Stripe webhook log cleared."
 msgstr "Log webhooku Stripe byl vymazán."
 
 #: admin/partials/ppcart-admin-page-settings.php:146
-#: admin/settings/traits/options/shop-cart-fields.php:15
+#: admin/welcome/class-ppcart-welcome-steps.php:20
 msgid "Pages"
 msgstr "Stránky"
 
@@ -3567,30 +3526,34 @@ msgid "Payment Methods"
 msgstr "Platební metody"
 
 #: admin/partials/ppcart-admin-page-settings.php:149
-msgid "Shop & Cart"
-msgstr "Obchod & košík"
+msgid "Taxes"
+msgstr "Daně"
 
 #: admin/partials/ppcart-admin-page-settings.php:150
+msgid "Shop & Cart"
+msgstr "Obchod a košík"
+
+#: admin/partials/ppcart-admin-page-settings.php:151
 msgid "Invoices"
 msgstr "Faktury"
 
-#: admin/partials/ppcart-admin-page-settings.php:151
+#: admin/partials/ppcart-admin-page-settings.php:152
 msgid "Downloads"
 msgstr "Stahování"
 
-#: admin/partials/ppcart-admin-page-settings.php:155
+#: admin/partials/ppcart-admin-page-settings.php:156
 msgid "Debug"
 msgstr "Ladění"
 
-#: admin/partials/ppcart-admin-page-settings.php:156
+#: admin/partials/ppcart-admin-page-settings.php:157
 msgid "Maintenance"
 msgstr "Údržba"
 
-#: admin/partials/ppcart-admin-page-settings.php:158
+#: admin/partials/ppcart-admin-page-settings.php:159
 msgid "Shortcodes"
 msgstr "Shortcody"
 
-#: admin/partials/ppcart-admin-page-settings.php:173
+#: admin/partials/ppcart-admin-page-settings.php:174
 msgid "White Label"
 msgstr "Bílá značka"
 
@@ -3603,20 +3566,20 @@ msgid "Move down"
 msgstr "Přesunout dolů"
 
 #: admin/partials/settings-page/metadata.php:9
-msgid ""
-"Turn the shopping cart on, choose its pages and set up the cart checkout "
-"form."
-msgstr ""
-"Zapněte nákupní košík, vyberte jeho stránky a nastavte formulář pro "
-"dokončení objednávky."
+msgid "Turn the shopping cart on and configure checkout and post-payment behavior."
+msgstr "Zapněte nákupní košík a nastavte pokladnu a chování po zaplacení."
 
 #: admin/partials/settings-page/metadata.php:14
 msgid "Currency and pricing defaults for your store."
 msgstr "Výchozí měna a ceny pro váš obchod."
 
 #: admin/partials/settings-page/metadata.php:19
-msgid "Choose the customer account page and policy links."
-msgstr "Vyberte stránku účtu zákazníka a odkazy na podmínky."
+msgid ""
+"Create or select your store pages and set your policy links. Click Save "
+"changes to assign a selected page."
+msgstr ""
+"Vytvořte nebo vyberte stránky obchodu a nastavte odkazy na zásady. Kliknutím "
+"na „Uložit změny“ přiřadíte vybranou stránku."
 
 #: admin/partials/settings-page/metadata.php:24
 msgid "Set the company details and logo used across customer documents."
@@ -3624,15 +3587,11 @@ msgstr "Nastavte údaje o společnosti a logo používané na dokumentech zákaz
 
 #: admin/partials/settings-page/metadata.php:29
 msgid "Choose which gateways accept payments and configure their keys."
-msgstr ""
-"Vyberte, které platební brány přijímají platby, a nakonfigurujte jejich "
-"klíče."
+msgstr "Vyberte, které platební brány přijímají platby, a nakonfigurujte jejich klíče."
 
 #: admin/partials/settings-page/metadata.php:34
 msgid "Configure tax rules and tax rates that apply at checkout."
-msgstr ""
-"Nakonfigurujte daňová pravidla a daňové sazby, které se uplatňují při "
-"pokladně."
+msgstr "Nakonfigurujte daňová pravidla a daňové sazby, které se uplatňují při pokladně."
 
 #: admin/partials/settings-page/metadata.php:39
 msgid "Customize how invoices look and what details they include."
@@ -3648,9 +3607,7 @@ msgstr "Nastavte údaje o odesílateli, testovací zprávy a oznámení pro zák
 
 #: admin/partials/settings-page/metadata.php:54
 msgid "Connect your store with marketing, analytics and automation tools."
-msgstr ""
-"Propojte svůj obchod s marketingovými, analytickými a automatizačními "
-"nástroji."
+msgstr "Propojte svůj obchod s marketingovými, analytickými a automatizačními nástroji."
 
 #: admin/partials/settings-page/metadata.php:59
 msgid "Run a referral program with affiliate tracking, commissions, and payouts."
@@ -3662,15 +3619,11 @@ msgstr "Nastavit příjemce prodeje a plány e-mailů."
 
 #: admin/partials/settings-page/metadata.php:69
 msgid "Enable diagnostic logging and access debug log tools."
-msgstr ""
-"Povolit diagnostické protokolování a přístup k nástrojům pro ladění "
-"protokolů."
+msgstr "Povolit diagnostické protokolování a přístup k nástrojům pro ladění protokolů."
 
 #: admin/partials/settings-page/metadata.php:74
 msgid "Operational tools including security encryption and credential migration."
-msgstr ""
-"Provozní nástroje včetně šifrování zabezpečení a migrace přihlašovacích "
-"údajů."
+msgstr "Provozní nástroje včetně šifrování zabezpečení a migrace přihlašovacích údajů."
 
 #: admin/partials/settings-page/metadata.php:79
 msgid "Configure store options that do not belong in the main setup tabs."
@@ -3678,17 +3631,15 @@ msgstr "Nastavit možnosti obchodu, které nepatří do hlavních nastavení kar
 
 #: admin/partials/settings-page/metadata.php:84
 msgid ""
-"Copy a shortcode into a Shortcode block or a page builder. Replace example "
-"IDs with your own."
+"Copy a shortcode into a Shortcode block or a page builder. Replace example IDs "
+"with your own."
 msgstr ""
-"Zkopírujte shortcode do bloku Shortcode nebo do nástroje pro tvorbu "
-"stránek. Nahraďte ukázková ID vlastními."
+"Zkopírujte shortcode do bloku Shortcode nebo do nástroje pro tvorbu stránek. "
+"Nahraďte ukázková ID vlastními."
 
 #: admin/partials/settings-page/metadata.php:89
 msgid "Configure plugin branding, menu labels and white-label documentation links."
-msgstr ""
-"Nastavte branding pluginu, názvy menu a odkazy na dokumentaci pro bílou "
-"značku."
+msgstr "Nastavte branding pluginu, názvy menu a odkazy na dokumentaci pro bílou značku."
 
 #: admin/partials/settings-page/metadata.php:114
 msgid "Store"
@@ -3748,11 +3699,11 @@ msgstr "Události reklam na Facebooku"
 
 #: admin/partials/settings-page/metadata.php:168
 msgid ""
-"Send Cart events to an existing Meta Pixel or enter a Pixel ID to load it "
-"on checkout and paid confirmation pages."
+"Send Cart events to an existing Meta Pixel or enter a Pixel ID to load it on "
+"checkout and paid confirmation pages."
 msgstr ""
-"Odesílejte události Košíku do stávající instalace Meta Pixel nebo zadejte "
-"ID Pixelu pro načtení na stránkách pokladny a potvrzení platby."
+"Odesílejte události Košíku do stávající instalace Meta Pixel nebo zadejte ID "
+"Pixelu pro načtení na stránkách pokladny a potvrzení platby."
 
 #: admin/partials/settings-page/metadata.php:176, fuzzy
 msgid "Google Analytics"
@@ -3764,9 +3715,8 @@ msgid ""
 "installation. PublishPress Cart does not install or connect the analytics "
 "script."
 msgstr ""
-"Odeslat události košíku do existující instalace Google Analytics nebo "
-"Google Tag Manager. PublishPress Cart nenainstaluje ani nepřipojí skript "
-"analytiky."
+"Odeslat události košíku do existující instalace Google Analytics nebo Google "
+"Tag Manager. PublishPress Cart nenainstaluje ani nepřipojí skript analytiky."
 
 #: admin/partials/settings-page/metadata.php:185, fuzzy
 msgid "Google reCAPTCHA"
@@ -4077,7 +4027,7 @@ msgid "Membership"
 msgstr "Členství"
 
 #: admin/partials/settings-page/metadata.php:490
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:110
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:116
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:30
 msgid "Security"
 msgstr "Bezpečnost"
@@ -4088,7 +4038,7 @@ msgstr "Tvůrci"
 
 #: admin/partials/settings-page/metadata.php:496
 #: admin/reports/templates/admin-reports-page.php:371
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:34
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:40
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:56
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:176
 #: public/templates/functions/payment-address.php:74
@@ -4111,7 +4061,7 @@ msgid "Manage"
 msgstr "Spravovat"
 
 #: admin/partials/settings-page/metadata.php:503
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:35
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:41
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:57, fuzzy
 msgid "Stripe"
 msgstr "Stripe"
@@ -4126,7 +4076,7 @@ msgid "Accept credit cards and other payments securely via Stripe."
 msgstr "Bezpečně přijímat kreditní karty a další platby přes Stripe."
 
 #: admin/partials/settings-page/metadata.php:511
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:36
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:42
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:58
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:173
 #: public/paypal/traits/trait-ppcart-paypal-settings.php:48
@@ -4196,7 +4146,7 @@ msgstr "Konfigurujte toto automatizované e-mailové oznámení."
 
 #: admin/partials/settings-page/render-helpers.php:8
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:136
 msgid "Enabled"
 msgstr "Povoleno"
@@ -4261,17 +4211,17 @@ msgid "Close payment method settings"
 msgstr "Zavřít nastavení platební metody"
 
 #: admin/partials/settings-page/sections/payment-method.php:194
-#: admin/settings/traits/options/payment-fields.php:54, fuzzy
+#: admin/settings/traits/options/payment-fields.php:62, fuzzy
 msgid "Test"
 msgstr "Test"
 
 #: admin/partials/settings-page/sections/payment-method.php:201
 #: admin/partials/settings-page/sections/payment-method.php:230
-#: admin/settings/traits/options/payment-fields.php:55
+#: admin/settings/traits/options/payment-fields.php:63
 msgid "Live"
 msgstr "Živý"
 
-#: admin/partials/settings-page/sections/payment-method.php:274
+#: admin/partials/settings-page/sections/payment-method.php:282
 #. translators: %s is the payment method name.
 #, php-format
 msgid "Save %s"
@@ -4285,103 +4235,103 @@ msgstr "Nemůžete najít potřebnou integraci?"
 msgid "Request an integration."
 msgstr "Požádat o integraci."
 
-#: admin/partials/settings-page/tabs/panels.php:51
+#: admin/partials/settings-page/tabs/panels.php:52
 msgid "Payment methods"
 msgstr "Platební metody"
 
-#: admin/partials/settings-page/tabs/panels.php:60
 #: admin/partials/settings-page/tabs/panels.php:61
+#: admin/partials/settings-page/tabs/panels.php:62
 msgid "Search integrations"
 msgstr "Hledat integrace"
 
-#: admin/partials/settings-page/tabs/panels.php:63
+#: admin/partials/settings-page/tabs/panels.php:64
 msgid "Integration categories"
 msgstr "Kategorie integrací"
 
-#: admin/partials/settings-page/tabs/panels.php:172
+#: admin/partials/settings-page/tabs/panels.php:173
 msgid "Log file:"
 msgstr "Soubor protokolu:"
 
-#: admin/partials/settings-page/tabs/panels.php:176
-#: admin/partials/settings-page/tabs/panels.php:190
+#: admin/partials/settings-page/tabs/panels.php:177
+#: admin/partials/settings-page/tabs/panels.php:191
 msgid "Size:"
 msgstr "Velikost:"
 
-#: admin/partials/settings-page/tabs/panels.php:180
-#: admin/partials/settings-page/tabs/panels.php:194
+#: admin/partials/settings-page/tabs/panels.php:181
+#: admin/partials/settings-page/tabs/panels.php:195
 msgid "Last written:"
 msgstr "Naposledy zapsáno:"
 
-#: admin/partials/settings-page/tabs/panels.php:186
+#: admin/partials/settings-page/tabs/panels.php:187
 msgid "Stripe webhook file:"
 msgstr "Soubor Stripe webhook:"
 
-#: admin/partials/settings-page/tabs/panels.php:202
+#: admin/partials/settings-page/tabs/panels.php:203
 msgid "Debug log"
 msgstr "Protokol ladění"
 
-#: admin/partials/settings-page/tabs/panels.php:204
-#: admin/partials/settings-page/tabs/panels.php:225
+#: admin/partials/settings-page/tabs/panels.php:205
+#: admin/partials/settings-page/tabs/panels.php:226
 msgid "View log"
 msgstr "Zobrazit protokol"
 
-#: admin/partials/settings-page/tabs/panels.php:205
-#: admin/partials/settings-page/tabs/panels.php:226
+#: admin/partials/settings-page/tabs/panels.php:206
+#: admin/partials/settings-page/tabs/panels.php:227
 msgid "Download"
 msgstr "Stáhnout"
 
-#: admin/partials/settings-page/tabs/panels.php:206
-#: admin/partials/settings-page/tabs/panels.php:227
+#: admin/partials/settings-page/tabs/panels.php:207
+#: admin/partials/settings-page/tabs/panels.php:228
 msgid "Clear log"
 msgstr "Vymazat protokol"
 
-#: admin/partials/settings-page/tabs/panels.php:212
+#: admin/partials/settings-page/tabs/panels.php:213
 msgid "Showing the latest log entries."
 msgstr "Zobrazuji nejnovější záznamy protokolu."
 
-#: admin/partials/settings-page/tabs/panels.php:217
+#: admin/partials/settings-page/tabs/panels.php:218
 msgid "No debug log entries yet."
 msgstr "Zatím nejsou žádné záznamy protokolu ladění."
 
-#: admin/partials/settings-page/tabs/panels.php:223
+#: admin/partials/settings-page/tabs/panels.php:224
 msgid "Stripe webhook log"
 msgstr "Protokol Stripe webhook"
 
-#: admin/partials/settings-page/tabs/panels.php:234
+#: admin/partials/settings-page/tabs/panels.php:235
 msgid "No Stripe webhook log entries yet."
 msgstr "Zatím nejsou žádné záznamy protokolu Stripe webhook."
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Configured"
 msgstr "Nakonfigurováno"
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Not configured"
 msgstr "Není nakonfigurováno"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin active"
 msgstr "Plugin je aktivní"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin inactive"
 msgstr "Plugin je neaktivní"
 
-#: admin/partials/settings-page/tabs/panels.php:397
+#: admin/partials/settings-page/tabs/panels.php:398
 msgid "Configure"
 msgstr "Konfigurovat"
 
-#: admin/partials/settings-page/tabs/panels.php:422
+#: admin/partials/settings-page/tabs/panels.php:423
 msgid "Close integration settings"
 msgstr "Zavřít nastavení integrace"
 
-#: admin/partials/settings-page/tabs/panels.php:443
+#: admin/partials/settings-page/tabs/panels.php:444
 #. translators: %s is the integration name.
 #, php-format
 msgid "Learn more about %s"
 msgstr "Zjistit více o %s"
 
-#: admin/partials/settings-page/tabs/panels.php:451
+#: admin/partials/settings-page/tabs/panels.php:452
 msgid "Configuration"
 msgstr "Konfigurace"
 
@@ -4396,7 +4346,7 @@ msgstr "Zahodit"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:11
 msgid "Embed checkout for a product. Replace 123 with the product ID."
-msgstr "Vložte formulář pro dokončení objednávky produktu. Nahraďte 123 ID produktu."
+msgstr "Vložte pokladnu pro produkt. Nahraďte 123 ID produktu."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:16
 msgid "Product form"
@@ -4404,20 +4354,20 @@ msgstr "Formulář produktu"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:18
 msgid "Display a product checkout using its configured template."
-msgstr "Zobrazte objednávkový formulář produktu pomocí jeho nakonfigurované šablony."
+msgstr "Zobrazte pokladnu produktu pomocí jeho nakonfigurované šablony."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:23
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop"
 msgstr "Obchod"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:25
 msgid ""
-"Put this on the Shop page. It lists the products that have Show in Shop "
-"Page turned on."
+"Put this on the Shop page. It lists the products that have Show in Shop Page "
+"turned on."
 msgstr ""
-"Vložte tento shortcode na stránku Obchod. Zobrazí produkty, u kterých je "
-"zapnutá možnost Zobrazit na stránce Obchod."
+"Vložte na stránku obchodu. Zobrazí produkty, u kterých je zapnutá možnost "
+"„Zobrazit na stránce obchodu“."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:30
 msgid "Mini cart"
@@ -4428,32 +4378,30 @@ msgid ""
 "Put this in the site header. It shows a cart icon with the item count and "
 "opens the cart drawer."
 msgstr ""
-"Umístěte toto do hlavičky webu. Zobrazuje ikonu košíku s počtem položek a "
-"otevírá postranní panel košíku."
+"Vložte do záhlaví webu. Zobrazí ikonu košíku s počtem položek a otevře panel "
+"košíku."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:39
 msgid ""
 "Put this on the Cart page. It shows the items in the cart and the order "
 "summary."
-msgstr ""
-"Umístěte toto na stránku Košík. Zobrazuje položky v košíku a souhrn "
-"objednávky."
+msgstr "Vložte na stránku košíku. Zobrazí položky v košíku a souhrn objednávky."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:44
 msgid "Cart checkout"
-msgstr "Dokončení objednávky z košíku"
+msgstr "Pokladna košíku"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:46
 msgid ""
 "Put this on the Checkout page. It shows the checkout form that pays for the "
 "whole cart."
 msgstr ""
-"Umístěte toto na stránku Dokončení objednávky. Zobrazuje formulář pro "
-"dokončení objednávky, ve kterém se platí za celý obsah košíku."
+"Vložte na stránku Pokladna. Zobrazuje formulář pokladny, ve kterém se platí za "
+"celý košík."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:53
 msgid "Display the receipt for the current order on the confirmation page."
-msgstr "Zobrazte na stránce potvrzení účtenku za aktuální objednávku."
+msgstr "Zobrazit na stránce potvrzení účtenku za aktuální objednávku."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:58
 msgid "Account"
@@ -4461,7 +4409,7 @@ msgstr "Účet"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:60
 msgid "Display the standard customer account page."
-msgstr "Zobrazte standardní stránku zákaznického účtu."
+msgstr "Zobrazit standardní stránku zákaznického účtu."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:65
 msgid "Account page builder"
@@ -4469,7 +4417,7 @@ msgstr "Tvůrce stránky účtu"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:67
 msgid "Display the account layout with navigation and its sections."
-msgstr "Zobrazte rozvržení účtu s navigací a jeho sekcemi."
+msgstr "Zobrazit rozvržení účtu s navigací a jeho sekcemi."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:72
 msgid "Account navigation"
@@ -4477,7 +4425,7 @@ msgstr "Navigace účtu"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:74
 msgid "Display tab navigation and its account sections."
-msgstr "Zobrazte navigaci mezi kartami a sekce účtu."
+msgstr "Zobrazit navigaci v kartách a sekce účtu."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:79
 msgid "Account tab"
@@ -4488,7 +4436,7 @@ msgid ""
 "Display one account section. Use account-orders, account-subscriptions, "
 "account-payment-plans, account-profile, or account-downloads."
 msgstr ""
-"Zobrazte jednu sekci účtu. Použijte account-orders, account-subscriptions, "
+"Zobrazit jednu sekci účtu. Použijte account-orders, account-subscriptions, "
 "account-payment-plans, account-profile nebo account-downloads."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:86
@@ -4533,11 +4481,11 @@ msgstr "Zobrazit sekci přihlášení k účtu."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:121
 msgid "Account downloads"
-msgstr "Stažení účtu"
+msgstr "Stažené soubory účtu"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:123
 msgid "Display the account downloads section."
-msgstr "Zobrazit sekci stažení účtu."
+msgstr "Zobrazit sekci stažených souborů účtu."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:128
 msgid "Account link"
@@ -4565,7 +4513,7 @@ msgstr "Zobrazit podrobnosti předplatného na stránce účtu."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:149
 msgid "Order downloads"
-msgstr "Stažení objednávky"
+msgstr "Stažené soubory objednávky"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:151
 msgid "Display downloads for an order. Replace 123 with the order ID."
@@ -4630,6 +4578,11 @@ msgstr "Všechny produkty"
 msgid "Filters by the order or subscription's primary product"
 msgstr "Filtry podle primárního produktu objednávky nebo předplatného"
 
+#: admin/reports/templates/admin-reports-page.php:121
+#: includes/templates/post-types-create-custom-post-type.php:12
+msgid "Products"
+msgstr "Produkty"
+
 #: admin/reports/templates/admin-reports-page.php:124
 #: admin/reports/templates/customer-report/page.php:83
 msgid "Apply"
@@ -4646,8 +4599,8 @@ msgstr "Exportovat objednávky"
 
 #: admin/reports/templates/admin-reports-page.php:130
 msgid ""
-"The product filter matches the primary product on each order or "
-"subscription, not bump or upsell line items."
+"The product filter matches the primary product on each order or subscription, "
+"not bump or upsell line items."
 msgstr ""
 "Filtr produktu odpovídá primárnímu produktu na každé objednávce nebo "
 "předplatném, nikoli položkám bump nebo upsell."
@@ -4688,7 +4641,7 @@ msgstr "Poplatky Stripe"
 #. translators: %s: Stripe Connect platform fee total.
 #, php-format
 msgid "Plus %s platform fees"
-msgstr "Navíc %s na poplatcích platformy"
+msgstr "Plus poplatky platformě ve výši %s"
 
 #: admin/reports/templates/admin-reports-page.php:423
 msgid "Processing fees on Stripe payments"
@@ -4697,11 +4650,11 @@ msgstr "Poplatky za zpracování plateb přes Stripe"
 #: admin/reports/templates/admin-reports-page.php:426
 #: admin/reports/templates/customer-report/page.php:111
 msgid "Net After Fees"
-msgstr "Čistý příjem po odečtení poplatků"
+msgstr "Čistý výnos po odečtení poplatků"
 
 #: admin/reports/templates/admin-reports-page.php:428
 msgid "Net revenue minus all Stripe fees"
-msgstr "Čisté příjmy po odečtení všech poplatků Stripe"
+msgstr "Čistý výnos po odečtení všech poplatků Stripe"
 
 #: admin/reports/templates/admin-reports-page.php:432
 msgid "Customer Lifetime Value"
@@ -4762,14 +4715,14 @@ msgid_plural ""
 "%s Stripe orders in this period have no fee data yet, so the fee totals are "
 "incomplete."
 msgstr[0] ""
-"%s objednávka Stripe v tomto období zatím nemá k dispozici údaje o "
-"poplatcích, takže součty poplatků nejsou úplné."
+"V tomto období zatím nejsou k dispozici údaje o poplatcích u %s objednávky "
+"Stripe, takže součty poplatků nejsou úplné."
 msgstr[1] ""
-"%s objednávky Stripe v tomto období zatím nemají k dispozici údaje o "
-"poplatcích, takže součty poplatků nejsou úplné."
+"V tomto období zatím nejsou k dispozici údaje o poplatcích u %s objednávek "
+"Stripe, takže součty poplatků nejsou úplné."
 msgstr[2] ""
-"%s objednávek Stripe v tomto období zatím nemá k dispozici údaje o "
-"poplatcích, takže součty poplatků nejsou úplné."
+"V tomto období zatím nejsou k dispozici údaje o poplatcích u %s objednávek "
+"Stripe, takže součty poplatků nejsou úplné."
 
 #: admin/reports/templates/admin-reports-page.php:499
 msgid "Revenue Trend"
@@ -4845,8 +4798,8 @@ msgid ""
 "Completed paid orders will appear here once customers buy a product in the "
 "selected date range."
 msgstr ""
-"Dokončené placené objednávky se zde zobrazí, jakmile zákazníci zakoupí "
-"produkt ve vybraném časovém úseku."
+"Dokončené placené objednávky se zde zobrazí, jakmile zákazníci zakoupí produkt "
+"ve vybraném časovém úseku."
 
 #: admin/reports/templates/admin-reports-page.php:628
 msgid "Refunds by Product"
@@ -4861,8 +4814,8 @@ msgid ""
 "Refunded products will appear here when an order refund is recorded for the "
 "selected date range."
 msgstr ""
-"Vrácené produkty se zde zobrazí, když bude zaznamenáno vrácení objednávky "
-"pro vybraný časový úsek."
+"Vrácené produkty se zde zobrazí, když bude zaznamenáno vrácení objednávky pro "
+"vybraný časový úsek."
 
 #: admin/reports/templates/admin-reports-page.php:644
 msgid "Transactions by Payment Gateway"
@@ -4874,11 +4827,11 @@ msgstr "V tomto období nejsou žádné transakce brány"
 
 #: admin/reports/templates/admin-reports-page.php:649
 msgid ""
-"Paid transactions will be grouped by gateway here after checkout activity "
-"is recorded."
+"Paid transactions will be grouped by gateway here after checkout activity is "
+"recorded."
 msgstr ""
-"Placení transakce budou zde seskupeny podle brány po zaznamenání aktivit "
-"při pokladně."
+"Placení transakce budou zde seskupeny podle brány po zaznamenání aktivit při "
+"pokladně."
 
 #: admin/reports/templates/admin-reports-page.php:676
 msgid "Orders by Type"
@@ -4969,8 +4922,8 @@ msgstr "Žádné objednávky v tomto časovém rozmezí"
 #: admin/reports/templates/customer-report/page.php:192
 msgid "Try a broader date range or open the full orders list for this customer."
 msgstr ""
-"Zkuste širší časové rozmezí nebo otevřete úplný seznam objednávek pro "
-"tohoto zákazníka."
+"Zkuste širší časové rozmezí nebo otevřete úplný seznam objednávek pro tohoto "
+"zákazníka."
 
 #: admin/reports/templates/customer-report/page.php:203
 msgid ""
@@ -5009,12 +4962,10 @@ msgid "No subscriptions in this date range"
 msgstr "Žádná předplatná v tomto časovém rozmezí"
 
 #: admin/reports/templates/customer-report/page.php:239
-msgid ""
-"Try a broader date range or open the full subscriptions list for this "
-"customer."
+msgid "Try a broader date range or open the full subscriptions list for this customer."
 msgstr ""
-"Zkuste širší časové rozmezí nebo otevřete úplný seznam předplatných pro "
-"tohoto zákazníka."
+"Zkuste širší časové rozmezí nebo otevřete úplný seznam předplatných pro tohoto "
+"zákazníka."
 
 #: admin/reports/templates/customer-report/page.php:246
 msgid "Customer details"
@@ -5104,16 +5055,14 @@ msgstr "V tomto období žádné příjmy"
 
 #: admin/reports/traits/templates/reports-render-render-revenue-chart.php:18
 msgid ""
-"Paid orders will appear in this chart after checkout activity is recorded "
-"for the selected date range."
+"Paid orders will appear in this chart after checkout activity is recorded for "
+"the selected date range."
 msgstr ""
 "Placené objednávky se v tomto grafu zobrazí po zaznamenání aktivit při "
 "pokladně za vybrané časové období."
 
 #: admin/reports/traits/templates/reports-render-render-revenue-chart.php:58
-msgid ""
-"Revenue trend chart. The revenue data table after the chart lists each "
-"period."
+msgid "Revenue trend chart. The revenue data table after the chart lists each period."
 msgstr "Graf trendu příjmů. Tabulka s daty příjmů po grafu uvádí každé období."
 
 #: admin/reports/traits/templates/reports-render-render-revenue-chart.php:84
@@ -5154,20 +5103,20 @@ msgstr "Webhook PayPal registrován pro režim %1$s na %2$s."
 #. translators: 1: live or sandbox, 2: PayPal error, 3: webhook URL, 4: event names.
 #, php-format
 msgid ""
-"PayPal refused the webhook for %1$s mode: %2$s. Add it yourself in your "
-"PayPal app (Developer Dashboard, your app, Webhooks) with the URL %3$s and "
-"these events: %4$s. Until then, the hourly check completes payments."
+"PayPal refused the webhook for %1$s mode: %2$s. Add it yourself in your PayPal "
+"app (Developer Dashboard, your app, Webhooks) with the URL %3$s and these "
+"events: %4$s. Until then, the hourly check completes payments."
 msgstr ""
-"PayPal odmítl webhook pro režim %1$s: %2$s. Přidejte jej sami ve své "
-"aplikaci PayPal (Developer Dashboard, vaše aplikace, Webhooks) s URL %3$s a "
-"těmito událostmi: %4$s. Do té doby hodinová kontrola dokončuje platby."
+"PayPal odmítl webhook pro režim %1$s: %2$s. Přidejte jej sami ve své aplikaci "
+"PayPal (Developer Dashboard, vaše aplikace, Webhooks) s URL %3$s a těmito "
+"událostmi: %4$s. Do té doby hodinová kontrola dokončuje platby."
 
 #: admin/settings/class-ppcart-admin-paypal-webhook.php:169
 #. translators: %s: webhook URL.
 #, php-format
 msgid ""
-"The PayPal webhook is registered when you save with Client ID and Secret "
-"set. URL: %s"
+"The PayPal webhook is registered when you save with Client ID and Secret set. "
+"URL: %s"
 msgstr ""
 "Webhook PayPal je registrován, když uložíte s nastaveným ID klienta a "
 "tajemstvím. URL: %s"
@@ -5182,26 +5131,26 @@ msgstr "PayPal nebyl dostupný."
 msgid "HTTP %d"
 msgstr "HTTP %d"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:16
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:15
 msgid "Use the Create missing pages button to create pages."
 msgstr "Pomocí tlačítka Vytvořit chybějící stránky vytvořte stránky."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:19
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:18
 msgid "You cannot create shop pages."
 msgstr "Stránky obchodu nelze vytvořit."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:23
-msgid "Shop, Cart and Checkout pages are ready."
-msgstr "Stránky Obchod, Košík a Pokladna jsou připravené."
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:22
+msgid "Shop, Cart, Checkout, My Account, and Confirmation pages are ready."
+msgstr "Stránky Obchod, Košík, Pokladna, Můj účet a Potvrzení jsou připravené."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:44
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:43
 #. translators: %s: page title.
 #, php-format
-msgid "The page \"%s\" was empty, so its Shop & Cart block was added."
-msgstr "Stránka \"%s\" byla prázdná, proto byl přidán její blok Obchod a košík."
+msgid "The page \"%s\" was empty, so its Cart content was added."
+msgstr "Stránka \"%s\" byla prázdná, proto byl přidán její obsah Košíku."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:53
-#: admin/settings/traits/options/shop-cart-fields.php:20
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:52
+#: admin/settings/traits/options/shop-cart-fields.php:21
 msgid "Create missing pages"
 msgstr "Vytvořit chybějící stránky"
 
@@ -5209,11 +5158,11 @@ msgstr "Vytvořit chybějící stránky"
 #. translators: %s: the Stripe permission name, wrapped in strong tags.
 #, php-format
 msgid ""
-"Stripe needs a temporary restricted key with %s. We use it once, install "
-"the endpoint, and never store it."
+"Stripe needs a temporary restricted key with %s. We use it once, install the "
+"endpoint, and never store it."
 msgstr ""
-"Stripe potřebuje dočasný omezený klíč s %s. Použijeme ho jednou, "
-"nainstalujeme koncový bod a nikdy ho neuchováváme."
+"Stripe potřebuje dočasný omezený klíč s %s. Použijeme ho jednou, nainstalujeme "
+"koncový bod a nikdy ho neuchováváme."
 
 #: admin/settings/templates/stripe-webhook-settings-get-manual-setup-html.php:29
 msgid "Webhook endpoints: Write"
@@ -5267,20 +5216,18 @@ msgstr "Nejprve přidejte tajný klíč Stripe pro tento režim."
 #, php-format
 msgid "Stripe cannot reach a local address. Forward events with Stripe CLI to %s"
 msgstr ""
-"Stripe nemůže dosáhnout místní adresy. Přesměrujte události pomocí Stripe "
-"CLI na %s"
+"Stripe nemůže dosáhnout místní adresy. Přesměrujte události pomocí Stripe CLI "
+"na %s"
 
 #: admin/settings/templates/stripe-webhook-settings-get-webhook-state.php:90
 msgid "Some events are missing, so parts of your store will not update."
 msgstr "Některé události chybí, takže části vašeho obchodu se neaktualizují."
 
 #: admin/settings/templates/stripe-webhook-settings-get-webhook-state.php:103
-msgid ""
-"This account does not let us re-check the endpoint, so no live status is "
-"shown."
+msgid "This account does not let us re-check the endpoint, so no live status is shown."
 msgstr ""
-"Tento účet nám neumožňuje znovu zkontrolovat koncový bod, takže není "
-"zobrazen žádný živý stav."
+"Tento účet nám neumožňuje znovu zkontrolovat koncový bod, takže není zobrazen "
+"žádný živý stav."
 
 #: admin/settings/templates/stripe-webhook-settings-get-webhook-state.php:115
 #. translators: %s: error message from Stripe.
@@ -5302,46 +5249,46 @@ msgstr ""
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:44
 msgid ""
-"Webhook is active and the signing secret is saved. The key you pasted was "
-"not stored, so you can delete it in Stripe now."
+"Webhook is active and the signing secret is saved. The key you pasted was not "
+"stored, so you can delete it in Stripe now."
 msgstr ""
-"Webhook je aktivní a tajný podpis je uložen. Klíč, který jste vložili, "
-"nebyl uložen, takže ho nyní můžete odstranit ve Stripe."
+"Webhook je aktivní a tajný podpis je uložen. Klíč, který jste vložili, nebyl "
+"uložen, takže ho nyní můžete odstranit ve Stripe."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:49
 msgid ""
 "Webhook events were updated. The key you pasted was not stored, so you can "
 "delete it in Stripe now."
 msgstr ""
-"Webhook události byly aktualizovány. Klíč, který jste vložili, nebyl "
-"uložen, takže ho nyní můžete odstranit ve Stripe."
+"Webhook události byly aktualizovány. Klíč, který jste vložili, nebyl uložen, "
+"takže ho nyní můžete odstranit ve Stripe."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:56
 #: admin/settings/templates/stripe-webhook-settings-maybe-handle-stripe-webhook-setup.php:47
 msgid ""
 "That webhook endpoint already existed, so Stripe did not return a signing "
-"secret. Open the endpoint in your Stripe Dashboard, copy the signing "
-"secret, and paste it below."
+"secret. Open the endpoint in your Stripe Dashboard, copy the signing secret, "
+"and paste it below."
 msgstr ""
-"Tento webhook koncový bod již existoval, takže Stripe nevrátil tajný "
-"podpis. Otevřete koncový bod ve vašem Stripe Dashboard, zkopírujte tajný "
-"podpis a vložte ho níže."
+"Tento webhook koncový bod již existoval, takže Stripe nevrátil tajný podpis. "
+"Otevřete koncový bod ve vašem Stripe Dashboard, zkopírujte tajný podpis a "
+"vložte ho níže."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:69
 msgid ""
 "A Stripe signing secret starts with whsec_. Copy it again from the webhook "
 "endpoint in your Stripe Dashboard."
 msgstr ""
-"Tajný podpis Stripe začíná na whsec_. Zkopírujte ho znovu z webhook "
-"koncového bodu ve vašem Stripe Dashboard."
+"Tajný podpis Stripe začíná na whsec_. Zkopírujte ho znovu z webhook koncového "
+"bodu ve vašem Stripe Dashboard."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:77
 msgid ""
-"Signing secret saved. Send a test event from Stripe to confirm that your "
-"site accepts it."
+"Signing secret saved. Send a test event from Stripe to confirm that your site "
+"accepts it."
 msgstr ""
-"Tajný podpis uložen. Odeslat testovací událost z Stripe pro potvrzení, že "
-"vaše stránka ji přijímá."
+"Tajný podpis uložen. Odeslat testovací událost z Stripe pro potvrzení, že vaše "
+"stránka ji přijímá."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:83
 msgid "Paste a Stripe key or a signing secret before you save."
@@ -5350,12 +5297,12 @@ msgstr "Vložte Stripe klíč nebo tajný podpis, než ho uložíte."
 #: admin/settings/templates/stripe-webhook-settings-maybe-handle-stripe-webhook-setup.php:30
 msgid ""
 "This connected account cannot update webhooks automatically. Paste a "
-"restricted key with Webhook endpoints: Write, or create the endpoint in "
-"Stripe yourself."
+"restricted key with Webhook endpoints: Write, or create the endpoint in Stripe "
+"yourself."
 msgstr ""
-"Tento připojený účet nemůže automaticky aktualizovat webhooks. Vložte "
-"omezený klíč s Webhook koncové body: Zapisovat, nebo vytvořte koncový bod "
-"ve Stripe sami."
+"Tento připojený účet nemůže automaticky aktualizovat webhooks. Vložte omezený "
+"klíč s Webhook koncové body: Zapisovat, nebo vytvořte koncový bod ve Stripe "
+"sami."
 
 #: admin/settings/templates/stripe-webhook-settings-maybe-handle-stripe-webhook-setup.php:41
 msgid "Stripe webhook is configured for the selected mode."
@@ -5367,9 +5314,9 @@ msgstr "Nelze nakonfigurovat webhooks bez tajného klíče Stripe pro aktivní r
 
 #: admin/settings/templates/stripe-webhook-settings-sync-stripe-webhook-for-mode.php:14
 msgid ""
-"Stripe cannot reach local-only webhook URLs (like .test/.local). Use a "
-"public tunnel URL for webhook testing, or use Stripe CLI forwarding while "
-"testing locally."
+"Stripe cannot reach local-only webhook URLs (like .test/.local). Use a public "
+"tunnel URL for webhook testing, or use Stripe CLI forwarding while testing "
+"locally."
 msgstr ""
 "Stripe nemůže dosáhnout pouze místních URL webhooků (jako .test/.local). "
 "Použijte veřejnou URL tunelu pro testování webhooků, nebo použijte "
@@ -5380,64 +5327,60 @@ msgid ""
 "This connected account token cannot manage webhooks automatically. Please "
 "create the webhook manually in Stripe dashboard for the active mode."
 msgstr ""
-"Tento token připojeného účtu nemůže automaticky spravovat webhooks. "
-"Vytvořte webhook ručně v dashboardu Stripe pro aktivní režim."
+"Tento token připojeného účtu nemůže automaticky spravovat webhooks. Vytvořte "
+"webhook ručně v dashboardu Stripe pro aktivní režim."
 
-#: admin/settings/traits/options/core-settings.php:11
+#: admin/settings/traits/options/core-settings.php:9
 msgid "Currency"
 msgstr "Měna"
 
-#: admin/settings/traits/options/core-settings.php:21
+#: admin/settings/traits/options/core-settings.php:19
 msgid "Default Country"
 msgstr "Výchozí země"
 
-#: admin/settings/traits/options/core-settings.php:31
+#: admin/settings/traits/options/core-settings.php:29
 msgid "Currency Position"
 msgstr "Pozice měny"
 
-#: admin/settings/traits/options/core-settings.php:41
+#: admin/settings/traits/options/core-settings.php:39
 msgid "Thousand Separator"
 msgstr "Oddělovač tisíců"
 
-#: admin/settings/traits/options/core-settings.php:52
+#: admin/settings/traits/options/core-settings.php:50
 msgid "Decimal Separator"
 msgstr "Oddělovač desetinných míst"
 
-#: admin/settings/traits/options/core-settings.php:63
+#: admin/settings/traits/options/core-settings.php:61
 msgid "Number of Decimals"
 msgstr "Počet desetinných míst"
 
-#: admin/settings/traits/options/core-settings.php:69
+#: admin/settings/traits/options/core-settings.php:67
 msgid "The number of decimal points shown in prices."
 msgstr "Počet desetinných míst zobrazených v cenách."
 
-#: admin/settings/traits/options/core-settings.php:74
-msgid "My Account Page"
-msgstr "Moje stránka účtu"
-
-#: admin/settings/traits/options/core-settings.php:84
+#: admin/settings/traits/options/core-settings.php:72
 msgid "Hide free orders in My Account"
 msgstr "Skrýt bezplatné objednávky v mém účtu"
 
-#: admin/settings/traits/options/core-settings.php:89
+#: admin/settings/traits/options/core-settings.php:77
 msgid "Turn on to hide free orders from the \"Orders\" tab in My Account"
 msgstr ""
 "Povolit, aby se skrývaly bezplatné objednávky na kartě \"Objednávky\" v mém "
 "účtu"
 
-#: admin/settings/traits/options/core-settings.php:94
+#: admin/settings/traits/options/core-settings.php:82
 msgid "When the buyer's email already has an account"
 msgstr "Když už má e-mail kupujícího přiřazený účet"
 
-#: admin/settings/traits/options/core-settings.php:100
+#: admin/settings/traits/options/core-settings.php:88
 msgid "Do nothing"
 msgstr "Neprovádět žádnou akci"
 
-#: admin/settings/traits/options/core-settings.php:101
+#: admin/settings/traits/options/core-settings.php:89
 msgid "Ask the buyer to log in or reset their password"
 msgstr "Požádat kupujícího, aby se přihlásil nebo obnovil heslo"
 
-#: admin/settings/traits/options/core-settings.php:103
+#: admin/settings/traits/options/core-settings.php:91
 msgid ""
 "Applies to products that create or update a user account. The checkout then "
 "tells visitors whether an email is registered on this site."
@@ -5446,212 +5389,212 @@ msgstr ""
 "placení se pak návštěvníkům zobrazí, zda je e-mailová adresa na tomto webu "
 "zaregistrovaná."
 
-#: admin/settings/traits/options/core-settings.php:108
+#: admin/settings/traits/options/core-settings.php:96
 msgid "Terms and Conditions URL"
 msgstr "URL podmínek a ujednání"
 
-#: admin/settings/traits/options/core-settings.php:118
+#: admin/settings/traits/options/core-settings.php:106
 msgid "Privacy Policy URL"
 msgstr "URL zásad ochrany osobních údajů"
 
-#: admin/settings/traits/options/core-settings.php:128
+#: admin/settings/traits/options/core-settings.php:116
 #: public/templates/functions/plan-coupon-fields.php:590
 msgid "Company Name"
 msgstr "Název společnosti"
 
-#: admin/settings/traits/options/core-settings.php:138
+#: admin/settings/traits/options/core-settings.php:126
 msgid "Company Address"
 msgstr "Adresa společnosti"
 
-#: admin/settings/traits/options/core-settings.php:148
+#: admin/settings/traits/options/core-settings.php:136
 msgid "Logo Image"
 msgstr "Obrázek loga"
 
-#: admin/settings/traits/options/core-settings.php:155
+#: admin/settings/traits/options/core-settings.php:143
 msgid "Remove Image"
 msgstr "Odstranit obrázek"
 
-#: admin/settings/traits/options/core-settings.php:156
+#: admin/settings/traits/options/core-settings.php:144
 msgid "Set Image"
 msgstr "Nastavit obrázek"
 
-#: admin/settings/traits/options/core-settings.php:161
+#: admin/settings/traits/options/core-settings.php:149
 msgid "Enable product duplicate action"
 msgstr "Povolit akci duplikace produktu"
 
-#: admin/settings/traits/options/core-settings.php:165
+#: admin/settings/traits/options/core-settings.php:153
 msgid "Show the Duplicate row action for products in wp-admin."
 msgstr "Zobrazit akci Duplikovat řádek pro produkty v wp-admin."
 
-#: admin/settings/traits/options/core-settings.php:172
+#: admin/settings/traits/options/core-settings.php:160
 msgid "Email reports and confirmations to"
 msgstr "E-mailové zprávy a potvrzení na"
 
-#: admin/settings/traits/options/core-settings.php:175, fuzzy
+#: admin/settings/traits/options/core-settings.php:163, fuzzy
 msgid "admin@example.com, another@example.com"
 msgstr "admin@example.com, another@example.com"
 
-#: admin/settings/traits/options/core-settings.php:176
+#: admin/settings/traits/options/core-settings.php:164
 msgid "Recipients for sales reports and order confirmations. Comma-separated."
 msgstr "Příjemci pro zprávy o prodeji a potvrzení objednávek. Odděleno čárkami."
 
-#: admin/settings/traits/options/core-settings.php:183
+#: admin/settings/traits/options/core-settings.php:171
 msgid "Email Report Schedule"
 msgstr "Plán e-mailových zpráv"
 
-#: admin/settings/traits/options/core-settings.php:188
+#: admin/settings/traits/options/core-settings.php:176
 #: includes/schedule-event.php:46
 msgid "Daily"
 msgstr "Denně"
 
-#: admin/settings/traits/options/core-settings.php:189
+#: admin/settings/traits/options/core-settings.php:177
 #: includes/schedule-event.php:47
 msgid "Weekly"
 msgstr "Týdně"
 
-#: admin/settings/traits/options/core-settings.php:190
+#: admin/settings/traits/options/core-settings.php:178
 msgid "Semi monthly"
 msgstr "Pololetně"
 
-#: admin/settings/traits/options/core-settings.php:192
+#: admin/settings/traits/options/core-settings.php:180
 msgid "How often summary reports should be emailed."
 msgstr "Jak často by měly být e-mailovány souhrnné zprávy."
 
-#: admin/settings/traits/options/core-settings.php:200
+#: admin/settings/traits/options/core-settings.php:188
 msgid "\"From\" Name"
 msgstr "\"Od\" jméno"
 
-#: admin/settings/traits/options/core-settings.php:210
+#: admin/settings/traits/options/core-settings.php:198
 msgid "\"From\" Email"
 msgstr "\"Od\" e-mail"
 
-#: admin/settings/traits/options/core-settings.php:220
+#: admin/settings/traits/options/core-settings.php:208
 msgid "Reply-To Email"
 msgstr "E-mail pro odpověď"
 
-#: admin/settings/traits/options/core-settings.php:225
+#: admin/settings/traits/options/core-settings.php:213
 msgid ""
-"Optional reply address used by transactional emails and inherited by "
-"product notifications."
+"Optional reply address used by transactional emails and inherited by product "
+"notifications."
 msgstr ""
 "Volitelná adresa pro odpovědi používaná transakčními e-maily a zděděná od "
 "produktových oznámení."
 
-#: admin/settings/traits/options/core-settings.php:231
+#: admin/settings/traits/options/core-settings.php:219
 msgid "Footer text"
 msgstr "Text zápatí"
 
-#: admin/settings/traits/options/core-settings.php:243
+#: admin/settings/traits/options/core-settings.php:231
 msgid "Test email"
 msgstr "Testovací e-mail"
 
-#: admin/settings/traits/options/core-settings.php:254
+#: admin/settings/traits/options/core-settings.php:242
 msgid "Order Received"
 msgstr "Objednávka přijata"
 
-#: admin/settings/traits/options/core-settings.php:255
+#: admin/settings/traits/options/core-settings.php:243
 msgid "New User Welcome"
 msgstr "Vítejte nového uživatele"
 
-#: admin/settings/traits/options/core-settings.php:256
+#: admin/settings/traits/options/core-settings.php:244
 msgid "Purchase Confirmation"
 msgstr "Potvrzení o nákupu"
 
-#: admin/settings/traits/options/core-settings.php:257
+#: admin/settings/traits/options/core-settings.php:245
 msgid "Order Refunded"
 msgstr "Objednávka vrácena"
 
-#: admin/settings/traits/options/core-settings.php:258
+#: admin/settings/traits/options/core-settings.php:246
 msgid "Trial Ending Reminder"
 msgstr "Připomínka konce zkušební doby"
 
-#: admin/settings/traits/options/core-settings.php:259
+#: admin/settings/traits/options/core-settings.php:247
 msgid "Upcoming Renewal Reminder"
 msgstr "Připomínka nadcházejícího obnovení"
 
-#: admin/settings/traits/options/core-settings.php:260
+#: admin/settings/traits/options/core-settings.php:248
 msgid "Subscription Renewal Confirmation"
 msgstr "Potvrzení o obnovení předplatného"
 
-#: admin/settings/traits/options/core-settings.php:261
+#: admin/settings/traits/options/core-settings.php:249
 msgid "Failed Renewal Payment"
 msgstr "Nezdařené obnovení platby"
 
-#: admin/settings/traits/options/core-settings.php:262
+#: admin/settings/traits/options/core-settings.php:250
 msgid "Subscription Canceled Confirmation"
 msgstr "Potvrzení o zrušení předplatného"
 
-#: admin/settings/traits/options/core-settings.php:263
+#: admin/settings/traits/options/core-settings.php:251
 msgid "Subscription Paused Confirmation"
 msgstr "Potvrzení o pozastavení předplatného"
 
-#: admin/settings/traits/options/core-settings.php:265
+#: admin/settings/traits/options/core-settings.php:253
 msgid "Preview Email"
 msgstr "Náhled e-mailu"
 
-#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:254
 msgid "Send Test"
 msgstr "Odeslat test"
 
-#: admin/settings/traits/options/core-settings.php:268
+#: admin/settings/traits/options/core-settings.php:256
 msgid "Preview and test emails use sample order data for personalization tags."
 msgstr ""
 "Náhled a testovací e-maily používají vzorová data objednávky pro značky "
 "personalizace."
 
-#: admin/settings/traits/options/core-settings.php:299
-#: admin/settings/traits/options/core-settings.php:357
-#: admin/settings/traits/options/core-settings.php:424
-#: admin/settings/traits/options/core-settings.php:467
-#: admin/settings/traits/options/core-settings.php:510
-#: admin/settings/traits/options/core-settings.php:553
-#: admin/settings/traits/options/core-settings.php:596
+#: admin/settings/traits/options/core-settings.php:287
+#: admin/settings/traits/options/core-settings.php:345
+#: admin/settings/traits/options/core-settings.php:412
+#: admin/settings/traits/options/core-settings.php:455
+#: admin/settings/traits/options/core-settings.php:498
+#: admin/settings/traits/options/core-settings.php:541
+#: admin/settings/traits/options/core-settings.php:584
 msgid "Send to admin?"
 msgstr "Odeslat administrátorovi?"
 
-#: admin/settings/traits/options/core-settings.php:320
-#: admin/settings/traits/options/core-settings.php:378
+#: admin/settings/traits/options/core-settings.php:308
+#: admin/settings/traits/options/core-settings.php:366
 msgid "Body Text"
 msgstr "Text těla"
 
-#: admin/settings/traits/options/core-settings.php:404
+#: admin/settings/traits/options/core-settings.php:392
 msgid "Use WordPress Default Notification"
 msgstr "Použít výchozí oznámení WordPress"
 
-#: admin/settings/traits/options/core-settings.php:408
+#: admin/settings/traits/options/core-settings.php:396
 msgid ""
 "If enabled, WordPress default new user notification will be used instead of "
 "custom email template."
 msgstr ""
-"Pokud je povoleno, bude použito výchozí oznámení o novém uživateli "
-"WordPress namísto vlastního šablony e-mailu."
+"Pokud je povoleno, bude použito výchozí oznámení o novém uživateli WordPress "
+"namísto vlastního šablony e-mailu."
 
-#: admin/settings/traits/options/core-settings.php:434
-#: admin/settings/traits/options/core-settings.php:477
-#: admin/settings/traits/options/core-settings.php:520
-#: admin/settings/traits/options/core-settings.php:563
+#: admin/settings/traits/options/core-settings.php:422
+#: admin/settings/traits/options/core-settings.php:465
+#: admin/settings/traits/options/core-settings.php:508
+#: admin/settings/traits/options/core-settings.php:551
 msgid "Body"
 msgstr "Tělo"
 
-#: admin/settings/traits/options/core-settings.php:447
-#: admin/settings/traits/options/core-settings.php:490
-#: admin/settings/traits/options/core-settings.php:533
-#: admin/settings/traits/options/core-settings.php:576
+#: admin/settings/traits/options/core-settings.php:435
+#: admin/settings/traits/options/core-settings.php:478
+#: admin/settings/traits/options/core-settings.php:521
+#: admin/settings/traits/options/core-settings.php:564
 msgid "Enable/Disable"
 msgstr "Povolit/zakázat"
 
-#: admin/settings/traits/options/core-settings.php:606
+#: admin/settings/traits/options/core-settings.php:594
 msgid "Subscription Canceled"
 msgstr "Předplatné zrušeno"
 
 #: admin/settings/traits/options/invoice-fields.php:10
 #. translators: Invoice prefix/suffix help: date tokens. Do not translate {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, or the example INV-{YYYY}{MM}{DD}.
 msgid ""
-"Use date tokens {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, "
-"and custom alphanumeric characters. Example: INV-{YYYY}{MM}{DD}."
+"Use date tokens {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, and "
+"custom alphanumeric characters. Example: INV-{YYYY}{MM}{DD}."
 msgstr ""
-"Použijte datumové tokeny {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, "
-"{N}, {S} a vlastní alfanumerické znaky. Příklad: INV-{YYYY}{MM}{DD}."
+"Použijte datumové tokeny {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, "
+"{S} a vlastní alfanumerické znaky. Příklad: INV-{YYYY}{MM}{DD}."
 
 #: admin/settings/traits/options/invoice-fields.php:19
 msgid "Learn more"
@@ -5693,214 +5636,254 @@ msgstr "Formát faktury"
 msgid "Current Invoice Number"
 msgstr "Aktuální číslo faktury"
 
-#: admin/settings/traits/options/payment-fields.php:43, fuzzy
+#: admin/settings/traits/options/payment-fields.php:22
+msgid ""
+"Create the Client ID and Secret in the PayPal Developer Dashboard, under your "
+"app. Cart uses them for on-page checkout, refunds and subscription changes."
+msgstr ""
+"Vytvořte ID klienta a tajný klíč v PayPal Developer Dashboard v části vaší "
+"aplikace. Košík je používá pro platby přímo na stránce, vracení peněz a změny "
+"předplatného."
+
+#: admin/settings/traits/options/payment-fields.php:23
+msgid ""
+"Optional. With this token, the confirmation page verifies the payment at once. "
+"Without it, PayPal confirms the payment in the background. Find the token in "
+"PayPal under Account Settings, Website payments, Website preferences."
+msgstr ""
+"Volitelné. Pomocí tohoto tokenu stránka potvrzení ihned ověří platbu. Bez něj "
+"PayPal potvrdí platbu na pozadí. Token najdete v PayPalu v části Nastavení "
+"účtu, Platby na webu, Předvolby webových plateb."
+
+#: admin/settings/traits/options/payment-fields.php:51, fuzzy
 msgid "API"
 msgstr "API"
 
-#: admin/settings/traits/options/payment-fields.php:47
+#: admin/settings/traits/options/payment-fields.php:55
 msgid ""
-"GOING LIVE? Click the \"Update\" button on any subscription products "
-"created on the Test API after switching this setting to Live!"
+"GOING LIVE? Click the \"Update\" button on any subscription products created "
+"on the Test API after switching this setting to Live!"
 msgstr ""
 "JDETE NAŽIVO? Klikněte na tlačítko \"Aktualizovat\" u jakýchkoli produktů "
 "předplatného vytvořených v Test API po změně tohoto nastavení na Živé!"
 
-#: admin/settings/traits/options/payment-fields.php:49
+#: admin/settings/traits/options/payment-fields.php:57
 msgid "More Information"
 msgstr "Další informace"
 
-#: admin/settings/traits/options/payment-fields.php:62
+#: admin/settings/traits/options/payment-fields.php:70
 msgid "Connection Status"
 msgstr "Stav připojení"
 
-#: admin/settings/traits/options/payment-fields.php:71
-#: admin/settings/traits/options/payment-fields.php:182
+#: admin/settings/traits/options/payment-fields.php:79
+#: admin/settings/traits/options/payment-fields.php:190
 msgid "Checkout experience"
 msgstr "Zkušenost pokladny"
 
-#: admin/settings/traits/options/payment-fields.php:80
+#: admin/settings/traits/options/payment-fields.php:88
 msgid "Express Payment"
 msgstr "Expresní platba"
 
-#: admin/settings/traits/options/payment-fields.php:90
+#: admin/settings/traits/options/payment-fields.php:98
 msgid "Customer Portal"
 msgstr "Portál zákazníka"
 
-#: admin/settings/traits/options/payment-fields.php:101
+#: admin/settings/traits/options/payment-fields.php:109
 msgid "Hosted Checkout"
 msgstr "Hostovaná pokladna"
 
-#: admin/settings/traits/options/payment-fields.php:111
+#: admin/settings/traits/options/payment-fields.php:119
 msgid "Payment Element"
 msgstr "Platební prvek"
 
-#: admin/settings/traits/options/payment-fields.php:121
+#: admin/settings/traits/options/payment-fields.php:129
 msgid "Statement Descriptor"
 msgstr "Popis výpisu"
 
-#: admin/settings/traits/options/payment-fields.php:125
+#: admin/settings/traits/options/payment-fields.php:133
 msgid "Required. 22 character maximum, no special characters"
 msgstr "Povinné. Maximálně 22 znaků, žádné speciální znaky"
 
-#: admin/settings/traits/options/payment-fields.php:132
+#: admin/settings/traits/options/payment-fields.php:140
 msgid "Update subscription payment status in webhook only"
 msgstr "Aktualizovat stav platby předplatného pouze ve webhooku"
 
-#: admin/settings/traits/options/payment-fields.php:155
+#: admin/settings/traits/options/payment-fields.php:163
 msgid "Enable Sandbox"
 msgstr "Povolit Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:160
+#: admin/settings/traits/options/payment-fields.php:168
 msgid "Yes"
 msgstr "Ano"
 
-#: admin/settings/traits/options/payment-fields.php:161
+#: admin/settings/traits/options/payment-fields.php:169
 msgid "No"
 msgstr "Ne"
 
-#: admin/settings/traits/options/payment-fields.php:168
+#: admin/settings/traits/options/payment-fields.php:176
 msgid "Verify SSL certificates"
 msgstr "Ověřit SSL certifikáty"
 
-#: admin/settings/traits/options/payment-fields.php:172
+#: admin/settings/traits/options/payment-fields.php:180
 msgid ""
-"Verifies PayPal TLS certificates and hostname matches for server-side "
-"PayPal API requests."
+"Verifies PayPal TLS certificates and hostname matches for server-side PayPal "
+"API requests."
 msgstr ""
-"Ověřuje certifikáty PayPal TLS a shodu hostname pro požadavky na PayPal API "
-"na straně serveru."
+"Ověřuje certifikáty PayPal TLS a shodu hostname pro požadavky na PayPal API na "
+"straně serveru."
 
-#: admin/settings/traits/options/payment-fields.php:187
+#: admin/settings/traits/options/payment-fields.php:195
 msgid "Redirect to PayPal"
 msgstr "Přesměrovat na PayPal"
 
-#: admin/settings/traits/options/payment-fields.php:188
+#: admin/settings/traits/options/payment-fields.php:196
 msgid "On this page (PayPal popup)"
 msgstr "Na této stránce (PayPal popup)"
 
-#: admin/settings/traits/options/payment-fields.php:190
-msgid ""
-"On-page checkout needs the PayPal Email, Client ID and Secret of the "
-"selected mode. Without the Client ID and Secret the checkout redirects to "
-"PayPal."
-msgstr ""
-"Pokladna na stránce potřebuje e-mail PayPal, ID klienta a tajemství "
-"vybraného režimu. Bez ID klienta a tajemství se pokladna přesměrovává na "
-"PayPal."
+#: admin/settings/traits/options/payment-fields.php:201
+msgid "The buyer pays on PayPal, then comes back to your site."
+msgstr "Kupující zaplatí na PayPalu a poté se vrátí na váš web."
 
-#: admin/settings/traits/options/payment-fields.php:197
+#: admin/settings/traits/options/payment-fields.php:202
+msgid "The buyer pays in a PayPal popup and stays on your site."
+msgstr "Kupující zaplatí ve vyskakovacím okně PayPalu a zůstane na vašem webu."
+
+#: admin/settings/traits/options/payment-fields.php:210
 msgid "PayPal Email"
 msgstr "PayPal e-mail"
 
-#: admin/settings/traits/options/payment-fields.php:207
+#: admin/settings/traits/options/payment-fields.php:220
 msgid "Client ID"
 msgstr "ID klienta"
 
-#: admin/settings/traits/options/payment-fields.php:217
+#: admin/settings/traits/options/payment-fields.php:230
 msgid "Secret"
 msgstr "Tajný klíč"
 
-#: admin/settings/traits/options/payment-fields.php:227
+#: admin/settings/traits/options/payment-fields.php:240
 msgid "PDT Token"
 msgstr "PDT token"
 
-#: admin/settings/traits/options/payment-fields.php:237
+#: admin/settings/traits/options/payment-fields.php:250
 msgid "Sandbox Email"
 msgstr "E-mail Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:247
+#: admin/settings/traits/options/payment-fields.php:260
 msgid "Sandbox Client ID"
 msgstr "ID klienta Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:257
+#: admin/settings/traits/options/payment-fields.php:270
 msgid "Sandbox Secret"
 msgstr "Tajný klíč Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:267
+#: admin/settings/traits/options/payment-fields.php:280
 msgid "Sandbox PDT Token"
 msgstr "PDT token Sandbox"
 
-#: admin/settings/traits/options/shop-cart-fields.php:11
+#: admin/settings/traits/options/shop-cart-fields.php:9
 msgid "Enable shopping cart"
 msgstr "Povolit nákupní košík"
 
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:13
+msgid "Cart pages"
+msgstr "Stránky Košíku"
+
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop page"
 msgstr "Stránka obchodu"
 
-#: admin/settings/traits/options/shop-cart-fields.php:18
+#: admin/settings/traits/options/shop-cart-fields.php:17
 msgid "Cart page"
 msgstr "Stránka košíku"
 
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 msgid "Checkout page"
 msgstr "Stránka pokladny"
 
-#: admin/settings/traits/options/shop-cart-fields.php:24
+#: admin/settings/traits/options/shop-cart-fields.php:19
+msgid "My Account Page"
+msgstr "Moje stránka účtu"
+
+#: admin/settings/traits/options/shop-cart-fields.php:19
+#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
+msgid "My Account"
+msgstr "Můj účet"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Confirmation page"
+msgstr "Stránka potvrzení"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Used when Confirmation is set to Show a page in Shop & Cart."
+msgstr ""
+"Používá se, když je v části Obchod a Košík u možnosti Potvrzení nastaveno "
+"Zobrazit stránku."
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Order Confirmation"
+msgstr "Potvrzení objednávky"
+
+#: admin/settings/traits/options/shop-cart-fields.php:25
 #: includes/shopping-cart/functions-shopping-cart.php:156
 #: public/templates/shopping-cart/shop-card.php:53
 msgid "Add to cart"
 msgstr "Přidat do košíku"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "After add to cart"
 msgstr "Po přidání do košíku"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Open the mini cart"
 msgstr "Otevřít mini košík"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to the Cart page"
 msgstr "Přejít na stránku košíku"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to checkout"
 msgstr "Přejít k pokladně"
 
-#: admin/settings/traits/options/shop-cart-fields.php:32
+#: admin/settings/traits/options/shop-cart-fields.php:33
 msgid "Show phone field"
 msgstr "Zobrazit pole pro telefon"
 
-#: admin/settings/traits/options/shop-cart-fields.php:33
+#: admin/settings/traits/options/shop-cart-fields.php:34
 msgid "Show address fields"
 msgstr "Zobrazit pole pro adresu"
 
-#: admin/settings/traits/options/shop-cart-fields.php:34
+#: admin/settings/traits/options/shop-cart-fields.php:35
 msgid "Terms checkbox"
 msgstr "Zaškrtávací políčko souhlasu s podmínkami"
 
-#: admin/settings/traits/options/shop-cart-fields.php:35
+#: admin/settings/traits/options/shop-cart-fields.php:36
 msgid "Terms URL"
 msgstr "URL podmínek"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay button text"
 msgstr "Text tlačítka Zaplatit"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay {total}"
 msgstr "Zaplatit {total}"
 
-#: admin/settings/traits/options/shop-cart-fields.php:40
+#: admin/settings/traits/options/shop-cart-fields.php:41
 msgid "After payment"
 msgstr "Po zaplacení"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a message"
 msgstr "Zobrazit zprávu"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a page"
 msgstr "Zobrazit stránku"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Redirect to a URL"
 msgstr "Přesměrovat na URL"
-
-#: admin/settings/traits/options/shop-cart-fields.php:43
-msgid "Confirmation page"
-msgstr "Stránka potvrzení"
 
 #: admin/settings/traits/options/shop-cart-fields.php:44
 msgid "Confirmation URL"
@@ -5972,9 +5955,7 @@ msgstr "Server pro připojení není nakonfigurován"
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:47
 msgid "Set PPCART_STRIPE_CONNECT_SERVER_URL to your PublishPress intermediary URL."
-msgstr ""
-"Nastavte PPCART_STRIPE_CONNECT_SERVER_URL na vaši mezilehlou URL "
-"PublishPress."
+msgstr "Nastavte PPCART_STRIPE_CONNECT_SERVER_URL na vaši mezilehlou URL PublishPress."
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:54
 msgid "1. Connect your Stripe account"
@@ -5985,9 +5966,7 @@ msgid "We sync your API keys automatically, then walk you through the webhook."
 msgstr "Automaticky synchronizujeme vaše klíče API a poté vás provedeme webhookem."
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:58
-msgid ""
-"Your saved keys are not direct Stripe keys, so reconnect before you "
-"continue."
+msgid "Your saved keys are not direct Stripe keys, so reconnect before you continue."
 msgstr ""
 "Vaše uložené klíče nejsou přímé klíče Stripe, proto se znovu připojte, než "
 "pokračujete."
@@ -6035,12 +6014,12 @@ msgstr "Nahraďte podepisovací tajemství webhooku"
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:119
 msgid ""
 "Stripe rejects events with \"Invalid Stripe webhook signature\" when this "
-"secret does not match your endpoint. Paste the current signing secret from "
-"the endpoint in your Stripe Dashboard."
+"secret does not match your endpoint. Paste the current signing secret from the "
+"endpoint in your Stripe Dashboard."
 msgstr ""
 "Stripe odmítá události s \"Neplatným podpisem webhooku Stripe\" když toto "
-"tajemství neodpovídá vaší koncovce. Vložte aktuální podepisovací tajemství "
-"z koncovky ve vašem Stripe Dashboard."
+"tajemství neodpovídá vaší koncovce. Vložte aktuální podepisovací tajemství z "
+"koncovky ve vašem Stripe Dashboard."
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:130
 msgid "1. Stripe account connected"
@@ -6100,11 +6079,11 @@ msgstr "API klíč SendFox"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:174
 msgid ""
-"MailPoet is active. Assign lists on each product’s Integrations settings — "
-"no API key is required."
+"MailPoet is active. Assign lists on each product’s Integrations settings — no "
+"API key is required."
 msgstr ""
-"MailPoet je aktivní. Přiřaďte seznamy v nastavení integrací každého "
-"produktu — není vyžadován žádný API klíč."
+"MailPoet je aktivní. Přiřaďte seznamy v nastavení integrací každého produktu — "
+"není vyžadován žádný API klíč."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:175
 msgid ""
@@ -6181,16 +6160,14 @@ msgstr ""
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:243
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:254
 msgid ""
-"Requires Google Analytics, Google Tag Manager, or another plugin/theme to "
-"load ga, gtag, or dataLayer on the checkout page."
+"Requires Google Analytics, Google Tag Manager, or another plugin/theme to load "
+"ga, gtag, or dataLayer on the checkout page."
 msgstr ""
 "Vyžaduje Google Analytics, Google Tag Manager nebo jiný plugin/šablonu pro "
 "načtení ga, gtag nebo dataLayer na stránce pokladny."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:253
-msgid ""
-"Sends a generate_lead event when a two-step checkout captures customer "
-"details."
+msgid "Sends a generate_lead event when a two-step checkout captures customer details."
 msgstr ""
 "Odesílá událost generate_lead, když dvoustupňová pokladna zachytí údaje "
 "zákazníka."
@@ -6201,8 +6178,8 @@ msgstr "Typ"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:265
 msgid ""
-"Choose the event format that matches the analytics script already installed "
-"on this site."
+"Choose the event format that matches the analytics script already installed on "
+"this site."
 msgstr ""
 "Vyberte formát události, který odpovídá analytickému skriptu již "
 "nainstalovanému na této stránce."
@@ -6266,42 +6243,44 @@ msgid "Tags"
 msgstr "Štítky"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:289
+#: admin/welcome/shell.php:55
 #. translators: %s: plugin title.
+#. translators: %s: plugin name.
 #, php-format
 msgid "Welcome to %s"
 msgstr "Vítejte v %s"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:290
 msgid ""
-"To get started, head over to the settings page to connect your Stripe "
-"account and select your currency. Once that's done, you'll be ready to "
-"create your first product!"
+"To get started, head over to the settings page to connect your Stripe account "
+"and select your currency. Once that's done, you'll be ready to create your "
+"first product!"
 msgstr ""
-"Pro začátek přejděte na stránku nastavení, abyste připojili svůj účet "
-"Stripe a vybrali svou měnu. Jakmile to bude hotovo, budete připraveni "
-"vytvořit svůj první produkt!"
+"Pro začátek přejděte na stránku nastavení, abyste připojili svůj účet Stripe a "
+"vybrali svou měnu. Jakmile to bude hotovo, budete připraveni vytvořit svůj "
+"první produkt!"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:294
 msgid "Get Started!"
 msgstr "Začít!"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:65
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:71
 msgid "Tax Options"
 msgstr "Možnosti daně"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:85
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:91
 msgid "Invoice Options"
 msgstr "Možnosti fakturace"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:117
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:123
 msgid "Import Stripe subscriptions"
 msgstr "Importovat předplatná Stripe"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:124
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:130
 msgid "Import a Stripe payment"
 msgstr "Importovat platbu Stripe"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:131
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:137
 msgid "Stripe fees"
 msgstr "Poplatky Stripe"
 
@@ -6403,6 +6382,43 @@ msgstr "Aktivace Square Addonu se nezdařila."
 msgid "Square Addon deactivation failed."
 msgstr "Deaktivace Square Addonu se nezdařila."
 
+#: admin/templates/extensions-list.php:14
+msgid ""
+"Run referral, influencer, and affiliate programs effortlessly. Recruit "
+"partners, customize commission plans, and automate payouts. The trusted plugin "
+"to expand reach, boost sales, grow your brand, and maximize ROI."
+msgstr ""
+"Snadno provozujte doporučovací, influencerské a partnerské programy. Získejte "
+"partnery, přizpůsobte provizní plány a automatizujte výplaty. Osvědčený "
+"plugin, který vám pomůže rozšířit dosah, zvýšit prodeje, budovat značku a "
+"maximalizovat návratnost investic."
+
+#: admin/templates/extensions-list.php:23
+msgid ""
+"Offer global and local payment methods and get onboarded in minutes, with "
+"support in your language."
+msgstr ""
+"Nabízejte globální i místní platební metody a začněte během několika minut s "
+"podporou ve svém jazyce."
+
+#: admin/templates/extensions-list.php:32
+msgid ""
+"Accept payments in your PublishPress Cart store with Razorpay. Integration and "
+"online onboarding included."
+msgstr ""
+"Přijímejte platby ve svém obchodě PublishPress Cart pomocí Razorpay. Integrace "
+"a online registrace jsou součástí."
+
+#: admin/templates/extensions-list.php:41
+msgid ""
+"Accepting payments is easy with Square. Clear rates, fast deposits (1-2 "
+"business days). Sell online and in person, and sync all payments, items and "
+"inventory."
+msgstr ""
+"Přijímání plateb je se Square snadné. Přehledné sazby a rychlé převody (1–2 "
+"pracovní dny). Prodávejte online i osobně a synchronizujte všechny platby, "
+"položky i skladové zásoby."
+
 #: admin/templates/order-admin-save-post-ppcart-order.php:111
 #. translators: %1$s is replaced with "string"
 #, php-format
@@ -6468,8 +6484,8 @@ msgid ""
 "You have 1 stored credential in plaintext. After enabling encryption, run "
 "migration from Settings → Maintenance to encrypt it."
 msgstr ""
-"Máte 1 uložené pověření v prostém textu. Po aktivaci šifrování spusťte "
-"migraci z Nastavení → Údržba pro jeho zašifrování."
+"Máte 1 uložené pověření v prostém textu. Po aktivaci šifrování spusťte migraci "
+"z Nastavení → Údržba pro jeho zašifrování."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:71
 #. translators: %d: number of stored credentials.
@@ -6486,7 +6502,9 @@ msgid "Encryption updated"
 msgstr "Šifrování aktualizováno"
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:73
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:203
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:189
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:223
 msgid "Continue"
 msgstr "Pokračovat"
 
@@ -6556,8 +6574,8 @@ msgstr "Vytváření náhledu..."
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:169
 msgid "Email preview could not be generated. Please refresh the page and try again."
 msgstr ""
-"Náhled e-mailu se nepodařilo vygenerovat. Prosím, obnovte stránku a zkuste "
-"to znovu."
+"Náhled e-mailu se nepodařilo vygenerovat. Prosím, obnovte stránku a zkuste to "
+"znovu."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:135
 msgid "Close Preview"
@@ -6578,13 +6596,13 @@ msgid ""
 "Encrypt %d plaintext credential(s) in the database? Take a backup first and "
 "run this during a maintenance window."
 msgstr ""
-"Zašifrovat %d pověření v prostém textu v databázi? Nejprve si vytvořte "
-"zálohu a spusťte to během údržbového okna."
+"Zašifrovat %d pověření v prostém textu v databázi? Nejprve si vytvořte zálohu "
+"a spusťte to během údržbového okna."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:141
 msgid ""
-"Scan stored credentials and encrypt any plaintext values? Take a backup "
-"first and run this during a maintenance window."
+"Scan stored credentials and encrypt any plaintext values? Take a backup first "
+"and run this during a maintenance window."
 msgstr ""
 "Prohledat uložená pověření a zašifrovat jakékoli hodnoty v prostém textu? "
 "Nejprve si vytvořte zálohu a spusťte to během údržbového okna."
@@ -6691,14 +6709,13 @@ msgstr "Chyba synchronizace štítků Mailchimp: %s"
 #: public/controllers/checkout/traits/templates/checkout-validation-check-purchase-limit.php:16
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:14
 #: public/controllers/order/traits/templates/order-cart-ppcart-update-cart-amount.php:13
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:34
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:109
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:32
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:111
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:35
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:43
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:48
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:64
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:11
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:36
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:59
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:73
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:22
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:19
 #: public/controllers/payment/traits/trait-ppcart-public-payment-intent.php:30
@@ -6728,8 +6745,8 @@ msgstr "%s chyba integrace."
 msgid ""
 "Unable to connect to the integration(s) listed below. Go to the %1$s <a "
 "href=\"%2$s\" rel=\"noreferrer noopener\" "
-"data-testid=\"ppcart-admin-notice-integration-settings\">settings page</a> "
-"to check your integration settings.</p>"
+"data-testid=\"ppcart-admin-notice-integration-settings\">settings page</a> to "
+"check your integration settings.</p>"
 msgstr ""
 "Nelze se připojit k integracím uvedeným níže. Přejděte na %1$s <a "
 "href=\"%2$s\" rel=\"noreferrer noopener\" "
@@ -6747,8 +6764,8 @@ msgid ""
 "Use the Connect with Stripe button in Stripe settings to connect an account "
 "for this mode."
 msgstr ""
-"Použijte tlačítko Připojit se k Stripe v nastavení Stripe pro připojení "
-"účtu pro tento režim."
+"Použijte tlačítko Připojit se k Stripe v nastavení Stripe pro připojení účtu "
+"pro tento režim."
 
 #: admin/traits/templates/notices-admin-notices.php:74
 msgid "Stripe Connect destination account format is invalid."
@@ -6759,8 +6776,8 @@ msgid ""
 "Use a connected account ID that starts with acct_. Values like ca_ are not "
 "valid destinations."
 msgstr ""
-"Použijte ID připojeného účtu, které začíná na acct_. Hodnoty jako ca_ "
-"nejsou platné cíle."
+"Použijte ID připojeného účtu, které začíná na acct_. Hodnoty jako ca_ nejsou "
+"platné cíle."
 
 #: admin/traits/templates/notices-admin-notices.php:78
 #: admin/traits/templates/notices-admin-notices.php:82
@@ -6777,12 +6794,12 @@ msgstr ""
 
 #: admin/traits/templates/notices-admin-notices.php:83
 msgid ""
-"Stripe is using legacy credentials that are not stored as direct Stripe "
-"keys. Use Connect with Stripe before removing payment decryptor support."
+"Stripe is using legacy credentials that are not stored as direct Stripe keys. "
+"Use Connect with Stripe before removing payment decryptor support."
 msgstr ""
-"Stripe používá zastaralé přihlašovací údaje, které nejsou uloženy jako "
-"přímé klíče Stripe. Před odstraněním podpory pro dešifrování plateb "
-"použijte Připojit se k Stripe."
+"Stripe používá zastaralé přihlašovací údaje, které nejsou uloženy jako přímé "
+"klíče Stripe. Před odstraněním podpory pro dešifrování plateb použijte "
+"Připojit se k Stripe."
 
 #: admin/traits/templates/notices-admin-notices.php:86
 msgid "Stripe secret key is missing for the active API mode."
@@ -6808,11 +6825,11 @@ msgstr "Stav připojení Stripe vyžaduje pozornost."
 #. translators: 1: charges enabled status, 2: payouts enabled status, 3: currently due count, 4: past due count.
 #, php-format
 msgid ""
-"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, "
-"past_due: %4$d."
+"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, past_due: "
+"%4$d."
 msgstr ""
-"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, "
-"past_due: %4$d."
+"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, past_due: "
+"%4$d."
 
 #: admin/traits/templates/notices-admin-notices.php:117
 msgid "Open connected account in Stripe"
@@ -6874,13 +6891,13 @@ msgstr "Došlo k problému při odstraňování vašeho %1$s z objednávky #%2$d
 
 #: admin/traits/trait-ppcart-admin-privacy.php:193
 msgid ""
-"<p class=\"privacy-policy-tutorial\">This sample language includes the "
-"basics around what personal data your PublishPress Cart installation may be "
-"collecting, storing and sharing, as well as who may have access to that "
-"data. Depending on what settings are enabled and which additional plugins "
-"are used, the specific information shared by your site will vary. We "
-"recommend consulting with a lawyer when deciding what information to "
-"disclose on your privacy policy.</p>\n"
+"<p class=\"privacy-policy-tutorial\">This sample language includes the basics "
+"around what personal data your PublishPress Cart installation may be "
+"collecting, storing and sharing, as well as who may have access to that data. "
+"Depending on what settings are enabled and which additional plugins are used, "
+"the specific information shared by your site will vary. We recommend "
+"consulting with a lawyer when deciding what information to disclose on your "
+"privacy policy.</p>\n"
 "<h2>What we collect and store</h2>\n"
 "<p>We collect information about you during the checkout process as well as "
 "some basic activities such as the dates you make purchases, or cancel your "
@@ -6889,16 +6906,15 @@ msgid ""
 "<ul>\n"
 "   <li>— Products you’ve viewed:  we’ll use this to, for example, send you "
 "reminders about products you’ve recently viewed</li>\n"
-"   <li>— IP address: we’ll use this for purposes like tracking which "
-"products you've purchased and what discounts you’re eligible for</li>\n"
-"   <li>— Name, email and physical address: we’ll ask you to enter this so "
-"we can communicate with you about your order and deliver your order to "
-"you!</li>\n"
+"   <li>— IP address: we’ll use this for purposes like tracking which products "
+"you've purchased and what discounts you’re eligible for</li>\n"
+"   <li>— Name, email and physical address: we’ll ask you to enter this so we "
+"can communicate with you about your order and deliver your order to you!</li>\n"
 "</ul>\n"
-"<p>When you purchase from us, we’ll ask you to provide information "
-"including your name, billing/shipping address, email address, phone number, "
-"credit card/payment details and optional account information like username "
-"and password. We’ll use this information for purposes, such as, to:</p>\n"
+"<p>When you purchase from us, we’ll ask you to provide information including "
+"your name, billing/shipping address, email address, phone number, credit "
+"card/payment details and optional account information like username and "
+"password. We’ll use this information for purposes, such as, to:</p>\n"
 "<ul>\n"
 "   <li>— Send you information about your account and order</li>\n"
 "   <li>— Respond to your requests, including refunds and complaints</li>\n"
@@ -6907,20 +6923,19 @@ msgid ""
 "   <li>— Improve our store offerings</li>\n"
 "   <li>— Send you marketing messages, if you choose to receive them</li>\n"
 "</ul>\n"
-"<p>If you create an account, we will store your name, address, email and "
-"phone number, which will be used to populate the checkout for future "
-"orders.</p>\n"
+"<p>If you create an account, we will store your name, address, email and phone "
+"number, which will be used to populate the checkout for future orders.</p>\n"
 "<p>We generally store information about you for as long as we need the "
-"information for the purposes for which we collect and use it, and we are "
-"not legally required to continue to keep it. For example, we will store "
-"order information for XXX years for tax and accounting purposes. This "
-"includes your name, email address and billing/shipping address.</p>\n"
+"information for the purposes for which we collect and use it, and we are not "
+"legally required to continue to keep it. For example, we will store order "
+"information for XXX years for tax and accounting purposes. This includes your "
+"name, email address and billing/shipping address.</p>\n"
 "<h2>Who on our team has access</h2>\n"
 "<p>Members of our team have access to the information you provide us. For "
 "example, site Owner/Administrators can access:</p>\n"
 "<ul>\n"
-"   <li>— Order information like what was purchased, subscription "
-"information, payment dates and amounts, and</li>\n"
+"   <li>— Order information like what was purchased, subscription information, "
+"payment dates and amounts, and</li>\n"
 "   <li>— Customer information like your name, username / email address, and "
 "address information.</li>\n"
 "</ul>\n"
@@ -6928,58 +6943,53 @@ msgid ""
 "process refunds and support you.</p>\n"
 "<h2>What we share with others</h2>\n"
 "<p><em>\n"
-"  In this section you should list who you’re sharing data with, and for "
-"what purpose. This could include, but may not be limited to, "
-"analytics/reporting tools, marketing services (such as email services like "
-"MailChimp, ActiveCampaign or Kit), payment gateways, and third party "
-"embeds.\n"
+"  In this section you should list who you’re sharing data with, and for what "
+"purpose. This could include, but may not be limited to, analytics/reporting "
+"tools, marketing services (such as email services like MailChimp, "
+"ActiveCampaign or Kit), payment gateways, and third party embeds.\n"
 "</em></p>\n"
 "<p><em>\n"
-"We share information with third parties who help us provide additional "
-"contact services to you; for example – [enter your third party platforms "
-"such as Analytics, Email Marketing, or any others and short description of "
-"their purpose. If you have a DPA from that service, this would be a good "
-"place to include that also.]\n"
+"We share information with third parties who help us provide additional contact "
+"services to you; for example – [enter your third party platforms such as "
+"Analytics, Email Marketing, or any others and short description of their "
+"purpose. If you have a DPA from that service, this would be a good place to "
+"include that also.]\n"
 "</em></p>\n"
 "<h3>Payments</h3>\n"
-"<p class=\"privacy-policy-tutorial\">In this subsection you should list "
-"which third party payment processors you’re using to take payments on your "
-"store since these may handle customer data. We’ve included Stripe as an "
-"example, but you should remove this if you’re not using Stripe.</p>\n"
-"<p>We accept payments through Stripe. When processing payments, some of "
-"your data will be passed to Stripe, including information required to "
-"process or support the payment, such as the purchase total and billing "
-"information.</p>\n"
+"<p class=\"privacy-policy-tutorial\">In this subsection you should list which "
+"third party payment processors you’re using to take payments on your store "
+"since these may handle customer data. We’ve included Stripe as an example, but "
+"you should remove this if you’re not using Stripe.</p>\n"
+"<p>We accept payments through Stripe. When processing payments, some of your "
+"data will be passed to Stripe, including information required to process or "
+"support the payment, such as the purchase total and billing information.</p>\n"
 "<p>Please see the <a href=\"https://stripe.com/privacy\">Stripe Privacy "
 "Policy</a> for more details.</p>"
 msgstr ""
 "<p class=\"privacy-policy-tutorial\">Tato vzorová jazyková verze zahrnuje "
-"základy ohledně toho, jaká osobní data může vaše instalace PublishPress "
-"Cart shromažďovat, uchovávat a sdílet, stejně jako kdo může mít k těmto "
-"datům přístup. V závislosti na tom, jaká nastavení jsou povolena a které "
-"další pluginy jsou použity, se konkrétní informace sdílené vaším webem "
-"budou lišit. Doporučujeme konzultovat s právníkem, když se rozhodujete, "
-"jaké informace zveřejnit ve vaší zásadě ochrany soukromí.</p>\r\n"
+"základy ohledně toho, jaká osobní data může vaše instalace PublishPress Cart "
+"shromažďovat, uchovávat a sdílet, stejně jako kdo může mít k těmto datům "
+"přístup. V závislosti na tom, jaká nastavení jsou povolena a které další "
+"pluginy jsou použity, se konkrétní informace sdílené vaším webem budou lišit. "
+"Doporučujeme konzultovat s právníkem, když se rozhodujete, jaké informace "
+"zveřejnit ve vaší zásadě ochrany soukromí.</p>\r\n"
 "<h2>Co shromažďujeme a uchováváme</h2>\r\n"
-"<p>Shromažďujeme informace o vás během procesu objednávky, stejně jako "
-"některé základní aktivity, jako jsou data, kdy provádíte nákupy, nebo kdy "
-"rušíte své předplatné u nás.</p>\r\n"
+"<p>Shromažďujeme informace o vás během procesu objednávky, stejně jako některé "
+"základní aktivity, jako jsou data, kdy provádíte nákupy, nebo kdy rušíte své "
+"předplatné u nás.</p>\r\n"
 "<p>Během vaší návštěvy našeho webu budeme sledovat:</p>\r\n"
 "<ul>\r\n"
 "   <li>— Produkty, které jste si prohlíželi: použijeme to například k tomu, "
-"abychom vám poslali připomínky k produktům, které jste nedávno "
-"viděli</li>\r\n"
-"   <li>— IP adresa: použijeme to k účelům, jako je sledování, které "
-"produkty jste zakoupili a na jaké slevy máte nárok</li>\r\n"
-"   <li>— Jméno, e-mail a fyzická adresa: požádáme vás o jejich zadání, "
-"abychom s vámi mohli komunikovat ohledně vaší objednávky a doručit vám "
-"ji!</li>\r\n"
+"abychom vám poslali připomínky k produktům, které jste nedávno viděli</li>\r\n"
+"   <li>— IP adresa: použijeme to k účelům, jako je sledování, které produkty "
+"jste zakoupili a na jaké slevy máte nárok</li>\r\n"
+"   <li>— Jméno, e-mail a fyzická adresa: požádáme vás o jejich zadání, abychom "
+"s vámi mohli komunikovat ohledně vaší objednávky a doručit vám ji!</li>\r\n"
 "</ul>\r\n"
 "<p>Když u nás nakoupíte, požádáme vás o poskytnutí informací včetně vašeho "
 "jména, fakturační/doručovací adresy, e-mailové adresy, telefonního čísla, "
 "údajů o kreditní kartě/platbě a volitelných informací o účtu, jako je "
-"uživatelské jméno a heslo. Tyto informace použijeme k účelům, jako "
-"je:</p>\r\n"
+"uživatelské jméno a heslo. Tyto informace použijeme k účelům, jako je:</p>\r\n"
 "<ul>\r\n"
 "   <li>— Poslat vám informace o vašem účtu a objednávce</li>\r\n"
 "   <li>— Odpovědět na vaše žádosti, včetně vrácení peněz a stížností</li>\r\n"
@@ -6990,11 +7000,10 @@ msgstr ""
 "přijímat</li>\r\n"
 "</ul>\r\n"
 "<p>Pokud si vytvoříte účet, uložíme vaše jméno, adresu, e-mail a telefonní "
-"číslo, které budou použity k vyplnění pokladny pro budoucí "
-"objednávky.</p>\r\n"
+"číslo, které budou použity k vyplnění pokladny pro budoucí objednávky.</p>\r\n"
 "<p>Obecně uchováváme informace o vás tak dlouho, jak potřebujeme tyto "
-"informace pro účely, pro které je shromažďujeme a používáme, a nejsme "
-"právně povinni je nadále uchovávat. Například budeme uchovávat informace o "
+"informace pro účely, pro které je shromažďujeme a používáme, a nejsme právně "
+"povinni je nadále uchovávat. Například budeme uchovávat informace o "
 "objednávkách po dobu XXX let pro daňové a účetní účely. To zahrnuje vaše "
 "jméno, e-mailovou adresu a fakturační/doručovací adresu.</p>\r\n"
 "<h2>Kdo v našem týmu má přístup</h2>\r\n"
@@ -7010,28 +7019,26 @@ msgstr ""
 "objednávky, zpracovat vrácení peněz a podporovat vás.</p>\r\n"
 "<h2>Co sdílíme s ostatními</h2>\r\n"
 "<p><em>\r\n"
-"  V této části byste měli uvést, s kým sdílíte data a za jakým účelem. To "
-"může zahrnovat, ale nemusí být omezeno na, analytické/reportingové "
-"nástroje, marketingové služby (jako jsou e-mailové služby jako MailChimp, "
-"ActiveCampaign nebo Kit), platební brány a embedded třetích stran.\r\n"
+"  V této části byste měli uvést, s kým sdílíte data a za jakým účelem. To může "
+"zahrnovat, ale nemusí být omezeno na, analytické/reportingové nástroje, "
+"marketingové služby (jako jsou e-mailové služby jako MailChimp, ActiveCampaign "
+"nebo Kit), platební brány a embedded třetích stran.\r\n"
 "</em></p>\r\n"
 "<p><em>\r\n"
-"Sdílíme informace s třetími stranami, které nám pomáhají poskytovat vám "
-"další kontaktní služby; například – [zadejte své platformy třetích stran, "
-"jako jsou analytika, e-mailový marketing nebo jakékoli jiné a krátký popis "
-"jejich účelu. Pokud máte DPA od této služby, bylo by dobré to zde také "
-"uvést.]\r\n"
+"Sdílíme informace s třetími stranami, které nám pomáhají poskytovat vám další "
+"kontaktní služby; například – [zadejte své platformy třetích stran, jako jsou "
+"analytika, e-mailový marketing nebo jakékoli jiné a krátký popis jejich účelu. "
+"Pokud máte DPA od této služby, bylo by dobré to zde také uvést.]\r\n"
 "</em></p>\r\n"
 "<h3>Platby</h3>\r\n"
-"<p class=\"privacy-policy-tutorial\">V této podsekci byste měli uvést, "
-"které zpracovatele plateb třetích stran používáte k přijímání plateb ve "
-"vašem obchodě, protože ti mohou zpracovávat údaje zákazníků. Jako příklad "
-"jsme zahrnuli Stripe, ale měli byste to odstranit, pokud Stripe "
-"nepoužíváte.</p>\r\n"
+"<p class=\"privacy-policy-tutorial\">V této podsekci byste měli uvést, které "
+"zpracovatele plateb třetích stran používáte k přijímání plateb ve vašem "
+"obchodě, protože ti mohou zpracovávat údaje zákazníků. Jako příklad jsme "
+"zahrnuli Stripe, ale měli byste to odstranit, pokud Stripe nepoužíváte.</p>\r\n"
 "<p>Přijímáme platby prostřednictvím Stripe. Při zpracování plateb budou "
-"některé vaše údaje předány společnosti Stripe, včetně informací potřebných "
-"k zpracování nebo podpoře platby, jako je celková částka nákupu a "
-"fakturační informace.</p>\r\n"
+"některé vaše údaje předány společnosti Stripe, včetně informací potřebných k "
+"zpracování nebo podpoře platby, jako je celková částka nákupu a fakturační "
+"informace.</p>\r\n"
 "<p>Další podrobnosti naleznete v <a "
 "href=\"https://stripe.com/privacy\">Zásadách ochrany soukromí společnosti "
 "Stripe</a>.</p>"
@@ -7073,6 +7080,164 @@ msgstr "Produkt byl zduplikován. Nové ID produktu: %d."
 #: public/templates/functions/payment-address.php:321
 msgid "Address Line 2"
 msgstr "Adresa řádku 2"
+
+#: admin/welcome/class-ppcart-welcome-pages.php:10
+msgid "Customers browse your products."
+msgstr "Zákazníci si prohlížejí vaše produkty."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:11
+msgid "Customers review what they selected."
+msgstr "Zákazníci kontrolují vybrané položky."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:12
+msgid "Customers enter their details and pay."
+msgstr "Zákazníci zadají své údaje a zaplatí."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:13
+msgid "Customers find their orders and downloads."
+msgstr "Zákazníci najdou své objednávky a stažené soubory."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:14
+msgid "Customers see this page after they pay."
+msgstr "Zákazníkům se tato stránka zobrazí po zaplacení."
+
+#: admin/welcome/class-ppcart-welcome-steps.php:12
+#: admin/welcome/store.php:12
+msgid "Store name"
+msgstr "Název obchodu"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:17
+msgid "Save and continue"
+msgstr "Uložit a pokračovat"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+msgid "Create pages"
+msgstr "Vytvořit stránky"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:28
+msgid "Finish"
+msgstr "Dokončit"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:41
+msgid "Enter a store name to continue."
+msgstr "Pokračujte zadáním názvu obchodu."
+
+#: admin/welcome/finish.php:7
+msgid "Set up payments"
+msgstr "Nastavit platby"
+
+#: admin/welcome/finish.php:7
+msgid "Choose how customers pay at checkout."
+msgstr "Vyberte, jak zákazníci platí při pokladně."
+
+#: admin/welcome/finish.php:8
+msgid "Getting started guide"
+msgstr "Průvodce pro začátečníky"
+
+#: admin/welcome/finish.php:8
+msgid "Learn how to publish and share a checkout page."
+msgstr "Naučte se, jak publikovat a sdílet stránku pokladny."
+
+#: admin/welcome/finish.php:9
+msgid "Dashboard"
+msgstr "dashboard"
+
+#: admin/welcome/finish.php:9
+msgid "See your orders and sales."
+msgstr "Zobrazte si své objednávky a prodeje."
+
+#: admin/welcome/finish.php:12
+msgid "Your store is ready."
+msgstr "Váš obchod je připraven."
+
+#: admin/welcome/finish.php:13
+msgid ""
+"Add a product and set its price. Then share its checkout page with your "
+"customers."
+msgstr ""
+"Přidejte produkt a nastavte jeho cenu. Poté sdílejte stránku pokladny se svými "
+"zákazníky."
+
+#: admin/welcome/finish.php:14
+msgid "Create your first product"
+msgstr "Vytvořte svůj první produkt"
+
+#: admin/welcome/finish.php:15
+msgid "Next steps"
+msgstr "Další kroky"
+
+#: admin/welcome/pages.php:6
+msgid "Create your store pages."
+msgstr "Vytvořte stránky svého obchodu."
+
+#: admin/welcome/pages.php:7
+msgid ""
+"Customers need these pages. We keep the pages you have and create the missing "
+"ones."
+msgstr ""
+"Zákazníci tyto stránky potřebují. Stávající stránky ponecháme a chybějící "
+"vytvoříme."
+
+#: admin/welcome/pages.php:15
+msgid "Ready"
+msgstr "Připraveno"
+
+#: admin/welcome/pages.php:17
+msgid "Will be created"
+msgstr "Bude vytvořeno"
+
+#: admin/welcome/pages.php:22
+msgid "View page"
+msgstr "Zobrazit stránku"
+
+#: admin/welcome/shell.php:25
+msgid "Get Support"
+msgstr "Získat podporu"
+
+#: admin/welcome/shell.php:29
+msgid "Setup steps"
+msgstr "Kroky nastavení"
+
+#: admin/welcome/shell.php:38
+msgid "(completed)"
+msgstr "(dokončeno)"
+
+#: admin/welcome/shell.php:44
+msgid "Exit setup"
+msgstr "Ukončit nastavení"
+
+#: admin/welcome/shell.php:58
+#. translators: 1: current step number, 2: number of steps.
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Krok %1$d z %2$d"
+
+#: admin/welcome/shell.php:69
+#: public/templates/my-account/order-detail.php:13
+#: public/templates/my-account/slm-plan-detail.php:9
+#: public/templates/my-account/subscription-detail.php:9
+msgid "Back"
+msgstr "Zpět"
+
+#: admin/welcome/shell.php:72
+msgid "Skip this step"
+msgstr "Přeskočit tento krok"
+
+#: admin/welcome/store.php:10
+msgid "Let’s set up your store."
+msgstr "Nastavme váš obchod."
+
+#: admin/welcome/store.php:11
+msgid ""
+"A few short steps and you are ready for your first customer. Start with your "
+"store name."
+msgstr ""
+"Stačí několik krátkých kroků a můžete přivítat svého prvního zákazníka. "
+"Začněte názvem svého obchodu."
+
+#: admin/welcome/store.php:14
+msgid "Shown on invoices and emails. You can change it later in Settings."
+msgstr "Zobrazuje se na fakturách a v e-mailech. Později to můžete změnit v Nastavení."
 
 #: includes/schedule-event.php:28
 #: includes/scheduled-reports/report-email-template.php:25
@@ -7215,8 +7380,8 @@ msgstr "Šifrování"
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:31
 msgid ""
-"Controlled by PPCART_ENCRYPT_SECRETS in wp-config.php. The database setting "
-"is ignored."
+"Controlled by PPCART_ENCRYPT_SECRETS in wp-config.php. The database setting is "
+"ignored."
 msgstr ""
 "Řízeno PPCART_ENCRYPT_SECRETS v wp-config.php. Nastavení databáze je "
 "ignorováno."
@@ -7234,8 +7399,8 @@ msgid ""
 "When that constant is defined, it takes precedence and this checkbox is "
 "ignored."
 msgstr ""
-"Když je tato konstanta definována, má přednost a toto zaškrtávací políčko "
-"je ignorováno."
+"Když je tato konstanta definována, má přednost a toto zaškrtávací políčko je "
+"ignorováno."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:68
 #. translators: %s: encryption key source label.
@@ -7281,8 +7446,8 @@ msgstr ""
 #. translators: %d: number of encrypted credentials.
 #, php-format
 msgid ""
-"%d credential remains encrypted in the database until you re-save it or "
-"enable encryption again."
+"%d credential remains encrypted in the database until you re-save it or enable "
+"encryption again."
 msgid_plural ""
 "%d credentials remain encrypted in the database until you re-save them or "
 "enable encryption again."
@@ -7290,7 +7455,11 @@ msgstr[0] ""
 "%d přihlašovací údaje zůstávají zašifrované v databázi, dokud je znovu "
 "neuložíte nebo znovu neaktivujete šifrování."
 msgstr[1] ""
+"Přihlašovací údaje zůstanou v databázi zašifrované, dokud je znovu neuložíte "
+"nebo nezapnete šifrování. Počet údajů: %d."
 msgstr[2] ""
+"Přihlašovací údaje zůstanou v databázi zašifrované, dokud je znovu neuložíte "
+"nebo nezapnete šifrování. Počet údajů: %d."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:112
 msgid ""
@@ -7330,19 +7499,19 @@ msgstr "Zašifrováno %1$d uložených údajů (%2$d přeskočeno, %3$d selhalo)
 
 #: includes/secrets/traits/templates/secrets-render-render-migration-admin-notice.php:48
 msgid ""
-"Do not change AUTH_KEY or PPCART_SECRETS_KEY without re-entering payment "
-"and integration keys in Cart settings."
+"Do not change AUTH_KEY or PPCART_SECRETS_KEY without re-entering payment and "
+"integration keys in Cart settings."
 msgstr ""
 "Neměňte AUTH_KEY nebo PPCART_SECRETS_KEY bez opětovného zadání platebních a "
 "integračních klíčů v nastavení košíku."
 
 #: includes/secrets/traits/templates/secrets-render-render-migration-admin-notice.php:52
 msgid ""
-"Some credentials could not be encrypted. Re-run migration from Cart → "
-"Settings → Maintenance or re-save keys manually."
+"Some credentials could not be encrypted. Re-run migration from Cart → Settings "
+"→ Maintenance or re-save keys manually."
 msgstr ""
-"Některé údaje nebyly zašifrovány. Znovu spusťte migraci z Košík → Nastavení "
-"→ Údržba nebo znovu uložte klíče ručně."
+"Některé údaje nebyly zašifrovány. Znovu spusťte migraci z Košík → Nastavení → "
+"Údržba nebo znovu uložte klíče ručně."
 
 #: includes/secrets/traits/trait-ppcart-secrets-ajax.php:20
 msgid "You do not have permission to change security encryption settings."
@@ -7399,27 +7568,35 @@ msgstr[0] ""
 "Šifrování je povoleno, ale %d uložený přihlašovací údaj je stále v prostém "
 "textu. Použijte Šifrovat uložené přihlašovací údaje pro opětovný pokus."
 msgstr[1] ""
+"Šifrování je zapnuté. Počet uložených přihlašovacích údajů v prostém textu: "
+"%d. Zkuste to znovu pomocí volby Zašifrovat uložené přihlašovací údaje."
 msgstr[2] ""
+"Šifrování je zapnuté. Počet uložených přihlašovacích údajů v prostém textu: "
+"%d. Zkuste to znovu pomocí volby Zašifrovat uložené přihlašovací údaje."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:94
 #. translators: %d: number of plaintext credentials.
 #, php-format
 msgid ""
-"You have %d stored credential in plaintext. Enabling encryption will "
-"encrypt it automatically."
+"You have %d stored credential in plaintext. Enabling encryption will encrypt "
+"it automatically."
 msgid_plural ""
-"You have %d stored credentials in plaintext. Enabling encryption will "
-"encrypt them automatically."
+"You have %d stored credentials in plaintext. Enabling encryption will encrypt "
+"them automatically."
 msgstr[0] ""
 "Máte %d uložený přihlašovací údaj v prostém textu. Aktivací šifrování se "
 "automaticky zašifruje."
 msgstr[1] ""
+"Počet přihlašovacích údajů uložených v prostém textu: %d. Po zapnutí šifrování "
+"se automaticky zašifrují."
 msgstr[2] ""
+"Počet přihlašovacích údajů uložených v prostém textu: %d. Po zapnutí šifrování "
+"se automaticky zašifrují."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:115
 msgid ""
-"Encryption is not enabled. Enable it in Cart → Settings → Maintenance or "
-"add define( 'PPCART_ENCRYPT_SECRETS', true ); to wp-config.php."
+"Encryption is not enabled. Enable it in Cart → Settings → Maintenance or add "
+"define( 'PPCART_ENCRYPT_SECRETS', true ); to wp-config.php."
 msgstr ""
 "Šifrování není povoleno. Povolte ho v Košíku → Nastavení → Údržba nebo "
 "přidejte define( 'PPCART_ENCRYPT_SECRETS', true ); do wp-config.php."
@@ -7434,7 +7611,7 @@ msgstr "Tento produkt nelze přidat do košíku."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:39
 msgid "This plan cannot be added to the cart."
-msgstr "Tento plán nelze přidat do košíku."
+msgstr "Tento tarif nelze přidat do košíku."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:87
 #. translators: %s: lowest plan price.
@@ -7469,29 +7646,29 @@ msgstr "Obsah košíku se změnil. Zkontrolujte ho a zkuste to znovu."
 #. translators: %s: product name.
 #, php-format
 msgid "%s does not have enough stock for your cart."
-msgstr "Produkt %s nemá dostatečné skladové zásoby pro váš košík."
+msgstr "%s nemá dostatečné skladové zásoby pro váš košík."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-rest.php:110
 msgid "Your session expired. Please try again."
 msgstr "Platnost vaší relace vypršela. Zkuste to prosím znovu."
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:50
 msgid "First name"
 msgstr "Jméno"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
 msgid "Last name"
 msgstr "Příjmení"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Address line 2"
 msgstr "Druhý řádek adresy"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Postal code"
 msgstr "PSČ"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:65
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:64
 msgid "I agree to the terms and conditions"
 msgstr "Souhlasím s obchodními podmínkami"
 
@@ -7514,11 +7691,11 @@ msgstr[2] "Objednávka č. %1$d (%2$d položek)"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:68
 #: public/controllers/checkout/traits/templates/checkout-upsell-ppcart-process-upsell.php:168
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:209
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:220
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:75
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:252
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:152
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:167
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:251
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:159
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:174
 msgid "This checkout could not be started. Please contact the site administrator."
 msgstr "Tento nákup nebylo možné zahájit. Prosím, kontaktujte administrátora webu."
 
@@ -7551,23 +7728,23 @@ msgstr "Toto množství není k dispozici."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:110
 msgid "This cart meta key is reserved."
-msgstr "Tento meta klíč košíku je rezervován."
+msgstr "Tento meta klíč košíku je rezervovaný."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:211
 msgid "An item was removed from your cart because it is no longer available."
-msgstr "Položka byla odebrána z vašeho košíku, protože již není k dispozici."
+msgstr "Položka byla odebrána z košíku, protože už není k dispozici."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:214
 #. translators: %s: product name.
 #, php-format
 msgid "%s was removed from your cart because it is no longer available."
-msgstr "%s byla odebrána z vašeho košíku, protože již není k dispozici."
+msgstr "%s byl odebrán z košíku, protože už není k dispozici."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:224
 #. translators: 1: product name, 2: old price, 3: new price.
 #, php-format
 msgid "The price of %1$s changed from %2$s to %3$s."
-msgstr "Cena položky %1$s se změnila z %2$s na %3$s."
+msgstr "Cena produktu %1$s se změnila z %2$s na %3$s."
 
 #: includes/shopping-cart/functions-shopping-cart.php:157
 #: public/templates/shopping-cart/shop-card.php:53
@@ -7576,11 +7753,11 @@ msgstr "✓ V košíku"
 
 #: includes/shopping-cart/functions-shopping-cart.php:158
 msgid "Added to your cart."
-msgstr "Přidáno do vašeho košíku."
+msgstr "Přidáno do košíku."
 
 #: includes/shopping-cart/functions-shopping-cart.php:159
 msgid "Removed from your cart."
-msgstr "Odebráno z vašeho košíku."
+msgstr "Odebráno z košíku."
 
 #: includes/shopping-cart/functions-shopping-cart.php:160
 msgid "Quantity updated."
@@ -7588,7 +7765,7 @@ msgstr "Množství bylo aktualizováno."
 
 #: includes/shopping-cart/functions-shopping-cart.php:161
 msgid "Already in your cart."
-msgstr "Již máte v košíku."
+msgstr "Už je ve vašem košíku."
 
 #: includes/shopping-cart/functions-shopping-cart.php:162
 msgid "The cart could not be updated. Please try again."
@@ -7600,7 +7777,7 @@ msgstr "← Pokračovat v nákupu"
 
 #: includes/stripe-sync/traits/templates/stripe-sync-subscriptions-resume-subscription.php:19
 msgid "Canceled Stripe subscriptions cannot be resumed locally."
-msgstr "Zrušená předplatná Stripe nelze obnovit lokálně."
+msgstr "Zrušená předplatná Stripe nelze znovu aktivovat lokálně."
 
 #: includes/stripe-sync/traits/templates/stripe-sync-subscriptions-sync-subscription-by-local.php:14
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:29
@@ -7616,7 +7793,7 @@ msgstr "Předplatné Stripe není spojeno s předplatným PublishPress Cart."
 #. translators: %d: order ID
 #, php-format
 msgid "This payment is already order #%d."
-msgstr "Tato platba již patří k objednávce č. %d."
+msgstr "Tato platba už patří k objednávce č. %d."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-reconciliation.php:179
 msgid "Missing renewal orders imported from Stripe by the background sync"
@@ -7628,7 +7805,7 @@ msgstr ""
 #. translators: 1: manual refund total, 2: Stripe refund IDs
 #, php-format
 msgid "Manual refund of %1$s matched to Stripe refund %2$s."
-msgstr "Ruční refundace ve výši %1$s byla spárována s refundací Stripe %2$s."
+msgstr "Ruční vrácení částky %1$s bylo spárováno s vrácením platby Stripe %2$s."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:68
 #. translators: 1: manual refund total, 2: Stripe refund IDs
@@ -7637,8 +7814,8 @@ msgid ""
 "Manual refund of %1$s replaced by Stripe refund %2$s, because Stripe fully "
 "refunded this payment."
 msgstr ""
-"Ruční refundace ve výši %1$s byla nahrazena refundací Stripe %2$s, protože "
-"Stripe tuto platbu plně refundoval."
+"Ruční vrácení částky %1$s bylo nahrazeno vrácením platby Stripe %2$s, protože "
+"Stripe tuto platbu vrátil v plné výši."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:75
 #. translators: 1: Stripe refund IDs, 2: Stripe refund total, 3: manual refund total
@@ -7647,23 +7824,21 @@ msgid ""
 "Stripe refund %1$s (%2$s) was not recorded because the manual refund total "
 "(%3$s) is different. Check the refunds in Stripe and update this order."
 msgstr ""
-"Refundace Stripe %1$s (%2$s) nebyla zaznamenána, protože se celková částka "
-"ručních refundací (%3$s) liší. Zkontrolujte refundace ve Stripe a "
+"Vrácení platby Stripe %1$s (%2$s) nebylo zaznamenáno, protože celková ručně "
+"vrácená částka (%3$s) se liší. Zkontrolujte vrácení plateb ve Stripe a "
 "aktualizujte tuto objednávku."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:121
 #. translators: 1: manual refund total, 2: Stripe refund IDs
 #, php-format
-msgid ""
-"Manual refund of %1$s removed, because Stripe refund %2$s already records "
-"it."
+msgid "Manual refund of %1$s removed, because Stripe refund %2$s already records it."
 msgstr ""
-"Ruční refundace ve výši %1$s byla odebrána, protože ji již eviduje "
-"refundace Stripe %2$s."
+"Ruční vrácení částky %1$s bylo odstraněno, protože vrácení platby Stripe %2$s "
+"je už zaznamenáno."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refunds.php:206
 msgid "Payment method set to Stripe by Stripe sync."
-msgstr "Platební metoda byla nastavena na Stripe synchronizací Stripe."
+msgstr "Platební metoda nastavena na Stripe synchronizací Stripe."
 
 #: includes/stripe/class-ppcart-stripe-checkout-customer.php:472
 #: public/controllers/traits/templates/subscription-create-create-subscription.php:73
@@ -7674,11 +7849,11 @@ msgstr ""
 
 #: includes/stripe/class-ppcart-stripe-fees.php:149
 msgid "This order has no Stripe payment."
-msgstr "Tato objednávka nemá žádnou platbu Stripe."
+msgstr "Tato objednávka nemá platbu přes Stripe."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:166
 msgid "The Stripe payment has not succeeded."
-msgstr "Platba Stripe nebyla úspěšná."
+msgstr "Platba přes Stripe nebyla úspěšná."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:170
 msgid "Stripe has no balance transaction for this payment yet."
@@ -7813,12 +7988,12 @@ msgstr "Zahrnuto v ceně"
 msgid "accepted"
 msgstr "akceptováno"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:290
+#: models/order/traits/trait-ppcart-order-invoices.php:329
 #: public/templates/my-account/slm-plan-detail.php:129
 msgid "Download Invoice"
 msgstr "Stáhnout fakturu"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:324
+#: models/order/traits/trait-ppcart-order-invoices.php:363
 msgid "Download Receipt"
 msgstr "Stáhnout potvrzení"
 
@@ -7829,12 +8004,8 @@ msgid "%1$s + %2$d more"
 msgstr "%1$s + dalších %2$d"
 
 #: models/order/traits/trait-ppcart-order-shopping-cart.php:53
-msgid ""
-"The ppcart_shopping_cart_order_loaded filter must return the order it "
-"received."
-msgstr ""
-"Filtr ppcart_shopping_cart_order_loaded musí vrátit objednávku, kterou "
-"obdržel."
+msgid "The ppcart_shopping_cart_order_loaded filter must return the order it received."
+msgstr "Filtr ppcart_shopping_cart_order_loaded musí vrátit objednávku, kterou obdržel."
 
 #: models/traits/templates/subscription-storage-store.php:26
 #: public/controllers/traits/templates/subscription-create-update-subscription-db.php:27
@@ -7852,9 +8023,7 @@ msgstr "Tato nabídka již není k dispozici."
 msgid ""
 "There was a problem with your submission, please refresh the page and try "
 "again."
-msgstr ""
-"Došlo k problému s vaším odesláním, prosím, obnovte stránku a zkuste to "
-"znovu."
+msgstr "Došlo k problému s vaším odesláním, prosím, obnovte stránku a zkuste to znovu."
 
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:107
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:113
@@ -7885,9 +8054,7 @@ msgid "Enter a valid email"
 msgstr "Zadejte platný e-mail"
 
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:180
-msgid ""
-"There was a problem with your submission, please check your info and try "
-"again:"
+msgid "There was a problem with your submission, please check your info and try again:"
 msgstr ""
 "Došlo k problému s vaším odesláním, prosím, zkontrolujte své informace a "
 "zkuste to znovu:"
@@ -7918,7 +8085,7 @@ msgstr "Kreditní karta"
 
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:243
 msgid "Choose a payment method."
-msgstr "Vyberte způsob platby."
+msgstr "Vyberte platební metodu."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:45
 msgid "Your session expired. Reload the page and try again."
@@ -7951,9 +8118,18 @@ msgstr "Dlužná částka"
 msgid "Due Today"
 msgstr "Dnes splatné"
 
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:129
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:72
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:48
+msgid "This product is unavailable for checkout."
+msgstr "Tento produkt nelze koupit."
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:132
 msgid "No items added"
 msgstr "Žádné položky nebyly přidány"
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:141
+msgid "This Stripe payment could not be matched to the checkout."
+msgstr "Tuto platbu přes Stripe se nepodařilo přiřadit k nákupu."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:25
 msgid "Authentication required."
@@ -7974,9 +8150,7 @@ msgid "Payment processor is unavailable. Please try again later."
 msgstr "Byl překročen limit rychlosti. Zkuste to prosím později."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:68
-msgid ""
-"Unable to save the new card. Please check your payment details and try "
-"again."
+msgid "Unable to save the new card. Please check your payment details and try again."
 msgstr ""
 "Nepodařilo se uložit novou kartu. Zkontrolujte údaje o platbě a zkuste to "
 "znovu."
@@ -7993,27 +8167,39 @@ msgstr ""
 msgid "The new card was saved, but the payment failed: "
 msgstr "Nová karta byla uložena, ale platba selhala: "
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:201
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:187
+msgid "Waiting for your payment"
+msgstr "Čekáme na vaši platbu"
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:188
+msgid ""
+"We received your order. It is waiting for your payment. Follow the payment "
+"instructions you received, and we will email you when the payment is confirmed."
+msgstr ""
+"Obdrželi jsme vaši objednávku. Čeká na zaplacení. Postupujte podle pokynů k "
+"platbě, které jste obdrželi, a až bude platba potvrzena, pošleme vám e-mail."
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
 msgid "Processing payment…"
 msgstr "Zpracovávám platbu…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:202
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:222
 msgid "Your payment is being confirmed. This page will refresh automatically…"
 msgstr "Vaše platba je potvrzována. Tato stránka se automaticky obnoví…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:218
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:238
 msgid "Payment processing"
 msgstr "Zpracování platby"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:219
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:239
 msgid ""
-"We are still confirming your payment. You can leave this page open and "
-"refresh shortly, or check your email for a confirmation."
+"We are still confirming your payment. You can leave this page open and refresh "
+"shortly, or check your email for a confirmation."
 msgstr ""
-"Stále potvrzujeme vaši platbu. Můžete tuto stránku nechat otevřenou a brzy "
-"ji obnovit, nebo zkontrolovat svůj e-mail pro potvrzení."
+"Stále potvrzujeme vaši platbu. Můžete tuto stránku nechat otevřenou a brzy ji "
+"obnovit, nebo zkontrolovat svůj e-mail pro potvrzení."
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:241
 msgid "View order status"
 msgstr "Zobrazit stav objednávky"
 
@@ -8021,12 +8207,17 @@ msgstr "Zobrazit stav objednávky"
 msgid "Invalid request."
 msgstr "Neplatný požadavek."
 
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:49
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:15
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:55
 msgid "Payment preparation is unavailable for this checkout."
 msgstr "Příprava platby není pro tuto pokladnu dostupná."
 
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:67
+msgid "This payment plan is unavailable for checkout."
+msgstr "Tento platební plán nelze použít k nákupu."
+
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:77
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:119
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:118
 msgid "There was an error, please try again."
 msgstr "Došlo k chybě, prosím zkuste to znovu."
 
@@ -8048,13 +8239,13 @@ msgstr "Vlastní doplněk"
 msgid "Hosted Checkout is not enabled."
 msgstr "Hostovaný pokladní systém není povolen."
 
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:186
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:185
 msgid ""
 "This subscription is not ready for checkout, please contact the site "
 "administrator."
 msgstr ""
-"Toto předplatné není připraveno k pokladně, prosím kontaktujte "
-"administrátora webu."
+"Toto předplatné není připraveno k pokladně, prosím kontaktujte administrátora "
+"webu."
 
 #: public/controllers/traits/templates/account-shortcodes-my-account-page-shortcode.php:37
 #: public/controllers/traits/templates/account-shortcodes-my-account-page-shortcode.php:96
@@ -8066,9 +8257,10 @@ msgstr "Nemáte oprávnění k přístupu k této objednávce."
 msgid "You do not have permission to access this subscription."
 msgstr "Nemáte oprávnění k přístupu k tomuto předplatnému."
 
-#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
-msgid "My Account"
-msgstr "Můj účet"
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:106
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:136
+msgid "This plan is not ready for checkout yet. Please contact the store."
+msgstr "Tento plán zatím není připraven k nákupu. Kontaktujte obchod."
 
 #: public/partials/csv-export.php:20
 #: public/partials/csv-export.php:139
@@ -8131,11 +8323,11 @@ msgstr "Nepovolený"
 
 #: public/paypal/class-ppcart-paypal-onpage.php:182
 msgid ""
-"Your PayPal payment is being processed. You will receive a confirmation "
-"email when it completes."
+"Your PayPal payment is being processed. You will receive a confirmation email "
+"when it completes."
 msgstr ""
-"Vaše platba přes PayPal je zpracovávána. Obdržíte potvrzovací e-mail, "
-"jakmile bude dokončena."
+"Vaše platba přes PayPal je zpracovávána. Obdržíte potvrzovací e-mail, jakmile "
+"bude dokončena."
 
 #: public/paypal/class-ppcart-paypal-onpage.php:183
 msgid "We could not complete your PayPal payment. Please try again."
@@ -8147,9 +8339,7 @@ msgstr "Platba přes PayPal byla zrušena."
 
 #: public/paypal/class-ppcart-paypal-onpage.php:185
 msgid "PayPal could not open on this page. Please click the button again."
-msgstr ""
-"PayPal se na této stránce nemohl otevřít. Prosím, klikněte na tlačítko "
-"znovu."
+msgstr "PayPal se na této stránce nemohl otevřít. Prosím, klikněte na tlačítko znovu."
 
 #: public/paypal/class-ppcart-paypal-onpage.php:205
 #: public/paypal/class-ppcart-paypal-onpage.php:277
@@ -8194,8 +8384,8 @@ msgstr "obnovit heslo"
 #, php-format
 msgid "You already have an account with this email. %1$s to continue, or %2$s."
 msgstr ""
-"S touto e-mailovou adresou už máte účet. Pokračujte kliknutím na %1$s nebo "
-"%2$s."
+"S touto e-mailovou adresou již máte účet. Pokračujte výběrem možnosti %1$s "
+"nebo %2$s."
 
 #: public/templates/checkout/existing-account-notice.php:41
 #: public/templates/my-account/forms/login-form.php:111
@@ -8233,16 +8423,16 @@ msgstr "Informace o zákazníkovi"
 #, php-format
 msgid ""
 "TEST MODE ENABLED: To make a test (US) purchase, use Credit Card Number "
-"\"4242424242424242\" with any CVC and a valid expiration date. <a "
-"href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\" "
+"\"4242424242424242\" with any CVC and a valid expiration date. <a href=\"%s\" "
+"target=\"_blank\" rel=\"noopener noreferrer\" "
 "data-testid=\"ppcart-checkout-stripe-test-card-link\">Find a test card for "
 "another country</a>."
 msgstr ""
 "TESTOVACÍ REŽIM POVOLEN: Pro provedení testovací (US) koupě použijte číslo "
-"kreditní karty \"4242424242424242\" s libovolným CVC a platným datem "
-"expirace. <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\" "
-"data-testid=\"ppcart-checkout-stripe-test-card-link\">Najděte testovací "
-"kartu pro jinou zemi</a>."
+"kreditní karty \"4242424242424242\" s libovolným CVC a platným datem expirace. "
+"<a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\" "
+"data-testid=\"ppcart-checkout-stripe-test-card-link\">Najděte testovací kartu "
+"pro jinou zemi</a>."
 
 #: public/templates/functions/payment-address.php:86
 #: public/templates/shopping-cart/checkout.php:84
@@ -8251,8 +8441,8 @@ msgstr "Informace o platbě"
 
 #: public/templates/functions/payment-address.php:106
 msgid ""
-"Sorry, it seems that there are no payment methods available. Please contact "
-"us for assistance."
+"Sorry, it seems that there are no payment methods available. Please contact us "
+"for assistance."
 msgstr ""
 "Omlouváme se, zdá se, že nejsou k dispozici žádné platební metody. Prosím, "
 "kontaktujte nás pro pomoc."
@@ -8393,11 +8583,11 @@ msgstr "Zpět na přihlášení"
 
 #: public/templates/my-account/forms/login-form.php:64
 msgid ""
-"Please enter your username or email address. You will receive an email "
-"message with instructions on how to reset your password."
+"Please enter your username or email address. You will receive an email message "
+"with instructions on how to reset your password."
 msgstr ""
-"Prosím, zadejte své uživatelské jméno nebo e-mailovou adresu. Obdržíte "
-"e-mail s pokyny, jak obnovit své heslo."
+"Prosím, zadejte své uživatelské jméno nebo e-mailovou adresu. Obdržíte e-mail "
+"s pokyny, jak obnovit své heslo."
 
 #: public/templates/my-account/forms/login-form.php:77
 msgid "Username or Email Address"
@@ -8418,12 +8608,6 @@ msgstr "Zapamatovat si mě"
 #: public/templates/my-account/forms/login-form.php:113
 msgid "Log In"
 msgstr "Přihlásit se"
-
-#: public/templates/my-account/order-detail.php:13
-#: public/templates/my-account/slm-plan-detail.php:9
-#: public/templates/my-account/subscription-detail.php:9
-msgid "Back"
-msgstr "Zpět"
 
 #: public/templates/my-account/order-detail.php:46
 #: public/templates/my-account/slm-plan-detail.php:158
@@ -8617,11 +8801,11 @@ msgstr "Procházet obchod"
 
 #: public/templates/shopping-cart/checkout.php:86
 msgid "No payment method is available. Please contact the site administrator."
-msgstr "Není k dispozici žádný způsob platby. Kontaktujte prosím správce webu."
+msgstr "Není k dispozici žádná platební metoda. Kontaktujte správce webu."
 
 #: public/templates/shopping-cart/checkout.php:90
 msgid "Payment method"
-msgstr "Způsob platby"
+msgstr "Platební metoda"
 
 #: public/templates/shopping-cart/checkout.php:105
 msgid "You pay when you receive your order."
@@ -8629,21 +8813,19 @@ msgstr "Zaplatíte při převzetí objednávky."
 
 #: public/templates/shopping-cart/checkout.php:108
 msgid "Pay securely with PayPal."
-msgstr "Zaplaťte bezpečně přes PayPal."
+msgstr "Plaťte bezpečně přes PayPal."
 
 #: public/templates/shopping-cart/checkout.php:135
 msgid "Turn on JavaScript in your browser to pay for your cart."
-msgstr ""
-"Abyste mohli zaplatit za obsah košíku, zapněte ve svém prohlížeči "
-"JavaScript."
+msgstr "Zapněte v prohlížeči JavaScript, abyste mohli zaplatit za obsah košíku."
 
 #: public/templates/shopping-cart/confirmation.php:21
 msgid ""
-"We are waiting for your payment. This page shows your order when the "
-"payment is complete."
+"We are waiting for your payment. This page shows your order when the payment "
+"is complete."
 msgstr ""
-"Čekáme na vaši platbu. Na této stránce se zobrazí vaše objednávka, jakmile "
-"bude platba dokončena."
+"Čekáme na vaši platbu. Tato stránka zobrazí vaši objednávku, až bude platba "
+"dokončena."
 
 #: public/templates/shopping-cart/drawer.php:10
 msgid "Close cart"
@@ -8663,7 +8845,7 @@ msgstr "Zakoupeno"
 
 #: public/templates/shopping-cart/shop-card.php:56
 msgid "Subscribe"
-msgstr "Přihlásit se k odběru"
+msgstr "Předplatit"
 
 #: public/templates/shopping-cart/shop-card.php:56
 msgid "View"

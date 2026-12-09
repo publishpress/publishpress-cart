@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.1\n"
+"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-10-14T16:18:02+00:00\n"
-"PO-Revision-Date: 2026-11-30 09:50+0000\n"
+"PO-Revision-Date: 2026-12-07 09:12+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: publishpress-cart\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
@@ -36,9 +36,9 @@ msgstr ""
 "برنامه‌ها و خدمات دیجیتال را بفروشید."
 
 #: publishpress-cart.php:21
-#: admin/class-ppcart-welcome.php:81
 #: admin/partials/settings-page/tabs/topbar.php:9
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:115
+#: admin/welcome/shell.php:20
 #. Author of the plugin
 msgid "PublishPress"
 msgstr "PublishPress"
@@ -58,7 +58,7 @@ msgstr[0] "در انتظار لغو <span class=\"count\">(%s)</span>"
 
 #: admin/class-ppcart-admin-reports.php:89
 #: admin/class-ppcart-admin-reports.php:90
-#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/ppcart-admin-page-settings.php:155
 #: admin/reports/templates/admin-reports-page.php:43
 msgid "Reports"
 msgstr "گزارش‌ها"
@@ -87,7 +87,7 @@ msgstr "مشاهده پایگاه دانش"
 #. translators: 1: number of orders done, 2: number of orders that failed.
 #, php-format
 msgid "Fetching fees: %1$s done, %2$s failed."
-msgstr "در حال دریافت کارمزدها: %1$s انجام‌شده، %2$s ناموفق"
+msgstr "دریافت کارمزدها: %1$s انجام‌شده، %2$s ناموفق"
 
 #: admin/class-ppcart-admin-stripe-fees.php:30
 #. translators: 1: number of orders done, 2: number of orders that failed.
@@ -123,11 +123,11 @@ msgstr "دریافت کارمزدهای Stripe"
 #, php-format
 msgid "%s Stripe order has no fee data."
 msgid_plural "%s Stripe orders have no fee data."
-msgstr[0] "%s سفارش Stripe دادهٔ کارمزد ندارد."
+msgstr[0] "%s سفارش Stripe اطلاعات کارمزد ندارد."
 
 #: admin/class-ppcart-admin-stripe-fees.php:81
 msgid "You are not allowed to fetch Stripe fees."
-msgstr "اجازهٔ دریافت کارمزدهای Stripe را ندارید."
+msgstr "اجازه دریافت کارمزدهای Stripe را ندارید."
 
 #: admin/class-ppcart-admin-stripe-import.php:33
 msgid ""
@@ -135,9 +135,9 @@ msgid ""
 "Cart subscription, and its paid invoices become orders. Nothing changes in "
 "Stripe, and integrations don't run."
 msgstr ""
-"اشتراک‌های Stripe را که در Cart موجود نیستند اضافه کنید. هرکدام به یک "
-"اشتراک Cart تبدیل می‌شود و فاکتورهای پرداخت‌شدهٔ آن به سفارش تبدیل می‌شوند. "
-"هیچ تغییری در Stripe ایجاد نمی‌شود و یکپارچه‌سازی‌ها اجرا نمی‌شوند."
+"اشتراک‌های Stripe را که در Cart وجود ندارند اضافه کنید. هرکدام به یک اشتراک "
+"Cart تبدیل می‌شود و فاکتورهای پرداخت‌شده آن به سفارش تبدیل می‌شوند. هیچ "
+"تغییری در Stripe ایجاد نمی‌شود و یکپارچه‌سازی‌ها اجرا نمی‌شوند."
 
 #: admin/class-ppcart-admin-stripe-import.php:37
 msgid "Stripe subscription IDs"
@@ -147,7 +147,7 @@ msgstr "شناسه‌های اشتراک Stripe"
 #. translators: %d: maximum number of subscriptions
 #, php-format
 msgid "One per line, up to %d at a time."
-msgstr "در هر خط یکی، حداکثر %d مورد در هر نوبت."
+msgstr "در هر خط یکی وارد کنید؛ حداکثر %d مورد در هر نوبت."
 
 #: admin/class-ppcart-admin-stripe-import.php:49
 #: admin/class-ppcart-admin-stripe-import.php:124
@@ -183,30 +183,30 @@ msgstr "وارد کردن اشتراک‌ها"
 #: admin/class-ppcart-admin-stripe-import.php:68
 #: admin/class-ppcart-admin-stripe-import.php:263
 msgid "Enter at least one Stripe subscription ID."
-msgstr "حداقل شناسهٔ یک اشتراک Stripe را وارد کنید."
+msgstr "حداقل یک شناسه اشتراک Stripe وارد کنید."
 
 #: admin/class-ppcart-admin-stripe-import.php:69
 msgid "Importing. This can take a minute for subscriptions with many payments."
 msgstr ""
-"در حال وارد کردن. وارد کردن اشتراک‌هایی که پرداخت‌های زیادی دارند ممکن است "
-"یک دقیقه طول بکشد."
+"در حال وارد کردن. برای اشتراک‌هایی که پرداخت‌های زیادی دارند، ممکن است یک "
+"دقیقه طول بکشد."
 
 #: admin/class-ppcart-admin-stripe-import.php:70
 msgid "The import failed. Try again with fewer subscriptions."
-msgstr "وارد کردن ناموفق بود. دوباره با تعداد کمتری اشتراک تلاش کنید."
+msgstr "وارد کردن ناموفق بود. دوباره با اشتراک‌های کمتری تلاش کنید."
 
 #: admin/class-ppcart-admin-stripe-import.php:91
 msgid ""
 "Add a Stripe payment that has no invoice, such as a charge made in the "
 "Stripe Dashboard. Nothing changes in Stripe, and integrations don't run."
 msgstr ""
-"یک پرداخت Stripe بدون فاکتور اضافه کنید؛ مثلاً هزینه‌ای که از داشبورد "
-"Stripe دریافت شده است. هیچ تغییری در Stripe ایجاد نمی‌شود و یکپارچه‌سازی‌ها "
-"اجرا نمی‌شوند."
+"یک پرداخت Stripe را که فاکتور ندارد اضافه کنید؛ برای مثال، پرداختی که در "
+"dashboard Stripe انجام شده است. هیچ تغییری در Stripe ایجاد نمی‌شود و "
+"یکپارچه‌سازی‌ها اجرا نمی‌شوند."
 
 #: admin/class-ppcart-admin-stripe-import.php:95
 msgid "Stripe payment ID"
-msgstr "شناسهٔ پرداخت Stripe"
+msgstr "شناسه پرداخت Stripe"
 
 #: admin/class-ppcart-admin-stripe-import.php:101
 #: admin/class-ppcart-admin-stripe-import.php:104
@@ -215,23 +215,23 @@ msgstr "افزودن به‌عنوان"
 
 #: admin/class-ppcart-admin-stripe-import.php:107
 msgid "An order of a Cart subscription"
-msgstr "یک سفارش از اشتراک Cart"
+msgstr "سفارشِ یک اشتراک Cart"
 
 #: admin/class-ppcart-admin-stripe-import.php:111
 msgid "A one-time order of a product"
-msgstr "یک سفارش یک‌باره از یک محصول"
+msgstr "سفارش یک‌باره یک محصول"
 
 #: admin/class-ppcart-admin-stripe-import.php:117
 msgid "Subscription number"
-msgstr "شمارهٔ اشتراک"
+msgstr "شماره اشتراک"
 
 #: admin/class-ppcart-admin-stripe-import.php:120
 msgid "The payment must belong to the subscription's Stripe customer."
-msgstr "پرداخت باید متعلق به مشتری Stripe اشتراک باشد."
+msgstr "پرداخت باید متعلق به مشتری Stripe آن اشتراک باشد."
 
 #: admin/class-ppcart-admin-stripe-import.php:127
 msgid "Choose a product"
-msgstr "انتخاب یک محصول"
+msgstr "انتخاب محصول"
 
 #: admin/class-ppcart-admin-stripe-import.php:135
 #: admin/class-ppcart-admin-stripe-import.php:148
@@ -241,7 +241,7 @@ msgstr "وارد کردن پرداخت"
 #: admin/class-ppcart-admin-stripe-import.php:142
 #: admin/class-ppcart-admin-stripe-import.php:195
 msgid "Enter a Stripe payment ID."
-msgstr "شناسهٔ پرداخت Stripe را وارد کنید."
+msgstr "شناسه پرداخت Stripe را وارد کنید."
 
 #: admin/class-ppcart-admin-stripe-import.php:143
 msgid "Choose a product."
@@ -250,7 +250,7 @@ msgstr "یک محصول انتخاب کنید."
 #: admin/class-ppcart-admin-stripe-import.php:144
 #: admin/class-ppcart-admin-stripe-import.php:198
 msgid "Enter the Cart subscription number, for example 1234."
-msgstr "شماره اشتراک سبد خرید را وارد کنید؛ برای مثال 1234."
+msgstr "شماره اشتراک Cart را وارد کنید؛ برای مثال 1234."
 
 #: admin/class-ppcart-admin-stripe-import.php:145
 msgid "Importing the payment."
@@ -268,7 +268,7 @@ msgstr "اجازه وارد کردن پرداخت‌ها را ندارید."
 #. translators: %d: subscription ID
 #, php-format
 msgid "Imported as an order of subscription #%d."
-msgstr "به‌عنوان سفارش اشتراک شماره %d وارد شد."
+msgstr "به‌عنوان سفارشِ اشتراک شمارهٔ #%d وارد شد."
 
 #: admin/class-ppcart-admin-stripe-import.php:222
 msgid "Imported as a one-time order."
@@ -333,9 +333,9 @@ msgstr "تاریخ"
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:207
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:48
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:216
-#: admin/partials/ppcart-admin-page-settings.php:152
+#: admin/partials/ppcart-admin-page-settings.php:153
 #: admin/partials/settings-page/sections/email-notifications.php:10
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:53
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
 #: public/partials/csv-export.php:22
 #: public/partials/csv-export.php:141
 #: public/templates/functions/plan-coupon-fields.php:584
@@ -513,68 +513,21 @@ msgstr "وضعیت"
 msgid "Active"
 msgstr "فعال"
 
-#: admin/class-ppcart-welcome.php:45
-#: admin/class-ppcart-welcome.php:91
+#: admin/class-ppcart-welcome.php:47
 msgid "Welcome to Cart"
 msgstr "به سبد خرید خوش آمدید"
 
-#: admin/class-ppcart-welcome.php:72
-#: admin/reports/templates/admin-reports-page.php:121
-#: includes/templates/post-types-create-custom-post-type.php:12
-msgid "Products"
-msgstr "محصولات"
+#: admin/class-ppcart-welcome.php:76
+msgid "Use the setup form to save this step."
+msgstr "برای ذخیره این مرحله از فرم راه‌اندازی استفاده کنید."
 
-#: admin/class-ppcart-welcome.php:72
-msgid "Add a digital product and set its price."
-msgstr "یک محصول دیجیتال اضافه کنید و قیمت آن را تنظیم کنید."
+#: admin/class-ppcart-welcome.php:79
+msgid "You cannot manage store setup."
+msgstr "نمی‌توانید راه‌اندازی فروشگاه را مدیریت کنید."
 
-#: admin/class-ppcart-welcome.php:73
-msgid "Payments"
-msgstr "پرداخت‌ها"
-
-#: admin/class-ppcart-welcome.php:73
-msgid "Choose how customers pay at checkout."
-msgstr "انتخاب کنید که مشتریان چگونه در هنگام پرداخت پرداخت کنند."
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Getting started guide"
-msgstr "راهنمای شروع به کار"
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Learn how to publish and share a checkout page."
-msgstr "یاد بگیرید که چگونه یک صفحه پرداخت را منتشر و به اشتراک بگذارید."
-
-#: admin/class-ppcart-welcome.php:83
-#: admin/partials/ppcart-admin-page-settings.php:24
-#: admin/partials/settings-page/tabs/shortcodes.php:37
-#: admin/settings/traits/options/shop-cart-fields.php:18
-#: public/templates/shopping-cart/mini-cart.php:17
-msgid "Cart"
-msgstr "سبد خرید"
-
-#: admin/class-ppcart-welcome.php:86
-msgid "Get support"
-msgstr "دریافت پشتیبانی"
-
-#: admin/class-ppcart-welcome.php:92
-msgid "Start selling from your WordPress site"
-msgstr "فروش را از سایت WordPress خود آغاز کنید"
-
-#: admin/class-ppcart-welcome.php:93
-msgid ""
-"Create a product, set its price, and share its checkout page with your "
-"customers."
-msgstr ""
-"یک محصول ایجاد کنید، قیمت آن را تنظیم کنید و صفحه پرداخت آن را با مشتریان "
-"خود به اشتراک بگذارید."
-
-#: admin/class-ppcart-welcome.php:95
-msgid "Create your first product"
-msgstr "محصول اول خود را ایجاد کنید"
-
-#: admin/class-ppcart-welcome.php:110
-msgid "Set up your store"
-msgstr "فروشگاه خود را راه‌اندازی کنید"
+#: admin/class-ppcart-welcome.php:85
+msgid "This setup step cannot be saved."
+msgstr "این مرحلهٔ راه‌اندازی قابل ذخیره نیست."
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:49
 msgid "Studiocart custom tracking scripts are not available in PublishPress Cart."
@@ -758,22 +711,22 @@ msgstr[0] "%s سفارش از Stripe همگام‌سازی شد."
 #, php-format
 msgid "%s failed; see its order log for the reason."
 msgid_plural "%s failed; see their order logs for the reason."
-msgstr[0] "%s ناموفق بود؛ برای اطلاع از دلیل، گزارش سفارش آن را ببینید."
+msgstr[0] "%s سفارش ناموفق بود؛ برای اطلاع از دلیل، گزارش سفارش را ببینید."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:379
 #. translators: %s: number of orders skipped.
 #, php-format
 msgid "%s skipped because it has no Stripe payment to sync from."
 msgid_plural "%s skipped because they have no Stripe payment to sync from."
-msgstr[0] "%s رد شد، چون پرداختی در Stripe ندارد که از آن همگام‌سازی شود."
+msgstr[0] "%s سفارش رد شد، چون پرداختی از Stripe برای همگام‌سازی ندارد."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:389
 msgid ""
 "Each run syncs a limited number of orders. Select the rest and run it again "
 "to continue."
 msgstr ""
-"در هر اجرا تعداد محدودی سفارش همگام‌سازی می‌شود. برای ادامه، بقیه را انتخاب "
-"کنید و دوباره اجرا کنید."
+"هر بار اجرا، تعداد محدودی از سفارش‌ها را همگام‌سازی می‌کند. بقیه را انتخاب "
+"کنید و برای ادامه دوباره اجرا کنید."
 
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:44
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:51
@@ -937,8 +890,8 @@ msgstr "بازگرداندن اقلام بازپرداخت شده"
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:168
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:169
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:87
-#: admin/partials/settings-page/sections/payment-method.php:268
-#: admin/partials/settings-page/tabs/panels.php:457
+#: admin/partials/settings-page/sections/payment-method.php:276
+#: admin/partials/settings-page/tabs/panels.php:458
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:74
 #: public/templates/my-account/subscription-detail.php:56
 #: public/templates/my-account/tabs/user-profile.php:92
@@ -1134,7 +1087,7 @@ msgstr "آدرس صورتحساب"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:225
 #: admin/reports/templates/customer-report/page.php:258
 #: admin/traits/trait-ppcart-admin-profile.php:28
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:56
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:55
 #: public/partials/csv-export.php:142
 #: public/templates/my-account/tabs/user-profile.php:32
 #: public/templates/my-account/tabs/user-profile.php:33
@@ -1162,7 +1115,7 @@ msgstr "شماره مالیات بر ارزش افزوده"
 #: admin/controllers/order/templates/product-info-metabox.php:246
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:196
 #: admin/traits/trait-ppcart-admin-profile.php:22
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/templates/functions/payment-address.php:311
 #: public/templates/my-account/order-detail.php:35
 #: public/templates/my-account/tabs/user-profile.php:38
@@ -1183,7 +1136,7 @@ msgstr "آدرس ۲"
 #: admin/partials/ppcart-admin-page-settings-tax.php:25
 #: admin/traits/templates/admin-assets-tax-rate-templates.php:39
 #: admin/traits/trait-ppcart-admin-profile.php:24
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:145
 #: public/templates/my-account/tabs/user-profile.php:48
 #: public/templates/my-account/tabs/user-profile.php:49
@@ -1193,7 +1146,7 @@ msgstr "شهر"
 #: admin/controllers/order/templates/product-info-metabox.php:258
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:208
 #: admin/traits/trait-ppcart-admin-profile.php:25
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:146
 #: public/templates/my-account/tabs/user-profile.php:53
 #: public/templates/my-account/tabs/user-profile.php:54
@@ -1214,7 +1167,7 @@ msgstr "کد پستی"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:129
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:297
 #: admin/traits/trait-ppcart-admin-profile.php:27
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:148
 #: public/templates/functions/payment-address.php:300
 #: public/templates/my-account/tabs/user-profile.php:63
@@ -1251,10 +1204,10 @@ msgid "Order status"
 msgstr "وضعیت سفارش"
 
 #: admin/controllers/order/templates/product-info-metabox.php:297
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 #: public/templates/shopping-cart/summary.php:58
 msgid "Checkout"
-msgstr "تسویه‌حساب"
+msgstr "پرداخت"
 
 #: admin/controllers/order/templates/product-info-metabox.php:298
 msgid "Cart order"
@@ -1331,6 +1284,9 @@ msgstr "یادداشت‌های سفارش"
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-render.php:26
 #: admin/partials/ppcart-admin-page-settings.php:37
 #: admin/traits/trait-ppcart-admin-profile.php:32
+#: admin/welcome/shell.php:14
+#: admin/welcome/shell.php:55
+#. translators: %s: plugin name.
 msgid "PublishPress Cart"
 msgstr "کارت PublishPress"
 
@@ -1342,7 +1298,7 @@ msgstr ""
 
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:126
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:164
-#: admin/settings/traits/options/core-settings.php:187
+#: admin/settings/traits/options/core-settings.php:175
 msgid "None"
 msgstr "هیچ"
 
@@ -1552,11 +1508,11 @@ msgstr "اشتراک و فاکتورها با موفقیت همگام‌سازی
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:66
 msgid "Order synced from Stripe by admin. The refund needs a check."
-msgstr "سفارش توسط admin از Stripe همگام‌سازی شده است. بازپرداخت نیاز به بررسی دارد."
+msgstr "سفارش از Stripe توسط admin همگام‌سازی شد. بازپرداخت نیاز به بررسی دارد."
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:67
 msgid "Order synced from Stripe by admin"
-msgstr "سفارش توسط admin از Stripe همگام‌سازی شده است"
+msgstr "سفارش از Stripe توسط admin همگام‌سازی شد"
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:72
 #. translators: %s: error message.
@@ -1935,7 +1891,7 @@ msgid "Message"
 msgstr "پیام"
 
 #: admin/metaboxes/field-groups/message-fields.php:31
-#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:31
+#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:35
 #: public/templates/functions/checkout-core.php:389
 msgid "Thank you. We've received your order."
 msgstr "متشکرم. سفارش شما را دریافت کرده‌ایم."
@@ -2016,12 +1972,12 @@ msgstr "برچسب اعلان"
 
 #: admin/metaboxes/field-groups/message-fields.php:158
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:30
-#: admin/settings/traits/options/core-settings.php:278
-#: admin/settings/traits/options/core-settings.php:336
-#: admin/settings/traits/options/core-settings.php:394
-#: admin/settings/traits/options/payment-fields.php:21
-#: admin/settings/traits/options/payment-fields.php:33
-#: admin/settings/traits/options/payment-fields.php:145
+#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:324
+#: admin/settings/traits/options/core-settings.php:382
+#: admin/settings/traits/options/payment-fields.php:29
+#: admin/settings/traits/options/payment-fields.php:41
+#: admin/settings/traits/options/payment-fields.php:153
 msgid "Enable"
 msgstr "فعال‌سازی"
 
@@ -2070,13 +2026,13 @@ msgid "Bcc"
 msgstr "Bcc"
 
 #: admin/metaboxes/field-groups/message-fields.php:266
-#: admin/settings/traits/options/core-settings.php:288
-#: admin/settings/traits/options/core-settings.php:346
-#: admin/settings/traits/options/core-settings.php:414
-#: admin/settings/traits/options/core-settings.php:457
-#: admin/settings/traits/options/core-settings.php:500
-#: admin/settings/traits/options/core-settings.php:543
-#: admin/settings/traits/options/core-settings.php:586
+#: admin/settings/traits/options/core-settings.php:276
+#: admin/settings/traits/options/core-settings.php:334
+#: admin/settings/traits/options/core-settings.php:402
+#: admin/settings/traits/options/core-settings.php:445
+#: admin/settings/traits/options/core-settings.php:488
+#: admin/settings/traits/options/core-settings.php:531
+#: admin/settings/traits/options/core-settings.php:574
 msgid "Subject"
 msgstr "موضوع"
 
@@ -2187,7 +2143,7 @@ msgstr "استفاده از تنظیمات پیش‌فرض"
 #: admin/partials/ppcart-admin-field-repeater.php:156
 #: admin/partials/settings-page/render-helpers.php:7
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:137
 msgid "Disabled"
 msgstr "غیرفعال"
@@ -2276,6 +2232,18 @@ msgstr "در حین فروش، قیمت عادی که خط خورده است ن�
 msgid "Show original price"
 msgstr "نمایش قیمت اصلی"
 
+#: admin/metaboxes/field-groups/sales-payment-fields.php:17
+msgid "Stripe checkout experience"
+msgstr "تجربهٔ پرداخت Stripe"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:20
+msgid "Use store default"
+msgstr "استفاده از پیش‌فرض فروشگاه"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:21
+msgid "Stripe-hosted page:"
+msgstr "صفحهٔ میزبانی‌شده توسط Stripe:"
+
 #: admin/metaboxes/field-groups/sales-plan-fields.php:10
 msgid "Hide the plan list at checkout."
 msgstr "لیست طرح را در زمان پرداخت پنهان کنید."
@@ -2340,7 +2308,7 @@ msgid "Sale billing"
 msgstr "صورتحساب فروش"
 
 #: admin/metaboxes/field-groups/sales-plan-fields.php:71
-#: admin/partials/ppcart-admin-page-settings.php:157
+#: admin/partials/ppcart-admin-page-settings.php:158
 #: admin/partials/settings-page/metadata.php:116
 msgid "Advanced"
 msgstr "پیشرفته"
@@ -2890,7 +2858,7 @@ msgstr "افزایش فروش"
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:9
 #: admin/partials/ppcart-admin-page-settings.php:145
 #: admin/partials/settings-page/tabs/topbar.php:12
-#: admin/settings/traits/options/shop-cart-fields.php:9
+#: admin/settings/traits/options/shop-cart-fields.php:7
 msgid "General"
 msgstr "عمومی"
 
@@ -2903,23 +2871,27 @@ msgid "Availability"
 msgstr "دسترس‌پذیری"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:12
+msgid "Payments"
+msgstr "پرداخت‌ها"
+
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
 #: admin/partials/settings-page/tabs/shortcodes.php:9
-#: admin/settings/traits/options/shop-cart-fields.php:30
+#: admin/settings/traits/options/shop-cart-fields.php:31
 msgid "Checkout form"
 msgstr "فرم پرداخت"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Confirmation"
 msgstr "تأیید"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
 msgid "Emails"
 msgstr "ایمیل‌ها"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
-#: admin/partials/ppcart-admin-page-settings.php:153
-#: admin/partials/settings-page/tabs/panels.php:71
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:16
+#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/settings-page/tabs/panels.php:72
 msgid "Integrations"
 msgstr "ادغام‌ها"
 
@@ -3003,35 +2975,35 @@ msgstr "زمانی که پرداخت بسته است"
 msgid "Before it opens, after it ends, or when stock runs out."
 msgstr "قبل از باز شدن، بعد از پایان، یا زمانی که موجودی تمام می‌شود."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:60
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:65
 msgid "Form fields"
 msgstr "فیلدهای فرم"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:64
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:69
 msgid "Button and checkboxes"
 msgstr "دکمه‌ها و جعبه‌های تأیید"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:80
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:85
 msgid "Opt-in checkbox"
 msgstr "جعبه تأیید"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:81
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:86
 msgid "Ask for consent before customers join a mailing list."
 msgstr "قبل از پیوستن مشتریان به لیست ایمیل، از آنها رضایت بخواهید."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:87
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
 msgid "Default emails"
 msgstr "ایمیل‌های پیش‌فرض"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:88
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
 msgid "Turn an email off to skip it for this product only."
 msgstr "برای این محصول فقط یک ایمیل را غیرفعال کنید تا آن را رد کنید."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:97
 msgid "Custom notifications"
 msgstr "اعلان‌های سفارشی"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:98
 msgid "Send more emails when someone buys this product."
 msgstr "زمانی که کسی این محصول را خرید، ایمیل‌های بیشتری ارسال کنید."
 
@@ -3102,7 +3074,7 @@ msgstr "انتخاب کنید"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:107
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:156
-#: admin/settings/traits/options/core-settings.php:253
+#: admin/settings/traits/options/core-settings.php:241
 msgid "-- Select --"
 msgstr "-- انتخاب کنید --"
 
@@ -3198,8 +3170,8 @@ msgid "Checkbox label"
 msgstr "برچسب جعبه انتخاب"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:143
-#: admin/settings/traits/options/core-settings.php:309
-#: admin/settings/traits/options/core-settings.php:367
+#: admin/settings/traits/options/core-settings.php:297
+#: admin/settings/traits/options/core-settings.php:355
 msgid "Headline"
 msgstr "عنوان"
 
@@ -3241,11 +3213,11 @@ msgstr "عنوان صفحه را پنهان کنید"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:45
 msgid "Show in Shop Page"
-msgstr "نمایش در صفحه فروشگاه"
+msgstr "نمایش در صفحهٔ فروشگاه"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:46
 msgid "List this product on the Shop page."
-msgstr "این محصول را در صفحه فروشگاه فهرست کنید."
+msgstr "این محصول را در صفحهٔ فروشگاه فهرست کنید."
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:58
 msgid "Header background color"
@@ -3335,7 +3307,7 @@ msgstr "خالص پس از کسر کارمزدها"
 
 #: admin/order-metaboxes/traits/templates/order-metabox-render-edit-section-before-fields.php:47
 msgid "Not fetched yet"
-msgstr "هنوز دریافت نشده است"
+msgstr "هنوز دریافت نشده"
 
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:60
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:63
@@ -3349,10 +3321,10 @@ msgstr "تغییرات ذخیره نشده"
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:88
 #: admin/partials/settings-page/sections/email-notifications.php:121
 #: admin/partials/settings-page/sections/email-notifications.php:122
-#: admin/partials/settings-page/sections/payment-method.php:269
+#: admin/partials/settings-page/sections/payment-method.php:277
 #: admin/partials/settings-page/tabs/form-actions.php:7
 #: admin/partials/settings-page/tabs/form-actions.php:8
-#: admin/partials/settings-page/tabs/panels.php:458
+#: admin/partials/settings-page/tabs/panels.php:459
 #: admin/partials/settings-page/tabs/savebar.php:12
 msgid "Save changes"
 msgstr "ذخیره تغییرات"
@@ -3465,6 +3437,14 @@ msgstr "صادرات CSV"
 msgid "Loading&hellip;"
 msgstr "در حال بارگذاری&hellip;"
 
+#: admin/partials/ppcart-admin-page-settings.php:24
+#: admin/partials/settings-page/tabs/shortcodes.php:37
+#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/welcome/shell.php:14
+#: public/templates/shopping-cart/mini-cart.php:17
+msgid "Cart"
+msgstr "سبد خرید"
+
 #: admin/partials/ppcart-admin-page-settings.php:42
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:176
 #. translators: %s: plugin title.
@@ -3493,7 +3473,7 @@ msgid "Stripe webhook log cleared."
 msgstr "لاگ webhook Stripe پاک شد."
 
 #: admin/partials/ppcart-admin-page-settings.php:146
-#: admin/settings/traits/options/shop-cart-fields.php:15
+#: admin/welcome/class-ppcart-welcome-steps.php:20
 msgid "Pages"
 msgstr "صفحات"
 
@@ -3506,30 +3486,34 @@ msgid "Payment Methods"
 msgstr "روش‌های پرداخت"
 
 #: admin/partials/ppcart-admin-page-settings.php:149
+msgid "Taxes"
+msgstr "مالیات‌ها"
+
+#: admin/partials/ppcart-admin-page-settings.php:150
 msgid "Shop & Cart"
 msgstr "فروشگاه و سبد خرید"
 
-#: admin/partials/ppcart-admin-page-settings.php:150
+#: admin/partials/ppcart-admin-page-settings.php:151
 msgid "Invoices"
 msgstr "صورتحساب‌ها"
 
-#: admin/partials/ppcart-admin-page-settings.php:151
+#: admin/partials/ppcart-admin-page-settings.php:152
 msgid "Downloads"
 msgstr "دانلودها"
 
-#: admin/partials/ppcart-admin-page-settings.php:155
+#: admin/partials/ppcart-admin-page-settings.php:156
 msgid "Debug"
 msgstr "اشکال‌زدایی"
 
-#: admin/partials/ppcart-admin-page-settings.php:156
+#: admin/partials/ppcart-admin-page-settings.php:157
 msgid "Maintenance"
 msgstr "نگهداری"
 
-#: admin/partials/ppcart-admin-page-settings.php:158
+#: admin/partials/ppcart-admin-page-settings.php:159
 msgid "Shortcodes"
-msgstr "shortcodeها"
+msgstr "کدهای کوتاه"
 
-#: admin/partials/ppcart-admin-page-settings.php:173
+#: admin/partials/ppcart-admin-page-settings.php:174
 msgid "White Label"
 msgstr "برچسب سفید"
 
@@ -3542,20 +3526,20 @@ msgid "Move down"
 msgstr "پایین ببرید"
 
 #: admin/partials/settings-page/metadata.php:9
-msgid ""
-"Turn the shopping cart on, choose its pages and set up the cart checkout "
-"form."
-msgstr ""
-"سبد خرید را فعال کنید، صفحه‌های آن را انتخاب کنید و فرم تسویه‌حساب سبد خرید "
-"را تنظیم کنید."
+msgid "Turn the shopping cart on and configure checkout and post-payment behavior."
+msgstr "سبد خرید را فعال کنید و رفتار پرداخت و پس از پرداخت را پیکربندی کنید."
 
 #: admin/partials/settings-page/metadata.php:14
 msgid "Currency and pricing defaults for your store."
 msgstr "پیش‌فرض‌های ارز و قیمت‌گذاری برای فروشگاه شما."
 
 #: admin/partials/settings-page/metadata.php:19
-msgid "Choose the customer account page and policy links."
-msgstr "صفحه حساب مشتری و پیوندهای سیاست‌ها را انتخاب کنید."
+msgid ""
+"Create or select your store pages and set your policy links. Click Save "
+"changes to assign a selected page."
+msgstr ""
+"صفحه‌های فروشگاه را ایجاد یا انتخاب کنید و پیوندهای خط‌مشی را تنظیم کنید. "
+"برای اختصاص صفحهٔ انتخاب‌شده، روی ذخیرهٔ تغییرات کلیک کنید."
 
 #: admin/partials/settings-page/metadata.php:24
 msgid "Set the company details and logo used across customer documents."
@@ -3614,8 +3598,8 @@ msgid ""
 "Copy a shortcode into a Shortcode block or a page builder. Replace example "
 "IDs with your own."
 msgstr ""
-"یک shortcode را در بلوک shortcode یا صفحه‌ساز کپی کنید. شناسه‌های نمونه را "
-"با شناسه‌های خودتان جایگزین کنید."
+"یک کد کوتاه را در بلوک Shortcode یا صفحه‌ساز جای‌گذاری کنید. شناسه‌های "
+"نمونه را با شناسه‌های خود جایگزین کنید."
 
 #: admin/partials/settings-page/metadata.php:89
 msgid "Configure plugin branding, menu labels and white-label documentation links."
@@ -4007,7 +3991,7 @@ msgid "Membership"
 msgstr "عضویت"
 
 #: admin/partials/settings-page/metadata.php:490
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:110
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:116
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:30
 msgid "Security"
 msgstr "امنیت"
@@ -4018,7 +4002,7 @@ msgstr "سازندگان"
 
 #: admin/partials/settings-page/metadata.php:496
 #: admin/reports/templates/admin-reports-page.php:371
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:34
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:40
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:56
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:176
 #: public/templates/functions/payment-address.php:74
@@ -4041,7 +4025,7 @@ msgid "Manage"
 msgstr "مدیریت"
 
 #: admin/partials/settings-page/metadata.php:503
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:35
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:41
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:57, fuzzy
 msgid "Stripe"
 msgstr "Stripe"
@@ -4056,7 +4040,7 @@ msgid "Accept credit cards and other payments securely via Stripe."
 msgstr "قبول کارت‌های اعتباری و سایر پرداخت‌ها به صورت امن از طریق استرایپ."
 
 #: admin/partials/settings-page/metadata.php:511
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:36
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:42
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:58
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:173
 #: public/paypal/traits/trait-ppcart-paypal-settings.php:48
@@ -4126,7 +4110,7 @@ msgstr "این اعلان ایمیل خودکار را پیکربندی کنید
 
 #: admin/partials/settings-page/render-helpers.php:8
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:136
 msgid "Enabled"
 msgstr "فعال شده"
@@ -4191,17 +4175,17 @@ msgid "Close payment method settings"
 msgstr "بستن تنظیمات روش پرداخت"
 
 #: admin/partials/settings-page/sections/payment-method.php:194
-#: admin/settings/traits/options/payment-fields.php:54
+#: admin/settings/traits/options/payment-fields.php:62
 msgid "Test"
 msgstr "آزمایش"
 
 #: admin/partials/settings-page/sections/payment-method.php:201
 #: admin/partials/settings-page/sections/payment-method.php:230
-#: admin/settings/traits/options/payment-fields.php:55
+#: admin/settings/traits/options/payment-fields.php:63
 msgid "Live"
 msgstr "زنده"
 
-#: admin/partials/settings-page/sections/payment-method.php:274
+#: admin/partials/settings-page/sections/payment-method.php:282
 #. translators: %s is the payment method name.
 #, php-format
 msgid "Save %s"
@@ -4215,103 +4199,103 @@ msgstr "نمی‌توانید یکپارچه‌سازی مورد نیاز خود
 msgid "Request an integration."
 msgstr "درخواست یکپارچه‌سازی."
 
-#: admin/partials/settings-page/tabs/panels.php:51
+#: admin/partials/settings-page/tabs/panels.php:52
 msgid "Payment methods"
 msgstr "روش‌های پرداخت"
 
-#: admin/partials/settings-page/tabs/panels.php:60
 #: admin/partials/settings-page/tabs/panels.php:61
+#: admin/partials/settings-page/tabs/panels.php:62
 msgid "Search integrations"
 msgstr "جستجوی ادغام‌ها"
 
-#: admin/partials/settings-page/tabs/panels.php:63
+#: admin/partials/settings-page/tabs/panels.php:64
 msgid "Integration categories"
 msgstr "دسته‌بندی‌های ادغام"
 
-#: admin/partials/settings-page/tabs/panels.php:172
+#: admin/partials/settings-page/tabs/panels.php:173
 msgid "Log file:"
 msgstr "فایل لاگ:"
 
-#: admin/partials/settings-page/tabs/panels.php:176
-#: admin/partials/settings-page/tabs/panels.php:190
+#: admin/partials/settings-page/tabs/panels.php:177
+#: admin/partials/settings-page/tabs/panels.php:191
 msgid "Size:"
 msgstr "اندازه:"
 
-#: admin/partials/settings-page/tabs/panels.php:180
-#: admin/partials/settings-page/tabs/panels.php:194
+#: admin/partials/settings-page/tabs/panels.php:181
+#: admin/partials/settings-page/tabs/panels.php:195
 msgid "Last written:"
 msgstr "آخرین نوشته شده:"
 
-#: admin/partials/settings-page/tabs/panels.php:186
+#: admin/partials/settings-page/tabs/panels.php:187
 msgid "Stripe webhook file:"
 msgstr "فایل وب‌هوک استرایپ:"
 
-#: admin/partials/settings-page/tabs/panels.php:202
+#: admin/partials/settings-page/tabs/panels.php:203
 msgid "Debug log"
 msgstr "لاگ اشکال‌زدایی"
 
-#: admin/partials/settings-page/tabs/panels.php:204
-#: admin/partials/settings-page/tabs/panels.php:225
+#: admin/partials/settings-page/tabs/panels.php:205
+#: admin/partials/settings-page/tabs/panels.php:226
 msgid "View log"
 msgstr "مشاهده لاگ"
 
-#: admin/partials/settings-page/tabs/panels.php:205
-#: admin/partials/settings-page/tabs/panels.php:226
+#: admin/partials/settings-page/tabs/panels.php:206
+#: admin/partials/settings-page/tabs/panels.php:227
 msgid "Download"
 msgstr "دانلود"
 
-#: admin/partials/settings-page/tabs/panels.php:206
-#: admin/partials/settings-page/tabs/panels.php:227
+#: admin/partials/settings-page/tabs/panels.php:207
+#: admin/partials/settings-page/tabs/panels.php:228
 msgid "Clear log"
 msgstr "پاک کردن لاگ"
 
-#: admin/partials/settings-page/tabs/panels.php:212
+#: admin/partials/settings-page/tabs/panels.php:213
 msgid "Showing the latest log entries."
 msgstr "آخرین ورودی‌های لاگ را نمایش می‌دهد."
 
-#: admin/partials/settings-page/tabs/panels.php:217
+#: admin/partials/settings-page/tabs/panels.php:218
 msgid "No debug log entries yet."
 msgstr "تا کنون هیچ ورودی لاگ اشکال‌زدایی وجود ندارد."
 
-#: admin/partials/settings-page/tabs/panels.php:223
+#: admin/partials/settings-page/tabs/panels.php:224
 msgid "Stripe webhook log"
 msgstr "لاگ وب‌هوک استرایپ"
 
-#: admin/partials/settings-page/tabs/panels.php:234
+#: admin/partials/settings-page/tabs/panels.php:235
 msgid "No Stripe webhook log entries yet."
 msgstr "تا کنون هیچ ورودی لاگ وب‌هوک استرایپ وجود ندارد."
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Configured"
 msgstr "پیکربندی‌شده"
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Not configured"
 msgstr "پیکربندی‌نشده"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin active"
 msgstr "افزونه فعال است"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin inactive"
 msgstr "افزونه غیرفعال است"
 
-#: admin/partials/settings-page/tabs/panels.php:397
+#: admin/partials/settings-page/tabs/panels.php:398
 msgid "Configure"
 msgstr "پیکربندی"
 
-#: admin/partials/settings-page/tabs/panels.php:422
+#: admin/partials/settings-page/tabs/panels.php:423
 msgid "Close integration settings"
 msgstr "بستن تنظیمات یکپارچه‌سازی"
 
-#: admin/partials/settings-page/tabs/panels.php:443
+#: admin/partials/settings-page/tabs/panels.php:444
 #. translators: %s is the integration name.
 #, php-format
 msgid "Learn more about %s"
 msgstr "بیشتر درباره %s بیاموزید"
 
-#: admin/partials/settings-page/tabs/panels.php:451
+#: admin/partials/settings-page/tabs/panels.php:452
 msgid "Configuration"
 msgstr "پیکربندی"
 
@@ -4326,7 +4310,7 @@ msgstr "رد کردن"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:11
 msgid "Embed checkout for a product. Replace 123 with the product ID."
-msgstr "فرم تسویه‌حساب یک محصول را جاسازی کنید. 123 را با شناسه محصول جایگزین کنید."
+msgstr "پرداخت محصول را جاسازی کنید. 123 را با شناسهٔ محصول جایگزین کنید."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:16
 msgid "Product form"
@@ -4334,10 +4318,10 @@ msgstr "فرم محصول"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:18
 msgid "Display a product checkout using its configured template."
-msgstr "صفحه تسویه‌حساب محصول را با استفاده از قالب پیکربندی‌شده آن نمایش دهید."
+msgstr "صفحهٔ پرداخت محصول را با استفاده از قالب پیکربندی‌شدهٔ آن نمایش دهید."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:23
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop"
 msgstr "فروشگاه"
 
@@ -4346,8 +4330,8 @@ msgid ""
 "Put this on the Shop page. It lists the products that have Show in Shop "
 "Page turned on."
 msgstr ""
-"این را در صفحه فروشگاه قرار دهید. محصولاتی را فهرست می‌کند که گزینه «نمایش "
-"در صفحه فروشگاه» برایشان فعال است."
+"این را در صفحهٔ فروشگاه قرار دهید. محصولاتی را فهرست می‌کند که گزینهٔ نمایش "
+"در صفحهٔ فروشگاه برایشان فعال است."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:30
 msgid "Mini cart"
@@ -4358,16 +4342,16 @@ msgid ""
 "Put this in the site header. It shows a cart icon with the item count and "
 "opens the cart drawer."
 msgstr ""
-"این را در سربرگ سایت قرار دهید. نماد سبد خرید را همراه با تعداد کالاها "
-"نمایش می‌دهد و کشوی سبد خرید را باز می‌کند."
+"این را در سربرگ سایت قرار دهید. نماد سبد خرید را همراه با تعداد اقلام نشان "
+"می‌دهد و کشوی سبد خرید را باز می‌کند."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:39
 msgid ""
 "Put this on the Cart page. It shows the items in the cart and the order "
 "summary."
 msgstr ""
-"این را در صفحهٔ سبد خرید قرار دهید. کالاهای موجود در سبد و خلاصهٔ سفارش را "
-"نمایش می‌دهد."
+"این را در صفحهٔ سبد خرید قرار دهید. اقلام سبد خرید و خلاصهٔ سفارش را نشان "
+"می‌دهد."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:44
 msgid "Cart checkout"
@@ -4383,100 +4367,99 @@ msgstr ""
 
 #: admin/partials/settings-page/tabs/shortcodes.php:53
 msgid "Display the receipt for the current order on the confirmation page."
-msgstr "رسید سفارش فعلی را در صفحهٔ تأیید نمایش دهید."
+msgstr "رسید سفارش جاری را در صفحهٔ تأیید نمایش دهید."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:58
 msgid "Account"
-msgstr "حساب کاربری"
+msgstr "حساب"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:60
 msgid "Display the standard customer account page."
-msgstr "صفحهٔ استاندارد حساب کاربری مشتری را نمایش دهید."
+msgstr "صفحهٔ استاندارد حساب مشتری را نمایش دهید."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:65
 msgid "Account page builder"
-msgstr "سازندهٔ صفحهٔ حساب کاربری"
+msgstr "سازندهٔ صفحهٔ حساب"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:67
 msgid "Display the account layout with navigation and its sections."
-msgstr "چیدمان حساب کاربری را همراه با پیمایش و بخش‌های آن نمایش دهید."
+msgstr "طرح‌بندی حساب را همراه با پیمایش و بخش‌های آن نمایش دهید."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:72
 msgid "Account navigation"
-msgstr "پیمایش حساب کاربری"
+msgstr "پیمایش حساب"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:74
 msgid "Display tab navigation and its account sections."
-msgstr "پیمایش زبانه‌ای و بخش‌های حساب کاربری را نمایش دهید."
+msgstr "پیمایش زبانه‌ای و بخش‌های حساب را نمایش دهید."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:79
 msgid "Account tab"
-msgstr "زبانهٔ حساب کاربری"
+msgstr "زبانهٔ حساب"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:81
 msgid ""
 "Display one account section. Use account-orders, account-subscriptions, "
 "account-payment-plans, account-profile, or account-downloads."
 msgstr ""
-"یک بخش از حساب کاربری را نمایش دهید. از account-orders، "
-"account-subscriptions، account-payment-plans، account-profile یا "
-"account-downloads استفاده کنید."
+"یک بخش حساب را نمایش دهید. از account-orders، account-subscriptions، "
+"account-payment-plans، account-profile یا account-downloads استفاده کنید."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:86
 msgid "Account orders"
-msgstr "سفارش‌های حساب کاربری"
+msgstr "سفارش‌های حساب"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:88
 msgid "Display the account orders section."
-msgstr "نمایش بخش سفارش‌های حساب کاربری."
+msgstr "بخش سفارش‌های حساب را نمایش دهید."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:93
 msgid "Account subscriptions"
-msgstr "اشتراک‌های حساب کاربری"
+msgstr "اشتراک‌های حساب"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:95
 msgid "Display the account subscriptions section."
-msgstr "نمایش بخش اشتراک‌های حساب کاربری."
+msgstr "بخش اشتراک‌های حساب را نمایش دهید."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:100
 msgid "Account payment plans"
-msgstr "طرح‌های پرداخت حساب کاربری"
+msgstr "طرح‌های پرداخت حساب"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:102
 msgid "Display the account payment plans section."
-msgstr "نمایش بخش طرح‌های پرداخت حساب کاربری."
+msgstr "بخش طرح‌های پرداخت حساب را نمایش دهید."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:107
 msgid "Account profile"
-msgstr "نمایه حساب کاربری"
+msgstr "نمایهٔ حساب"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:109
 msgid "Display the account profile section."
-msgstr "نمایش بخش نمایه حساب کاربری."
+msgstr "بخش نمایهٔ حساب را نمایش دهید."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:114
 msgid "Account login"
-msgstr "ورود به حساب کاربری"
+msgstr "ورود به حساب"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:116
 msgid "Display the account login section."
-msgstr "نمایش بخش ورود به حساب کاربری."
+msgstr "بخش ورود به حساب را نمایش دهید."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:121
 msgid "Account downloads"
-msgstr "دانلودهای حساب کاربری"
+msgstr "دانلودهای حساب"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:123
 msgid "Display the account downloads section."
-msgstr "نمایش بخش دانلودهای حساب کاربری."
+msgstr "بخش دانلودهای حساب را نمایش دهید."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:128
 msgid "Account link"
-msgstr "پیوند حساب کاربری"
+msgstr "پیوند حساب"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:130
 msgid "Link to the customer account page."
-msgstr "پیوند به صفحه حساب مشتری."
+msgstr "پیوندی به صفحهٔ حساب مشتری ایجاد کنید."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:135
 msgid "Order details"
@@ -4484,7 +4467,7 @@ msgstr "جزئیات سفارش"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:137
 msgid "Display order details on the account page."
-msgstr "نمایش جزئیات سفارش در صفحه حساب کاربری."
+msgstr "جزئیات سفارش را در صفحهٔ حساب نمایش دهید."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:142
 msgid "Subscription details"
@@ -4492,7 +4475,7 @@ msgstr "جزئیات اشتراک"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:144
 msgid "Display subscription details on the account page."
-msgstr "نمایش جزئیات اشتراک در صفحه حساب کاربری."
+msgstr "جزئیات اشتراک را در صفحهٔ حساب نمایش دهید."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:149
 msgid "Order downloads"
@@ -4500,11 +4483,11 @@ msgstr "دانلودهای سفارش"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:151
 msgid "Display downloads for an order. Replace 123 with the order ID."
-msgstr "نمایش دانلودهای یک سفارش. 123 را با شناسه سفارش جایگزین کنید."
+msgstr "دانلودهای یک سفارش را نمایش دهید. 123 را با شناسهٔ سفارش جایگزین کنید."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:156
 msgid "Checkout and receipts"
-msgstr "پرداخت و رسیدها"
+msgstr "تسویه‌حساب و رسیدها"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:157
 msgid "Shop and cart"
@@ -4560,6 +4543,11 @@ msgstr "تمام محصولات"
 #: admin/reports/templates/admin-reports-page.php:118
 msgid "Filters by the order or subscription's primary product"
 msgstr "فیلترها بر اساس محصول اصلی سفارش یا اشتراک"
+
+#: admin/reports/templates/admin-reports-page.php:121
+#: includes/templates/post-types-create-custom-post-type.php:12
+msgid "Products"
+msgstr "محصولات"
 
 #: admin/reports/templates/admin-reports-page.php:124
 #: admin/reports/templates/customer-report/page.php:83
@@ -4628,11 +4616,11 @@ msgstr "کارمزد پردازش پرداخت‌های Stripe"
 #: admin/reports/templates/admin-reports-page.php:426
 #: admin/reports/templates/customer-report/page.php:111
 msgid "Net After Fees"
-msgstr "خالص پس از کسر کارمزدها"
+msgstr "درآمد خالص پس از کارمزدها"
 
 #: admin/reports/templates/admin-reports-page.php:428
 msgid "Net revenue minus all Stripe fees"
-msgstr "درآمد خالص پس از کسر همه کارمزدهای Stripe"
+msgstr "درآمد خالص پس از کسر همهٔ کارمزدهای Stripe"
 
 #: admin/reports/templates/admin-reports-page.php:432
 msgid "Customer Lifetime Value"
@@ -4693,8 +4681,8 @@ msgid_plural ""
 "%s Stripe orders in this period have no fee data yet, so the fee totals are "
 "incomplete."
 msgstr[0] ""
-"هنوز اطلاعات کارمزد برای %s سفارش Stripe در این بازه موجود نیست، بنابراین "
-"مجموع کارمزدها کامل نیست."
+"در این بازه، %s سفارش Stripe هنوز اطلاعات کارمزد ندارد؛ بنابراین مجموع "
+"کارمزدها ناقص است."
 
 #: admin/reports/templates/admin-reports-page.php:499
 msgid "Revenue Trend"
@@ -4852,7 +4840,7 @@ msgstr "بازه زمانی گزارش"
 #, php-format
 msgid "%s order not fetched yet"
 msgid_plural "%s orders not fetched yet"
-msgstr[0] "‏%s سفارش هنوز دریافت نشده است"
+msgstr[0] "هنوز %s سفارش دریافت نشده است"
 
 #: admin/reports/templates/customer-report/page.php:124
 msgid "Average Order"
@@ -5107,26 +5095,26 @@ msgstr "به PayPal دسترسی پیدا نشد."
 msgid "HTTP %d"
 msgstr "HTTP %d"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:16
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:15
 msgid "Use the Create missing pages button to create pages."
-msgstr "برای ایجاد صفحه‌ها، از دکمهٔ «ایجاد صفحه‌های گمشده» استفاده کنید."
+msgstr "برای ایجاد صفحه‌ها، از دکمهٔ ایجاد صفحه‌های گمشده استفاده کنید."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:19
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:18
 msgid "You cannot create shop pages."
 msgstr "نمی‌توانید صفحه‌های فروشگاه را ایجاد کنید."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:23
-msgid "Shop, Cart and Checkout pages are ready."
-msgstr "صفحه‌های فروشگاه، سبد خرید و تسویه‌حساب آماده‌اند."
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:22
+msgid "Shop, Cart, Checkout, My Account, and Confirmation pages are ready."
+msgstr "صفحه‌های فروشگاه، سبد خرید، تسویه‌حساب، حساب کاربری من و تأیید آماده‌اند."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:44
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:43
 #. translators: %s: page title.
 #, php-format
-msgid "The page \"%s\" was empty, so its Shop & Cart block was added."
-msgstr "صفحهٔ «%s» خالی بود، بنابراین بلوک فروشگاه و سبد خرید به آن اضافه شد."
+msgid "The page \"%s\" was empty, so its Cart content was added."
+msgstr "صفحهٔ «%s» خالی بود، بنابراین محتوای سبد خرید به آن اضافه شد."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:53
-#: admin/settings/traits/options/shop-cart-fields.php:20
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:52
+#: admin/settings/traits/options/shop-cart-fields.php:21
 msgid "Create missing pages"
 msgstr "ایجاد صفحه‌های گمشده"
 
@@ -5311,151 +5299,147 @@ msgstr ""
 "این توکن حساب متصل نمی‌تواند وب‌هوک‌ها را به‌طور خودکار مدیریت کند. لطفاً "
 "وب‌هوک را به‌صورت دستی در داشبورد استرایپ برای حالت فعال ایجاد کنید."
 
-#: admin/settings/traits/options/core-settings.php:11
+#: admin/settings/traits/options/core-settings.php:9
 msgid "Currency"
 msgstr "واحد پول"
 
-#: admin/settings/traits/options/core-settings.php:21
+#: admin/settings/traits/options/core-settings.php:19
 msgid "Default Country"
 msgstr "کشور پیش‌فرض"
 
-#: admin/settings/traits/options/core-settings.php:31
+#: admin/settings/traits/options/core-settings.php:29
 msgid "Currency Position"
 msgstr "موقعیت واحد پول"
 
-#: admin/settings/traits/options/core-settings.php:41
+#: admin/settings/traits/options/core-settings.php:39
 msgid "Thousand Separator"
 msgstr "جداکننده هزارگان"
 
-#: admin/settings/traits/options/core-settings.php:52
+#: admin/settings/traits/options/core-settings.php:50
 msgid "Decimal Separator"
 msgstr "جداکننده اعشار"
 
-#: admin/settings/traits/options/core-settings.php:63
+#: admin/settings/traits/options/core-settings.php:61
 msgid "Number of Decimals"
 msgstr "تعداد اعشار"
 
-#: admin/settings/traits/options/core-settings.php:69
+#: admin/settings/traits/options/core-settings.php:67
 msgid "The number of decimal points shown in prices."
 msgstr "تعداد نقاط اعشار نمایش داده شده در قیمت‌ها."
 
-#: admin/settings/traits/options/core-settings.php:74
-msgid "My Account Page"
-msgstr "صفحه حساب من"
-
-#: admin/settings/traits/options/core-settings.php:84
+#: admin/settings/traits/options/core-settings.php:72
 msgid "Hide free orders in My Account"
 msgstr "پنهان کردن سفارشات رایگان در حساب من"
 
-#: admin/settings/traits/options/core-settings.php:89
+#: admin/settings/traits/options/core-settings.php:77
 msgid "Turn on to hide free orders from the \"Orders\" tab in My Account"
 msgstr "برای پنهان کردن سفارشات رایگان از زبانه \"سفارشات\" در حساب من فعال کنید"
 
-#: admin/settings/traits/options/core-settings.php:94
+#: admin/settings/traits/options/core-settings.php:82
 msgid "When the buyer's email already has an account"
 msgstr "وقتی ایمیل خریدار از قبل حساب کاربری دارد"
 
-#: admin/settings/traits/options/core-settings.php:100
+#: admin/settings/traits/options/core-settings.php:88
 msgid "Do nothing"
 msgstr "هیچ کاری انجام نده"
 
-#: admin/settings/traits/options/core-settings.php:101
+#: admin/settings/traits/options/core-settings.php:89
 msgid "Ask the buyer to log in or reset their password"
 msgstr "از خریدار بخواهید وارد شود یا گذرواژه‌اش را بازنشانی کند"
 
-#: admin/settings/traits/options/core-settings.php:103
+#: admin/settings/traits/options/core-settings.php:91
 msgid ""
 "Applies to products that create or update a user account. The checkout then "
 "tells visitors whether an email is registered on this site."
 msgstr ""
-"این گزینه برای محصولاتی اعمال می‌شود که حساب کاربری ایجاد یا به‌روزرسانی "
-"می‌کنند. سپس هنگام تسویه‌حساب به بازدیدکنندگان گفته می‌شود که آیا ایمیلی در "
-"این سایت ثبت شده است."
+"برای محصولاتی اعمال می‌شود که حساب کاربری ایجاد یا به‌روزرسانی می‌کنند. سپس "
+"صفحهٔ تسویه‌حساب به بازدیدکنندگان اطلاع می‌دهد که آیا ایمیلی در این سایت "
+"ثبت شده است یا نه."
 
-#: admin/settings/traits/options/core-settings.php:108
+#: admin/settings/traits/options/core-settings.php:96
 msgid "Terms and Conditions URL"
 msgstr "آدرس URL شرایط و ضوابط"
 
-#: admin/settings/traits/options/core-settings.php:118
+#: admin/settings/traits/options/core-settings.php:106
 msgid "Privacy Policy URL"
 msgstr "آدرس URL سیاست حفظ حریم خصوصی"
 
-#: admin/settings/traits/options/core-settings.php:128
+#: admin/settings/traits/options/core-settings.php:116
 #: public/templates/functions/plan-coupon-fields.php:590
 msgid "Company Name"
 msgstr "نام شرکت"
 
-#: admin/settings/traits/options/core-settings.php:138
+#: admin/settings/traits/options/core-settings.php:126
 msgid "Company Address"
 msgstr "آدرس شرکت"
 
-#: admin/settings/traits/options/core-settings.php:148
+#: admin/settings/traits/options/core-settings.php:136
 msgid "Logo Image"
 msgstr "تصویر لوگو"
 
-#: admin/settings/traits/options/core-settings.php:155
+#: admin/settings/traits/options/core-settings.php:143
 msgid "Remove Image"
 msgstr "تصویر را حذف کنید"
 
-#: admin/settings/traits/options/core-settings.php:156
+#: admin/settings/traits/options/core-settings.php:144
 msgid "Set Image"
 msgstr "تصویر را تنظیم کنید"
 
-#: admin/settings/traits/options/core-settings.php:161
+#: admin/settings/traits/options/core-settings.php:149
 msgid "Enable product duplicate action"
 msgstr "فعال‌سازی عملکرد تکرار محصول"
 
-#: admin/settings/traits/options/core-settings.php:165
+#: admin/settings/traits/options/core-settings.php:153
 msgid "Show the Duplicate row action for products in wp-admin."
 msgstr "نمایش عملکرد ردیف تکراری برای محصولات در wp-admin."
 
-#: admin/settings/traits/options/core-settings.php:172
+#: admin/settings/traits/options/core-settings.php:160
 msgid "Email reports and confirmations to"
 msgstr "گزارش‌ها و تأییدیه‌ها به ایمیل"
 
-#: admin/settings/traits/options/core-settings.php:175
+#: admin/settings/traits/options/core-settings.php:163
 msgid "admin@example.com, another@example.com"
 msgstr "admin@example.com، another@example.com"
 
-#: admin/settings/traits/options/core-settings.php:176
+#: admin/settings/traits/options/core-settings.php:164
 msgid "Recipients for sales reports and order confirmations. Comma-separated."
 msgstr "گیرندگان برای گزارش‌های فروش و تأییدیه‌های سفارش. با کاما جدا شده."
 
-#: admin/settings/traits/options/core-settings.php:183
+#: admin/settings/traits/options/core-settings.php:171
 msgid "Email Report Schedule"
 msgstr "برنامه زمان‌بندی گزارش ایمیلی"
 
-#: admin/settings/traits/options/core-settings.php:188
+#: admin/settings/traits/options/core-settings.php:176
 #: includes/schedule-event.php:46
 msgid "Daily"
 msgstr "روزانه"
 
-#: admin/settings/traits/options/core-settings.php:189
+#: admin/settings/traits/options/core-settings.php:177
 #: includes/schedule-event.php:47
 msgid "Weekly"
 msgstr "هفتگی"
 
-#: admin/settings/traits/options/core-settings.php:190
+#: admin/settings/traits/options/core-settings.php:178
 msgid "Semi monthly"
 msgstr "نیمه ماهانه"
 
-#: admin/settings/traits/options/core-settings.php:192
+#: admin/settings/traits/options/core-settings.php:180
 msgid "How often summary reports should be emailed."
 msgstr "چند وقت یک بار گزارش‌های خلاصه باید ایمیل شوند."
 
-#: admin/settings/traits/options/core-settings.php:200
+#: admin/settings/traits/options/core-settings.php:188
 msgid "\"From\" Name"
 msgstr "\"از\" نام"
 
-#: admin/settings/traits/options/core-settings.php:210
+#: admin/settings/traits/options/core-settings.php:198
 msgid "\"From\" Email"
 msgstr "\"از\" ایمیل"
 
-#: admin/settings/traits/options/core-settings.php:220
+#: admin/settings/traits/options/core-settings.php:208
 msgid "Reply-To Email"
 msgstr "ایمیل پاسخ به"
 
-#: admin/settings/traits/options/core-settings.php:225
+#: admin/settings/traits/options/core-settings.php:213
 msgid ""
 "Optional reply address used by transactional emails and inherited by "
 "product notifications."
@@ -5463,88 +5447,88 @@ msgstr ""
 "آدرس پاسخ اختیاری که توسط ایمیل‌های تراکنشی استفاده می‌شود و از اعلان‌های "
 "محصول به ارث می‌رسد."
 
-#: admin/settings/traits/options/core-settings.php:231
+#: admin/settings/traits/options/core-settings.php:219
 msgid "Footer text"
 msgstr "متن پاورقی"
 
-#: admin/settings/traits/options/core-settings.php:243
+#: admin/settings/traits/options/core-settings.php:231
 msgid "Test email"
 msgstr "ایمیل آزمایشی"
 
-#: admin/settings/traits/options/core-settings.php:254
+#: admin/settings/traits/options/core-settings.php:242
 msgid "Order Received"
 msgstr "سفارش دریافت شد"
 
-#: admin/settings/traits/options/core-settings.php:255
+#: admin/settings/traits/options/core-settings.php:243
 msgid "New User Welcome"
 msgstr "خوش‌آمدگویی به کاربر جدید"
 
-#: admin/settings/traits/options/core-settings.php:256
+#: admin/settings/traits/options/core-settings.php:244
 msgid "Purchase Confirmation"
 msgstr "تأیید خرید"
 
-#: admin/settings/traits/options/core-settings.php:257
+#: admin/settings/traits/options/core-settings.php:245
 msgid "Order Refunded"
 msgstr "مرجوعی سفارش"
 
-#: admin/settings/traits/options/core-settings.php:258
+#: admin/settings/traits/options/core-settings.php:246
 msgid "Trial Ending Reminder"
 msgstr "یادآوری پایان دوره آزمایشی"
 
-#: admin/settings/traits/options/core-settings.php:259
+#: admin/settings/traits/options/core-settings.php:247
 msgid "Upcoming Renewal Reminder"
 msgstr "یادآوری تمدید آینده"
 
-#: admin/settings/traits/options/core-settings.php:260
+#: admin/settings/traits/options/core-settings.php:248
 msgid "Subscription Renewal Confirmation"
 msgstr "تأیید تمدید اشتراک"
 
-#: admin/settings/traits/options/core-settings.php:261
+#: admin/settings/traits/options/core-settings.php:249
 msgid "Failed Renewal Payment"
 msgstr "پرداخت تجدید ناموفق"
 
-#: admin/settings/traits/options/core-settings.php:262
+#: admin/settings/traits/options/core-settings.php:250
 msgid "Subscription Canceled Confirmation"
 msgstr "تأیید لغو اشتراک"
 
-#: admin/settings/traits/options/core-settings.php:263
+#: admin/settings/traits/options/core-settings.php:251
 msgid "Subscription Paused Confirmation"
 msgstr "تأیید توقف اشتراک"
 
-#: admin/settings/traits/options/core-settings.php:265
+#: admin/settings/traits/options/core-settings.php:253
 msgid "Preview Email"
 msgstr "پیش‌نمایش ایمیل"
 
-#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:254
 msgid "Send Test"
 msgstr "ارسال آزمایشی"
 
-#: admin/settings/traits/options/core-settings.php:268
+#: admin/settings/traits/options/core-settings.php:256
 msgid "Preview and test emails use sample order data for personalization tags."
 msgstr ""
 "پیش‌نمایش و آزمایش ایمیل‌ها از داده‌های سفارش نمونه برای برچسب‌های "
 "شخصی‌سازی استفاده می‌کند."
 
-#: admin/settings/traits/options/core-settings.php:299
-#: admin/settings/traits/options/core-settings.php:357
-#: admin/settings/traits/options/core-settings.php:424
-#: admin/settings/traits/options/core-settings.php:467
-#: admin/settings/traits/options/core-settings.php:510
-#: admin/settings/traits/options/core-settings.php:553
-#: admin/settings/traits/options/core-settings.php:596
+#: admin/settings/traits/options/core-settings.php:287
+#: admin/settings/traits/options/core-settings.php:345
+#: admin/settings/traits/options/core-settings.php:412
+#: admin/settings/traits/options/core-settings.php:455
+#: admin/settings/traits/options/core-settings.php:498
+#: admin/settings/traits/options/core-settings.php:541
+#: admin/settings/traits/options/core-settings.php:584
 msgid "Send to admin?"
 msgstr "ارسال به مدیر؟"
 
-#: admin/settings/traits/options/core-settings.php:320
-#: admin/settings/traits/options/core-settings.php:378
+#: admin/settings/traits/options/core-settings.php:308
+#: admin/settings/traits/options/core-settings.php:366
 msgid "Body Text"
 msgstr "متن بدنه"
 
-#: admin/settings/traits/options/core-settings.php:404
+#: admin/settings/traits/options/core-settings.php:392
 msgid "Use WordPress Default Notification"
 msgstr "استفاده از اعلان پیش‌فرض WordPress"
 
-#: admin/settings/traits/options/core-settings.php:408
+#: admin/settings/traits/options/core-settings.php:396
 msgid ""
 "If enabled, WordPress default new user notification will be used instead of "
 "custom email template."
@@ -5552,21 +5536,21 @@ msgstr ""
 "اگر فعال شود، اعلان پیش‌فرض کاربر جدید WordPress به جای الگوی ایمیل سفارشی "
 "استفاده خواهد شد."
 
-#: admin/settings/traits/options/core-settings.php:434
-#: admin/settings/traits/options/core-settings.php:477
-#: admin/settings/traits/options/core-settings.php:520
-#: admin/settings/traits/options/core-settings.php:563
+#: admin/settings/traits/options/core-settings.php:422
+#: admin/settings/traits/options/core-settings.php:465
+#: admin/settings/traits/options/core-settings.php:508
+#: admin/settings/traits/options/core-settings.php:551
 msgid "Body"
 msgstr "بدنه"
 
-#: admin/settings/traits/options/core-settings.php:447
-#: admin/settings/traits/options/core-settings.php:490
-#: admin/settings/traits/options/core-settings.php:533
-#: admin/settings/traits/options/core-settings.php:576
+#: admin/settings/traits/options/core-settings.php:435
+#: admin/settings/traits/options/core-settings.php:478
+#: admin/settings/traits/options/core-settings.php:521
+#: admin/settings/traits/options/core-settings.php:564
 msgid "Enable/Disable"
 msgstr "فعال/غیرفعال"
 
-#: admin/settings/traits/options/core-settings.php:606
+#: admin/settings/traits/options/core-settings.php:594
 msgid "Subscription Canceled"
 msgstr "اشتراک لغو شد"
 
@@ -5619,11 +5603,32 @@ msgstr "فرمت فاکتور"
 msgid "Current Invoice Number"
 msgstr "شماره فاکتور فعلی"
 
-#: admin/settings/traits/options/payment-fields.php:43, fuzzy
+#: admin/settings/traits/options/payment-fields.php:22
+msgid ""
+"Create the Client ID and Secret in the PayPal Developer Dashboard, under "
+"your app. Cart uses them for on-page checkout, refunds and subscription "
+"changes."
+msgstr ""
+"شناسهٔ کلاینت و رمز را در داشبورد توسعه‌دهندگان PayPal، در بخش برنامه‌تان "
+"ایجاد کنید. سبد خرید از آن‌ها برای تسویه‌حساب درون‌صفحه‌ای، بازپرداخت‌ها و "
+"تغییر اشتراک‌ها استفاده می‌کند."
+
+#: admin/settings/traits/options/payment-fields.php:23
+msgid ""
+"Optional. With this token, the confirmation page verifies the payment at "
+"once. Without it, PayPal confirms the payment in the background. Find the "
+"token in PayPal under Account Settings, Website payments, Website "
+"preferences."
+msgstr ""
+"اختیاری. با این توکن، صفحهٔ تأیید پرداخت را فوراً تأیید می‌کند. بدون آن، "
+"PayPal پرداخت را در پس‌زمینه تأیید می‌کند. توکن را در PayPal، در بخش "
+"تنظیمات حساب، پرداخت‌های وب‌سایت، ترجیحات وب‌سایت پیدا کنید."
+
+#: admin/settings/traits/options/payment-fields.php:51, fuzzy
 msgid "API"
 msgstr "API"
 
-#: admin/settings/traits/options/payment-fields.php:47
+#: admin/settings/traits/options/payment-fields.php:55
 msgid ""
 "GOING LIVE? Click the \"Update\" button on any subscription products "
 "created on the Test API after switching this setting to Live!"
@@ -5631,64 +5636,64 @@ msgstr ""
 "در حال راه‌اندازی هستید؟ روی دکمه \"به‌روز رسانی\" در هر محصول اشتراکی که "
 "در API تست پس از تغییر این تنظیم به زنده ایجاد شده کلیک کنید!"
 
-#: admin/settings/traits/options/payment-fields.php:49
+#: admin/settings/traits/options/payment-fields.php:57
 msgid "More Information"
 msgstr "اطلاعات بیشتر"
 
-#: admin/settings/traits/options/payment-fields.php:62
+#: admin/settings/traits/options/payment-fields.php:70
 msgid "Connection Status"
 msgstr "وضعیت اتصال"
 
-#: admin/settings/traits/options/payment-fields.php:71
-#: admin/settings/traits/options/payment-fields.php:182
+#: admin/settings/traits/options/payment-fields.php:79
+#: admin/settings/traits/options/payment-fields.php:190
 msgid "Checkout experience"
 msgstr "تجربه پرداخت"
 
-#: admin/settings/traits/options/payment-fields.php:80
+#: admin/settings/traits/options/payment-fields.php:88
 msgid "Express Payment"
 msgstr "پرداخت سریع"
 
-#: admin/settings/traits/options/payment-fields.php:90
+#: admin/settings/traits/options/payment-fields.php:98
 msgid "Customer Portal"
 msgstr "پورتال مشتری"
 
-#: admin/settings/traits/options/payment-fields.php:101
+#: admin/settings/traits/options/payment-fields.php:109
 msgid "Hosted Checkout"
 msgstr "پرداخت میزبانی شده"
 
-#: admin/settings/traits/options/payment-fields.php:111
+#: admin/settings/traits/options/payment-fields.php:119
 msgid "Payment Element"
 msgstr "عنصر پرداخت"
 
-#: admin/settings/traits/options/payment-fields.php:121
+#: admin/settings/traits/options/payment-fields.php:129
 msgid "Statement Descriptor"
 msgstr "توضیحات صورت‌حساب"
 
-#: admin/settings/traits/options/payment-fields.php:125
+#: admin/settings/traits/options/payment-fields.php:133
 msgid "Required. 22 character maximum, no special characters"
 msgstr "الزامی است. حداکثر 22 کاراکتر، بدون کاراکترهای خاص"
 
-#: admin/settings/traits/options/payment-fields.php:132
+#: admin/settings/traits/options/payment-fields.php:140
 msgid "Update subscription payment status in webhook only"
 msgstr "به‌روزرسانی وضعیت پرداخت اشتراک فقط در وب‌هوک"
 
-#: admin/settings/traits/options/payment-fields.php:155
+#: admin/settings/traits/options/payment-fields.php:163
 msgid "Enable Sandbox"
 msgstr "فعال‌سازی محیط آزمایشی"
 
-#: admin/settings/traits/options/payment-fields.php:160
+#: admin/settings/traits/options/payment-fields.php:168
 msgid "Yes"
 msgstr "بله"
 
-#: admin/settings/traits/options/payment-fields.php:161
+#: admin/settings/traits/options/payment-fields.php:169
 msgid "No"
 msgstr "خیر"
 
-#: admin/settings/traits/options/payment-fields.php:168
+#: admin/settings/traits/options/payment-fields.php:176
 msgid "Verify SSL certificates"
 msgstr "گواهی‌نامه‌های SSL را تأیید کنید"
 
-#: admin/settings/traits/options/payment-fields.php:172
+#: admin/settings/traits/options/payment-fields.php:180
 msgid ""
 "Verifies PayPal TLS certificates and hostname matches for server-side "
 "PayPal API requests."
@@ -5696,136 +5701,158 @@ msgstr ""
 "گواهی‌نامه‌های TLS پی‌پال و تطابق نام میزبان را برای درخواست‌های API سمت "
 "سرور پی‌پال تأیید می‌کند."
 
-#: admin/settings/traits/options/payment-fields.php:187
+#: admin/settings/traits/options/payment-fields.php:195
 msgid "Redirect to PayPal"
 msgstr "هدایت به PayPal"
 
-#: admin/settings/traits/options/payment-fields.php:188
+#: admin/settings/traits/options/payment-fields.php:196
 msgid "On this page (PayPal popup)"
 msgstr "در این صفحه (پاپ‌آپ PayPal)"
 
-#: admin/settings/traits/options/payment-fields.php:190
-msgid ""
-"On-page checkout needs the PayPal Email, Client ID and Secret of the "
-"selected mode. Without the Client ID and Secret the checkout redirects to "
-"PayPal."
-msgstr ""
-"پرداخت در صفحه به ایمیل PayPal، Client ID و Secret حالت انتخاب‌شده نیاز "
-"دارد. بدون Client ID و Secret، پرداخت به PayPal هدایت می‌شود."
+#: admin/settings/traits/options/payment-fields.php:201
+msgid "The buyer pays on PayPal, then comes back to your site."
+msgstr "خریدار در PayPal پرداخت می‌کند و سپس به سایت شما برمی‌گردد."
 
-#: admin/settings/traits/options/payment-fields.php:197
+#: admin/settings/traits/options/payment-fields.php:202
+msgid "The buyer pays in a PayPal popup and stays on your site."
+msgstr "خریدار در پنجرهٔ بازشوی PayPal پرداخت می‌کند و در سایت شما می‌ماند."
+
+#: admin/settings/traits/options/payment-fields.php:210
 msgid "PayPal Email"
 msgstr "ایمیل پی‌پال"
 
-#: admin/settings/traits/options/payment-fields.php:207
+#: admin/settings/traits/options/payment-fields.php:220
 msgid "Client ID"
 msgstr "شناسه مشتری"
 
-#: admin/settings/traits/options/payment-fields.php:217
+#: admin/settings/traits/options/payment-fields.php:230
 msgid "Secret"
 msgstr "رمز"
 
-#: admin/settings/traits/options/payment-fields.php:227
+#: admin/settings/traits/options/payment-fields.php:240
 msgid "PDT Token"
 msgstr "توکن PDT"
 
-#: admin/settings/traits/options/payment-fields.php:237
+#: admin/settings/traits/options/payment-fields.php:250
 msgid "Sandbox Email"
 msgstr "ایمیل محیط آزمایشی"
 
-#: admin/settings/traits/options/payment-fields.php:247
+#: admin/settings/traits/options/payment-fields.php:260
 msgid "Sandbox Client ID"
 msgstr "شناسه مشتری محیط آزمایشی"
 
-#: admin/settings/traits/options/payment-fields.php:257
+#: admin/settings/traits/options/payment-fields.php:270
 msgid "Sandbox Secret"
 msgstr "رمز محیط آزمایشی"
 
-#: admin/settings/traits/options/payment-fields.php:267
+#: admin/settings/traits/options/payment-fields.php:280
 msgid "Sandbox PDT Token"
 msgstr "توکن PDT محیط آزمایشی"
 
-#: admin/settings/traits/options/shop-cart-fields.php:11
+#: admin/settings/traits/options/shop-cart-fields.php:9
 msgid "Enable shopping cart"
-msgstr "فعال‌سازی سبد خرید"
+msgstr "فعال‌کردن سبد خرید"
 
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:13
+msgid "Cart pages"
+msgstr "صفحه‌های سبد خرید"
+
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop page"
 msgstr "صفحهٔ فروشگاه"
 
-#: admin/settings/traits/options/shop-cart-fields.php:18
+#: admin/settings/traits/options/shop-cart-fields.php:17
 msgid "Cart page"
 msgstr "صفحهٔ سبد خرید"
 
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 msgid "Checkout page"
 msgstr "صفحهٔ تسویه‌حساب"
 
-#: admin/settings/traits/options/shop-cart-fields.php:24
+#: admin/settings/traits/options/shop-cart-fields.php:19
+msgid "My Account Page"
+msgstr "صفحه حساب من"
+
+#: admin/settings/traits/options/shop-cart-fields.php:19
+#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
+msgid "My Account"
+msgstr "حساب من"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Confirmation page"
+msgstr "صفحهٔ تأیید"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Used when Confirmation is set to Show a page in Shop & Cart."
+msgstr ""
+"وقتی گزینهٔ تأیید روی «نمایش یک صفحه» در فروشگاه و سبد خرید تنظیم شده باشد، "
+"استفاده می‌شود."
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Order Confirmation"
+msgstr "تأیید سفارش"
+
+#: admin/settings/traits/options/shop-cart-fields.php:25
 #: includes/shopping-cart/functions-shopping-cart.php:156
 #: public/templates/shopping-cart/shop-card.php:53
 msgid "Add to cart"
 msgstr "افزودن به سبد خرید"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "After add to cart"
 msgstr "پس از افزودن به سبد خرید"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Open the mini cart"
-msgstr "باز کردن سبد خرید کوچک"
+msgstr "بازکردن سبد خرید کوچک"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to the Cart page"
-msgstr "رفتن به صفحه سبد خرید"
+msgstr "رفتن به صفحهٔ سبد خرید"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to checkout"
 msgstr "رفتن به تسویه‌حساب"
 
-#: admin/settings/traits/options/shop-cart-fields.php:32
+#: admin/settings/traits/options/shop-cart-fields.php:33
 msgid "Show phone field"
 msgstr "نمایش فیلد تلفن"
 
-#: admin/settings/traits/options/shop-cart-fields.php:33
+#: admin/settings/traits/options/shop-cart-fields.php:34
 msgid "Show address fields"
 msgstr "نمایش فیلدهای نشانی"
 
-#: admin/settings/traits/options/shop-cart-fields.php:34
+#: admin/settings/traits/options/shop-cart-fields.php:35
 msgid "Terms checkbox"
 msgstr "چک‌باکس شرایط و ضوابط"
 
-#: admin/settings/traits/options/shop-cart-fields.php:35
+#: admin/settings/traits/options/shop-cart-fields.php:36
 msgid "Terms URL"
 msgstr "نشانی اینترنتی شرایط و ضوابط"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay button text"
-msgstr "متن دکمه پرداخت"
+msgstr "متن دکمهٔ پرداخت"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay {total}"
 msgstr "پرداخت {total}"
 
-#: admin/settings/traits/options/shop-cart-fields.php:40
+#: admin/settings/traits/options/shop-cart-fields.php:41
 msgid "After payment"
 msgstr "پس از پرداخت"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a message"
 msgstr "نمایش پیام"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a page"
 msgstr "نمایش صفحه"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
-msgid "Redirect to a URL"
-msgstr "تغییر مسیر به یک نشانی اینترنتی"
-
 #: admin/settings/traits/options/shop-cart-fields.php:43
-msgid "Confirmation page"
-msgstr "صفحه تأیید"
+msgid "Redirect to a URL"
+msgstr "تغییر مسیر به نشانی اینترنتی"
 
 #: admin/settings/traits/options/shop-cart-fields.php:44
 msgid "Confirmation URL"
@@ -5837,15 +5864,15 @@ msgstr "پیام تأیید"
 
 #: admin/settings/traits/options/shop-cart-fields.php:45
 msgid "Thank you. Check your email for your receipt."
-msgstr "سپاسگزاریم. برای دریافت رسید، ایمیل خود را بررسی کنید."
+msgstr "متشکریم. برای دریافت رسید، ایمیلتان را بررسی کنید."
 
 #: admin/settings/traits/options/shop-cart-fields.php:49
 msgid "Storage"
-msgstr "فضای ذخیره‌سازی"
+msgstr "ذخیره‌سازی"
 
 #: admin/settings/traits/options/shop-cart-fields.php:51
 msgid "Keep carts for (days)"
-msgstr "سبدها برای چند روز نگه داشته شوند"
+msgstr "نگهداری سبدهای خرید به مدت (روز)"
 
 #: admin/settings/traits/options/tax-fields.php:10
 msgid "Enable Tax"
@@ -6194,7 +6221,9 @@ msgid "Tags"
 msgstr "برچسب‌ها"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:289
+#: admin/welcome/shell.php:55
 #. translators: %s: plugin title.
+#. translators: %s: plugin name.
 #, php-format
 msgid "Welcome to %s"
 msgstr "%s خوش آمدید"
@@ -6213,23 +6242,23 @@ msgstr ""
 msgid "Get Started!"
 msgstr "شروع کنید!"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:65
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:71
 msgid "Tax Options"
 msgstr "گزینه‌های مالیات"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:85
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:91
 msgid "Invoice Options"
 msgstr "گزینه‌های فاکتور"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:117
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:123
 msgid "Import Stripe subscriptions"
 msgstr "وارد کردن اشتراک‌های Stripe"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:124
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:130
 msgid "Import a Stripe payment"
 msgstr "وارد کردن یک پرداخت Stripe"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:131
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:137
 msgid "Stripe fees"
 msgstr "کارمزدهای Stripe"
 
@@ -6329,6 +6358,43 @@ msgstr "فعال‌سازی افزونه‌ی اسکوئر با شکست موا�
 msgid "Square Addon deactivation failed."
 msgstr "غیرفعال‌سازی افزونه‌ی اسکوئر با شکست مواجه شد."
 
+#: admin/templates/extensions-list.php:14
+msgid ""
+"Run referral, influencer, and affiliate programs effortlessly. Recruit "
+"partners, customize commission plans, and automate payouts. The trusted "
+"plugin to expand reach, boost sales, grow your brand, and maximize ROI."
+msgstr ""
+"برنامه‌های ارجاع، اینفلوئنسر و همکاری در فروش را به‌سادگی اجرا کنید. شرکا "
+"را جذب کنید، طرح‌های کمیسیون را سفارشی‌سازی کنید و پرداخت‌ها را خودکار "
+"کنید. افزونه‌ای مورداعتماد برای گسترش دسترسی، افزایش فروش، رشد برند و به "
+"حداکثر رساندن بازگشت سرمایه."
+
+#: admin/templates/extensions-list.php:23
+msgid ""
+"Offer global and local payment methods and get onboarded in minutes, with "
+"support in your language."
+msgstr ""
+"روش‌های پرداخت جهانی و محلی ارائه دهید و در عرض چند دقیقه، با پشتیبانی به "
+"زبان خودتان، شروع به کار کنید."
+
+#: admin/templates/extensions-list.php:32
+msgid ""
+"Accept payments in your PublishPress Cart store with Razorpay. Integration "
+"and online onboarding included."
+msgstr ""
+"با Razorpay در فروشگاه PublishPress Cart خود پرداخت بپذیرید. یکپارچه‌سازی و "
+"راه‌اندازی آنلاین نیز فراهم است."
+
+#: admin/templates/extensions-list.php:41
+msgid ""
+"Accepting payments is easy with Square. Clear rates, fast deposits (1-2 "
+"business days). Sell online and in person, and sync all payments, items and "
+"inventory."
+msgstr ""
+"پذیرفتن پرداخت با Square آسان است. نرخ‌های شفاف و واریز سریع (۱ تا ۲ روز "
+"کاری). آنلاین و حضوری بفروشید و همه پرداخت‌ها، کالاها و موجودی را "
+"همگام‌سازی کنید."
+
 #: admin/templates/order-admin-save-post-ppcart-order.php:111
 #. translators: %1$s is replaced with "string"
 #, php-format
@@ -6379,7 +6445,7 @@ msgstr "خطا: لطفاً دوباره تلاش کنید."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:65
 msgid "Order ID is missing."
-msgstr "شناسه سفارش موجود نیست."
+msgstr "شناسه سفارش وارد نشده است."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:66
 msgid "Sync this order with Stripe?"
@@ -6412,7 +6478,9 @@ msgid "Encryption updated"
 msgstr "رمزگذاری به‌روزرسانی شد"
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:73
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:203
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:189
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:223
 msgid "Continue"
 msgstr "ادامه"
 
@@ -6615,14 +6683,13 @@ msgstr "خطای همگام‌سازی برچسب‌های Mailchimp: %s"
 #: public/controllers/checkout/traits/templates/checkout-validation-check-purchase-limit.php:16
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:14
 #: public/controllers/order/traits/templates/order-cart-ppcart-update-cart-amount.php:13
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:34
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:109
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:32
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:111
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:35
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:43
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:48
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:64
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:11
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:36
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:59
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:73
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:22
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:19
 #: public/controllers/payment/traits/trait-ppcart-public-payment-intent.php:30
@@ -6999,6 +7066,166 @@ msgstr "محصول تکرار شد. شناسه محصول جدید: %d."
 msgid "Address Line 2"
 msgstr "خط آدرس ۲"
 
+#: admin/welcome/class-ppcart-welcome-pages.php:10
+msgid "Customers browse your products."
+msgstr "مشتریان محصولات شما را مرور می‌کنند."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:11
+msgid "Customers review what they selected."
+msgstr "مشتریان موارد انتخاب‌شده را بررسی می‌کنند."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:12
+msgid "Customers enter their details and pay."
+msgstr "مشتریان اطلاعات خود را وارد می‌کنند و پرداخت را انجام می‌دهند."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:13
+msgid "Customers find their orders and downloads."
+msgstr "مشتریان سفارش‌ها و دانلودهای خود را پیدا می‌کنند."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:14
+msgid "Customers see this page after they pay."
+msgstr "مشتریان پس از پرداخت، این صفحه را می‌بینند."
+
+#: admin/welcome/class-ppcart-welcome-steps.php:12
+#: admin/welcome/store.php:12
+msgid "Store name"
+msgstr "نام فروشگاه"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:17
+msgid "Save and continue"
+msgstr "ذخیره و ادامه"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+msgid "Create pages"
+msgstr "ایجاد صفحه‌ها"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:28
+msgid "Finish"
+msgstr "پایان"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:41
+msgid "Enter a store name to continue."
+msgstr "برای ادامه، نام فروشگاه را وارد کنید."
+
+#: admin/welcome/finish.php:7
+msgid "Set up payments"
+msgstr "راه‌اندازی پرداخت‌ها"
+
+#: admin/welcome/finish.php:7
+msgid "Choose how customers pay at checkout."
+msgstr "انتخاب کنید که مشتریان چگونه در هنگام پرداخت پرداخت کنند."
+
+#: admin/welcome/finish.php:8
+msgid "Getting started guide"
+msgstr "راهنمای شروع به کار"
+
+#: admin/welcome/finish.php:8
+msgid "Learn how to publish and share a checkout page."
+msgstr "یاد بگیرید که چگونه یک صفحه پرداخت را منتشر و به اشتراک بگذارید."
+
+#: admin/welcome/finish.php:9
+msgid "Dashboard"
+msgstr "dashboard"
+
+#: admin/welcome/finish.php:9
+msgid "See your orders and sales."
+msgstr "سفارش‌ها و فروش‌های خود را ببینید."
+
+#: admin/welcome/finish.php:12
+msgid "Your store is ready."
+msgstr "فروشگاه شما آماده است."
+
+#: admin/welcome/finish.php:13
+msgid ""
+"Add a product and set its price. Then share its checkout page with your "
+"customers."
+msgstr ""
+"یک محصول اضافه کنید و قیمت آن را تعیین کنید. سپس صفحه پرداخت آن را با "
+"مشتریان خود به اشتراک بگذارید."
+
+#: admin/welcome/finish.php:14
+msgid "Create your first product"
+msgstr "محصول اول خود را ایجاد کنید"
+
+#: admin/welcome/finish.php:15
+msgid "Next steps"
+msgstr "مراحل بعدی"
+
+#: admin/welcome/pages.php:6
+msgid "Create your store pages."
+msgstr "صفحه‌های فروشگاه خود را ایجاد کنید."
+
+#: admin/welcome/pages.php:7
+msgid ""
+"Customers need these pages. We keep the pages you have and create the "
+"missing ones."
+msgstr ""
+"مشتریان به این صفحه‌ها نیاز دارند. صفحه‌های موجود را نگه می‌داریم و "
+"صفحه‌های لازم را ایجاد می‌کنیم."
+
+#: admin/welcome/pages.php:15
+msgid "Ready"
+msgstr "آماده"
+
+#: admin/welcome/pages.php:17
+msgid "Will be created"
+msgstr "ایجاد خواهد شد"
+
+#: admin/welcome/pages.php:22
+msgid "View page"
+msgstr "مشاهده صفحه"
+
+#: admin/welcome/shell.php:25
+msgid "Get Support"
+msgstr "دریافت پشتیبانی"
+
+#: admin/welcome/shell.php:29
+msgid "Setup steps"
+msgstr "مراحل راه‌اندازی"
+
+#: admin/welcome/shell.php:38
+msgid "(completed)"
+msgstr "(تکمیل‌شده)"
+
+#: admin/welcome/shell.php:44
+msgid "Exit setup"
+msgstr "خروج از راه‌اندازی"
+
+#: admin/welcome/shell.php:58
+#. translators: 1: current step number, 2: number of steps.
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "مرحله %1$d از %2$d"
+
+#: admin/welcome/shell.php:69
+#: public/templates/my-account/order-detail.php:13
+#: public/templates/my-account/slm-plan-detail.php:9
+#: public/templates/my-account/subscription-detail.php:9
+msgid "Back"
+msgstr "بازگشت"
+
+#: admin/welcome/shell.php:72
+msgid "Skip this step"
+msgstr "رد کردن این مرحله"
+
+#: admin/welcome/store.php:10
+msgid "Let’s set up your store."
+msgstr "بیایید فروشگاه شما را راه‌اندازی کنیم."
+
+#: admin/welcome/store.php:11
+msgid ""
+"A few short steps and you are ready for your first customer. Start with "
+"your store name."
+msgstr ""
+"با چند مرحله کوتاه، فروشگاهتان برای پذیرش اولین مشتری آماده می‌شود. ابتدا "
+"نام فروشگاه را وارد کنید."
+
+#: admin/welcome/store.php:14
+msgid "Shown on invoices and emails. You can change it later in Settings."
+msgstr ""
+"در فاکتورها و ایمیل‌ها نمایش داده می‌شود. بعداً می‌توانید آن را در تنظیمات "
+"تغییر دهید."
+
 #: includes/schedule-event.php:28
 #: includes/scheduled-reports/report-email-template.php:25
 #. translators: %s: plugin title.
@@ -7203,10 +7430,15 @@ msgstr ""
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:99
 #. translators: %d: number of encrypted credentials.
 #, php-format
-msgid "%d credential remains encrypted in the database until you re-save it or enable encryption again."
-msgid_plural "%d credentials remain encrypted in the database until you re-save them or enable encryption again."
-msgstr[0] "%d اعتبارنامه تا زمانی که دوباره ذخیره‌اش کنید یا رمزگذاری را دوباره فعال کنید، در پایگاه داده به‌صورت رمزگذاری‌شده باقی می‌ماند."
-msgstr[1] ""
+msgid ""
+"%d credential remains encrypted in the database until you re-save it or "
+"enable encryption again."
+msgid_plural ""
+"%d credentials remain encrypted in the database until you re-save them or "
+"enable encryption again."
+msgstr[0] ""
+"تا زمانی که دوباره آن را ذخیره کنید یا رمزگذاری را دوباره فعال کنید، %d "
+"اعتبارنامه در پایگاه داده رمزگذاری‌شده باقی می‌ماند."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:112
 msgid ""
@@ -7309,18 +7541,28 @@ msgstr "غیرقابل‌دسترس"
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:82
 #. translators: %d: number of plaintext credentials.
 #, php-format
-msgid "Encryption is enabled but %d stored credential is still in plaintext. Use Encrypt stored credentials to retry."
-msgid_plural "Encryption is enabled but %d stored credentials are still in plaintext. Use Encrypt stored credentials to retry."
-msgstr[0] "رمزگذاری فعال است، اما هنوز %d اطلاعات کاربری ذخیره‌شده به‌صورت متن ساده است. برای تلاش دوباره، «رمزگذاری اطلاعات کاربری ذخیره‌شده» را انتخاب کنید."
-msgstr[1] ""
+msgid ""
+"Encryption is enabled but %d stored credential is still in plaintext. Use "
+"Encrypt stored credentials to retry."
+msgid_plural ""
+"Encryption is enabled but %d stored credentials are still in plaintext. Use "
+"Encrypt stored credentials to retry."
+msgstr[0] ""
+"رمزگذاری فعال است، اما %d اعتبارنامه ذخیره‌شده هنوز به‌صورت متن ساده است. "
+"برای تلاش دوباره، از «رمزگذاری اعتبارنامه‌های ذخیره‌شده» استفاده کنید."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:94
 #. translators: %d: number of plaintext credentials.
 #, php-format
-msgid "You have %d stored credential in plaintext. Enabling encryption will encrypt it automatically."
-msgid_plural "You have %d stored credentials in plaintext. Enabling encryption will encrypt them automatically."
-msgstr[0] "%d اطلاعات کاربری ذخیره‌شده به‌صورت متن ساده دارید. با فعال کردن رمزگذاری، آن‌ها به‌طور خودکار رمزگذاری می‌شوند."
-msgstr[1] ""
+msgid ""
+"You have %d stored credential in plaintext. Enabling encryption will "
+"encrypt it automatically."
+msgid_plural ""
+"You have %d stored credentials in plaintext. Enabling encryption will "
+"encrypt them automatically."
+msgstr[0] ""
+"شما %d اعتبارنامه ذخیره‌شده را به‌صورت متن ساده دارید. با فعال کردن "
+"رمزگذاری، این اعتبارنامه به‌طور خودکار رمزگذاری می‌شود."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:115
 msgid ""
@@ -7375,29 +7617,29 @@ msgstr "سبد خرید شما تغییر کرده است. آن را بررسی 
 #. translators: %s: product name.
 #, php-format
 msgid "%s does not have enough stock for your cart."
-msgstr "موجودی %s برای سبد خرید شما کافی نیست."
+msgstr "%s موجودی کافی برای سبد خرید شما ندارد."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-rest.php:110
 msgid "Your session expired. Please try again."
 msgstr "نشست شما منقضی شده است. لطفاً دوباره تلاش کنید."
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:50
 msgid "First name"
 msgstr "نام"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
 msgid "Last name"
 msgstr "نام خانوادگی"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Address line 2"
-msgstr "نشانی، سطر دوم"
+msgstr "خط دوم نشانی"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Postal code"
 msgstr "کد پستی"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:65
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:64
 msgid "I agree to the terms and conditions"
 msgstr "با شرایط و ضوابط موافقم"
 
@@ -7407,22 +7649,22 @@ msgstr "سبد خرید ذخیره نشد. لطفاً دوباره تلاش کن
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:160
 msgid "Your cart changed at the same time. Please try again."
-msgstr "سبد خرید شما هم‌زمان تغییر کرد. لطفاً دوباره تلاش کنید."
+msgstr "سبد خرید شما هم‌زمان تغییر کرده است. لطفاً دوباره تلاش کنید."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:53
 #. translators: 1: order ID, 2: number of items in the order.
 #, php-format
 msgid "Order #%1$d (%2$d item)"
 msgid_plural "Order #%1$d (%2$d items)"
-msgstr[0] "سفارش شمارهٔ %1$d (%2$d مورد)"
+msgstr[0] "سفارش #%1$d (%2$d مورد)"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:68
 #: public/controllers/checkout/traits/templates/checkout-upsell-ppcart-process-upsell.php:168
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:209
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:220
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:75
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:252
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:152
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:167
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:251
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:159
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:174
 msgid "This checkout could not be started. Please contact the site administrator."
 msgstr "این پرداخت نمی‌تواند شروع شود. لطفاً با مدیر سایت تماس بگیرید."
 
@@ -7439,7 +7681,7 @@ msgstr "سبد خرید در دسترس نیست."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:65
 msgid "This item is already in your cart."
-msgstr "این کالا از قبل در سبد خرید شماست."
+msgstr "این مورد از قبل در سبد خرید شماست."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:69
 msgid "Your cart is full."
@@ -7447,7 +7689,7 @@ msgstr "سبد خرید شما پر است."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:97
 msgid "This item is not in your cart."
-msgstr "این کالا در سبد خرید شما نیست."
+msgstr "این مورد در سبد خرید شما نیست."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:101
 msgid "This quantity is not available."
@@ -7455,11 +7697,11 @@ msgstr "این تعداد در دسترس نیست."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:110
 msgid "This cart meta key is reserved."
-msgstr "این کلید فرادادهٔ سبد خرید رزرو شده است."
+msgstr "این کلید متای سبد خرید رزرو شده است."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:211
 msgid "An item was removed from your cart because it is no longer available."
-msgstr "یک کالا از سبد خرید شما حذف شد، چون دیگر در دسترس نیست."
+msgstr "موردی از سبد خرید شما حذف شد، چون دیگر در دسترس نیست."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:214
 #. translators: %s: product name.
@@ -7500,7 +7742,7 @@ msgstr "سبد خرید به‌روزرسانی نشد. لطفاً دوباره 
 
 #: includes/shopping-cart/functions-shopping-cart.php:244
 msgid "← Continue shopping"
-msgstr "ادامه خرید ←"
+msgstr "← ادامه خرید"
 
 #: includes/stripe-sync/traits/templates/stripe-sync-subscriptions-resume-subscription.php:19
 msgid "Canceled Stripe subscriptions cannot be resumed locally."
@@ -7520,7 +7762,7 @@ msgstr "اشتراک Stripe به یک اشتراک PublishPress Cart متصل ن
 #. translators: %d: order ID
 #, php-format
 msgid "This payment is already order #%d."
-msgstr "این پرداخت از قبل سفارش شمارهٔ #%d است."
+msgstr "این پرداخت از قبل سفارش شماره #%d است."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-reconciliation.php:179
 msgid "Missing renewal orders imported from Stripe by the background sync"
@@ -7530,7 +7772,7 @@ msgstr "سفارش‌های تمدید نشده که از استرایپ توس�
 #. translators: 1: manual refund total, 2: Stripe refund IDs
 #, php-format
 msgid "Manual refund of %1$s matched to Stripe refund %2$s."
-msgstr "بازپرداخت دستی %1$s با بازپرداخت Stripe به شناسهٔ %2$s مطابقت داشت."
+msgstr "بازپرداخت دستی %1$s با بازپرداخت Stripe به شناسه %2$s مطابقت داده شد."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:68
 #. translators: 1: manual refund total, 2: Stripe refund IDs
@@ -7540,7 +7782,7 @@ msgid ""
 "refunded this payment."
 msgstr ""
 "بازپرداخت دستی %1$s با بازپرداخت Stripe به شناسهٔ %2$s جایگزین شد، زیرا "
-"Stripe کل مبلغ این پرداخت را بازپرداخت کرده است."
+"Stripe این پرداخت را به‌طور کامل بازپرداخت کرده است."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:75
 #. translators: 1: Stripe refund IDs, 2: Stripe refund total, 3: manual refund total
@@ -7550,7 +7792,7 @@ msgid ""
 "(%3$s) is different. Check the refunds in Stripe and update this order."
 msgstr ""
 "بازپرداخت Stripe به شناسهٔ %1$s (%2$s) ثبت نشد، زیرا مبلغ کل بازپرداخت دستی "
-"(%3$s) متفاوت است. بازپرداخت‌ها را در Stripe بررسی و این سفارش را "
+"(%3$s) متفاوت است. بازپرداخت‌ها را در Stripe بررسی کنید و این سفارش را "
 "به‌روزرسانی کنید."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:121
@@ -7560,8 +7802,8 @@ msgid ""
 "Manual refund of %1$s removed, because Stripe refund %2$s already records "
 "it."
 msgstr ""
-"بازپرداخت دستی %1$s حذف شد، زیرا بازپرداخت Stripe به شناسهٔ %2$s از قبل آن "
-"را ثبت کرده است."
+"بازپرداخت دستی %1$s حذف شد، زیرا بازپرداخت Stripe به شناسهٔ %2$s آن را "
+"قبلاً ثبت کرده است."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refunds.php:206
 msgid "Payment method set to Stripe by Stripe sync."
@@ -7580,11 +7822,11 @@ msgstr "این سفارش پرداخت Stripe ندارد."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:166
 msgid "The Stripe payment has not succeeded."
-msgstr "پرداخت Stripe با موفقیت انجام نشد."
+msgstr "پرداخت Stripe موفقیت‌آمیز نبوده است."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:170
 msgid "Stripe has no balance transaction for this payment yet."
-msgstr "هنوز هیچ تراکنش موجودی‌ای در Stripe برای این پرداخت ثبت نشده است."
+msgstr "هنوز هیچ تراکنش موجودی‌ای در Stripe برای این پرداخت وجود ندارد."
 
 #: includes/stripe/templates/order-save.php:109
 #. translators: %s: order status.
@@ -7715,12 +7957,12 @@ msgstr "شامل در قیمت"
 msgid "accepted"
 msgstr "پذیرفته شد"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:290
+#: models/order/traits/trait-ppcart-order-invoices.php:329
 #: public/templates/my-account/slm-plan-detail.php:129
 msgid "Download Invoice"
 msgstr "دانلود فاکتور"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:324
+#: models/order/traits/trait-ppcart-order-invoices.php:363
 msgid "Download Receipt"
 msgstr "دانلود رسید"
 
@@ -7822,11 +8064,11 @@ msgstr "یک روش پرداخت انتخاب کنید."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:45
 msgid "Your session expired. Reload the page and try again."
-msgstr "نشست شما منقضی شده است. صفحه را دوباره بارگذاری کنید و دوباره تلاش کنید."
+msgstr "نشست شما منقضی شده است. صفحه را دوباره بارگیری کنید و دوباره تلاش کنید."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:50
 msgid "Choose a product and payment plan."
-msgstr "یک محصول و یک طرح پرداخت انتخاب کنید."
+msgstr "یک محصول و طرح پرداخت انتخاب کنید."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:57
 msgid "Choose an item and a quantity."
@@ -7851,9 +8093,18 @@ msgstr "مبلغ قابل پرداخت"
 msgid "Due Today"
 msgstr "مبلغ معوقه امروز"
 
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:129
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:72
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:48
+msgid "This product is unavailable for checkout."
+msgstr "این محصول برای پرداخت در دسترس نیست."
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:132
 msgid "No items added"
 msgstr "هیچ موردی اضافه نشده است"
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:141
+msgid "This Stripe payment could not be matched to the checkout."
+msgstr "این پرداخت Stripe با پرداخت سفارش مطابقت نداشت."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:25
 msgid "Authentication required."
@@ -7893,19 +8144,33 @@ msgstr ""
 msgid "The new card was saved, but the payment failed: "
 msgstr "کارت جدید ذخیره شد، اما پرداخت ناموفق بود: "
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:201
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:187
+msgid "Waiting for your payment"
+msgstr "در انتظار پرداخت شما"
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:188
+msgid ""
+"We received your order. It is waiting for your payment. Follow the payment "
+"instructions you received, and we will email you when the payment is "
+"confirmed."
+msgstr ""
+"سفارش شما را دریافت کردیم. این سفارش در انتظار پرداخت شماست. دستورالعمل‌های "
+"پرداختی را که دریافت کرده‌اید دنبال کنید؛ پس از تأیید پرداخت، از طریق ایمیل "
+"به شما اطلاع می‌دهیم."
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
 msgid "Processing payment…"
 msgstr "در حال پردازش پرداخت…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:202
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:222
 msgid "Your payment is being confirmed. This page will refresh automatically…"
 msgstr "پرداخت شما در حال تأیید است. این صفحه به‌طور خودکار تازه‌سازی خواهد شد…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:218
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:238
 msgid "Payment processing"
 msgstr "پردازش پرداخت"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:219
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:239
 msgid ""
 "We are still confirming your payment. You can leave this page open and "
 "refresh shortly, or check your email for a confirmation."
@@ -7913,7 +8178,7 @@ msgstr ""
 "ما هنوز در حال تأیید پرداخت شما هستیم. می‌توانید این صفحه را باز بگذارید و "
 "به‌زودی تازه‌سازی کنید، یا ایمیل خود را برای دریافت تأیید بررسی کنید."
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:241
 msgid "View order status"
 msgstr "مشاهده وضعیت سفارش"
 
@@ -7921,12 +8186,17 @@ msgstr "مشاهده وضعیت سفارش"
 msgid "Invalid request."
 msgstr "درخواست نامعتبر است."
 
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:49
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:15
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:55
 msgid "Payment preparation is unavailable for this checkout."
 msgstr "آماده‌سازی پرداخت برای این تسویه حساب در دسترس نیست."
 
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:67
+msgid "This payment plan is unavailable for checkout."
+msgstr "این طرح پرداخت برای پرداخت در دسترس نیست."
+
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:77
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:119
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:118
 msgid "There was an error, please try again."
 msgstr "یک خطا پیش آمد، لطفاً دوباره تلاش کنید."
 
@@ -7948,7 +8218,7 @@ msgstr "افزونه سفارشی"
 msgid "Hosted Checkout is not enabled."
 msgstr "پرداخت میزبانی شده فعال نیست."
 
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:186
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:185
 msgid ""
 "This subscription is not ready for checkout, please contact the site "
 "administrator."
@@ -7964,9 +8234,10 @@ msgstr "شما اجازه دسترسی به این سفارش را ندارید.
 msgid "You do not have permission to access this subscription."
 msgstr "شما اجازه دسترسی به این اشتراک را ندارید."
 
-#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
-msgid "My Account"
-msgstr "حساب من"
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:106
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:136
+msgid "This plan is not ready for checkout yet. Please contact the store."
+msgstr "این طرح هنوز برای پرداخت آماده نیست. لطفاً با فروشگاه تماس بگیرید."
 
 #: public/partials/csv-export.php:20
 #: public/partials/csv-export.php:139
@@ -8083,7 +8354,7 @@ msgstr "ورود"
 
 #: public/templates/checkout/existing-account-notice.php:26
 msgid "reset your password"
-msgstr "بازنشانی رمز عبور"
+msgstr "بازنشانی گذرواژه"
 
 #: public/templates/checkout/existing-account-notice.php:34
 #. translators: 1: "Log in" button, 2: "reset your password" link.
@@ -8098,7 +8369,7 @@ msgstr "گذرواژه"
 
 #: public/templates/checkout/existing-account-notice.php:46
 msgid "Log in on the account page instead"
-msgstr "به‌جای آن، از صفحه حساب کاربری وارد شوید"
+msgstr "به‌جای اینجا، از صفحهٔ حساب وارد شوید"
 
 #: public/templates/checkout1.php:218
 #: public/templates/checkout1.php:260
@@ -8313,12 +8584,6 @@ msgstr "مرا به خاطر بسپار"
 msgid "Log In"
 msgstr "ورود"
 
-#: public/templates/my-account/order-detail.php:13
-#: public/templates/my-account/slm-plan-detail.php:9
-#: public/templates/my-account/subscription-detail.php:9
-msgid "Back"
-msgstr "بازگشت"
-
 #: public/templates/my-account/order-detail.php:46
 #: public/templates/my-account/slm-plan-detail.php:158
 msgid "No orders found."
@@ -8457,7 +8722,7 @@ msgstr "یادداشت‌ها / شرایط"
 #. translators: %s: price of one item.
 #, php-format
 msgid "%s each"
-msgstr "برای هر کدام %s"
+msgstr "هرکدام %s"
 
 #: public/templates/shopping-cart/cart-item.php:30
 #, php-format
@@ -8507,7 +8772,7 @@ msgstr "برای شروع، محصولی از فروشگاه اضافه کنید
 #: public/templates/shopping-cart/checkout.php:34
 #: public/templates/shopping-cart/drawer.php:32
 msgid "Browse the shop"
-msgstr "مشاهده فروشگاه"
+msgstr "مشاهدهٔ فروشگاه"
 
 #: public/templates/shopping-cart/checkout.php:86
 msgid "No payment method is available. Please contact the site administrator."
@@ -8519,15 +8784,15 @@ msgstr "روش پرداخت"
 
 #: public/templates/shopping-cart/checkout.php:105
 msgid "You pay when you receive your order."
-msgstr "هنگام دریافت سفارش، هزینه را پرداخت می‌کنید."
+msgstr "هنگام دریافت سفارش پرداخت می‌کنید."
 
 #: public/templates/shopping-cart/checkout.php:108
 msgid "Pay securely with PayPal."
-msgstr "با پی‌پال به‌صورت امن پرداخت کنید."
+msgstr "با PayPal به‌صورت امن پرداخت کنید."
 
 #: public/templates/shopping-cart/checkout.php:135
 msgid "Turn on JavaScript in your browser to pay for your cart."
-msgstr "برای پرداخت سبد خریدتان، جاوااسکریپت را در مرورگرتان فعال کنید."
+msgstr "برای پرداخت هزینهٔ سبد خرید، جاوااسکریپت را در مرورگرتان فعال کنید."
 
 #: public/templates/shopping-cart/confirmation.php:21
 msgid ""
@@ -8543,7 +8808,7 @@ msgstr "بستن سبد خرید"
 
 #: public/templates/shopping-cart/drawer.php:21
 msgid "Loading your cart."
-msgstr "در حال بارگذاری سبد خریدتان."
+msgstr "در حال بارگذاری سبد خرید شما."
 
 #: public/templates/shopping-cart/drawer.php:39
 msgid "View cart"
@@ -8567,7 +8832,7 @@ msgstr "بارگذاری محصولات بیشتر"
 
 #: public/templates/shopping-cart/shop-pagination.php:19
 msgid "Product pages"
-msgstr "صفحه‌های محصولات"
+msgstr "صفحه‌های محصول"
 
 #: public/templates/shopping-cart/shop-pagination.php:21
 msgid "Previous"
@@ -8585,7 +8850,7 @@ msgstr "بعدی"
 
 #: public/templates/shopping-cart/shop.php:18
 msgid "No products found."
-msgstr "هیچ محصولی پیدا نشد."
+msgstr "محصولی پیدا نشد."
 
 #: public/templates/shopping-cart/summary.php:19
 #: public/templates/shopping-cart/summary.php:49
@@ -8598,7 +8863,7 @@ msgstr "ویرایش سبد خرید"
 
 #: public/templates/shopping-cart/summary.php:26
 msgid "The items in the cart show here."
-msgstr "اقلام سبد خرید در اینجا نمایش داده می‌شوند."
+msgstr "موارد موجود در سبد خرید اینجا نمایش داده می‌شوند."
 
 #: admin/reports/templates/customer-reports-page.php:48
 #. translators: 1: start date, 2: end date.
