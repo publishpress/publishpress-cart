@@ -61,7 +61,7 @@ trait PPCart_Admin_Order_Ajax_Trait
             wp_die(esc_html__('You do not have permission to perform this action.', 'publishpress-cart'));
         }
 
-        ppcart_update_post_meta($product_id, 'stripe_prod_id', "");
+        ppcart_clear_stripe_object_ids($product_id);
 
         echo "success";
         die();

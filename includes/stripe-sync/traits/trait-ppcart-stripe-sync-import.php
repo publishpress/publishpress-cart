@@ -176,8 +176,14 @@ trait PPCart_Stripe_Sync_Import_Trait
                 'order'          => 'DESC',
                 // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_query -- One admin lookup by Stripe price across product payment plans.
                 'meta_query'     => [
+                    'relation' => 'OR',
                     [
                         'key'     => ppcart_meta_key('pay_options'),
+                        'value'   => '"' . $price_id . '"',
+                        'compare' => 'LIKE',
+                    ],
+                    [
+                        'key'     => ppcart_meta_key('stripe_object_ids'),
                         'value'   => '"' . $price_id . '"',
                         'compare' => 'LIKE',
                     ],
@@ -200,6 +206,10 @@ trait PPCart_Stripe_Sync_Import_Trait
                     if (isset($plan[ $field ]) && $price_id === (string) $plan[ $field ]) {
                         return (int) $candidate_id;
                     }
+                }
+
+                if (isset($plan['option_id']) && in_array($price_id, ppcart_get_stripe_price_ids_for_plan($candidate_id, $plan['option_id']), true)) {
+                    return (int) $candidate_id;
                 }
             }
         }

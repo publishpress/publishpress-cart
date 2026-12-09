@@ -41,6 +41,14 @@ if ($query_ppcart_pp && $query_ppcart_order) {
     $paypalUrl = ($enableSandbox != 'disable') ? 'https://www.sandbox.paypal.com/cgi-bin/webscr' : 'https://www.paypal.com/cgi-bin/webscr';
     $order_id = $query_ppcart_order;
 
+    // A gateway transaction alone must not authorize another browser's receipt or login.
+    if (
+        ! ppcart_checkout_completion_owner_or_admin($order_id)
+        && ! PPCart_Order::token_matches($order_id, $query_ppcart_access)
+    ) {
+        return;
+    }
+
     $shopping_cart_order = new PPCart_Order($order_id);
     if (ppcart_order_is_shopping_cart($shopping_cart_order)) {
         if (! PPCart_Order::token_matches($order_id, $query_ppcart_access)) {
@@ -100,7 +108,8 @@ if ($query_ppcart_pp && $query_ppcart_order) {
                 'tx'        => $query_tx,
                 'paypalUrl' => $paypalUrl,
             ];
-            $pdt_verified = (bool) $this->run_pdt_check($pdt_order, $paypal_data);
+            $verified_order_id = $this->run_pdt_check($pdt_order, $paypal_data);
+            $pdt_verified = is_int($verified_order_id) && $verified_order_id === (int) $order_id;
         }
     }
 

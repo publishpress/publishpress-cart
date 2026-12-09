@@ -146,6 +146,7 @@ $default_setting_tabs = [
     'pages'           => __('Pages', 'publishpress-cart'),
     'branding'        => __('Branding', 'publishpress-cart'),
     'payment_methods' => __('Payment Methods', 'publishpress-cart'),
+    'tax'             => __('Taxes', 'publishpress-cart'),
     'shop_cart'       => __('Shop & Cart', 'publishpress-cart'),
     'invoice'         => __('Invoices', 'publishpress-cart'),
     'downloads'       => __('Downloads', 'publishpress-cart'),
@@ -205,13 +206,14 @@ $tab_page_map = apply_filters(
 
 $general_split_sections = [
     'general'    => [ $plugin_name . '-currency' ],
-    'pages'      => [ $plugin_name . '-pages' ],
+    'pages'      => [ $plugin_name . '-shop-cart-pages', $plugin_name . '-pages' ],
     'branding'   => [ $plugin_name . '-company' ],
     'downloads'  => [ $plugin_name . '-downloads' ],
     'debug'      => [ $plugin_name . '-debug' ],
 ];
 
 $general_known_section_ids = [
+    $plugin_name . '-shop-cart-pages',
     $plugin_name . '-currency',
     $plugin_name . '-pages',
     $plugin_name . '-company',
@@ -220,7 +222,7 @@ $general_known_section_ids = [
 ];
 
 $general_plain_section_ids = array_merge(
-    $general_known_section_ids,
+    array_diff($general_known_section_ids, [$plugin_name . '-shop-cart-pages']),
     [ $plugin_name . '-settings' ]
 );
 

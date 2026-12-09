@@ -99,6 +99,9 @@ function ppcart_unsubscribe_customer()
     // cancel a different gateway subscription by posting its ID, so use the one stored
     // on the record they own.
     if (! $can_manage_subscription) {
+        if (! PPCart_Subscription_Actions::customer_action_allowed($order, 'cancel')) {
+            wp_send_json_error([ 'error' => __('This subscription does not allow cancellation from your account.', 'publishpress-cart') ], 403);
+        }
         $sub_id = (string) $order['subscription_id'];
         if ('' === $sub_id) {
             esc_html_e('Invalid subscription ID', 'publishpress-cart');
@@ -120,7 +123,7 @@ function ppcart_unsubscribe_customer()
     $refund_action = 'no_refund';
 
     if ($is_stripe_subscription) {
-        $cancel_timing = isset($_POST['cancel_timing']) ? sanitize_key(wp_unslash($_POST['cancel_timing'])) : '';
+        $cancel_timing = $can_manage_subscription && isset($_POST['cancel_timing']) ? sanitize_key(wp_unslash($_POST['cancel_timing'])) : '';
         if ('immediate' === $cancel_timing) {
             $now = true;
         } elseif ('period_end' === $cancel_timing) {

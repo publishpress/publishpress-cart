@@ -143,6 +143,8 @@ trait PPCart_Order_Invoices
     /**
      * Public thank-you URL with order ID and Order access token.
      *
+     * A destination on another website gets the order ID only.
+     *
      * Do not use for My Account links (those stay id-only behind login).
      *
      * @param string $base     Destination URL.
@@ -160,12 +162,49 @@ trait PPCart_Order_Invoices
             'ppcart-order' => $order_id,
         ];
 
-        $token = self::ensure_invoice_access_token($order_id);
-        if ('' !== $token) {
-            $args['token'] = $token;
+        // The token opens the receipt, so it must not go to another website (an external thank-you page).
+        if (self::is_store_url($base)) {
+            $token = self::ensure_invoice_access_token($order_id);
+            if ('' !== $token) {
+                $args['token'] = $token;
+            }
         }
 
         return add_query_arg($args, $base);
+    }
+
+    /**
+     * Whether a URL points to this site. A relative URL does; a URL on another host does not.
+     *
+     * @param string $url URL to check.
+     * @return bool
+     */
+    public static function is_store_url($url)
+    {
+        $url = trim((string) $url);
+        if ('' === $url) {
+            return true;
+        }
+
+        // A scheme-relative URL (//host/path) and a backslash form resolve to another host in browsers.
+        $normalized = str_replace('\\', '/', $url);
+        if (0 === strpos($normalized, '//')) {
+            $normalized = 'https:' . $normalized;
+        }
+
+        $host = wp_parse_url($normalized, PHP_URL_HOST);
+        if (null === $host || false === $host || '' === $host) {
+            return false === strpos($normalized, ':') || 0 === strpos($normalized, '/') || 0 === strpos($normalized, '?') || 0 === strpos($normalized, '#');
+        }
+
+        $host = strtolower((string) $host);
+        foreach ([ home_url(), site_url() ] as $own) {
+            if ($host === strtolower((string) wp_parse_url($own, PHP_URL_HOST))) {
+                return true;
+            }
+        }
+
+        return false;
     }
 
     private static function build_invoice_access_link($order_id, $download, $type)

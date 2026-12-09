@@ -8,7 +8,7 @@ if (! defined('ABSPATH')) {
 $stripe = $this->stripe;
 if (!$this->stripe) {
     return false;
-} elseif ($pid = ppcart_get_post_meta($post_id, 'stripe_prod_id', true)) {
+} elseif ($pid = ppcart_get_stripe_product_id($post_id)) {
     try {
         $product = $stripe->products->retrieve($pid);
 
@@ -37,8 +37,20 @@ if (!$this->stripe) {
                 ]
             );
         }
+        // Record the product for this mode, so a later save in the other mode keeps it.
+        // This also points the old field back at this mode's product.
+        if (
+            $product->id !== ppcart_get_stripe_object_ids($post_id)[ppcart_stripe_object_mode()]['product']
+            || $product->id !== (string) ppcart_get_post_meta($post_id, 'stripe_prod_id', true)
+        ) {
+            ppcart_set_stripe_product_id($post_id, $product->id);
+        }
+
         return $product;
     } catch (Exception $e) {
+        if (ppcart_stripe_error_is_missing($e)) {
+            ppcart_keep_stripe_id_for_other_mode($post_id, $pid);
+        }
         return $this->create_stripe_product($post_id);
     }
 }

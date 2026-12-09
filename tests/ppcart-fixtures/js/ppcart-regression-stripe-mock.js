@@ -156,11 +156,15 @@
           },
         });
       },
-      confirmPayment: function () {
+      confirmPayment: function (options) {
+        var clientSecret = options && options.clientSecret ? String(options.clientSecret) : '';
+        var intentId = clientSecret ? (clientSecret.split('_secret_')[0] || nextId('pi')) : nextId('pi');
+
         return Promise.resolve({
           paymentIntent: {
-            id: nextId('pi'),
+            id: intentId,
             object: 'payment_intent',
+            client_secret: clientSecret || undefined,
             status: 'succeeded',
           },
         });

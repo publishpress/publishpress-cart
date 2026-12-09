@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-11-24",
+    "generated_at": "2026-12-02",
     "source": "static PHP token audit of publishpress-cart",
     "policy": {
         "default_new_hook_prefix": "ppcart_",
@@ -103,6 +103,16 @@
             "status": "unclassified",
             "file": "includes/mcp/class-ppcart-mcp-choice-cache.php",
             "recommended_hook": "added_option",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "added_post_meta",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/stripe/class-ppcart-stripe-fees.php",
+            "recommended_hook": "added_post_meta",
             "notes": "Review before documenting as public API."
         },
         {
@@ -302,6 +312,16 @@
             "classification": "external",
             "status": "wordpress_core",
             "file": "admin/settings/class-ppcart-admin-stripe-webhook-settings.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
+            "name": "admin_init",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
+            "file": "includes/bootstrap/class-ppcart-admin-hook-registrar.php",
             "recommended_hook": null,
             "notes": "WordPress core hook."
         },
@@ -543,6 +563,16 @@
             "status": "unclassified",
             "file": "public/controllers/class-ppcart-public-account-controller.php",
             "recommended_hook": "authenticate",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "block_categories_all",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/integrations/gutenberg/lib/class-ppcart-gutenberg-bootstrap.php",
+            "recommended_hook": "block_categories_all",
             "notes": "Review before documenting as public API."
         },
         {
@@ -886,6 +916,16 @@
             "notes": "WordPress core hook."
         },
         {
+            "name": "lang_dir_for_domain",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/class-ppcart-language-pack-loader.php",
+            "recommended_hook": "lang_dir_for_domain",
+            "notes": "Review before documenting as public API."
+        },
+        {
             "name": "load-edit.php",
             "type": "action",
             "operation": "add_action",
@@ -924,6 +964,26 @@
             "file": "admin/class-ppcart-welcome.php",
             "recommended_hook": null,
             "notes": "WordPress core hook."
+        },
+        {
+            "name": "load_script_translation_file",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/class-ppcart-language-pack-loader.php",
+            "recommended_hook": "load_script_translation_file",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "load_translation_file",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/class-ppcart-language-pack-loader.php",
+            "recommended_hook": "load_translation_file",
+            "notes": "Review before documenting as public API."
         },
         {
             "name": "login_form_bottom",
@@ -5471,6 +5531,16 @@
             "operation": "apply_filters",
             "classification": "public",
             "status": "canonical",
+            "file": "includes/integrations/gutenberg/lib/class-ppcart-gutenberg-bootstrap.php",
+            "recommended_hook": "ppcart_plugin_title",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_plugin_title",
+            "type": "filter",
+            "operation": "apply_filters",
+            "classification": "public",
+            "status": "canonical",
             "file": "includes/schedule-event.php",
             "recommended_hook": "ppcart_plugin_title",
             "notes": "Canonical hook prefix."
@@ -7221,6 +7291,26 @@
             "operation": "add_filter",
             "classification": "public",
             "status": "canonical",
+            "file": "includes/stripe-sync/traits/templates/stripe-sync-import-import-charge.php",
+            "recommended_hook": "ppcart_trigger_order_integrations",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_trigger_order_integrations",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "public",
+            "status": "canonical",
+            "file": "includes/stripe-sync/traits/templates/stripe-sync-import-import-one-time-charge.php",
+            "recommended_hook": "ppcart_trigger_order_integrations",
+            "notes": "Canonical hook prefix."
+        },
+        {
+            "name": "ppcart_trigger_order_integrations",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "public",
+            "status": "canonical",
             "file": "includes/stripe-sync/traits/templates/stripe-sync-import-import-subscription.php",
             "recommended_hook": "ppcart_trigger_order_integrations",
             "notes": "Canonical hook prefix."
@@ -7696,6 +7786,16 @@
             "notes": "Review before documenting as public API."
         },
         {
+            "name": "pre_update_option_{$option}",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "internal",
+            "status": "dynamic",
+            "file": "admin/settings/class-ppcart-admin-shopping-cart-pages.php",
+            "recommended_hook": "pre_update_option_{$option}",
+            "notes": "Review before documenting as public API."
+        },
+        {
             "name": "publishpress-cart_wp_reviews_allow_display_notice",
             "type": "filter",
             "operation": "add_filter",
@@ -7703,6 +7803,36 @@
             "status": "unclassified",
             "file": "includes/class-ppcart-reviews.php",
             "recommended_hook": "publishpress-cart_wp_reviews_allow_display_notice",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "publishpress_bundled_translations_hub_notice_enabled",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/helpers/ppcart-language-pack-notice.php",
+            "recommended_hook": "publishpress_bundled_translations_hub_notice_enabled",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "publishpress_bundled_translations_hub_notice_screens",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/helpers/ppcart-language-pack-notice.php",
+            "recommended_hook": "publishpress_bundled_translations_hub_notice_screens",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "publishpress_hub_language_pack_domains",
+            "type": "filter",
+            "operation": "add_filter",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "publishpress-cart.php",
+            "recommended_hook": "publishpress_hub_language_pack_domains",
             "notes": "Review before documenting as public API."
         },
         {
@@ -8016,6 +8146,16 @@
             "notes": "Review before documenting as public API."
         },
         {
+            "name": "transition_post_status",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/stripe/class-ppcart-stripe-fees.php",
+            "recommended_hook": "transition_post_status",
+            "notes": "Review before documenting as public API."
+        },
+        {
             "name": "update_option__ppcart_activecampaign_secret_key",
             "type": "action",
             "operation": "add_action",
@@ -8123,6 +8263,16 @@
             "status": "unclassified",
             "file": "includes/mcp/class-ppcart-mcp-choice-cache.php",
             "recommended_hook": "updated_option",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "updated_post_meta",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "internal",
+            "status": "unclassified",
+            "file": "includes/stripe/class-ppcart-stripe-fees.php",
+            "recommended_hook": "updated_post_meta",
             "notes": "Review before documenting as public API."
         },
         {
@@ -8766,7 +8916,27 @@
             "notes": "WordPress core hook."
         },
         {
+            "name": "wp_ajax_{PPCart_Admin_Stripe_Fees}{::}{AJAX_ACTION}",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
+            "file": "publishpress-cart.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
             "name": "wp_ajax_{PPCart_Admin_Stripe_Import}{::}{AJAX_ACTION}",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "external",
+            "status": "wordpress_core",
+            "file": "publishpress-cart.php",
+            "recommended_hook": null,
+            "notes": "WordPress core hook."
+        },
+        {
+            "name": "wp_ajax_{PPCart_Admin_Stripe_Import}{::}{CHARGE_AJAX_ACTION}",
             "type": "action",
             "operation": "add_action",
             "classification": "external",
@@ -9026,12 +9196,32 @@
             "notes": "Review before documenting as public API."
         },
         {
+            "name": "{PPCart_Stripe_Checkout_Customer}{::}{REF_CLEANUP_HOOK}",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "internal",
+            "status": "dynamic",
+            "file": "includes/bootstrap/class-ppcart-dependency-loader.php",
+            "recommended_hook": "{PPCart_Stripe_Checkout_Customer}{::}{REF_CLEANUP_HOOK}",
+            "notes": "Review before documenting as public API."
+        },
+        {
             "name": "{self}{::}{CRON_HOOK}",
             "type": "action",
             "operation": "add_action",
             "classification": "internal",
             "status": "dynamic",
             "file": "includes/class-ppcart-stripe-sync.php",
+            "recommended_hook": "{self}{::}{CRON_HOOK}",
+            "notes": "Review before documenting as public API."
+        },
+        {
+            "name": "{self}{::}{CRON_HOOK}",
+            "type": "action",
+            "operation": "add_action",
+            "classification": "internal",
+            "status": "dynamic",
+            "file": "includes/stripe/class-ppcart-stripe-fees.php",
             "recommended_hook": "{self}{::}{CRON_HOOK}",
             "notes": "Review before documenting as public API."
         },
@@ -9400,6 +9590,14 @@
             "recommended_pattern": "ppcartsection-title-{$tax_key}"
         },
         {
+            "pattern": "pre_update_option_{$option}",
+            "operation": "add_filter",
+            "file": "admin/settings/class-ppcart-admin-shopping-cart-pages.php",
+            "classification": "internal",
+            "status": "dynamic",
+            "recommended_pattern": "pre_update_option_{$option}"
+        },
+        {
             "pattern": "save_post_{$post}{->}{post_type}",
             "operation": "add_action",
             "file": "includes/files/traits/templates/files-admin-update-order-downloads.php",
@@ -9456,7 +9654,23 @@
             "recommended_pattern": "views_edit-{$typenow}"
         },
         {
+            "pattern": "wp_ajax_{PPCart_Admin_Stripe_Fees}{::}{AJAX_ACTION}",
+            "operation": "add_action",
+            "file": "publishpress-cart.php",
+            "classification": "external",
+            "status": "wordpress_core",
+            "recommended_pattern": null
+        },
+        {
             "pattern": "wp_ajax_{PPCart_Admin_Stripe_Import}{::}{AJAX_ACTION}",
+            "operation": "add_action",
+            "file": "publishpress-cart.php",
+            "classification": "external",
+            "status": "wordpress_core",
+            "recommended_pattern": null
+        },
+        {
+            "pattern": "wp_ajax_{PPCart_Admin_Stripe_Import}{::}{CHARGE_AJAX_ACTION}",
             "operation": "add_action",
             "file": "publishpress-cart.php",
             "classification": "external",
@@ -9494,6 +9708,14 @@
             "classification": "internal",
             "status": "dynamic",
             "recommended_pattern": "{$operation}_post_metadata"
+        },
+        {
+            "pattern": "{PPCart_Stripe_Checkout_Customer}{::}{REF_CLEANUP_HOOK}",
+            "operation": "add_action",
+            "file": "includes/bootstrap/class-ppcart-dependency-loader.php",
+            "classification": "internal",
+            "status": "dynamic",
+            "recommended_pattern": "{PPCart_Stripe_Checkout_Customer}{::}{REF_CLEANUP_HOOK}"
         },
         {
             "pattern": "{self}{::}{CRON_HOOK}",

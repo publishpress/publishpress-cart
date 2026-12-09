@@ -106,6 +106,75 @@ class PPCart_Paypal extends PPCart_Public
         ];
     }
 
+    public static function standard_payment_matches(PPCart_Order $order, array $payment): bool
+    {
+        $terms = get_post_meta($order->id, '_ppcart_paypal_standard_terms', true);
+        $terms = is_array($terms) ? $terms : [];
+        $mode = $terms['mode'] ?? $order->gateway_mode;
+        $merchant = $terms['merchant'] ?? get_option('live' === $mode ? '_ppcart_paypal_email' : '_ppcart_paypal_sandbox_email');
+        $receiver = urldecode((string) ($payment['receiver_email'] ?? $payment['business'] ?? ''));
+        $custom = urldecode((string) ($payment['custom'] ?? ''));
+        $identity = json_decode($custom, true);
+        if (! is_array($identity) && preg_match('/^([0-9]+)(?:=([0-9]+))?$/D', $custom, $matches)) {
+            $identity = ['order_id' => $matches[1], 'subscription_id' => $matches[2] ?? 0];
+        }
+        if (
+            ! $order->id || 'paypal' !== $order->pay_method
+            || ! in_array($mode, ['live', 'test'], true)
+            || ('test' === $mode) !== ('disable' !== get_option('_ppcart_paypal_enable_sandbox'))
+            || (isset($payment['test_ipn']) && ('1' === (string) $payment['test_ipn']) !== ('test' === $mode))
+            || ! $merchant || 0 !== strcasecmp($receiver, (string) $merchant)
+            || (int) ($identity['order_id'] ?? 0) !== (int) $order->id
+            || (int) ($identity['subscription_id'] ?? 0) !== (int) $order->subscription_id
+        ) {
+            return false;
+        }
+
+        $status = strtolower((string) ($payment['payment_status'] ?? ''));
+        $type = (string) ($payment['txn_type'] ?? '');
+        $amount = $terms['amount'] ?? $order->amount;
+        if ($order->subscription_id) {
+            $subscription = new PPCart_Subscription($order->subscription_id);
+            $profile = (string) ($subscription->subscription_id ?? '');
+            $incoming_profile = (string) ($payment['subscr_id'] ?? '');
+            if (! $subscription->id || 'paypal' !== $subscription->pay_method) {
+                return false;
+            }
+            if ('' !== $profile && '' !== $incoming_profile && $profile !== $incoming_profile) {
+                return false;
+            }
+            if (in_array($type, ['subscr_cancel', 'subscr_eot', 'subscr_failed'], true)) {
+                return '' !== $profile && $profile === $incoming_profile;
+            }
+            if ('subscr_signup' === $type) {
+                return '' !== $incoming_profile
+                    && 0.0 === (float) $amount
+                    && isset($payment['amount1'], $payment['amount3'])
+                    && is_numeric($payment['amount1']) && 0.0 === (float) $payment['amount1']
+                    && PPCart_Paypal_Billing_Shape::money($payment['amount3']) === PPCart_Paypal_Billing_Shape::money($terms['renewal_amount'] ?? $subscription->sub_amount)
+                    && strtoupper((string) ($payment['mc_currency'] ?? '')) === strtoupper((string) ($terms['currency'] ?? PPCart_Paypal_Sync::record_currency($order)));
+            }
+            if ('subscr_payment' === $type && $order->transaction_id && $order->transaction_id !== ($payment['txn_id'] ?? '')) {
+                if ('' === $profile || $profile !== $incoming_profile) {
+                    return false;
+                }
+                $amount = $terms['renewal_amount'] ?? $subscription->sub_amount;
+            }
+        }
+        if (strtoupper((string) ($payment['mc_currency'] ?? '')) !== strtoupper((string) ($terms['currency'] ?? PPCart_Paypal_Sync::record_currency($order)))) {
+            return false;
+        }
+        if (in_array($status, ['refunded', 'reversed', 'canceled_reversal'], true)) {
+            return ! empty($order->transaction_id)
+                && $order->transaction_id === ($payment['parent_txn_id'] ?? '')
+                && is_numeric($payment['mc_gross'] ?? null)
+                && abs((float) $payment['mc_gross']) <= (float) $order->amount;
+        }
+        return ! empty($payment['txn_id'])
+            && is_numeric($payment['mc_gross'] ?? null)
+            && PPCart_Paypal_Billing_Shape::money($payment['mc_gross']) === PPCart_Paypal_Billing_Shape::money($amount);
+    }
+
     public static function shopping_cart_standard_matches(PPCart_Order $order, array $payment): bool
     {
         $custom = json_decode(urldecode((string) ($payment['custom'] ?? '')), true);

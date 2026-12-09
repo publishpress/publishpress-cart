@@ -419,7 +419,7 @@ function ppcart_do_checkout_form_open($post_id)
     $ppcart_product = ppcart_checkout_product_context($post_id);
     $ppcart_product->form_action = (string) $ppcart_product->form_action;
     $optin_class = isset($ppcart_product->show_optin) ? 'signup-form' : '';
-    echo '<div id="ppcart-payment-form-' . esc_attr($ppcart_product->ID) . '-' . esc_attr($ppcart_uid) . '" class="ppcart-form-wrap">';
+    echo '<div id="ppcart-payment-form-' . esc_attr($ppcart_product->ID) . '-' . esc_attr($ppcart_uid) . '" class="ppcart-form-wrap" data-stripe-experience="' . esc_attr(ppcart_get_product_stripe_checkout_experience((int) $ppcart_product->ID)) . '">';
     echo '<form id="ppcart-payment-form" data-testid="' . esc_attr(ppcart_data_testid_attribute('ppcart-checkout-form')) . '"' . ($optin_class ? ' class="' . esc_attr($optin_class) . '"' : '') . ' action="' . esc_url($ppcart_product->form_action) . '" method="post">';
 }
 

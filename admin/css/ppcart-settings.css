@@ -4338,3 +4338,30 @@ html:has(.ppcart-settings-page .ppcart-settings__savebar.is-visible) {
     min-width: 0;
     max-width: 560px;
 }
+
+.ppcart-settings-page-picker {
+    display: inline-flex;
+    max-width: 100%;
+    align-items: center;
+    gap: 8px;
+}
+
+.ppcart-settings__panel .form-table td .ppcart-settings-page-picker > .field-select {
+    flex: 0 1 auto !important;
+    width: auto;
+    min-width: 0;
+}
+
+.ppcart-settings__panel .ppcart-settings-page-picker select {
+    min-width: min(240px, 100%);
+    max-width: 100%;
+}
+
+.ppcart-settings-page-picker__view {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.ppcart-settings-page-picker__view[hidden] {
+    display: none;
+}

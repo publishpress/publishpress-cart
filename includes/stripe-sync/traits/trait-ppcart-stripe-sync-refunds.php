@@ -57,9 +57,10 @@ trait PPCart_Stripe_Sync_Refunds_Trait
      * @param bool         $force  Skip the site ownership check. Use it only when
      *                             the charge was loaded from a local order's own
      *                             payment ID.
+     * @param object|null  $target_order Authorized local order for manual sync.
      * @return PPCart_Order|false
      */
-    public static function sync_charge_status($charge, $event = null, $stripe = null, $force = false)
+    public static function sync_charge_status($charge, $event = null, $stripe = null, $force = false, $target_order = null)
     {
         $__ppcart_template_result = include __DIR__ . '/templates/stripe-sync-refunds-sync-charge-status.php';
         return 1 === $__ppcart_template_result ? null : $__ppcart_template_result;
@@ -92,7 +93,7 @@ trait PPCart_Stripe_Sync_Refunds_Trait
      * @param bool         $force  Whether to bypass site ownership checks.
      * @return PPCart_Order|false
      */
-    public static function sync_charge_refund($charge, $stripe = null, $event = null, $force = false)
+    public static function sync_charge_refund($charge, $stripe = null, $event = null, $force = false, $target_order = null)
     {
         $__ppcart_template_result = include __DIR__ . '/templates/stripe-sync-refunds-sync-charge-refund.php';
         return 1 === $__ppcart_template_result ? null : $__ppcart_template_result;

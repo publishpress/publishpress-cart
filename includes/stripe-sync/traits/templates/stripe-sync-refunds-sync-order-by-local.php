@@ -46,7 +46,7 @@ if ('succeeded' !== $charge_status || false === PPCart_Stripe_Sync::get($charge,
 
 // The charge comes from this order's own payment ID, so it belongs here even
 // without Cart metadata (for example a payment imported from another plugin).
-$synced = PPCart_Stripe_Sync::sync_charge_status($charge, null, $stripe, true);
+$synced = PPCart_Stripe_Sync::sync_charge_status($charge, null, $stripe, true, $order);
 if (! $synced) {
     throw new Exception(esc_html__('Stripe charge could not be matched to this local order.', 'publishpress-cart'));
 }

@@ -50,7 +50,23 @@ trait PPCart_Stripe_Sync_Refund_Records_Trait
                 return isset($entry['refundID']) && 'manual' === $entry['refundID'];
             }
         );
-        if (! $new_refunds || ! $manual_entries) {
+        if (! $new_refunds) {
+            $logged_refunds = array_intersect_key($stripe_refunds, $current);
+            if (
+                $manual_entries
+                && $logged_refunds
+                && self::log_total_minor($manual_entries, $currency) === array_sum(wp_list_pluck($logged_refunds, 'minor'))
+            ) {
+                return self::drop_recorded_manual_refunds($order_id, $current + $stripe_entries, $stripe_refunds, $charge, $currency);
+            }
+
+            // Existing Stripe entries do not prove that a separate manual
+            // refund was duplicated when their totals differ. Preserve the
+            // itemized manual history until a merchant confirms a match.
+            return $current + $stripe_entries;
+        }
+
+        if (! $manual_entries) {
             return self::drop_recorded_manual_refunds($order_id, $current + $stripe_entries, $stripe_refunds, $charge, $currency);
         }
 

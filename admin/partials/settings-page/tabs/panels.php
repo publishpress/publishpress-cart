@@ -35,7 +35,8 @@ foreach ($setting_tabs as $tab_slug => $tab_label) :
         echo '<div class="ppcart-settings__pro-tab-lock-content">';
     }
 
-    if (isset($wp_settings_sections[$page_slug])) {
+    $is_tax_preview = 'tax' === $tab_slug && $is_pro_locked_tab && ! $is_blurred_tab;
+    if (! $is_tax_preview && isset($wp_settings_sections[$page_slug])) {
         $email_template_sections = [];
         $integration_panels_html = '';
         $payment_panels_html     = '';

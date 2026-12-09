@@ -72,6 +72,9 @@ echo "==> Ensuring required plugins are active"
 regression_ensure_plugin_active publishpress-cart
 regression_ensure_plugin_active ppcart-fixtures
 
+echo "==> Checking Cart asset delivery"
+regression_verify_cart_assets
+
 echo "==> Ensuring Cart order-item tables exist"
 regression_wp eval 'if ( class_exists( "PPCart_Order_Items" ) ) { ( new PPCart_Order_Items() )->setup_items_table(); } echo "ok";'
 

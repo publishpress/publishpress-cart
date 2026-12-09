@@ -256,6 +256,14 @@ if ($has_panel) {
                                                                         $row_attrs['class'] = 'ppcart-settings__paypal-mode-field';
                                                                         $row_attrs['data-pp-paypal-mode-field'] = 'sandbox';
                                                                     }
+
+                                                                    // The PDT Token belongs to the redirect checkout only. Client ID and Secret stay
+                                                                    // visible: refunds and subscription changes use them in both experiences.
+                                                                    if ('_ppcart_paypal_checkout_experience' === $option_id) {
+                                                                        $row_attrs['data-pp-paypal-experience-row'] = '1';
+                                                                    } elseif (in_array($option_id, [ '_ppcart_paypal_pdt_token', '_ppcart_paypal_sandbox_pdt_token' ], true)) {
+                                                                        $row_attrs['data-pp-paypal-experience-field'] = 'redirect';
+                                                                    }
                                                                 }
 
                                                                 $render_setting_field_row($field, $row_attrs);

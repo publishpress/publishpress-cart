@@ -44,6 +44,10 @@ if (is_user_logged_in()) {
                 wp_die(esc_html__('You do not have permission to access this subscription.', 'publishpress-cart'));
             }
 
+            if (! get_option('_ppcart_stripe_customer_portal_enable')) {
+                wp_die(esc_html__('The customer portal is not enabled.', 'publishpress-cart'));
+            }
+
             $sub = new PPCart_Subscription(absint($ppcart_plan_request));
             $order_data = (object) $sub->get_data();
 
@@ -60,18 +64,13 @@ if (is_user_logged_in()) {
                 ];
                 $portal_config_id = (string) get_option(ppcart_stripe_portal_configuration_option(), '');
 
-                try {
-                    // Use Cart's own portal configuration when it has one; otherwise Stripe uses the account default.
-                    $sessionId = $stripe->billingPortal->sessions->create(
-                        '' !== $portal_config_id ? $session_params + ['configuration' => $portal_config_id] : $session_params
-                    );
-                } catch (\PublishPress\Stripe\Exception\InvalidRequestException $e) {
-                    if ('' === $portal_config_id) {
-                        throw $e;
-                    }
-                    // The saved configuration belongs to another Stripe account or was removed.
-                    $sessionId = $stripe->billingPortal->sessions->create($session_params);
+                if ('' === $portal_config_id) {
+                    wp_die(esc_html__('The customer portal configuration is unavailable. Please contact the site administrator.', 'publishpress-cart'));
                 }
+
+                $sessionId = $stripe->billingPortal->sessions->create(
+                    $session_params + ['configuration' => $portal_config_id]
+                );
 
                 if ($sessionId && $sessionId->url) {
                     // phpcs:ignore WordPress.Security.SafeRedirect.wp_redirect_wp_redirect -- Stripe returns an external billing portal URL that wp_safe_redirect() would block.

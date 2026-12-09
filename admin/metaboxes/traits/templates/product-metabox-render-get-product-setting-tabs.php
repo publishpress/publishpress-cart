@@ -9,11 +9,16 @@ $default_product_setting_tabs = [
     'general'        => __('General', 'publishpress-cart'),
     'pricing'        => __('Pricing', 'publishpress-cart'),
     'access'         => __('Availability', 'publishpress-cart'),
+    'payments'       => __('Payments', 'publishpress-cart'),
     'fields'         => __('Checkout form', 'publishpress-cart'),
     'confirmation'   => __('Confirmation', 'publishpress-cart'),
     'notifications'  => __('Emails', 'publishpress-cart'),
     'integrations'   => __('Integrations', 'publishpress-cart'),
 ];
+
+if (empty($this->payments)) {
+    unset($default_product_setting_tabs['payments']);
+}
 
 $product_setting_tabs = apply_filters('ppcart_product_setting_tabs', $default_product_setting_tabs);
 if (! is_array($product_setting_tabs) || [] === $product_setting_tabs) {

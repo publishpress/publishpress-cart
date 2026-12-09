@@ -47,6 +47,13 @@ Playwright mocked regression (`.github/workflows/test-regression-mocked.yml`) an
 admin (`.github/workflows/test-admin.yml`) run on PRs to `development`. Real-gateway
 regression (`.github/workflows/test-regression.yml`) is workflow_dispatch only.
 
+For the disposable `.ci-wordpress` site, setup copies Cart and its fixture plugin
+inside the web root because WP-CLI's server rejects external asset symlinks.
+Setup verifies the served admin and checkout assets against the source files.
+Existing local and Docker installations retain their normal linking behavior.
+Run `bash tests/ci-plugin-assets.sh` with PHP, WP-CLI and rsync to check this
+isolated HTTP fixture without a WordPress database or payment credentials.
+
 ## Regression (checkout flows)
 
 Browser regression tests (RT-001–RT-019) run via Playwright against a real WordPress site. Setup, env vars, and troubleshooting: [docs/dev/testing/regression-tests.md](../docs/dev/testing/regression-tests.md).

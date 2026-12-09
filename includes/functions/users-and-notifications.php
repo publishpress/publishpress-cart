@@ -181,15 +181,23 @@ function ppcart_create_user($order_id, $customerEmail, $first_name, $last_name, 
             ppcart_update_post_meta($sub_id, 'user_account', $user_id);
         }
 
-        // Update user role
-        if (is_countable($change_roles) && is_countable($u->roles)) {
+        // Changing an existing account's role requires that the buyer is
+        // authenticated as that account. A checkout email is not proof of
+        // ownership.
+        $can_change_roles = is_user_logged_in() && get_current_user_id() === (int) $user_id;
+        if ($can_change_roles && is_countable($change_roles) && is_countable($u->roles)) {
+            $matched_role = false;
             foreach ($u->roles as $role) {
-                if (in_array($role, $change_roles)) {
-                    $u->set_role($user_role);
+                if (in_array($role, $change_roles, true)) {
+                    $u->remove_role($role);
+                    $matched_role = true;
                 }
             }
-            /* translators: 1: user ID, 2: role name. */
-            ppcart_log_entry($order_id, sprintf(__('Role for User ID: %1$s updated to %2$s', 'publishpress-cart'), $user_id, $user_role));
+            if ($matched_role) {
+                $u->add_role($user_role);
+                /* translators: 1: user ID, 2: role name. */
+                ppcart_log_entry($order_id, sprintf(__('Role for User ID: %1$s updated to %2$s', 'publishpress-cart'), $user_id, $user_role));
+            }
         }
     } else {
         $creds = ppcart_generate_login_creds($customerEmail);
@@ -373,39 +381,82 @@ function ppcart_notification_send($status, $order_info, $test = false)
 
         $attach = get_option('_ppcart_invoice_attach_' . $type . '_email');
 
-        if ($attach) {
-            $order = new PPCart_Order($order_info['id']);
-            $invoice = $order->get_invoice();
+        try {
+            if ($attach) {
+                $order = new PPCart_Order($order_info['id']);
+                $invoice = $order->get_invoice();
 
-            // A missing or unwritable invoice must never block the notification itself.
-            if (is_string($invoice) && '' !== $invoice && file_exists($invoice)) {
-                $attachments[] = $invoice;
+                // A missing or unwritable invoice must never block the notification itself.
+                if (is_string($invoice) && '' !== $invoice && file_exists($invoice)) {
+                    $attachments[] = $invoice;
+                }
             }
-        }
 
-        if (!$test) {
-            // phpcs:ignore WordPressVIPMinimum.Functions.RestrictedFunctions.wp_mail_wp_mail -- Transactional order/subscription notification email.
-            $sent = wp_mail($to, $subject, $body, $headers, $attachments);
-        } else {
-            /* translators: %s: email subject. */
-            $subject = sprintf(__('Test: %s', 'publishpress-cart'), $subject);
-        }
-
-        if (get_option($em . 'admin') || $test) {
-            if (!$admin_email = get_option('ppcart_admin_email')) {
-                $admin_email = ppcart_get_admin_email();
+            if (!$test) {
+                // phpcs:ignore WordPressVIPMinimum.Functions.RestrictedFunctions.wp_mail_wp_mail -- Transactional order/subscription notification email.
+                $sent = wp_mail($to, $subject, $body, $headers, $attachments);
+            } else {
+                /* translators: %s: email subject. */
+                $subject = sprintf(__('Test: %s', 'publishpress-cart'), $subject);
             }
-            $to = apply_filters('ppcart_admin_notification_email', $admin_email, $order_info);
-            // phpcs:ignore WordPressVIPMinimum.Functions.RestrictedFunctions.wp_mail_wp_mail -- Transactional admin notification email.
-            $res = wp_mail($to, $subject, $body, $headers, $attachments);
 
-            $sent = $sent && $res;
-            if ($test) {
-                return $res;
+            if (get_option($em . 'admin') || $test) {
+                if (!$admin_email = get_option('ppcart_admin_email')) {
+                    $admin_email = ppcart_get_admin_email();
+                }
+                $to = apply_filters('ppcart_admin_notification_email', $admin_email, $order_info);
+                // phpcs:ignore WordPressVIPMinimum.Functions.RestrictedFunctions.wp_mail_wp_mail -- Transactional admin notification email.
+                $res = wp_mail($to, $subject, $body, $headers, $attachments);
+
+                $sent = $sent && $res;
+                if ($test) {
+                    return $res;
+                }
+            }
+        } finally {
+            foreach ($attachments as $attachment) {
+                ppcart_temporary_invoice_file($attachment);
             }
         }
     }
     return $sent;
+}
+
+/** Keep invoice handles alive until mail completes; PHP also closes them on shutdown. */
+function ppcart_temporary_invoice_file($release = null)
+{
+    static $files = [];
+    if (null !== $release) {
+        if (isset($files[$release])) {
+            // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_fclose -- Closing a tmpfile resource deletes it; WP_Filesystem cannot close PHP stream handles.
+            fclose($files[$release]);
+            unset($files[$release]);
+        }
+        return false;
+    }
+    $handle = tmpfile();
+    if (false === $handle) {
+        return false;
+    }
+    $path = stream_get_meta_data($handle)['uri'];
+    $resolved = realpath($path);
+    $uploads = wp_upload_dir();
+    // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.MissingUnslash,WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Server filesystem path must retain exact bytes for realpath containment checks; it is never rendered.
+    foreach ([ABSPATH, $uploads['basedir'], $_SERVER['DOCUMENT_ROOT'] ?? ''] as $root) {
+        $root = $root ? realpath($root) : false;
+        if ($root && $resolved && 0 === stripos(wp_normalize_path($resolved), trailingslashit(wp_normalize_path($root)))) {
+            // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_fclose -- Release and delete the rejected tmpfile resource.
+            fclose($handle);
+            return false;
+        }
+    }
+    if (! $resolved) {
+        // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_fclose -- Release and delete the unresolved tmpfile resource.
+        fclose($handle);
+        return false;
+    }
+    $files[$path] = $handle;
+    return $path;
 }
 
 function ppcart_get_email_html($atts)

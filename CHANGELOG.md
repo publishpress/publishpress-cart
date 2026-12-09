@@ -1,5 +1,47 @@
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project adheres to [Semantic Versioning](https://semver.org/).
 
+[1.3.2] - 08 Dec, 2026
+
+- Fixed : Match PayPal payments and refunds to the original checkout terms, #1450
+- Fixed : Apply PayPal return updates only to the order confirmed by PayPal, #1449
+- Fixed : Allow customers to manage subscriptions only when those actions are available, #1448
+- Fixed : Reject negative quantities for products with custom pricing, #1447
+- Fixed : Require a main product with a valid price in hosted checkout, #1446
+- Fixed : Use the payment plan's base price when creating hosted checkout orders, #1445
+- Fixed : Save disabled settings for the last product notification, confirmation, or order bump, #1443
+- Fixed : Keep customer passwords out of stored order data, #1442
+- Fixed : Verify the customer's account before applying purchase-based role changes, #1441
+- Fixed : Verify subscription ownership before allowing cancellation, #1440
+- Fixed : Verify customer account links when importing Stripe subscriptions, #1439
+- Fixed : Match migrated Stripe invoices to a single order before applying updates, #1438
+- Fixed : Apply Stripe reconciliation updates to the selected order, #1437
+- Fixed : Preserve manually recorded refunds when syncing with Stripe, #1436
+- Fixed : Show the Stripe customer portal only when it is configured, #1433
+- Fixed : Apply Stripe amount updates only to the checkout that created the payment, #1432
+- Fixed : Keep Stripe products and prices separate in Test and Live mode so checkout works when switching modes, #1427
+- Update : Show the PayPal fields and instructions relevant to the selected checkout option, #1391
+- Added : Set up your store and essential Cart pages from a guided welcome screen, #1370
+- Added : Place Cart checkout, shop, and account elements directly in the Breakdance builder with Pro, #1399
+- Fixed : Verify PayPal notifications before applying payment or refund updates, #1410
+- Fixed : Verify Stripe payments before marking orders as paid, #1409
+- Fixed : Check order access before applying checkout status updates, #1408
+- Fixed : Honor automatic sign-in settings and grant purchase access to the account that owns the order, #1407
+- Fixed : Respect product visibility settings when customers start checkout, #1406
+- Update : Show where to find Pro tax settings from Cart Free, #1397
+- Update : Open Cart settings from the Checkout block, #1388
+- Update : Manage the Account page alongside other Cart pages, #1386
+- Added : Open configured Cart pages directly from settings, #1387
+- Added : Apply eligible product and global coupons automatically at checkout, #1381
+- Update : Find coupon link instructions in a tooltip on the coupon form, #1380
+- Added : Schedule when product coupons become available, #1385
+- Added : Set how many times each customer can redeem a coupon, #1384
+- Update : Clarify that the total coupon redemption limit applies across all customers, #1383
+- Fixed : Allow product coupons to be assigned to payment plans beyond the first one, #1379
+- Added : Download version-matched Cart translations through PublishPress Hub, #594, #946
+- Fixed : Complete the first subscription or payment-plan charge when customers pay with Stripe Link, #1389
+- Fixed : Record PayPal renewals reliably when payment notifications contain backslashes, #1375
+- Fixed : Make Cart assets load reliably during automated admin and checkout tests.
+
 [1.3.1] - 30 Nov, 2026
 
 - Added : Let admins import existing Stripe subscriptions and one-time payments into Cart, including payments for an existing subscription, #1173, #1311, #1337

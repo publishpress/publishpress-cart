@@ -39,7 +39,7 @@ if (! $force && ! self::charge_belongs_to_site($charge)) {
     return false;
 }
 
-$cart_order = self::find_order_for_charge($charge);
+$cart_order = $target_order ?: self::find_order_for_charge($charge);
 if (! $cart_order || ! $cart_order->id) {
     self::record_webhook_log(
         $event,
@@ -51,6 +51,15 @@ if (! $cart_order || ! $cart_order->id) {
         ]
     );
     return false;
+}
+
+if ($target_order) {
+    $payment_ids = array_filter([ (string) self::get($charge, 'id', ''), (string) self::get($charge, 'payment_intent', '') ]);
+    $local_payment_id = self::get_order_sync_payment_id($target_order);
+    if ('' === $local_payment_id || ! in_array($local_payment_id, $payment_ids, true)) {
+        self::record_webhook_log($event, 'skipped', 'Stripe charge does not match the selected local order.', [ 'order_id' => $cart_order->id ]);
+        return false;
+    }
 }
 
 return PPCart_Stripe_Sync_Context::run(

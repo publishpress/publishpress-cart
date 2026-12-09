@@ -213,7 +213,7 @@ final class PPCart_Regression_Stripe_Http_Client {
 				return $this->update_object( 'pi', $m[1], $params );
 			}
 
-			return $this->get_object( 'pi', $m[1], $this->payment_intent_defaults( $m[1], $params ) );
+			return $this->retrieve_payment_intent( $m[1], $params );
 		}
 
 		if ( preg_match( '#/v1/setup_intents/?$#', $path ) && 'post' === $method ) {
@@ -311,6 +311,8 @@ final class PPCart_Regression_Stripe_Http_Client {
 				'currency' => isset( $params['currency'] ) ? (string) $params['currency'] : 'usd',
 				'customer' => isset( $params['customer'] ) ? (string) $params['customer'] : null,
 				'status'   => 'requires_confirmation',
+				'transfer_data' => $params['transfer_data'] ?? null,
+				'metadata' => $params['metadata'] ?? [],
 			)
 		);
 
@@ -336,6 +338,32 @@ final class PPCart_Regression_Stripe_Http_Client {
 		);
 
 		return $this->put_object( 'seti', $id, $intent );
+	}
+
+	/**
+	 * Return the PaymentIntent, as succeeded once the browser-side mock has confirmed it.
+	 *
+	 * Stripe.js confirmation does not make an HTTP request through the PHP SDK.
+	 * The browser reports the confirmation to the order-status handler, so a
+	 * retrieval from that request is where the test double records the payment.
+	 *
+	 * @param array<string, mixed> $params
+	 * @return array<string, mixed>
+	 */
+	private function retrieve_payment_intent( string $id, array $params ): array {
+		$intent = $this->get_object( 'pi', $id, $this->payment_intent_defaults( $id, $params ) );
+
+		// phpcs:ignore WordPress.Security.NonceVerification.Missing -- Test double; the handler verifies the nonce before it calls Stripe.
+		$action = isset( $_POST['action'] ) ? sanitize_key( wp_unslash( $_POST['action'] ) ) : '';
+
+		if ( 'ppcart_update_stripe_order_status' !== $action || 'succeeded' === ( $intent['status'] ?? '' ) ) {
+			return $intent;
+		}
+
+		$intent['status'] = 'succeeded';
+		$intent['amount_received'] = $intent['amount'];
+
+		return $this->put_object( 'pi', $id, $intent );
 	}
 
 	/**
@@ -526,6 +554,8 @@ final class PPCart_Regression_Stripe_Http_Client {
 			'object'        => 'payment_intent',
 			'client_secret' => $id . '_secret_mock',
 			'status'        => 'requires_confirmation',
+			'livemode'      => false,
+			'amount_received' => 0,
 			'amount'        => isset( $params['amount'] ) ? (int) $params['amount'] : 0,
 			'currency'      => isset( $params['currency'] ) ? (string) $params['currency'] : 'usd',
 		);

@@ -55,6 +55,11 @@ $default_sections = [
             'fields'      => [ '_ppcart_checkout_ended_action', '_ppcart_checkout_ended_redirect', '_ppcart_checkout_ended_message' ],
         ],
     ],
+    'payments' => [
+        'stripe' => [
+            'fields' => [ '_ppcart_stripe_experience' ],
+        ],
+    ],
     'fields' => [
         'form' => [
             'title'  => __('Form fields', 'publishpress-cart'),

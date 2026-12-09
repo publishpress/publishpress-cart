@@ -39,8 +39,12 @@ switch ($object_type) {
         break;
 
     case 'checkout.session':
-        if ('checkout.session.completed' === $event_type) {
+        if (in_array($event_type, [ 'checkout.session.completed', 'checkout.session.async_payment_succeeded' ], true)) {
             return self::sync_checkout_session_completed($object, self::get_client_for_mode(self::guess_mode_from_event($event)), $event);
+        }
+
+        if ('checkout.session.async_payment_failed' === $event_type) {
+            return self::sync_checkout_session_async_payment_failed($object, $event);
         }
         break;
 }

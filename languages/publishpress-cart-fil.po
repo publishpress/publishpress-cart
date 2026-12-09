@@ -2,7 +2,8 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.1\n"
+"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products "
+"1.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -10,11 +11,12 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-10-14T16:18:02+00:00\n"
-"PO-Revision-Date: 2026-11-30 09:50+0000\n"
+"PO-Revision-Date: 2026-12-07 09:38+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: publishpress-cart\n"
 "Plural-Forms: nplurals=2; plural=n != 1 && n != 2 && n != 3 && (n % 10 == 4 "
 "|| n % 10 == 6 || n % 10 == 9);\n"
+"|| n % 10 == 6 || n % 10 == 9);: \n"
 "Language: fil\n"
 
 #: publishpress-cart.php:16
@@ -37,9 +39,9 @@ msgstr ""
 "sa iyo na magbenta ng mga digital na produkto, programa, at serbisyo."
 
 #: publishpress-cart.php:21
-#: admin/class-ppcart-welcome.php:81
 #: admin/partials/settings-page/tabs/topbar.php:9
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:115
+#: admin/welcome/shell.php:20
 #. Author of the plugin
 msgid "PublishPress"
 msgstr "PublishPress"
@@ -55,12 +57,12 @@ msgstr "https://publishpress.com/publishpress-cart/"
 #, php-format
 msgid "Pending Cancellation <span class=\"count\">(%s)</span>"
 msgid_plural "Pending Cancellation <span class=\"count\">(%s)</span>"
-msgstr[0] "Nakabinbing pagkansela <span class=\"count\">(%s)</span>"
-msgstr[1] "Mga nakabinbing pagkansela <span class=\"count\">(%s)</span>"
+msgstr[0] "Naghihintay ng pagkansela <span class=\"count\">(%s)</span>"
+msgstr[1] "Naghihintay ng pagkansela <span class=\"count\">(%s)</span>"
 
 #: admin/class-ppcart-admin-reports.php:89
 #: admin/class-ppcart-admin-reports.php:90
-#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/ppcart-admin-page-settings.php:155
 #: admin/reports/templates/admin-reports-page.php:43
 msgid "Reports"
 msgstr "Ulat"
@@ -91,13 +93,13 @@ msgstr "Tingnan ang Knowledge Base"
 #. translators: 1: number of orders done, 2: number of orders that failed.
 #, php-format
 msgid "Fetching fees: %1$s done, %2$s failed."
-msgstr "Kinukuha ang mga bayarin: %1$s ang tapos, %2$s ang nabigo."
+msgstr "Kinukuha ang mga bayarin: %1$s tapos na, %2$s nabigo."
 
 #: admin/class-ppcart-admin-stripe-fees.php:30
 #. translators: 1: number of orders done, 2: number of orders that failed.
 #, php-format
 msgid "Finished: %1$s done, %2$s failed."
-msgstr "Tapos na: %1$s ang tapos, %2$s ang nabigo."
+msgstr "Tapos na: %1$s tapos na, %2$s nabigo."
 
 #: admin/class-ppcart-admin-stripe-fees.php:32
 msgid ""
@@ -106,7 +108,7 @@ msgid ""
 "Stripe."
 msgstr ""
 "Kunin ang bayarin sa pagproseso ng Stripe at ang netong halaga para sa mga "
-"order sa Stripe na wala pa ng mga ito. Awtomatikong makukuha ang mga "
+"order sa Stripe na wala pa ng mga ito. Awtomatikong nakukuha ang mga "
 "bayarin para sa mga bagong order. Walang magbabago sa Stripe."
 
 #: admin/class-ppcart-admin-stripe-fees.php:36
@@ -127,12 +129,12 @@ msgstr "Kunin ang mga bayarin sa Stripe"
 #, php-format
 msgid "%s Stripe order has no fee data."
 msgid_plural "%s Stripe orders have no fee data."
-msgstr[0] "Walang datos ng bayarin ang %s order sa Stripe."
-msgstr[1] "%s mga order sa Stripe ang walang datos ng bayarin."
+msgstr[0] "Walang data ng bayarin ang %s order sa Stripe."
+msgstr[1] "Walang data ng bayarin ang %s mga order sa Stripe."
 
 #: admin/class-ppcart-admin-stripe-fees.php:81
 msgid "You are not allowed to fetch Stripe fees."
-msgstr "Wala kang pahintulot na kunin ang mga bayarin sa Stripe."
+msgstr "Hindi ka pinapayagang kumuha ng mga bayarin sa Stripe."
 
 #: admin/class-ppcart-admin-stripe-import.php:33
 msgid ""
@@ -140,9 +142,9 @@ msgid ""
 "Cart subscription, and its paid invoices become orders. Nothing changes in "
 "Stripe, and integrations don't run."
 msgstr ""
-"Idagdag ang mga subscription sa Stripe na wala sa Cart. Ang bawat isa ay "
-"magiging subscription sa Cart, at ang mga nabayarang invoice nito ay "
-"magiging mga order. Walang magbabago sa Stripe, at hindi tatakbo ang mga "
+"Magdagdag ng mga subscription sa Stripe na wala sa Cart. Magiging "
+"subscription sa Cart ang bawat isa, at magiging mga order ang mga invoice "
+"na nabayaran na. Walang magbabago sa Stripe, at hindi tatakbo ang mga "
 "integration."
 
 #: admin/class-ppcart-admin-stripe-import.php:37
@@ -173,13 +175,13 @@ msgstr "Product"
 
 #: admin/class-ppcart-admin-stripe-import.php:52
 msgid "Find it from the Stripe price"
-msgstr "Hanapin ito mula sa presyo sa Stripe"
+msgstr "Hanapin ito sa presyo sa Stripe"
 
 #: admin/class-ppcart-admin-stripe-import.php:57
 msgid "Choose a product when no Cart product sells the subscription's Stripe price."
 msgstr ""
-"Pumili ng produkto kung walang produkto sa Cart na nagbebenta ng presyo ng "
-"subscription sa Stripe."
+"Pumili ng produkto kapag walang produktong ibinebenta sa Cart na tumutugma "
+"sa presyo ng subscription sa Stripe."
 
 #: admin/class-ppcart-admin-stripe-import.php:61
 #: admin/class-ppcart-admin-stripe-import.php:72
@@ -189,45 +191,43 @@ msgstr "Mag-import ng mga subscription"
 #: admin/class-ppcart-admin-stripe-import.php:68
 #: admin/class-ppcart-admin-stripe-import.php:263
 msgid "Enter at least one Stripe subscription ID."
-msgstr "Maglagay ng kahit isang Stripe subscription ID."
+msgstr "Maglagay ng kahit isang ID ng subscription sa Stripe."
 
 #: admin/class-ppcart-admin-stripe-import.php:69
 msgid "Importing. This can take a minute for subscriptions with many payments."
 msgstr ""
-"Ini-import. Maaaring abutin ng isang minuto para sa mga subscription na "
+"Nag-i-import. Maaaring abutin ng isang minuto para sa mga subscription na "
 "maraming bayad."
 
 #: admin/class-ppcart-admin-stripe-import.php:70
 msgid "The import failed. Try again with fewer subscriptions."
-msgstr ""
-"Hindi nagtagumpay ang pag-import. Subukang muli gamit ang mas kaunting "
-"subscription."
+msgstr "Nabigo ang pag-import. Subukang muli gamit ang mas kaunting subscription."
 
 #: admin/class-ppcart-admin-stripe-import.php:91
 msgid ""
 "Add a Stripe payment that has no invoice, such as a charge made in the "
 "Stripe Dashboard. Nothing changes in Stripe, and integrations don't run."
 msgstr ""
-"Magdagdag ng Stripe payment na walang invoice, gaya ng singil na ginawa sa "
+"Magdagdag ng bayad sa Stripe na walang invoice, gaya ng singil na ginawa sa "
 "Stripe dashboard. Walang magbabago sa Stripe, at hindi tatakbo ang mga "
 "integration."
 
-#: admin/class-ppcart-admin-stripe-import.php:95, fuzzy
+#: admin/class-ppcart-admin-stripe-import.php:95
 msgid "Stripe payment ID"
-msgstr "Stripe payment ID"
+msgstr "ID ng bayad sa Stripe"
 
 #: admin/class-ppcart-admin-stripe-import.php:101
 #: admin/class-ppcart-admin-stripe-import.php:104
 msgid "Add it as"
-msgstr "Idagdag ito bilang"
+msgstr "Idagdag bilang"
 
 #: admin/class-ppcart-admin-stripe-import.php:107
 msgid "An order of a Cart subscription"
-msgstr "Isang order ng subscription sa Cart"
+msgstr "Order ng subscription sa Cart"
 
 #: admin/class-ppcart-admin-stripe-import.php:111
 msgid "A one-time order of a product"
-msgstr "Isang minsanang order ng produkto"
+msgstr "Isahang order ng produkto"
 
 #: admin/class-ppcart-admin-stripe-import.php:117
 msgid "Subscription number"
@@ -235,7 +235,7 @@ msgstr "Numero ng subscription"
 
 #: admin/class-ppcart-admin-stripe-import.php:120
 msgid "The payment must belong to the subscription's Stripe customer."
-msgstr "Dapat pag-aari ng Stripe customer ng subscription ang bayad."
+msgstr "Dapat pag-aari ng customer sa Stripe ng subscription ang bayad."
 
 #: admin/class-ppcart-admin-stripe-import.php:127
 msgid "Choose a product"
@@ -249,7 +249,7 @@ msgstr "Mag-import ng bayad"
 #: admin/class-ppcart-admin-stripe-import.php:142
 #: admin/class-ppcart-admin-stripe-import.php:195
 msgid "Enter a Stripe payment ID."
-msgstr "Maglagay ng Stripe payment ID."
+msgstr "Maglagay ng ID ng bayad sa Stripe."
 
 #: admin/class-ppcart-admin-stripe-import.php:143
 msgid "Choose a product."
@@ -258,7 +258,7 @@ msgstr "Pumili ng produkto."
 #: admin/class-ppcart-admin-stripe-import.php:144
 #: admin/class-ppcart-admin-stripe-import.php:198
 msgid "Enter the Cart subscription number, for example 1234."
-msgstr "Ilagay ang numero ng subscription sa Cart, halimbawa 1234."
+msgstr "Ilagay ang numero ng subscription sa Cart, halimbawa, 1234."
 
 #: admin/class-ppcart-admin-stripe-import.php:145
 msgid "Importing the payment."
@@ -266,7 +266,7 @@ msgstr "Ini-import ang bayad."
 
 #: admin/class-ppcart-admin-stripe-import.php:146
 msgid "The import failed. Try again."
-msgstr "Nabigo ang pag-import. Subukan muli."
+msgstr "Nabigo ang pag-import. Subukang muli."
 
 #: admin/class-ppcart-admin-stripe-import.php:187
 msgid "You are not allowed to import payments."
@@ -280,7 +280,7 @@ msgstr "Na-import bilang order ng subscription #%d."
 
 #: admin/class-ppcart-admin-stripe-import.php:222
 msgid "Imported as a one-time order."
-msgstr "Na-import bilang isang beses na order."
+msgstr "Na-import bilang isahang order."
 
 #: admin/class-ppcart-admin-stripe-import.php:254
 msgid "You are not allowed to import subscriptions."
@@ -342,9 +342,9 @@ msgstr "Petsa"
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:207
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:48
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:216
-#: admin/partials/ppcart-admin-page-settings.php:152
+#: admin/partials/ppcart-admin-page-settings.php:153
 #: admin/partials/settings-page/sections/email-notifications.php:10
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:53
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
 #: public/partials/csv-export.php:22
 #: public/partials/csv-export.php:141
 #: public/templates/functions/plan-coupon-fields.php:584
@@ -525,68 +525,21 @@ msgstr "Katayuan"
 msgid "Active"
 msgstr "Aktibo"
 
-#: admin/class-ppcart-welcome.php:45
-#: admin/class-ppcart-welcome.php:91
+#: admin/class-ppcart-welcome.php:47
 msgid "Welcome to Cart"
 msgstr "Maligayang pagdating sa Cart"
 
-#: admin/class-ppcart-welcome.php:72
-#: admin/reports/templates/admin-reports-page.php:121
-#: includes/templates/post-types-create-custom-post-type.php:12
-msgid "Products"
-msgstr "Mga Produkto"
+#: admin/class-ppcart-welcome.php:76
+msgid "Use the setup form to save this step."
+msgstr "Gamitin ang setup form para i-save ang hakbang na ito."
 
-#: admin/class-ppcart-welcome.php:72
-msgid "Add a digital product and set its price."
-msgstr "Magdagdag ng isang digital na produkto at itakda ang presyo nito."
+#: admin/class-ppcart-welcome.php:79
+msgid "You cannot manage store setup."
+msgstr "Hindi mo mapapamahalaan ang setup ng tindahan."
 
-#: admin/class-ppcart-welcome.php:73
-msgid "Payments"
-msgstr "Mga Bayad"
-
-#: admin/class-ppcart-welcome.php:73
-msgid "Choose how customers pay at checkout."
-msgstr "Piliin kung paano nagbabayad ang mga customer sa pag-checkout."
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Getting started guide"
-msgstr "Gabayan para sa pagsisimula"
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Learn how to publish and share a checkout page."
-msgstr "Matutunan kung paano i-publish at ibahagi ang isang pahina ng pag-checkout."
-
-#: admin/class-ppcart-welcome.php:83
-#: admin/partials/ppcart-admin-page-settings.php:24
-#: admin/partials/settings-page/tabs/shortcodes.php:37
-#: admin/settings/traits/options/shop-cart-fields.php:18
-#: public/templates/shopping-cart/mini-cart.php:17, fuzzy
-msgid "Cart"
-msgstr "Cart"
-
-#: admin/class-ppcart-welcome.php:86
-msgid "Get support"
-msgstr "Kumuha ng suporta"
-
-#: admin/class-ppcart-welcome.php:92
-msgid "Start selling from your WordPress site"
-msgstr "Magsimulang magbenta mula sa iyong WordPress site"
-
-#: admin/class-ppcart-welcome.php:93
-msgid ""
-"Create a product, set its price, and share its checkout page with your "
-"customers."
-msgstr ""
-"Lumikha ng isang produkto, itakda ang presyo nito, at ibahagi ang pahina ng "
-"pag-checkout nito sa iyong mga customer."
-
-#: admin/class-ppcart-welcome.php:95
-msgid "Create your first product"
-msgstr "Lumikha ng iyong unang produkto"
-
-#: admin/class-ppcart-welcome.php:110
-msgid "Set up your store"
-msgstr "I-set up ang iyong tindahan"
+#: admin/class-ppcart-welcome.php:85
+msgid "This setup step cannot be saved."
+msgstr "Hindi mase-save ang hakbang na ito sa setup."
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:49
 msgid "Studiocart custom tracking scripts are not available in PublishPress Cart."
@@ -767,17 +720,17 @@ msgstr ""
 #, php-format
 msgid "%s order synced from Stripe."
 msgid_plural "%s orders synced from Stripe."
-msgstr[0] "Na-sync mula sa Stripe ang %s order."
-msgstr[1] "Na-sync mula sa Stripe ang %s mga order."
+msgstr[0] "Na-sync ang %s order mula sa Stripe."
+msgstr[1] "Na-sync ang %s order mula sa Stripe."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:366
 #. translators: %s: number of orders that failed to sync.
 #, php-format
 msgid "%s failed; see its order log for the reason."
 msgid_plural "%s failed; see their order logs for the reason."
-msgstr[0] "Nabigo ang %s; tingnan ang log ng order nito para malaman ang dahilan."
+msgstr[0] "%s ang nabigo; tingnan ang log ng order nito para malaman ang dahilan."
 msgstr[1] ""
-"Nabigo ang %s; tingnan ang mga log ng order ng mga ito para malaman ang "
+"%s ang nabigo; tingnan ang mga log ng order ng mga ito para malaman ang "
 "dahilan."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:379
@@ -785,16 +738,16 @@ msgstr[1] ""
 #, php-format
 msgid "%s skipped because it has no Stripe payment to sync from."
 msgid_plural "%s skipped because they have no Stripe payment to sync from."
-msgstr[0] "Lumaktaw sa %s dahil wala itong bayad sa Stripe na isi-sync."
-msgstr[1] "Lumaktaw sa %s dahil wala ang mga ito ng bayad sa Stripe na isi-sync."
+msgstr[0] "Nilaktawan ang %s dahil wala itong bayad sa Stripe na isi-sync."
+msgstr[1] "Nilaktawan ang %s dahil wala silang bayad sa Stripe na isi-sync."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:389
 msgid ""
 "Each run syncs a limited number of orders. Select the rest and run it again "
 "to continue."
 msgstr ""
-"Nagsi-sync ang bawat pagtakbo ng limitadong bilang ng mga order. Piliin ang "
-"natitira at patakbuhin itong muli para magpatuloy."
+"Sa bawat pagtakbo, limitadong bilang ng mga order lang ang sini-sync. "
+"Piliin ang natitira at patakbuhin itong muli para magpatuloy."
 
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:44
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:51, fuzzy
@@ -961,8 +914,8 @@ msgstr "I-restock ang mga na-refund na item"
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:168
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:169
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:87
-#: admin/partials/settings-page/sections/payment-method.php:268
-#: admin/partials/settings-page/tabs/panels.php:457
+#: admin/partials/settings-page/sections/payment-method.php:276
+#: admin/partials/settings-page/tabs/panels.php:458
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:74
 #: public/templates/my-account/subscription-detail.php:56
 #: public/templates/my-account/tabs/user-profile.php:92
@@ -1083,7 +1036,7 @@ msgstr "Muling ipadala ang email"
 
 #: admin/controllers/order/templates/product-info-metabox.php:169
 msgid "Refresh payment and refund status from Stripe"
-msgstr "I-refresh ang status ng pagbabayad at refund mula sa Stripe"
+msgstr "I-refresh ang status ng bayad at refund mula sa Stripe"
 
 #: admin/controllers/order/templates/product-info-metabox.php:178
 msgid "Total paid"
@@ -1158,7 +1111,7 @@ msgstr "Tirahan ng Pagbabayad"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:225
 #: admin/reports/templates/customer-report/page.php:258
 #: admin/traits/trait-ppcart-admin-profile.php:28
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:56
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:55
 #: public/partials/csv-export.php:142
 #: public/templates/my-account/tabs/user-profile.php:32
 #: public/templates/my-account/tabs/user-profile.php:33
@@ -1186,7 +1139,7 @@ msgstr "Buwis na Numero"
 #: admin/controllers/order/templates/product-info-metabox.php:246
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:196
 #: admin/traits/trait-ppcart-admin-profile.php:22
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/templates/functions/payment-address.php:311
 #: public/templates/my-account/order-detail.php:35
 #: public/templates/my-account/tabs/user-profile.php:38
@@ -1207,7 +1160,7 @@ msgstr "Tirahan 2"
 #: admin/partials/ppcart-admin-page-settings-tax.php:25
 #: admin/traits/templates/admin-assets-tax-rate-templates.php:39
 #: admin/traits/trait-ppcart-admin-profile.php:24
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:145
 #: public/templates/my-account/tabs/user-profile.php:48
 #: public/templates/my-account/tabs/user-profile.php:49
@@ -1217,7 +1170,7 @@ msgstr "Bayan"
 #: admin/controllers/order/templates/product-info-metabox.php:258
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:208
 #: admin/traits/trait-ppcart-admin-profile.php:25
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:146
 #: public/templates/my-account/tabs/user-profile.php:53
 #: public/templates/my-account/tabs/user-profile.php:54
@@ -1238,7 +1191,7 @@ msgstr "Zip"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:129
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:297
 #: admin/traits/trait-ppcart-admin-profile.php:27
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:148
 #: public/templates/functions/payment-address.php:300
 #: public/templates/my-account/tabs/user-profile.php:63
@@ -1275,7 +1228,7 @@ msgid "Order status"
 msgstr "Katayuan ng Order"
 
 #: admin/controllers/order/templates/product-info-metabox.php:297
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 #: public/templates/shopping-cart/summary.php:58, fuzzy
 msgid "Checkout"
 msgstr "Checkout"
@@ -1356,7 +1309,10 @@ msgstr "Mga Tala ng Order"
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:103
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-render.php:26
 #: admin/partials/ppcart-admin-page-settings.php:37
-#: admin/traits/trait-ppcart-admin-profile.php:32, fuzzy
+#: admin/traits/trait-ppcart-admin-profile.php:32
+#: admin/welcome/shell.php:14
+#: admin/welcome/shell.php:55, fuzzy
+#. translators: %s: plugin name.
 msgid "PublishPress Cart"
 msgstr "PublishPress Cart"
 
@@ -1368,7 +1324,7 @@ msgstr ""
 
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:126
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:164
-#: admin/settings/traits/options/core-settings.php:187
+#: admin/settings/traits/options/core-settings.php:175
 msgid "None"
 msgstr "Wala"
 
@@ -1382,7 +1338,7 @@ msgstr "Walang natagpuang tala"
 msgid "Partially Refunded <span class=\"count\">(%s)</span>"
 msgid_plural "Partially Refunded <span class=\"count\">(%s)</span>"
 msgstr[0] "Bahagyang na-refund <span class=\"count\">(%s)</span>"
-msgstr[1] "Bahagyang naibalik ang bayad <span class=\"count\">(%s)</span>"
+msgstr[1] "Bahagyang na-refund <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:38
 #: public/templates/functions/plan-coupon-fields.php:525
@@ -1589,7 +1545,7 @@ msgstr "Na-sync ang order mula sa Stripe ng admin"
 #. translators: %s: error message.
 #, php-format
 msgid "Error syncing order from Stripe! Message: %s"
-msgstr "Nagkaroon ng error sa pag-sync ng order mula sa Stripe! Mensahe: %s"
+msgstr "Error sa pag-sync ng order mula sa Stripe! Mensahe: %s"
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:86
 msgid "Subscription synced from Stripe by admin"
@@ -1975,7 +1931,7 @@ msgid "Message"
 msgstr "Mensahe"
 
 #: admin/metaboxes/field-groups/message-fields.php:31
-#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:31
+#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:35
 #: public/templates/functions/checkout-core.php:389
 msgid "Thank you. We've received your order."
 msgstr "Salamat. Natanggap namin ang iyong order."
@@ -2058,12 +2014,12 @@ msgstr "Label ng notification"
 
 #: admin/metaboxes/field-groups/message-fields.php:158
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:30
-#: admin/settings/traits/options/core-settings.php:278
-#: admin/settings/traits/options/core-settings.php:336
-#: admin/settings/traits/options/core-settings.php:394
-#: admin/settings/traits/options/payment-fields.php:21
-#: admin/settings/traits/options/payment-fields.php:33
-#: admin/settings/traits/options/payment-fields.php:145
+#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:324
+#: admin/settings/traits/options/core-settings.php:382
+#: admin/settings/traits/options/payment-fields.php:29
+#: admin/settings/traits/options/payment-fields.php:41
+#: admin/settings/traits/options/payment-fields.php:153
 msgid "Enable"
 msgstr "Paganahin"
 
@@ -2112,13 +2068,13 @@ msgid "Bcc"
 msgstr "Bcc"
 
 #: admin/metaboxes/field-groups/message-fields.php:266
-#: admin/settings/traits/options/core-settings.php:288
-#: admin/settings/traits/options/core-settings.php:346
-#: admin/settings/traits/options/core-settings.php:414
-#: admin/settings/traits/options/core-settings.php:457
-#: admin/settings/traits/options/core-settings.php:500
-#: admin/settings/traits/options/core-settings.php:543
-#: admin/settings/traits/options/core-settings.php:586
+#: admin/settings/traits/options/core-settings.php:276
+#: admin/settings/traits/options/core-settings.php:334
+#: admin/settings/traits/options/core-settings.php:402
+#: admin/settings/traits/options/core-settings.php:445
+#: admin/settings/traits/options/core-settings.php:488
+#: admin/settings/traits/options/core-settings.php:531
+#: admin/settings/traits/options/core-settings.php:574
 msgid "Subject"
 msgstr "Paksa"
 
@@ -2232,7 +2188,7 @@ msgstr "Gamitin ang default na setting"
 #: admin/partials/ppcart-admin-field-repeater.php:156
 #: admin/partials/settings-page/render-helpers.php:7
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:137
 msgid "Disabled"
 msgstr "Hindi"
@@ -2321,6 +2277,18 @@ msgstr "Ipakita ang regular na presyo na nakacross out sa panahon ng benta."
 msgid "Show original price"
 msgstr "Ipakita ang orihinal na presyo"
 
+#: admin/metaboxes/field-groups/sales-payment-fields.php:17
+msgid "Stripe checkout experience"
+msgstr "Karanasan sa checkout ng Stripe"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:20
+msgid "Use store default"
+msgstr "Gamitin ang default ng tindahan"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:21
+msgid "Stripe-hosted page:"
+msgstr "Pahinang naka-host sa Stripe:"
+
 #: admin/metaboxes/field-groups/sales-plan-fields.php:10
 msgid "Hide the plan list at checkout."
 msgstr "Itago ang listahan ng plano sa checkout."
@@ -2385,7 +2353,7 @@ msgid "Sale billing"
 msgstr "Pagbabayad sa benta"
 
 #: admin/metaboxes/field-groups/sales-plan-fields.php:71
-#: admin/partials/ppcart-admin-page-settings.php:157
+#: admin/partials/ppcart-admin-page-settings.php:158
 #: admin/partials/settings-page/metadata.php:116, fuzzy
 msgid "Advanced"
 msgstr "Advanced"
@@ -2943,7 +2911,7 @@ msgstr "Palakihin ang benta"
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:9
 #: admin/partials/ppcart-admin-page-settings.php:145
 #: admin/partials/settings-page/tabs/topbar.php:12
-#: admin/settings/traits/options/shop-cart-fields.php:9
+#: admin/settings/traits/options/shop-cart-fields.php:7
 msgid "General"
 msgstr "Pangkalahatan"
 
@@ -2956,23 +2924,27 @@ msgid "Availability"
 msgstr "Availability"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:12
+msgid "Payments"
+msgstr "Mga Bayad"
+
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
 #: admin/partials/settings-page/tabs/shortcodes.php:9
-#: admin/settings/traits/options/shop-cart-fields.php:30
+#: admin/settings/traits/options/shop-cart-fields.php:31
 msgid "Checkout form"
 msgstr "Form ng checkout"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Confirmation"
 msgstr "Kumpirmasyon"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
 msgid "Emails"
 msgstr "Mga Email"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
-#: admin/partials/ppcart-admin-page-settings.php:153
-#: admin/partials/settings-page/tabs/panels.php:71
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:16
+#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/settings-page/tabs/panels.php:72
 msgid "Integrations"
 msgstr "Mga Integrasyon"
 
@@ -3058,37 +3030,37 @@ msgstr "Kapag ang checkout ay sarado"
 msgid "Before it opens, after it ends, or when stock runs out."
 msgstr "Bago ito buksan, pagkatapos ito ay magtapos, o kapag naubos na ang stock."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:60
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:65
 msgid "Form fields"
 msgstr "Mga patlang ng form"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:64
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:69
 msgid "Button and checkboxes"
 msgstr "Mga button at checkbox"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:80
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:85
 msgid "Opt-in checkbox"
 msgstr "Opt-in na checkbox"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:81
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:86
 msgid "Ask for consent before customers join a mailing list."
 msgstr ""
 "Humiling ng pahintulot bago sumali ang mga customer sa isang listahan ng "
 "mailing."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:87
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
 msgid "Default emails"
 msgstr "Mga default na email"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:88
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
 msgid "Turn an email off to skip it for this product only."
 msgstr "I-off ang isang email upang laktawan ito para sa produktong ito lamang."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:97
 msgid "Custom notifications"
 msgstr "Mga pasadyang abiso"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:98
 msgid "Send more emails when someone buys this product."
 msgstr "Magpadala ng mas maraming email kapag may bumili ng produktong ito."
 
@@ -3162,7 +3134,7 @@ msgstr "Select"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:107
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:156
-#: admin/settings/traits/options/core-settings.php:253
+#: admin/settings/traits/options/core-settings.php:241
 msgid "-- Select --"
 msgstr "-- Pumili --"
 
@@ -3258,8 +3230,8 @@ msgid "Checkbox label"
 msgstr "Label ng checkbox"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:143
-#: admin/settings/traits/options/core-settings.php:309
-#: admin/settings/traits/options/core-settings.php:367
+#: admin/settings/traits/options/core-settings.php:297
+#: admin/settings/traits/options/core-settings.php:355
 msgid "Headline"
 msgstr "Pamagat"
 
@@ -3385,7 +3357,7 @@ msgstr "Katayuan ng Order"
 #: admin/order-metaboxes/traits/templates/order-metabox-render-edit-section-before-fields.php:31
 #: admin/order-metaboxes/traits/templates/order-metabox-render-edit-section-before-fields.php:46
 msgid "Stripe fee"
-msgstr "Bayarin ng Stripe"
+msgstr "Bayarin sa Stripe"
 
 #: admin/order-metaboxes/traits/templates/order-metabox-render-edit-section-before-fields.php:36
 msgid "Platform fee"
@@ -3393,7 +3365,7 @@ msgstr "Bayarin sa platform"
 
 #: admin/order-metaboxes/traits/templates/order-metabox-render-edit-section-before-fields.php:41
 msgid "Net after fees"
-msgstr "Netong halaga pagkatapos ng mga bayarin"
+msgstr "Net pagkatapos ng mga bayarin"
 
 #: admin/order-metaboxes/traits/templates/order-metabox-render-edit-section-before-fields.php:47
 msgid "Not fetched yet"
@@ -3411,10 +3383,10 @@ msgstr "Hindi nasagip na mga pagbabago"
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:88
 #: admin/partials/settings-page/sections/email-notifications.php:121
 #: admin/partials/settings-page/sections/email-notifications.php:122
-#: admin/partials/settings-page/sections/payment-method.php:269
+#: admin/partials/settings-page/sections/payment-method.php:277
 #: admin/partials/settings-page/tabs/form-actions.php:7
 #: admin/partials/settings-page/tabs/form-actions.php:8
-#: admin/partials/settings-page/tabs/panels.php:458
+#: admin/partials/settings-page/tabs/panels.php:459
 #: admin/partials/settings-page/tabs/savebar.php:12
 msgid "Save changes"
 msgstr "I-save ang mga pagbabago"
@@ -3527,6 +3499,14 @@ msgstr "Mag-export ng CSV"
 msgid "Loading&hellip;"
 msgstr "Naglo-load&hellip;"
 
+#: admin/partials/ppcart-admin-page-settings.php:24
+#: admin/partials/settings-page/tabs/shortcodes.php:37
+#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/welcome/shell.php:14
+#: public/templates/shopping-cart/mini-cart.php:17, fuzzy
+msgid "Cart"
+msgstr "Cart"
+
 #: admin/partials/ppcart-admin-page-settings.php:42
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:176
 #. translators: %s: plugin title.
@@ -3555,7 +3535,7 @@ msgid "Stripe webhook log cleared."
 msgstr "Na-clear ang Stripe webhook log."
 
 #: admin/partials/ppcart-admin-page-settings.php:146
-#: admin/settings/traits/options/shop-cart-fields.php:15
+#: admin/welcome/class-ppcart-welcome-steps.php:20
 msgid "Pages"
 msgstr "Mga Pahina"
 
@@ -3568,30 +3548,34 @@ msgid "Payment Methods"
 msgstr "Mga Paraan ng Pagbabayad"
 
 #: admin/partials/ppcart-admin-page-settings.php:149
-msgid "Shop & Cart"
-msgstr "Tindahan at Cart"
+msgid "Taxes"
+msgstr "Mga buwis"
 
 #: admin/partials/ppcart-admin-page-settings.php:150
+msgid "Shop & Cart"
+msgstr "Shop at Cart"
+
+#: admin/partials/ppcart-admin-page-settings.php:151
 msgid "Invoices"
 msgstr "Mga Invoice"
 
-#: admin/partials/ppcart-admin-page-settings.php:151
+#: admin/partials/ppcart-admin-page-settings.php:152
 msgid "Downloads"
 msgstr "Mga Pag-download"
 
-#: admin/partials/ppcart-admin-page-settings.php:155, fuzzy
+#: admin/partials/ppcart-admin-page-settings.php:156, fuzzy
 msgid "Debug"
 msgstr "Debug"
 
-#: admin/partials/ppcart-admin-page-settings.php:156
+#: admin/partials/ppcart-admin-page-settings.php:157
 msgid "Maintenance"
 msgstr "Pangangalaga"
 
-#: admin/partials/ppcart-admin-page-settings.php:158
+#: admin/partials/ppcart-admin-page-settings.php:159
 msgid "Shortcodes"
 msgstr "Mga shortcode"
 
-#: admin/partials/ppcart-admin-page-settings.php:173, fuzzy
+#: admin/partials/ppcart-admin-page-settings.php:174, fuzzy
 msgid "White Label"
 msgstr "White Label"
 
@@ -3604,20 +3588,23 @@ msgid "Move down"
 msgstr "Ilipat pababa"
 
 #: admin/partials/settings-page/metadata.php:9
-msgid ""
-"Turn the shopping cart on, choose its pages and set up the cart checkout "
-"form."
+msgid "Turn the shopping cart on and configure checkout and post-payment behavior."
 msgstr ""
-"I-on ang shopping cart, piliin ang mga page nito, at i-set up ang form ng "
-"pag-checkout ng cart."
+"I-on ang shopping cart at i-configure ang checkout at gawi pagkatapos ng "
+"bayad."
 
 #: admin/partials/settings-page/metadata.php:14
 msgid "Currency and pricing defaults for your store."
 msgstr "Mga default na pera at presyo para sa iyong tindahan."
 
 #: admin/partials/settings-page/metadata.php:19
-msgid "Choose the customer account page and policy links."
-msgstr "Pumili ng pahina ng account ng customer at mga link sa patakaran."
+msgid ""
+"Create or select your store pages and set your policy links. Click Save "
+"changes to assign a selected page."
+msgstr ""
+"Gumawa o pumili ng mga pahina ng tindahan at itakda ang mga link ng "
+"patakaran. I-click ang I-save ang mga pagbabago para italaga ang napiling "
+"pahina."
 
 #: admin/partials/settings-page/metadata.php:24
 msgid "Set the company details and logo used across customer documents."
@@ -3688,8 +3675,8 @@ msgid ""
 "Copy a shortcode into a Shortcode block or a page builder. Replace example "
 "IDs with your own."
 msgstr ""
-"Kopyahin ang shortcode sa isang block na Shortcode o page builder. Palitan "
-"ang mga halimbawang ID ng sarili mong mga ID."
+"Kopyahin ang shortcode sa isang Shortcode block o page builder. Palitan ang "
+"mga halimbawang ID ng sarili mong mga ID."
 
 #: admin/partials/settings-page/metadata.php:89
 msgid "Configure plugin branding, menu labels and white-label documentation links."
@@ -4099,7 +4086,7 @@ msgid "Membership"
 msgstr "Miyembro"
 
 #: admin/partials/settings-page/metadata.php:490
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:110
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:116
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:30
 msgid "Security"
 msgstr "Seguridad"
@@ -4110,7 +4097,7 @@ msgstr "Mga Tagabuo"
 
 #: admin/partials/settings-page/metadata.php:496
 #: admin/reports/templates/admin-reports-page.php:371
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:34
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:40
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:56
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:176
 #: public/templates/functions/payment-address.php:74, fuzzy
@@ -4135,7 +4122,7 @@ msgid "Manage"
 msgstr "Pamahalaan"
 
 #: admin/partials/settings-page/metadata.php:503
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:35
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:41
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:57, fuzzy
 msgid "Stripe"
 msgstr "Stripe"
@@ -4152,7 +4139,7 @@ msgstr ""
 "pamamagitan ng Stripe."
 
 #: admin/partials/settings-page/metadata.php:511
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:36
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:42
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:58
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:173
 #: public/paypal/traits/trait-ppcart-paypal-settings.php:48
@@ -4222,7 +4209,7 @@ msgstr "I-configure ang automated email notification na ito."
 
 #: admin/partials/settings-page/render-helpers.php:8
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:136
 msgid "Enabled"
 msgstr "Naka-enable"
@@ -4287,17 +4274,17 @@ msgid "Close payment method settings"
 msgstr "Isara ang mga setting ng paraan ng pagbabayad"
 
 #: admin/partials/settings-page/sections/payment-method.php:194
-#: admin/settings/traits/options/payment-fields.php:54
+#: admin/settings/traits/options/payment-fields.php:62
 msgid "Test"
 msgstr "Pagsubok"
 
 #: admin/partials/settings-page/sections/payment-method.php:201
 #: admin/partials/settings-page/sections/payment-method.php:230
-#: admin/settings/traits/options/payment-fields.php:55, fuzzy
+#: admin/settings/traits/options/payment-fields.php:63, fuzzy
 msgid "Live"
 msgstr "Live"
 
-#: admin/partials/settings-page/sections/payment-method.php:274
+#: admin/partials/settings-page/sections/payment-method.php:282
 #. translators: %s is the payment method name.
 #, php-format
 msgid "Save %s"
@@ -4311,103 +4298,103 @@ msgstr "Hindi mahanap ang integrasyon na kailangan mo?"
 msgid "Request an integration."
 msgstr "Humiling ng isang integrasyon."
 
-#: admin/partials/settings-page/tabs/panels.php:51
+#: admin/partials/settings-page/tabs/panels.php:52
 msgid "Payment methods"
 msgstr "Mga paraan ng pagbabayad"
 
-#: admin/partials/settings-page/tabs/panels.php:60
 #: admin/partials/settings-page/tabs/panels.php:61
+#: admin/partials/settings-page/tabs/panels.php:62
 msgid "Search integrations"
 msgstr "Maghanap ng mga integrasyon"
 
-#: admin/partials/settings-page/tabs/panels.php:63
+#: admin/partials/settings-page/tabs/panels.php:64
 msgid "Integration categories"
 msgstr "Mga kategorya ng integrasyon"
 
-#: admin/partials/settings-page/tabs/panels.php:172, fuzzy
+#: admin/partials/settings-page/tabs/panels.php:173, fuzzy
 msgid "Log file:"
 msgstr "Log file:"
 
-#: admin/partials/settings-page/tabs/panels.php:176
-#: admin/partials/settings-page/tabs/panels.php:190
+#: admin/partials/settings-page/tabs/panels.php:177
+#: admin/partials/settings-page/tabs/panels.php:191
 msgid "Size:"
 msgstr "Laki:"
 
-#: admin/partials/settings-page/tabs/panels.php:180
-#: admin/partials/settings-page/tabs/panels.php:194
+#: admin/partials/settings-page/tabs/panels.php:181
+#: admin/partials/settings-page/tabs/panels.php:195
 msgid "Last written:"
 msgstr "Huling isinulat:"
 
-#: admin/partials/settings-page/tabs/panels.php:186, fuzzy
+#: admin/partials/settings-page/tabs/panels.php:187, fuzzy
 msgid "Stripe webhook file:"
 msgstr "Stripe webhook file:"
 
-#: admin/partials/settings-page/tabs/panels.php:202, fuzzy
+#: admin/partials/settings-page/tabs/panels.php:203, fuzzy
 msgid "Debug log"
 msgstr "Debug log"
 
-#: admin/partials/settings-page/tabs/panels.php:204
-#: admin/partials/settings-page/tabs/panels.php:225
+#: admin/partials/settings-page/tabs/panels.php:205
+#: admin/partials/settings-page/tabs/panels.php:226
 msgid "View log"
 msgstr "Tingnan ang log"
 
-#: admin/partials/settings-page/tabs/panels.php:205
-#: admin/partials/settings-page/tabs/panels.php:226
+#: admin/partials/settings-page/tabs/panels.php:206
+#: admin/partials/settings-page/tabs/panels.php:227
 msgid "Download"
 msgstr "I-download"
 
-#: admin/partials/settings-page/tabs/panels.php:206
-#: admin/partials/settings-page/tabs/panels.php:227
+#: admin/partials/settings-page/tabs/panels.php:207
+#: admin/partials/settings-page/tabs/panels.php:228
 msgid "Clear log"
 msgstr "I-clear ang log"
 
-#: admin/partials/settings-page/tabs/panels.php:212
+#: admin/partials/settings-page/tabs/panels.php:213
 msgid "Showing the latest log entries."
 msgstr "Ipinapakita ang mga pinakabagong entry ng log."
 
-#: admin/partials/settings-page/tabs/panels.php:217
+#: admin/partials/settings-page/tabs/panels.php:218
 msgid "No debug log entries yet."
 msgstr "Wala pang mga entry ng debug log."
 
-#: admin/partials/settings-page/tabs/panels.php:223
+#: admin/partials/settings-page/tabs/panels.php:224
 msgid "Stripe webhook log"
 msgstr "Log ng Stripe webhook"
 
-#: admin/partials/settings-page/tabs/panels.php:234
+#: admin/partials/settings-page/tabs/panels.php:235
 msgid "No Stripe webhook log entries yet."
 msgstr "Wala pang mga entry ng log ng Stripe webhook."
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Configured"
-msgstr "Naka-configure"
+msgstr "Na-configure"
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Not configured"
 msgstr "Hindi naka-configure"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin active"
 msgstr "Aktibo ang plugin"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin inactive"
 msgstr "Hindi aktibo ang plugin"
 
-#: admin/partials/settings-page/tabs/panels.php:397
+#: admin/partials/settings-page/tabs/panels.php:398
 msgid "Configure"
 msgstr "I-configure"
 
-#: admin/partials/settings-page/tabs/panels.php:422
+#: admin/partials/settings-page/tabs/panels.php:423
 msgid "Close integration settings"
 msgstr "Isara ang mga setting ng integrasyon"
 
-#: admin/partials/settings-page/tabs/panels.php:443
+#: admin/partials/settings-page/tabs/panels.php:444
 #. translators: %s is the integration name.
 #, php-format
 msgid "Learn more about %s"
 msgstr "Alamin pa ang tungkol sa %s"
 
-#: admin/partials/settings-page/tabs/panels.php:451
+#: admin/partials/settings-page/tabs/panels.php:452
 msgid "Configuration"
 msgstr "Konfigurasyon"
 
@@ -4423,7 +4410,7 @@ msgstr "Itapon"
 #: admin/partials/settings-page/tabs/shortcodes.php:11
 msgid "Embed checkout for a product. Replace 123 with the product ID."
 msgstr ""
-"I-embed ang pag-checkout para sa isang produkto. Palitan ang 123 ng ID ng "
+"I-embed ang checkout para sa isang produkto. Palitan ang 123 ng ID ng "
 "produkto."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:16
@@ -4432,22 +4419,20 @@ msgstr "Form ng produkto"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:18
 msgid "Display a product checkout using its configured template."
-msgstr ""
-"Ipakita ang pag-checkout ng produkto gamit ang naka-configure nitong "
-"template."
+msgstr "Ipakita ang checkout ng produkto gamit ang naka-configure nitong template."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:23
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:16, fuzzy
 msgid "Shop"
-msgstr "Tindahan"
+msgstr "Shop"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:25
 msgid ""
 "Put this on the Shop page. It lists the products that have Show in Shop "
 "Page turned on."
 msgstr ""
-"Ilagay ito sa pahina ng Tindahan. Inililista nito ang mga produktong "
-"naka-on ang “Ipakita sa Pahina ng Tindahan.”"
+"Ilagay ito sa pahina ng Shop. Inililista nito ang mga produktong naka-on "
+"ang Ipakita sa pahina ng Shop."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:30, fuzzy
 msgid "Mini cart"
@@ -4458,8 +4443,8 @@ msgid ""
 "Put this in the site header. It shows a cart icon with the item count and "
 "opens the cart drawer."
 msgstr ""
-"Ilagay ito sa header ng site. Ipinapakita nito ang icon ng cart na may "
-"bilang ng mga item at binubuksan ang drawer ng cart."
+"Ilagay ito sa header ng site. Nagpapakita ito ng icon ng cart na may bilang "
+"ng mga item at nagbubukas sa drawer ng cart."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:39
 msgid ""
@@ -4471,7 +4456,7 @@ msgstr ""
 
 #: admin/partials/settings-page/tabs/shortcodes.php:44
 msgid "Cart checkout"
-msgstr "Checkout ng cart"
+msgstr "Pag-checkout ng cart"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:46
 msgid ""
@@ -4479,7 +4464,7 @@ msgid ""
 "whole cart."
 msgstr ""
 "Ilagay ito sa pahina ng Checkout. Ipinapakita nito ang form ng checkout "
-"para bayaran ang buong laman ng cart."
+"para mabayaran ang buong cart."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:53
 msgid "Display the receipt for the current order on the confirmation page."
@@ -4491,7 +4476,7 @@ msgstr "Account"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:60
 msgid "Display the standard customer account page."
-msgstr "Ipakita ang karaniwang pahina ng customer account."
+msgstr "Ipakita ang karaniwang pahina ng account ng customer."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:65
 msgid "Account page builder"
@@ -4540,11 +4525,11 @@ msgstr "Ipakita ang seksyon ng mga subscription sa account."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:100
 msgid "Account payment plans"
-msgstr "Mga plano sa pagbabayad ng account"
+msgstr "Mga plano sa pagbabayad sa account"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:102
 msgid "Display the account payment plans section."
-msgstr "Ipakita ang seksyon ng mga plano sa pagbabayad ng account."
+msgstr "Ipakita ang seksyon ng mga plano sa pagbabayad sa account."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:107
 msgid "Account profile"
@@ -4606,7 +4591,7 @@ msgstr ""
 
 #: admin/partials/settings-page/tabs/shortcodes.php:156
 msgid "Checkout and receipts"
-msgstr "Pag-checkout at mga resibo"
+msgstr "Checkout at mga resibo"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:157
 msgid "Shop and cart"
@@ -4662,6 +4647,11 @@ msgstr "Lahat ng produkto"
 #: admin/reports/templates/admin-reports-page.php:118
 msgid "Filters by the order or subscription's primary product"
 msgstr "Nag-filter ayon sa pangunahing produkto ng order o subscription's"
+
+#: admin/reports/templates/admin-reports-page.php:121
+#: includes/templates/post-types-create-custom-post-type.php:12
+msgid "Products"
+msgstr "Mga Produkto"
 
 #: admin/reports/templates/admin-reports-page.php:124
 #: admin/reports/templates/customer-report/page.php:83
@@ -4721,20 +4711,20 @@ msgstr "Mga bayarin sa Stripe"
 #. translators: %s: Stripe Connect platform fee total.
 #, php-format
 msgid "Plus %s platform fees"
-msgstr "Dagdag na %s bayarin sa platform"
+msgstr "Dagdag ang %s na bayarin sa platform"
 
 #: admin/reports/templates/admin-reports-page.php:423
 msgid "Processing fees on Stripe payments"
-msgstr "Mga bayarin sa pagproseso ng mga bayad sa Stripe"
+msgstr "Mga bayarin sa pagproseso sa mga pagbabayad sa Stripe"
 
 #: admin/reports/templates/admin-reports-page.php:426
 #: admin/reports/templates/customer-report/page.php:111
 msgid "Net After Fees"
-msgstr "Netong halaga pagkatapos ng mga bayarin"
+msgstr "Kita pagkatapos ng mga bayarin"
 
 #: admin/reports/templates/admin-reports-page.php:428
 msgid "Net revenue minus all Stripe fees"
-msgstr "Netong kita bawas ang lahat ng bayarin sa Stripe"
+msgstr "Netong kita bawas lahat ng bayarin sa Stripe"
 
 #: admin/reports/templates/admin-reports-page.php:432
 msgid "Customer Lifetime Value"
@@ -4795,11 +4785,11 @@ msgid_plural ""
 "%s Stripe orders in this period have no fee data yet, so the fee totals are "
 "incomplete."
 msgstr[0] ""
-"Wala pang data ng bayarin para sa %s Stripe order sa panahong ito, kaya "
-"hindi kumpleto ang kabuuang mga bayarin."
+"May %s order sa Stripe sa panahong ito na wala pang datos ng bayarin, kaya "
+"hindi kumpleto ang kabuuang bayarin."
 msgstr[1] ""
-"Wala pang data ng bayarin para sa %s Stripe orders sa panahong ito, kaya "
-"hindi kumpleto ang kabuuang mga bayarin."
+"May %s mga order sa Stripe sa panahong ito na wala pang datos ng bayarin, "
+"kaya hindi kumpleto ang kabuuang bayarin."
 
 #: admin/reports/templates/admin-reports-page.php:499
 msgid "Revenue Trend"
@@ -5216,30 +5206,30 @@ msgstr "Hindi maabot ang PayPal."
 msgid "HTTP %d"
 msgstr "HTTP %d"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:16
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:15
 msgid "Use the Create missing pages button to create pages."
 msgstr ""
 "Gamitin ang button na Lumikha ng mga nawawalang page para gumawa ng mga "
 "page."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:19
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:18
 msgid "You cannot create shop pages."
 msgstr "Hindi ka makakagawa ng mga shop page."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:23
-msgid "Shop, Cart and Checkout pages are ready."
-msgstr "Handa na ang mga page ng Shop, Cart, at Checkout."
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:22
+msgid "Shop, Cart, Checkout, My Account, and Confirmation pages are ready."
+msgstr ""
+"Handa na ang mga pahina ng Shop, Cart, Checkout, My Account, at "
+"Confirmation."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:44
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:43
 #. translators: %s: page title.
 #, php-format
-msgid "The page \"%s\" was empty, so its Shop & Cart block was added."
-msgstr ""
-"Walang laman ang page na \"%s\", kaya idinagdag dito ang block na Shop & "
-"Cart."
+msgid "The page \"%s\" was empty, so its Cart content was added."
+msgstr "Walang laman ang pahinang \"%s\", kaya idinagdag dito ang nilalaman ng Cart."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:53
-#: admin/settings/traits/options/shop-cart-fields.php:20
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:52
+#: admin/settings/traits/options/shop-cart-fields.php:21
 msgid "Create missing pages"
 msgstr "Lumikha ng mga nawawalang page"
 
@@ -5429,61 +5419,57 @@ msgstr ""
 "pamahalaan ang mga webhooks. Mangyaring manu-manong likhain ang webhook sa "
 "Stripe dashboard para sa aktibong mode."
 
-#: admin/settings/traits/options/core-settings.php:11
+#: admin/settings/traits/options/core-settings.php:9
 msgid "Currency"
 msgstr "Pera"
 
-#: admin/settings/traits/options/core-settings.php:21
+#: admin/settings/traits/options/core-settings.php:19
 msgid "Default Country"
 msgstr "Default na Bansa"
 
-#: admin/settings/traits/options/core-settings.php:31
+#: admin/settings/traits/options/core-settings.php:29
 msgid "Currency Position"
 msgstr "Posisyon ng Pera"
 
-#: admin/settings/traits/options/core-settings.php:41
+#: admin/settings/traits/options/core-settings.php:39
 msgid "Thousand Separator"
 msgstr "Tahanan ng Separator"
 
-#: admin/settings/traits/options/core-settings.php:52
+#: admin/settings/traits/options/core-settings.php:50
 msgid "Decimal Separator"
 msgstr "Decimal na Separator"
 
-#: admin/settings/traits/options/core-settings.php:63
+#: admin/settings/traits/options/core-settings.php:61
 msgid "Number of Decimals"
 msgstr "Bilang ng mga Desimal"
 
-#: admin/settings/traits/options/core-settings.php:69
+#: admin/settings/traits/options/core-settings.php:67
 msgid "The number of decimal points shown in prices."
 msgstr "Ang bilang ng mga decimal na punto na ipinapakita sa mga presyo."
 
-#: admin/settings/traits/options/core-settings.php:74
-msgid "My Account Page"
-msgstr "Pahina ng Aking Account"
-
-#: admin/settings/traits/options/core-settings.php:84
+#: admin/settings/traits/options/core-settings.php:72
 msgid "Hide free orders in My Account"
 msgstr "Itago ang mga libreng order sa Aking Account"
 
-#: admin/settings/traits/options/core-settings.php:89
+#: admin/settings/traits/options/core-settings.php:77
 msgid "Turn on to hide free orders from the \"Orders\" tab in My Account"
 msgstr ""
 "I-on upang itago ang mga libreng order mula sa tab na \"Mga Order\" sa "
 "Aking Account"
 
-#: admin/settings/traits/options/core-settings.php:94
+#: admin/settings/traits/options/core-settings.php:82
 msgid "When the buyer's email already has an account"
 msgstr "Kapag may account na ang email ng mamimili"
 
-#: admin/settings/traits/options/core-settings.php:100
+#: admin/settings/traits/options/core-settings.php:88
 msgid "Do nothing"
 msgstr "Huwag gumawa ng anuman"
 
-#: admin/settings/traits/options/core-settings.php:101
+#: admin/settings/traits/options/core-settings.php:89
 msgid "Ask the buyer to log in or reset their password"
 msgstr "Hilingin sa mamimili na mag-log in o i-reset ang kanyang password"
 
-#: admin/settings/traits/options/core-settings.php:103
+#: admin/settings/traits/options/core-settings.php:91
 msgid ""
 "Applies to products that create or update a user account. The checkout then "
 "tells visitors whether an email is registered on this site."
@@ -5492,92 +5478,92 @@ msgstr ""
 "Sasabihin ng checkout sa mga bisita kung nakarehistro ang isang email sa "
 "site na ito."
 
-#: admin/settings/traits/options/core-settings.php:108
+#: admin/settings/traits/options/core-settings.php:96
 msgid "Terms and Conditions URL"
 msgstr "URL ng Mga Tuntunin at Kundisyon"
 
-#: admin/settings/traits/options/core-settings.php:118
+#: admin/settings/traits/options/core-settings.php:106
 msgid "Privacy Policy URL"
 msgstr "URL ng Patakaran sa Privacy"
 
-#: admin/settings/traits/options/core-settings.php:128
+#: admin/settings/traits/options/core-settings.php:116
 #: public/templates/functions/plan-coupon-fields.php:590
 msgid "Company Name"
 msgstr "Pangalan ng Kumpanya"
 
-#: admin/settings/traits/options/core-settings.php:138
+#: admin/settings/traits/options/core-settings.php:126
 msgid "Company Address"
 msgstr "Tahanan ng Kumpanya"
 
-#: admin/settings/traits/options/core-settings.php:148
+#: admin/settings/traits/options/core-settings.php:136
 msgid "Logo Image"
 msgstr "Logo ng Imahe"
 
-#: admin/settings/traits/options/core-settings.php:155
+#: admin/settings/traits/options/core-settings.php:143
 msgid "Remove Image"
 msgstr "Tanggalin ang Larawan"
 
-#: admin/settings/traits/options/core-settings.php:156
+#: admin/settings/traits/options/core-settings.php:144
 msgid "Set Image"
 msgstr "Itakda ang Larawan"
 
-#: admin/settings/traits/options/core-settings.php:161
+#: admin/settings/traits/options/core-settings.php:149
 msgid "Enable product duplicate action"
 msgstr "I-enable ang aksyon ng duplicate ng produkto"
 
-#: admin/settings/traits/options/core-settings.php:165
+#: admin/settings/traits/options/core-settings.php:153
 msgid "Show the Duplicate row action for products in wp-admin."
 msgstr "Ipakita ang aksyon ng Duplicate row para sa mga produkto sa wp-admin."
 
-#: admin/settings/traits/options/core-settings.php:172
+#: admin/settings/traits/options/core-settings.php:160
 msgid "Email reports and confirmations to"
 msgstr "I-email ang mga ulat at kumpirmasyon sa"
 
-#: admin/settings/traits/options/core-settings.php:175, fuzzy
+#: admin/settings/traits/options/core-settings.php:163, fuzzy
 msgid "admin@example.com, another@example.com"
 msgstr "admin@example.com, another@example.com"
 
-#: admin/settings/traits/options/core-settings.php:176
+#: admin/settings/traits/options/core-settings.php:164
 msgid "Recipients for sales reports and order confirmations. Comma-separated."
 msgstr ""
 "Mga tatanggap para sa mga ulat sa benta at mga kumpirmasyon ng order. "
 "Pinaghihiwalay ng kuwit."
 
-#: admin/settings/traits/options/core-settings.php:183
+#: admin/settings/traits/options/core-settings.php:171
 msgid "Email Report Schedule"
 msgstr "Iskedyul ng Ulat sa Email"
 
-#: admin/settings/traits/options/core-settings.php:188
+#: admin/settings/traits/options/core-settings.php:176
 #: includes/schedule-event.php:46
 msgid "Daily"
 msgstr "Araw-araw"
 
-#: admin/settings/traits/options/core-settings.php:189
+#: admin/settings/traits/options/core-settings.php:177
 #: includes/schedule-event.php:47
 msgid "Weekly"
 msgstr "Lingguhan"
 
-#: admin/settings/traits/options/core-settings.php:190
+#: admin/settings/traits/options/core-settings.php:178
 msgid "Semi monthly"
 msgstr "Semi buwanan"
 
-#: admin/settings/traits/options/core-settings.php:192
+#: admin/settings/traits/options/core-settings.php:180
 msgid "How often summary reports should be emailed."
 msgstr "Gaano kadalas dapat i-email ang mga ulat ng buod."
 
-#: admin/settings/traits/options/core-settings.php:200
+#: admin/settings/traits/options/core-settings.php:188
 msgid "\"From\" Name"
 msgstr "\"Mula sa\" Pangalan"
 
-#: admin/settings/traits/options/core-settings.php:210
+#: admin/settings/traits/options/core-settings.php:198
 msgid "\"From\" Email"
 msgstr "\"Mula sa\" Email"
 
-#: admin/settings/traits/options/core-settings.php:220
+#: admin/settings/traits/options/core-settings.php:208
 msgid "Reply-To Email"
 msgstr "Email ng Tugon"
 
-#: admin/settings/traits/options/core-settings.php:225
+#: admin/settings/traits/options/core-settings.php:213
 msgid ""
 "Optional reply address used by transactional emails and inherited by "
 "product notifications."
@@ -5585,88 +5571,88 @@ msgstr ""
 "Opsyonal na address ng tugon na ginagamit ng mga transaksyonal na email at "
 "namamana ng mga notification ng produkto."
 
-#: admin/settings/traits/options/core-settings.php:231
+#: admin/settings/traits/options/core-settings.php:219
 msgid "Footer text"
 msgstr "Teksto ng Footer"
 
-#: admin/settings/traits/options/core-settings.php:243
+#: admin/settings/traits/options/core-settings.php:231
 msgid "Test email"
 msgstr "Subukan ang email"
 
-#: admin/settings/traits/options/core-settings.php:254
+#: admin/settings/traits/options/core-settings.php:242
 msgid "Order Received"
 msgstr "Natanggap na Order"
 
-#: admin/settings/traits/options/core-settings.php:255
+#: admin/settings/traits/options/core-settings.php:243
 msgid "New User Welcome"
 msgstr "Maligayang Pagdating sa Bagong Gumagamit"
 
-#: admin/settings/traits/options/core-settings.php:256
+#: admin/settings/traits/options/core-settings.php:244
 msgid "Purchase Confirmation"
 msgstr "Kumpirmasyon ng Pagbili"
 
-#: admin/settings/traits/options/core-settings.php:257
+#: admin/settings/traits/options/core-settings.php:245
 msgid "Order Refunded"
 msgstr "Naibalik na Order"
 
-#: admin/settings/traits/options/core-settings.php:258
+#: admin/settings/traits/options/core-settings.php:246
 msgid "Trial Ending Reminder"
 msgstr "Paalaala sa Pagtatapos ng Pagsubok"
 
-#: admin/settings/traits/options/core-settings.php:259
+#: admin/settings/traits/options/core-settings.php:247
 msgid "Upcoming Renewal Reminder"
 msgstr "Paalaala sa Nalalapit na Pag-renew"
 
-#: admin/settings/traits/options/core-settings.php:260
+#: admin/settings/traits/options/core-settings.php:248
 msgid "Subscription Renewal Confirmation"
 msgstr "Kumpirmasyon ng Pag-renew ng Subscription"
 
-#: admin/settings/traits/options/core-settings.php:261
+#: admin/settings/traits/options/core-settings.php:249
 msgid "Failed Renewal Payment"
 msgstr "Nabigong Bayad sa Pag-renew"
 
-#: admin/settings/traits/options/core-settings.php:262
+#: admin/settings/traits/options/core-settings.php:250
 msgid "Subscription Canceled Confirmation"
 msgstr "Kumpirmasyon ng Nakanselang Subscription"
 
-#: admin/settings/traits/options/core-settings.php:263
+#: admin/settings/traits/options/core-settings.php:251
 msgid "Subscription Paused Confirmation"
 msgstr "Kumpirmasyon ng Naka-pause na Subscription"
 
-#: admin/settings/traits/options/core-settings.php:265
+#: admin/settings/traits/options/core-settings.php:253
 msgid "Preview Email"
 msgstr "I-preview ang Email"
 
-#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:254
 msgid "Send Test"
 msgstr "Mag-send ng Subok"
 
-#: admin/settings/traits/options/core-settings.php:268
+#: admin/settings/traits/options/core-settings.php:256
 msgid "Preview and test emails use sample order data for personalization tags."
 msgstr ""
 "Ang pag-preview at pagsusuri ng mga email ay gumagamit ng sample na data ng "
 "order para sa mga tag ng personalisasyon."
 
-#: admin/settings/traits/options/core-settings.php:299
-#: admin/settings/traits/options/core-settings.php:357
-#: admin/settings/traits/options/core-settings.php:424
-#: admin/settings/traits/options/core-settings.php:467
-#: admin/settings/traits/options/core-settings.php:510
-#: admin/settings/traits/options/core-settings.php:553
-#: admin/settings/traits/options/core-settings.php:596
+#: admin/settings/traits/options/core-settings.php:287
+#: admin/settings/traits/options/core-settings.php:345
+#: admin/settings/traits/options/core-settings.php:412
+#: admin/settings/traits/options/core-settings.php:455
+#: admin/settings/traits/options/core-settings.php:498
+#: admin/settings/traits/options/core-settings.php:541
+#: admin/settings/traits/options/core-settings.php:584
 msgid "Send to admin?"
 msgstr "Mag-send sa admin?"
 
-#: admin/settings/traits/options/core-settings.php:320
-#: admin/settings/traits/options/core-settings.php:378
+#: admin/settings/traits/options/core-settings.php:308
+#: admin/settings/traits/options/core-settings.php:366
 msgid "Body Text"
 msgstr "Teksto ng Katawan"
 
-#: admin/settings/traits/options/core-settings.php:404
+#: admin/settings/traits/options/core-settings.php:392
 msgid "Use WordPress Default Notification"
 msgstr "Gamitin ang Default na Notification ng WordPress"
 
-#: admin/settings/traits/options/core-settings.php:408
+#: admin/settings/traits/options/core-settings.php:396
 msgid ""
 "If enabled, WordPress default new user notification will be used instead of "
 "custom email template."
@@ -5674,21 +5660,21 @@ msgstr ""
 "Kung pinagana, ang default na notification ng bagong user ng WordPress ay "
 "gagamitin sa halip na pasadyang template ng email."
 
-#: admin/settings/traits/options/core-settings.php:434
-#: admin/settings/traits/options/core-settings.php:477
-#: admin/settings/traits/options/core-settings.php:520
-#: admin/settings/traits/options/core-settings.php:563
+#: admin/settings/traits/options/core-settings.php:422
+#: admin/settings/traits/options/core-settings.php:465
+#: admin/settings/traits/options/core-settings.php:508
+#: admin/settings/traits/options/core-settings.php:551
 msgid "Body"
 msgstr "Katawan"
 
-#: admin/settings/traits/options/core-settings.php:447
-#: admin/settings/traits/options/core-settings.php:490
-#: admin/settings/traits/options/core-settings.php:533
-#: admin/settings/traits/options/core-settings.php:576
+#: admin/settings/traits/options/core-settings.php:435
+#: admin/settings/traits/options/core-settings.php:478
+#: admin/settings/traits/options/core-settings.php:521
+#: admin/settings/traits/options/core-settings.php:564
 msgid "Enable/Disable"
 msgstr "Paganahin/Idiskonekta"
 
-#: admin/settings/traits/options/core-settings.php:606
+#: admin/settings/traits/options/core-settings.php:594
 msgid "Subscription Canceled"
 msgstr "Nakansela ang Subscription"
 
@@ -5742,11 +5728,33 @@ msgstr "Format ng Invoice"
 msgid "Current Invoice Number"
 msgstr "Kasalukuyang Numero ng Invoice"
 
-#: admin/settings/traits/options/payment-fields.php:43, fuzzy
+#: admin/settings/traits/options/payment-fields.php:22
+msgid ""
+"Create the Client ID and Secret in the PayPal Developer Dashboard, under "
+"your app. Cart uses them for on-page checkout, refunds and subscription "
+"changes."
+msgstr ""
+"Gawin ang Client ID at Secret sa PayPal Developer Dashboard, sa ilalim ng "
+"iyong app. Ginagamit ang mga ito ng Cart para sa checkout sa pahina, mga "
+"refund, at pagbabago ng subscription."
+
+#: admin/settings/traits/options/payment-fields.php:23
+msgid ""
+"Optional. With this token, the confirmation page verifies the payment at "
+"once. Without it, PayPal confirms the payment in the background. Find the "
+"token in PayPal under Account Settings, Website payments, Website "
+"preferences."
+msgstr ""
+"Opsyonal. Gamit ang token na ito, agad na bineberipika ng pahina ng "
+"kumpirmasyon ang bayad. Kung wala ito, kinukumpirma ng PayPal ang bayad sa "
+"background. Hanapin ang token sa PayPal sa ilalim ng Account Settings, "
+"Website payments, Website preferences."
+
+#: admin/settings/traits/options/payment-fields.php:51, fuzzy
 msgid "API"
 msgstr "API"
 
-#: admin/settings/traits/options/payment-fields.php:47
+#: admin/settings/traits/options/payment-fields.php:55
 msgid ""
 "GOING LIVE? Click the \"Update\" button on any subscription products "
 "created on the Test API after switching this setting to Live!"
@@ -5755,64 +5763,64 @@ msgstr ""
 "na produkto na nilikha sa Test API pagkatapos na ilipat ang setting na ito "
 "sa Live!"
 
-#: admin/settings/traits/options/payment-fields.php:49
+#: admin/settings/traits/options/payment-fields.php:57
 msgid "More Information"
 msgstr "Karagdagang Impormasyon"
 
-#: admin/settings/traits/options/payment-fields.php:62
+#: admin/settings/traits/options/payment-fields.php:70
 msgid "Connection Status"
 msgstr "Katayuan ng Koneksyon"
 
-#: admin/settings/traits/options/payment-fields.php:71
-#: admin/settings/traits/options/payment-fields.php:182
+#: admin/settings/traits/options/payment-fields.php:79
+#: admin/settings/traits/options/payment-fields.php:190
 msgid "Checkout experience"
 msgstr "Karanasan sa Checkout"
 
-#: admin/settings/traits/options/payment-fields.php:80
+#: admin/settings/traits/options/payment-fields.php:88
 msgid "Express Payment"
 msgstr "Mabilis na Pagbabayad"
 
-#: admin/settings/traits/options/payment-fields.php:90
+#: admin/settings/traits/options/payment-fields.php:98
 msgid "Customer Portal"
 msgstr "Portal ng Customer"
 
-#: admin/settings/traits/options/payment-fields.php:101, fuzzy
+#: admin/settings/traits/options/payment-fields.php:109, fuzzy
 msgid "Hosted Checkout"
 msgstr "Hosted Checkout"
 
-#: admin/settings/traits/options/payment-fields.php:111
+#: admin/settings/traits/options/payment-fields.php:119
 msgid "Payment Element"
 msgstr "Elemento ng Bayad"
 
-#: admin/settings/traits/options/payment-fields.php:121
+#: admin/settings/traits/options/payment-fields.php:129
 msgid "Statement Descriptor"
 msgstr "Descriptor ng Pahayag"
 
-#: admin/settings/traits/options/payment-fields.php:125
+#: admin/settings/traits/options/payment-fields.php:133
 msgid "Required. 22 character maximum, no special characters"
 msgstr "Kailangan. Maximum na 22 character, walang espesyal na karakter"
 
-#: admin/settings/traits/options/payment-fields.php:132
+#: admin/settings/traits/options/payment-fields.php:140
 msgid "Update subscription payment status in webhook only"
 msgstr "I-update ang status ng pagbabayad ng subscription sa webhook lamang"
 
-#: admin/settings/traits/options/payment-fields.php:155
+#: admin/settings/traits/options/payment-fields.php:163
 msgid "Enable Sandbox"
 msgstr "Paganahin ang Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:160
+#: admin/settings/traits/options/payment-fields.php:168
 msgid "Yes"
 msgstr "Oo"
 
-#: admin/settings/traits/options/payment-fields.php:161
+#: admin/settings/traits/options/payment-fields.php:169
 msgid "No"
 msgstr "Hindi"
 
-#: admin/settings/traits/options/payment-fields.php:168
+#: admin/settings/traits/options/payment-fields.php:176
 msgid "Verify SSL certificates"
 msgstr "I-verify ang mga sertipiko ng SSL"
 
-#: admin/settings/traits/options/payment-fields.php:172
+#: admin/settings/traits/options/payment-fields.php:180
 msgid ""
 "Verifies PayPal TLS certificates and hostname matches for server-side "
 "PayPal API requests."
@@ -5820,137 +5828,158 @@ msgstr ""
 "Nagre-revise ng mga sertipiko ng PayPal TLS at nagmamatch ang hostname para "
 "sa mga server-side na kahilingan ng PayPal API."
 
-#: admin/settings/traits/options/payment-fields.php:187
+#: admin/settings/traits/options/payment-fields.php:195
 msgid "Redirect to PayPal"
 msgstr "I-redirect sa PayPal"
 
-#: admin/settings/traits/options/payment-fields.php:188
+#: admin/settings/traits/options/payment-fields.php:196
 msgid "On this page (PayPal popup)"
 msgstr "Sa pahinang ito (PayPal popup)"
 
-#: admin/settings/traits/options/payment-fields.php:190
-msgid ""
-"On-page checkout needs the PayPal Email, Client ID and Secret of the "
-"selected mode. Without the Client ID and Secret the checkout redirects to "
-"PayPal."
-msgstr ""
-"Ang on-page checkout ay nangangailangan ng PayPal Email, Client ID at "
-"Secret ng napiling mode. Kung walang Client ID at Secret, ang checkout ay "
-"nagre-redirect sa PayPal."
+#: admin/settings/traits/options/payment-fields.php:201
+msgid "The buyer pays on PayPal, then comes back to your site."
+msgstr "Magbabayad ang mamimili sa PayPal, at pagkatapos ay babalik sa iyong site."
 
-#: admin/settings/traits/options/payment-fields.php:197
+#: admin/settings/traits/options/payment-fields.php:202
+msgid "The buyer pays in a PayPal popup and stays on your site."
+msgstr "Magbabayad ang mamimili sa isang PayPal popup at mananatili sa iyong site."
+
+#: admin/settings/traits/options/payment-fields.php:210
 msgid "PayPal Email"
 msgstr "Email ng PayPal"
 
-#: admin/settings/traits/options/payment-fields.php:207, fuzzy
+#: admin/settings/traits/options/payment-fields.php:220, fuzzy
 msgid "Client ID"
 msgstr "Client ID"
 
-#: admin/settings/traits/options/payment-fields.php:217
+#: admin/settings/traits/options/payment-fields.php:230
 msgid "Secret"
 msgstr "Sikreto"
 
-#: admin/settings/traits/options/payment-fields.php:227, fuzzy
+#: admin/settings/traits/options/payment-fields.php:240, fuzzy
 msgid "PDT Token"
 msgstr "PDT Token"
 
-#: admin/settings/traits/options/payment-fields.php:237
+#: admin/settings/traits/options/payment-fields.php:250
 msgid "Sandbox Email"
 msgstr "Email ng Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:247
+#: admin/settings/traits/options/payment-fields.php:260
 msgid "Sandbox Client ID"
 msgstr "Client ID ng Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:257
+#: admin/settings/traits/options/payment-fields.php:270
 msgid "Sandbox Secret"
 msgstr "Sikreto ng Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:267
+#: admin/settings/traits/options/payment-fields.php:280
 msgid "Sandbox PDT Token"
 msgstr "PDT Token ng Sandbox"
 
-#: admin/settings/traits/options/shop-cart-fields.php:11
+#: admin/settings/traits/options/shop-cart-fields.php:9
 msgid "Enable shopping cart"
 msgstr "Paganahin ang shopping cart"
 
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:13
+msgid "Cart pages"
+msgstr "Mga pahina ng Cart"
+
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop page"
 msgstr "Page ng Shop"
 
-#: admin/settings/traits/options/shop-cart-fields.php:18
+#: admin/settings/traits/options/shop-cart-fields.php:17
 msgid "Cart page"
 msgstr "Page ng Cart"
 
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 msgid "Checkout page"
 msgstr "Page ng Checkout"
 
-#: admin/settings/traits/options/shop-cart-fields.php:24
+#: admin/settings/traits/options/shop-cart-fields.php:19
+msgid "My Account Page"
+msgstr "Pahina ng Aking Account"
+
+#: admin/settings/traits/options/shop-cart-fields.php:19
+#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
+msgid "My Account"
+msgstr "Aking Account"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Confirmation page"
+msgstr "Pahina ng kumpirmasyon"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Used when Confirmation is set to Show a page in Shop & Cart."
+msgstr ""
+"Ginagamit kapag nakatakdang Magpakita ng pahina ang Confirmation sa Shop & "
+"Cart."
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Order Confirmation"
+msgstr "Kumpirmasyon ng order"
+
+#: admin/settings/traits/options/shop-cart-fields.php:25
 #: includes/shopping-cart/functions-shopping-cart.php:156
 #: public/templates/shopping-cart/shop-card.php:53
 msgid "Add to cart"
 msgstr "Idagdag sa cart"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "After add to cart"
 msgstr "Pagkatapos idagdag sa cart"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Open the mini cart"
 msgstr "Buksan ang mini cart"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to the Cart page"
 msgstr "Pumunta sa pahina ng cart"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to checkout"
 msgstr "Pumunta sa pag-checkout"
 
-#: admin/settings/traits/options/shop-cart-fields.php:32
+#: admin/settings/traits/options/shop-cart-fields.php:33
 msgid "Show phone field"
 msgstr "Ipakita ang field ng telepono"
 
-#: admin/settings/traits/options/shop-cart-fields.php:33
+#: admin/settings/traits/options/shop-cart-fields.php:34
 msgid "Show address fields"
 msgstr "Ipakita ang mga field ng address"
 
-#: admin/settings/traits/options/shop-cart-fields.php:34
+#: admin/settings/traits/options/shop-cart-fields.php:35
 msgid "Terms checkbox"
 msgstr "Checkbox ng mga tuntunin"
 
-#: admin/settings/traits/options/shop-cart-fields.php:35
+#: admin/settings/traits/options/shop-cart-fields.php:36
 msgid "Terms URL"
 msgstr "URL ng mga tuntunin"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay button text"
 msgstr "Teksto ng button na Magbayad"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay {total}"
 msgstr "Magbayad ng {total}"
 
-#: admin/settings/traits/options/shop-cart-fields.php:40
+#: admin/settings/traits/options/shop-cart-fields.php:41
 msgid "After payment"
 msgstr "Pagkatapos magbayad"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a message"
 msgstr "Magpakita ng mensahe"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a page"
 msgstr "Magpakita ng pahina"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Redirect to a URL"
 msgstr "I-redirect sa isang URL"
-
-#: admin/settings/traits/options/shop-cart-fields.php:43
-msgid "Confirmation page"
-msgstr "Pahina ng kumpirmasyon"
 
 #: admin/settings/traits/options/shop-cart-fields.php:44
 msgid "Confirmation URL"
@@ -6329,7 +6358,9 @@ msgid "Tags"
 msgstr "Mga Tag"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:289
+#: admin/welcome/shell.php:55
 #. translators: %s: plugin title.
+#. translators: %s: plugin name.
 #, php-format
 msgid "Welcome to %s"
 msgstr "Maligayang pagdating sa %s"
@@ -6348,23 +6379,23 @@ msgstr ""
 msgid "Get Started!"
 msgstr "Magsimula!"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:65
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:71
 msgid "Tax Options"
 msgstr "Mga Opsyon sa Buwis"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:85
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:91
 msgid "Invoice Options"
 msgstr "Mga Opsyon sa Invoice"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:117
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:123
 msgid "Import Stripe subscriptions"
 msgstr "Mag-import ng mga subscription sa Stripe"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:124
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:130
 msgid "Import a Stripe payment"
 msgstr "Mag-import ng bayad sa Stripe"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:131
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:137
 msgid "Stripe fees"
 msgstr "Mga bayarin sa Stripe"
 
@@ -6472,6 +6503,44 @@ msgstr "Nabigong i-activate ang Square Addon."
 msgid "Square Addon deactivation failed."
 msgstr "Nabigong i-deactivate ang Square Addon."
 
+#: admin/templates/extensions-list.php:14
+msgid ""
+"Run referral, influencer, and affiliate programs effortlessly. Recruit "
+"partners, customize commission plans, and automate payouts. The trusted "
+"plugin to expand reach, boost sales, grow your brand, and maximize ROI."
+msgstr ""
+"Magpatakbo nang walang kahirap-hirap ng mga referral, influencer, at "
+"affiliate program. Mag-recruit ng mga partner, mag-customize ng mga plano "
+"sa komisyon, at i-automate ang mga payout. Ang pinagkakatiwalaang plugin "
+"para palawakin ang abot, pataasin ang benta, palaguin ang iyong brand, at "
+"i-maximize ang ROI."
+
+#: admin/templates/extensions-list.php:23
+msgid ""
+"Offer global and local payment methods and get onboarded in minutes, with "
+"support in your language."
+msgstr ""
+"Mag-alok ng mga pandaigdigan at lokal na paraan ng pagbabayad at matapos "
+"ang onboarding sa loob ng ilang minuto, na may suporta sa iyong wika."
+
+#: admin/templates/extensions-list.php:32
+msgid ""
+"Accept payments in your PublishPress Cart store with Razorpay. Integration "
+"and online onboarding included."
+msgstr ""
+"Tumanggap ng mga bayad sa iyong tindahan ng PublishPress Cart gamit ang "
+"Razorpay. Kasama ang integrasyon at online na onboarding."
+
+#: admin/templates/extensions-list.php:41
+msgid ""
+"Accepting payments is easy with Square. Clear rates, fast deposits (1-2 "
+"business days). Sell online and in person, and sync all payments, items and "
+"inventory."
+msgstr ""
+"Madali ang pagtanggap ng mga bayad gamit ang Square. Malinaw na mga rate, "
+"mabilis na deposito (1-2 araw ng negosyo). Magbenta online at nang "
+"personal, at i-sync ang lahat ng bayad, item, at imbentaryo."
+
 #: admin/templates/order-admin-save-post-ppcart-order.php:111
 #. translators: %1$s is replaced with "string"
 #, php-format
@@ -6524,7 +6593,7 @@ msgstr "Error: Mangyaring subukang muli."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:65
 msgid "Order ID is missing."
-msgstr "Nawawala ang ID ng order."
+msgstr "Walang Order ID."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:66
 msgid "Sync this order with Stripe?"
@@ -6559,7 +6628,9 @@ msgid "Encryption updated"
 msgstr "Na-update ang Encryption"
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:73
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:203
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:189
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:223
 msgid "Continue"
 msgstr "Magpatuloy"
 
@@ -6765,14 +6836,13 @@ msgstr "Mailchimp tags sync error: %s"
 #: public/controllers/checkout/traits/templates/checkout-validation-check-purchase-limit.php:16
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:14
 #: public/controllers/order/traits/templates/order-cart-ppcart-update-cart-amount.php:13
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:34
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:109
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:32
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:111
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:35
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:43
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:48
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:64
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:11
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:36
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:59
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:73
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:22
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:19
 #: public/controllers/payment/traits/trait-ppcart-public-payment-intent.php:30
@@ -7163,6 +7233,166 @@ msgstr "Nadoble ang produkto. Bagong product ID: %d."
 msgid "Address Line 2"
 msgstr "Address Line 2"
 
+#: admin/welcome/class-ppcart-welcome-pages.php:10
+msgid "Customers browse your products."
+msgstr "Tinitingnan ng mga customer ang iyong mga produkto."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:11
+msgid "Customers review what they selected."
+msgstr "Sinusuri ng mga customer ang mga pinili nila."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:12
+msgid "Customers enter their details and pay."
+msgstr "Ipinapasok ng mga customer ang kanilang mga detalye at nagbabayad."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:13
+msgid "Customers find their orders and downloads."
+msgstr "Hinahanap ng mga customer ang kanilang mga order at download."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:14
+msgid "Customers see this page after they pay."
+msgstr "Nakikita ng mga customer ang pahinang ito pagkatapos nilang magbayad."
+
+#: admin/welcome/class-ppcart-welcome-steps.php:12
+#: admin/welcome/store.php:12
+msgid "Store name"
+msgstr "Pangalan ng tindahan"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:17
+msgid "Save and continue"
+msgstr "I-save at magpatuloy"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+msgid "Create pages"
+msgstr "Gumawa ng mga pahina"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:28
+msgid "Finish"
+msgstr "Tapos na"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:41
+msgid "Enter a store name to continue."
+msgstr "Maglagay ng pangalan ng tindahan para magpatuloy."
+
+#: admin/welcome/finish.php:7
+msgid "Set up payments"
+msgstr "I-set up ang mga pagbabayad"
+
+#: admin/welcome/finish.php:7
+msgid "Choose how customers pay at checkout."
+msgstr "Piliin kung paano nagbabayad ang mga customer sa pag-checkout."
+
+#: admin/welcome/finish.php:8
+msgid "Getting started guide"
+msgstr "Gabayan para sa pagsisimula"
+
+#: admin/welcome/finish.php:8
+msgid "Learn how to publish and share a checkout page."
+msgstr "Matutunan kung paano i-publish at ibahagi ang isang pahina ng pag-checkout."
+
+#: admin/welcome/finish.php:9
+msgid "Dashboard"
+msgstr "dashboard"
+
+#: admin/welcome/finish.php:9
+msgid "See your orders and sales."
+msgstr "Tingnan ang iyong mga order at benta."
+
+#: admin/welcome/finish.php:12
+msgid "Your store is ready."
+msgstr "Handa na ang iyong tindahan."
+
+#: admin/welcome/finish.php:13
+msgid ""
+"Add a product and set its price. Then share its checkout page with your "
+"customers."
+msgstr ""
+"Magdagdag ng produkto at itakda ang presyo nito. Pagkatapos, ibahagi sa "
+"iyong mga customer ang checkout page nito."
+
+#: admin/welcome/finish.php:14
+msgid "Create your first product"
+msgstr "Lumikha ng iyong unang produkto"
+
+#: admin/welcome/finish.php:15
+msgid "Next steps"
+msgstr "Mga susunod na hakbang"
+
+#: admin/welcome/pages.php:6
+msgid "Create your store pages."
+msgstr "Gumawa ng mga pahina para sa iyong tindahan."
+
+#: admin/welcome/pages.php:7
+msgid ""
+"Customers need these pages. We keep the pages you have and create the "
+"missing ones."
+msgstr ""
+"Kailangan ng mga customer ang mga pahinang ito. Pananatilihin namin ang mga "
+"pahinang mayroon ka at gagawin ang mga nawawala."
+
+#: admin/welcome/pages.php:15
+msgid "Ready"
+msgstr "Handa na"
+
+#: admin/welcome/pages.php:17
+msgid "Will be created"
+msgstr "Gagawin"
+
+#: admin/welcome/pages.php:22
+msgid "View page"
+msgstr "Tingnan ang pahina"
+
+#: admin/welcome/shell.php:25
+msgid "Get Support"
+msgstr "Kumuha ng suporta"
+
+#: admin/welcome/shell.php:29
+msgid "Setup steps"
+msgstr "Mga hakbang sa pag-setup"
+
+#: admin/welcome/shell.php:38
+msgid "(completed)"
+msgstr "(nakumpleto)"
+
+#: admin/welcome/shell.php:44
+msgid "Exit setup"
+msgstr "Lumabas sa setup"
+
+#: admin/welcome/shell.php:58
+#. translators: 1: current step number, 2: number of steps.
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Hakbang %1$d sa %2$d"
+
+#: admin/welcome/shell.php:69
+#: public/templates/my-account/order-detail.php:13
+#: public/templates/my-account/slm-plan-detail.php:9
+#: public/templates/my-account/subscription-detail.php:9
+msgid "Back"
+msgstr "Bumalik"
+
+#: admin/welcome/shell.php:72
+msgid "Skip this step"
+msgstr "Laktawan ang hakbang na ito"
+
+#: admin/welcome/store.php:10
+msgid "Let’s set up your store."
+msgstr "I-set up natin ang iyong tindahan."
+
+#: admin/welcome/store.php:11
+msgid ""
+"A few short steps and you are ready for your first customer. Start with "
+"your store name."
+msgstr ""
+"Ilang maiikling hakbang lang at handa ka na para sa iyong unang customer. "
+"Magsimula sa pangalan ng iyong tindahan."
+
+#: admin/welcome/store.php:14
+msgid "Shown on invoices and emails. You can change it later in Settings."
+msgstr ""
+"Ipinapakita sa mga invoice at email. Maaari mo itong baguhin sa ibang "
+"pagkakataon sa Mga Setting."
+
 #: includes/schedule-event.php:28
 #: includes/scheduled-reports/report-email-template.php:25
 #. translators: %s: plugin title.
@@ -7379,11 +7609,11 @@ msgid_plural ""
 "%d credentials remain encrypted in the database until you re-save them or "
 "enable encryption again."
 msgstr[0] ""
-"Mananatiling naka-encrypt sa database ang %d kredensyal hanggang i-save mo "
-"itong muli o muling paganahin ang pag-encrypt."
+"Nananatiling naka-encrypt sa database ang %d credential hanggang sa i-save "
+"mo itong muli o i-enable muli ang encryption."
 msgstr[1] ""
-"Mananatiling naka-encrypt sa database ang %d kredensyal hanggang i-save mo "
-"itong muli o muling paganahin ang pag-encrypt."
+"Nananatiling naka-encrypt sa database ang %d mga credential hanggang sa "
+"i-save mo muli ang mga ito o i-enable muli ang encryption."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:112
 msgid ""
@@ -7496,12 +7726,12 @@ msgid_plural ""
 "Encryption is enabled but %d stored credentials are still in plaintext. Use "
 "Encrypt stored credentials to retry."
 msgstr[0] ""
-"Naka-enable ang encryption pero may %d nakaimbak na kredensyal pa rin na "
-"plain text. Gamitin ang I-encrypt ang mga nakaimbak na kredensyal para "
+"Naka-enable ang encryption pero naka-plaintext pa rin ang %d nakaimbak na "
+"credential. Gamitin ang I-encrypt ang mga nakaimbak na credential para "
 "subukang muli."
 msgstr[1] ""
-"Naka-enable ang encryption pero may %d nakaimbak na mga kredensyal pa rin "
-"na plain text. Gamitin ang I-encrypt ang mga nakaimbak na kredensyal para "
+"Naka-enable ang encryption pero naka-plaintext pa rin ang %d nakaimbak na "
+"mga credential. Gamitin ang I-encrypt ang mga nakaimbak na credential para "
 "subukang muli."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:94
@@ -7514,11 +7744,11 @@ msgid_plural ""
 "You have %d stored credentials in plaintext. Enabling encryption will "
 "encrypt them automatically."
 msgstr[0] ""
-"May %d nakaimbak kang kredensyal na plain text. Kapag pinagana ang "
-"encryption, awtomatiko itong ie-encrypt."
+"Mayroon kang %d nakaimbak na credential na naka-plaintext. Awtomatiko itong "
+"ie-encrypt kapag na-enable ang encryption."
 msgstr[1] ""
-"May %d nakaimbak kang mga kredensyal na plain text. Kapag pinagana ang "
-"encryption, awtomatiko itong ie-encrypt."
+"Mayroon kang %d nakaimbak na mga credential na naka-plaintext. Awtomatikong "
+"ie-encrypt ang mga ito kapag na-enable ang encryption."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:115
 msgid ""
@@ -7570,45 +7800,45 @@ msgstr "Wala kang laman sa iyong cart."
 #: includes/shopping-cart/class-ppcart-shopping-cart-priced.php:112
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:92
 msgid "Your cart changed. Review it, then try again."
-msgstr "Nagbago ang laman ng iyong cart. Suriin ito, pagkatapos ay subukang muli."
+msgstr "Nagbago ang cart mo. Suriin ito, pagkatapos ay subukang muli."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-priced.php:127
 #. translators: %s: product name.
 #, php-format
 msgid "%s does not have enough stock for your cart."
-msgstr "Kulang ang stock ng %s para sa laman ng iyong cart."
+msgstr "Walang sapat na stock ang %s para sa laman ng cart mo."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-rest.php:110
 msgid "Your session expired. Please try again."
-msgstr "Nag-expire ang iyong session. Pakisubukang muli."
+msgstr "Nag-expire na ang session mo. Pakisubukang muli."
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:50
 msgid "First name"
 msgstr "Pangalan"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
 msgid "Last name"
 msgstr "Apelyido"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Address line 2"
 msgstr "Ikalawang linya ng address"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59, fuzzy
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58, fuzzy
 msgid "Postal code"
 msgstr "Postal code"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:65
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:64
 msgid "I agree to the terms and conditions"
 msgstr "Sumasang-ayon ako sa mga tuntunin at kundisyon"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:147
 msgid "The cart could not be saved. Please try again."
-msgstr "Hindi mase-save ang cart. Pakisubukan ulit."
+msgstr "Hindi na-save ang cart. Pakisubukang muli."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:160
 msgid "Your cart changed at the same time. Please try again."
-msgstr "May nagbago sa cart mo kasabay nito. Pakisubukan ulit."
+msgstr "Nagbago ang cart mo nang kasabay nito. Pakisubukang muli."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:53
 #. translators: 1: order ID, 2: number of items in the order.
@@ -7620,11 +7850,11 @@ msgstr[1] "Order #%1$d (%2$d mga item)"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:68
 #: public/controllers/checkout/traits/templates/checkout-upsell-ppcart-process-upsell.php:168
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:209
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:220
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:75
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:252
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:152
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:167
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:251
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:159
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:174
 msgid "This checkout could not be started. Please contact the site administrator."
 msgstr ""
 "Hindi maumpisahan ang checkout na ito. Mangyaring makipag-ugnayan sa "
@@ -7634,7 +7864,7 @@ msgstr ""
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:99
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:113
 msgid "The payment is not complete."
-msgstr "Hindi pa kumpleto ang pagbabayad."
+msgstr "Hindi pa kumpleto ang bayad."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:56
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:40
@@ -7659,7 +7889,7 @@ msgstr "Hindi available ang daming ito."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:110
 msgid "This cart meta key is reserved."
-msgstr "Nakareserba ang meta key na ito ng cart."
+msgstr "Nakareserba ang meta key ng cart na ito."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:211
 msgid "An item was removed from your cart because it is no longer available."
@@ -7684,23 +7914,23 @@ msgstr "✓ Nasa cart"
 
 #: includes/shopping-cart/functions-shopping-cart.php:158
 msgid "Added to your cart."
-msgstr "Idinagdag sa iyong cart."
+msgstr "Naidagdag na sa cart mo."
 
 #: includes/shopping-cart/functions-shopping-cart.php:159
 msgid "Removed from your cart."
-msgstr "Inalis sa iyong cart."
+msgstr "Naalis na sa cart mo."
 
 #: includes/shopping-cart/functions-shopping-cart.php:160
 msgid "Quantity updated."
-msgstr "Na-update ang dami."
+msgstr "Na-update na ang dami."
 
 #: includes/shopping-cart/functions-shopping-cart.php:161
 msgid "Already in your cart."
-msgstr "Nasa iyong cart na."
+msgstr "Nasa cart mo na."
 
 #: includes/shopping-cart/functions-shopping-cart.php:162
 msgid "The cart could not be updated. Please try again."
-msgstr "Hindi ma-update ang cart. Pakisubukang muli."
+msgstr "Hindi na-update ang cart. Pakisubukang muli."
 
 #: includes/shopping-cart/functions-shopping-cart.php:244
 msgid "← Continue shopping"
@@ -7726,7 +7956,7 @@ msgstr ""
 #. translators: %d: order ID
 #, php-format
 msgid "This payment is already order #%d."
-msgstr "Order na #%d na ang bayad na ito."
+msgstr "Ang bayad na ito ay para na sa order #%d."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-reconciliation.php:179
 msgid "Missing renewal orders imported from Stripe by the background sync"
@@ -7747,7 +7977,7 @@ msgid ""
 "Manual refund of %1$s replaced by Stripe refund %2$s, because Stripe fully "
 "refunded this payment."
 msgstr ""
-"Pinalitan ang manu-manong refund na %1$s ng refund sa Stripe na %2$s, dahil "
+"Pinalitan ang manu-manong refund na %1$s ng Stripe refund na %2$s dahil "
 "ganap nang na-refund ng Stripe ang bayad na ito."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:75
@@ -7757,9 +7987,9 @@ msgid ""
 "Stripe refund %1$s (%2$s) was not recorded because the manual refund total "
 "(%3$s) is different. Check the refunds in Stripe and update this order."
 msgstr ""
-"Hindi naitala ang refund sa Stripe na %1$s (%2$s) dahil iba ang kabuuan ng "
-"manu-manong refund (%3$s). Tingnan ang mga refund sa Stripe at i-update ang "
-"order na ito."
+"Hindi naitala ang Stripe refund na %1$s (%2$s) dahil iba ang kabuuang "
+"halaga ng manu-manong refund (%3$s). Tingnan ang mga refund sa Stripe at "
+"i-update ang order na ito."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:121
 #. translators: 1: manual refund total, 2: Stripe refund IDs
@@ -7768,14 +7998,12 @@ msgid ""
 "Manual refund of %1$s removed, because Stripe refund %2$s already records "
 "it."
 msgstr ""
-"Inalis ang manu-manong refund na %1$s dahil naitala na ito ng refund sa "
-"Stripe na %2$s."
+"Inalis ang manu-manong refund na %1$s dahil naitala na ito ng Stripe refund "
+"na %2$s."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refunds.php:206
 msgid "Payment method set to Stripe by Stripe sync."
-msgstr ""
-"Itinakda ang paraan ng pagbabayad sa Stripe sa pamamagitan ng pag-sync sa "
-"Stripe."
+msgstr "Itinakda ng Stripe sync ang paraan ng pagbabayad sa Stripe."
 
 #: includes/stripe/class-ppcart-stripe-checkout-customer.php:472
 #: public/controllers/traits/templates/subscription-create-create-subscription.php:73
@@ -7786,15 +8014,15 @@ msgstr ""
 
 #: includes/stripe/class-ppcart-stripe-fees.php:149
 msgid "This order has no Stripe payment."
-msgstr "Walang bayad sa Stripe ang order na ito."
+msgstr "Walang bayad sa Stripe para sa order na ito."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:166
 msgid "The Stripe payment has not succeeded."
-msgstr "Hindi nagtagumpay ang pagbabayad sa Stripe."
+msgstr "Hindi naging matagumpay ang bayad sa Stripe."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:170
 msgid "Stripe has no balance transaction for this payment yet."
-msgstr "Wala pang transaksyon sa balanse ang Stripe para sa pagbabayad na ito."
+msgstr "Wala pang transaksyon sa balanse ang Stripe para sa bayad na ito."
 
 #: includes/stripe/templates/order-save.php:109
 #. translators: %s: order status.
@@ -7925,12 +8153,12 @@ msgstr "Kasama sa presyo"
 msgid "accepted"
 msgstr "tinanggap"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:290
+#: models/order/traits/trait-ppcart-order-invoices.php:329
 #: public/templates/my-account/slm-plan-detail.php:129
 msgid "Download Invoice"
 msgstr "I-download ang Invoice"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:324
+#: models/order/traits/trait-ppcart-order-invoices.php:363
 msgid "Download Receipt"
 msgstr "I-download ang Resibo"
 
@@ -8034,7 +8262,7 @@ msgstr "Pumili ng paraan ng pagbabayad."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:45
 msgid "Your session expired. Reload the page and try again."
-msgstr "Nag-expire na ang iyong session. I-reload ang page at subukan ulit."
+msgstr "Nag-expire na ang session mo. I-reload ang page at subukang muli."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:50
 msgid "Choose a product and payment plan."
@@ -8063,9 +8291,18 @@ msgstr "Halaga na Dapat Bayaran"
 msgid "Due Today"
 msgstr "Dapat Ngayon"
 
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:129
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:72
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:48
+msgid "This product is unavailable for checkout."
+msgstr "Hindi mabibili ang produktong ito sa pag-checkout."
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:132
 msgid "No items added"
 msgstr "Walang idinagdag na item"
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:141
+msgid "This Stripe payment could not be matched to the checkout."
+msgstr "Hindi maitugma ang bayad na ito sa Stripe sa pag-checkout."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:25
 msgid "Authentication required."
@@ -8105,21 +8342,35 @@ msgstr ""
 msgid "The new card was saved, but the payment failed: "
 msgstr "Nai-save ang bagong card, ngunit nabigo ang pagbabayad: "
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:201
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:187
+msgid "Waiting for your payment"
+msgstr "Naghihintay sa iyong bayad"
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:188
+msgid ""
+"We received your order. It is waiting for your payment. Follow the payment "
+"instructions you received, and we will email you when the payment is "
+"confirmed."
+msgstr ""
+"Natanggap namin ang order mo. Naghihintay ito sa iyong bayad. Sundin ang "
+"mga tagubilin sa pagbabayad na natanggap mo, at mag-email kami sa iyo kapag "
+"nakumpirma na ang bayad."
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
 msgid "Processing payment…"
 msgstr "Pinoproseso ang pagbabayad…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:202
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:222
 msgid "Your payment is being confirmed. This page will refresh automatically…"
 msgstr ""
 "Ang iyong pagbabayad ay kinukumpirma. Ang pahinang ito ay magre-refresh "
 "nang awtomatiko…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:218
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:238
 msgid "Payment processing"
 msgstr "Pagpoproseso ng pagbabayad"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:219
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:239
 msgid ""
 "We are still confirming your payment. You can leave this page open and "
 "refresh shortly, or check your email for a confirmation."
@@ -8128,7 +8379,7 @@ msgstr ""
 "ang pahinang ito at mag-refresh sa lalong madaling panahon, o tingnan ang "
 "iyong email para sa isang kumpirmasyon."
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:241
 msgid "View order status"
 msgstr "Tingnan ang status ng order"
 
@@ -8136,12 +8387,17 @@ msgstr "Tingnan ang status ng order"
 msgid "Invalid request."
 msgstr "Hindi wastong kahilingan."
 
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:49
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:15
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:55
 msgid "Payment preparation is unavailable for this checkout."
 msgstr "Hindi magagamit ang paghahanda ng pagbabayad para sa checkout na ito."
 
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:67
+msgid "This payment plan is unavailable for checkout."
+msgstr "Hindi mabibili ang planong ito sa pag-checkout."
+
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:77
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:119
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:118
 msgid "There was an error, please try again."
 msgstr "Nagkaroon ng error, mangyaring subukan muli."
 
@@ -8163,7 +8419,7 @@ msgstr "Custom na add-on"
 msgid "Hosted Checkout is not enabled."
 msgstr "Hindi pinagana ang Hosted Checkout."
 
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:186
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:185
 msgid ""
 "This subscription is not ready for checkout, please contact the site "
 "administrator."
@@ -8181,9 +8437,12 @@ msgstr "Wala kang pahintulot na ma-access ang order na ito."
 msgid "You do not have permission to access this subscription."
 msgstr "Wala kang pahintulot na ma-access ang subscription na ito."
 
-#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
-msgid "My Account"
-msgstr "Aking Account"
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:106
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:136
+msgid "This plan is not ready for checkout yet. Please contact the store."
+msgstr ""
+"Hindi pa handa ang planong ito para sa pag-checkout. Makipag-ugnayan sa "
+"tindahan."
 
 #: public/partials/csv-export.php:20
 #: public/partials/csv-export.php:139
@@ -8306,9 +8565,7 @@ msgstr "i-reset ang iyong password"
 #. translators: 1: "Log in" button, 2: "reset your password" link.
 #, php-format
 msgid "You already have an account with this email. %1$s to continue, or %2$s."
-msgstr ""
-"Mayroon ka nang account gamit ang email na ito. %1$s para magpatuloy, o "
-"%2$s."
+msgstr "May account ka na gamit ang email na ito. %1$s para magpatuloy, o %2$s."
 
 #: public/templates/checkout/existing-account-notice.php:41
 #: public/templates/my-account/forms/login-form.php:111, fuzzy
@@ -8317,7 +8574,7 @@ msgstr "Password"
 
 #: public/templates/checkout/existing-account-notice.php:46
 msgid "Log in on the account page instead"
-msgstr "Mag-log in na lang sa page ng account"
+msgstr "Sa halip, mag-log in sa pahina ng account"
 
 #: public/templates/checkout1.php:218
 #: public/templates/checkout1.php:260
@@ -8532,12 +8789,6 @@ msgstr "Tandaan Mo Ako"
 msgid "Log In"
 msgstr "Mag-log In"
 
-#: public/templates/my-account/order-detail.php:13
-#: public/templates/my-account/slm-plan-detail.php:9
-#: public/templates/my-account/subscription-detail.php:9
-msgid "Back"
-msgstr "Bumalik"
-
 #: public/templates/my-account/order-detail.php:46
 #: public/templates/my-account/slm-plan-detail.php:158
 msgid "No orders found."
@@ -8714,7 +8965,7 @@ msgstr "Alisin"
 #: public/templates/shopping-cart/drawer.php:7
 #: public/templates/shopping-cart/drawer.php:9
 msgid "Your cart"
-msgstr "Iyong cart"
+msgstr "Ang iyong cart"
 
 #: public/templates/shopping-cart/cart.php:31
 #: public/templates/shopping-cart/checkout.php:32
@@ -8748,17 +8999,15 @@ msgstr "Ligtas na magbayad gamit ang PayPal."
 
 #: public/templates/shopping-cart/checkout.php:135
 msgid "Turn on JavaScript in your browser to pay for your cart."
-msgstr ""
-"I-on ang JavaScript sa iyong browser para magbayad para sa laman ng iyong "
-"cart."
+msgstr "I-on ang JavaScript sa iyong browser para mabayaran ang laman ng iyong cart."
 
 #: public/templates/shopping-cart/confirmation.php:21
 msgid ""
 "We are waiting for your payment. This page shows your order when the "
 "payment is complete."
 msgstr ""
-"Hinihintay namin ang iyong bayad. Ipinapakita ng page na ito ang iyong "
-"order kapag kumpleto na ang pagbabayad."
+"Hinihintay namin ang iyong bayad. Ipinapakita sa page na ito ang iyong "
+"order kapag kumpleto na ang bayad."
 
 #: public/templates/shopping-cart/drawer.php:10
 msgid "Close cart"
@@ -8774,7 +9023,7 @@ msgstr "Tingnan ang cart"
 
 #: public/templates/shopping-cart/shop-card.php:24
 msgid "Purchased"
-msgstr "Nabili na"
+msgstr "Nabili"
 
 #: public/templates/shopping-cart/shop-card.php:56
 msgid "Subscribe"
@@ -8786,7 +9035,7 @@ msgstr "Tingnan"
 
 #: public/templates/shopping-cart/shop-pagination.php:15
 msgid "Load more products"
-msgstr "Mag-load ng higit pang produkto"
+msgstr "Mag-load pa ng mga produkto"
 
 #: public/templates/shopping-cart/shop-pagination.php:19
 msgid "Product pages"
@@ -8808,7 +9057,7 @@ msgstr "Susunod"
 
 #: public/templates/shopping-cart/shop.php:18
 msgid "No products found."
-msgstr "Walang nahanap na produkto."
+msgstr "Walang nahanap na mga produkto."
 
 #: public/templates/shopping-cart/summary.php:19
 #: public/templates/shopping-cart/summary.php:49

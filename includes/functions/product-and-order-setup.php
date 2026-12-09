@@ -1,9 +1,31 @@
 <?php
 
-if (! defined('ABSPATH')) {
-    exit;
-}
+defined('ABSPATH') || exit;
 
+
+/**
+ * Check whether the current visitor can start checkout for a product.
+ */
+function ppcart_checkout_product_is_accessible(int $product_id): bool
+{
+    $post = $product_id > 0 ? get_post($product_id) : null;
+    $post_types = (array) apply_filters('ppcart_setup_product_post_type', ppcart_live_post_type('product'));
+
+    if (! $post || ! in_array($post->post_type, $post_types, true) || post_password_required($post)) {
+        return false;
+    }
+
+    if ('publish' === $post->post_status) {
+        return true;
+    }
+
+    if ('private' === $post->post_status) {
+        return current_user_can('read_post', $product_id);
+    }
+
+    return in_array($post->post_status, ['draft', 'pending', 'future'], true)
+        && current_user_can('edit_post', $product_id);
+}
 
 /**
  * Hydrate a product post into the checkout product object.
@@ -92,6 +114,11 @@ function ppcart_setup_product($id)
     $arr['upsell'] = false; // backwards compatibility
     $arr['upsell_path'] = false;
     $arr = apply_filters('ppcart_setup_product_upsell_path', $arr, $id);
+    if ('hosted' === ppcart_get_product_stripe_checkout_experience((int) $id)) {
+        $arr['upsell'] = false;
+        $arr['upsell_path'] = false;
+        $arr['form_action'] = $arr['thanks_url'];
+    }
 
     if ($arr['confirmation'] == 'redirect') {
         $arr['redirect_url'] = $arr['redirect'];

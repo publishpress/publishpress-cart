@@ -44,10 +44,10 @@ if ('succeeded' !== $charge_status || false === self::get($charge, 'paid', true)
 }
 
 if (self::get($charge, 'refunded', false) || absint(self::get($charge, 'amount_refunded', 0)) > 0) {
-    return self::sync_charge_refund($charge, $stripe, $event, true);
+    return self::sync_charge_refund($charge, $stripe, $event, true, $target_order);
 }
 
-$cart_order = self::find_order_for_charge($charge);
+$cart_order = $target_order ?: self::find_order_for_charge($charge);
 if (! $cart_order || ! $cart_order->id) {
     self::record_webhook_log(
         $event,

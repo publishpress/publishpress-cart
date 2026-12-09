@@ -38,9 +38,12 @@ Stripe **API** is **Test** or **Live**. After you switch to **Live**, click
 PayPal has two **Checkout experience** options.
 
 - **Redirect to PayPal** is the default. The buyer leaves your site, pays on
-  PayPal, and comes back to the confirmation page. This option needs the
-  **PayPal Email** of the selected mode. Add the **PDT Token** so the
-  confirmation page can verify the payment at once.
+  PayPal, and comes back to the confirmation page. The checkout needs only the
+  **PayPal Email** of the selected mode. Add the **Client ID** and **Secret**
+  to refund payments and to cancel or pause subscriptions from Cart. The
+  **PDT Token** is optional. With
+  the token, the confirmation page verifies the payment at once. Without it,
+  PayPal confirms the payment in the background.
 - **On this page (PayPal popup)** keeps the buyer on your checkout page. PayPal
   opens in a popup. After approval the buyer lands on the confirmation page.
   This option works for one-time payments and subscriptions.
@@ -49,6 +52,9 @@ On-page checkout needs the **PayPal Email**, **Client ID** and **Secret** of the
 selected mode (**Sandbox** or **Live**). Create the Client ID and Secret in the
 PayPal Developer Dashboard under your app. Without them, the checkout uses the
 redirect flow.
+
+The PayPal panel shows only the fields of the selected mode. **PDT Token**
+shows only for the redirect option. Cart keeps the values of hidden fields.
 
 When you save the PayPal settings with on-page checkout and credentials, Cart
 registers a webhook in your PayPal app. The webhook URL is

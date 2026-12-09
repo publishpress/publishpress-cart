@@ -30,6 +30,8 @@ $order_ids = get_posts(
     ]
 );
 
+$matches = [];
+
 foreach ($order_ids as $order_id) {
     if ('' !== (string) ppcart_get_post_meta($order_id, 'transaction_id', true)) {
         continue;
@@ -50,10 +52,15 @@ foreach ($order_ids as $order_id) {
         continue;
     }
 
+    $order_currency = strtoupper((string) ppcart_get_post_meta($order_id, 'currency', true));
+    if ('' !== $order_currency && $order_currency !== strtoupper((string) $currency)) {
+        continue;
+    }
+
     $order_time = absint(get_post_time('U', true, $order_id));
     if ($order_time && abs($order_time - $paid_at) <= DAY_IN_SECONDS) {
-        return (int) $order_id;
+        $matches[] = (int) $order_id;
     }
 }
 
-return 0;
+return 1 === count($matches) ? $matches[0] : 0;

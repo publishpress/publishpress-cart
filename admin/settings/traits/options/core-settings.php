@@ -1,8 +1,6 @@
 <?php
 
-if (! defined('ABSPATH')) {
-    exit;
-}
+defined('ABSPATH') || exit;
 
 $options = [
     'settings' => [
@@ -67,16 +65,6 @@ $options = [
                 'value'         => intval(get_option('_ppcart_decimal_number')),
                 'class'         => 'small-text ppcart-settings__number-input',
                 'description'   => esc_html__('The number of decimal points shown in prices.', 'publishpress-cart'),
-            ],
-        ],
-        'my-account' => [
-            'type'          => 'select',
-            'label'         => esc_html__('My Account Page', 'publishpress-cart'),
-            'subsection'    => 'pages',
-            'settings'      => [
-                'id'            => '_ppcart_myaccount_page_id',
-                'value'         => '',
-                'selections'    => PPCart_Admin_Settings::get_pages(),
             ],
         ],
         'my-account-hide-free' => [

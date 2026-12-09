@@ -1,6 +1,6 @@
 # PublishPress Cart Hook Manifest
 
-Generated on 2026-11-24 from a static PHP token audit of `publishpress-cart`.
+Generated on 2026-12-02 from a static PHP token audit of `publishpress-cart`.
 
 ## Prefix Policy
 
@@ -18,6 +18,7 @@ The default prefix for new public extension hooks is `ppcart_`. StudioCart-era h
 | `add_option_ppcart_download_slug` | Action | `add_action` | Internal | unclassified | `includes/files/class-ppcart-files.php` | add_option_ppcart_download_slug |
 | `add_option_{$option}` | Action | `add_action` | Internal | dynamic | `admin/settings/class-ppcart-admin-paypal-webhook.php` | add_option_{$option} |
 | `added_option` | Action | `add_action` | Internal | unclassified | `includes/mcp/class-ppcart-mcp-choice-cache.php` | added_option |
+| `added_post_meta` | Action | `add_action` | Internal | unclassified | `includes/stripe/class-ppcart-stripe-fees.php` | added_post_meta |
 | `admin_action_ppcart_duplicate_product` | Action | `add_action` | Internal | unclassified | `includes/bootstrap/templates/admin-hook-registrar-register.php` | admin_action_ppcart_duplicate_product |
 | `admin_bar_menu` | Action | `add_action` | External | wordpress_core | `admin/controllers/class-ppcart-admin-test-mode-notice-controller.php` |  |
 | `admin_body_class` | Filter | `add_filter` | Internal | unclassified | `admin/class-ppcart-admin-settings.php` | admin_body_class |
@@ -38,6 +39,7 @@ The default prefix for new public extension hooks is `ppcart_`. StudioCart-era h
 | `admin_init` | Action | `add_action` | External | wordpress_core | `admin/class-ppcart-extension-page.php` |  |
 | `admin_init` | Action | `add_action` | External | wordpress_core | `admin/settings/class-ppcart-admin-stripe-connect-settings.php` |  |
 | `admin_init` | Action | `add_action` | External | wordpress_core | `admin/settings/class-ppcart-admin-stripe-webhook-settings.php` |  |
+| `admin_init` | Action | `add_action` | External | wordpress_core | `includes/bootstrap/class-ppcart-admin-hook-registrar.php` |  |
 | `admin_init` | Action | `add_action` | External | wordpress_core | `includes/bootstrap/templates/admin-hook-registrar-register.php` |  |
 | `admin_init` | Action | `add_action` | External | wordpress_core | `includes/class-ppcart-reviews.php` |  |
 | `admin_init` | Action | `add_action` | External | wordpress_core | `includes/class-ppcart-version-notices.php` |  |
@@ -62,6 +64,7 @@ The default prefix for new public extension hooks is `ppcart_`. StudioCart-era h
 | `admin_post_ppcart_stripe_webhook_manual_setup` | Action | `add_action` | Internal | unclassified | `admin/settings/class-ppcart-admin-stripe-webhook-settings.php` | admin_post_ppcart_stripe_webhook_manual_setup |
 | `all_plugins` | Filter | `add_filter` | Internal | unclassified | `publishpress-cart.php` | all_plugins |
 | `authenticate` | Filter | `add_filter` | Internal | unclassified | `public/controllers/class-ppcart-public-account-controller.php` | authenticate |
+| `block_categories_all` | Filter | `add_filter` | Internal | unclassified | `includes/integrations/gutenberg/lib/class-ppcart-gutenberg-bootstrap.php` | block_categories_all |
 | `body_class` | Filter | `add_filter` | Internal | unclassified | `public/controllers/class-ppcart-public-account-controller.php` | body_class |
 | `bulk_actions-edit-{$ppcart_order_type}` | Filter | `add_filter` | Internal | dynamic | `includes/bootstrap/templates/admin-hook-registrar-register.php` | bulk_actions-edit-{$ppcart_order_type} |
 | `bulk_actions-edit-{$ppcart_subscription_type}` | Filter | `add_filter` | Internal | dynamic | `includes/bootstrap/templates/admin-hook-registrar-register.php` | bulk_actions-edit-{$ppcart_subscription_type} |
@@ -96,10 +99,13 @@ The default prefix for new public extension hooks is `ppcart_`. StudioCart-era h
 | `init` | Action | `add_action` | External | wordpress_core | `public/controllers/class-ppcart-public-account-controller.php` |  |
 | `init` | Action | `add_action` | External | wordpress_core | `public/controllers/class-ppcart-public-payment-controller.php` |  |
 | `init` | Filter | `add_filter` | External | wordpress_core | `includes/bootstrap/class-ppcart-public-hook-registrar.php` |  |
+| `lang_dir_for_domain` | Filter | `add_filter` | Internal | unclassified | `includes/class-ppcart-language-pack-loader.php` | lang_dir_for_domain |
 | `load-edit.php` | Action | `add_action` | External | wordpress_core | `admin/class-ppcart-admin-filters.php` |  |
 | `load-edit.php` | Action | `add_action` | External | wordpress_core | `includes/bootstrap/templates/admin-hook-registrar-register.php` |  |
 | `load-{$hook}` | Action | `add_action` | External | wordpress_core | `admin/class-ppcart-pro-menu-previews.php` |  |
 | `load-{$hook}` | Action | `add_action` | External | wordpress_core | `admin/class-ppcart-welcome.php` |  |
+| `load_script_translation_file` | Filter | `add_filter` | Internal | unclassified | `includes/class-ppcart-language-pack-loader.php` | load_script_translation_file |
+| `load_translation_file` | Filter | `add_filter` | Internal | unclassified | `includes/class-ppcart-language-pack-loader.php` | load_translation_file |
 | `login_form_bottom` | Action | `add_action` | Internal | unclassified | `public/controllers/class-ppcart-public-account-controller.php` | login_form_bottom |
 | `login_form_lostpassword` | Action | `add_action` | Internal | unclassified | `public/controllers/class-ppcart-public-account-controller.php` | login_form_lostpassword |
 | `login_form_resetpass` | Action | `add_action` | Internal | unclassified | `public/controllers/class-ppcart-public-account-controller.php` | login_form_resetpass |
@@ -554,6 +560,7 @@ The default prefix for new public extension hooks is `ppcart_`. StudioCart-era h
 | `ppcart_plugin_title` | Filter | `apply_filters` | Public | canonical | `admin/traits/trait-ppcart-admin-privacy.php` | ppcart_plugin_title |
 | `ppcart_plugin_title` | Filter | `apply_filters` | Public | canonical | `includes/integrations/gutenberg/lib/checkout-renderer/trait-ppcart-checkout-renderer-request.php` | ppcart_plugin_title |
 | `ppcart_plugin_title` | Filter | `apply_filters` | Public | canonical | `includes/integrations/gutenberg/lib/class-ppcart-gutenberg-assets.php` | ppcart_plugin_title |
+| `ppcart_plugin_title` | Filter | `apply_filters` | Public | canonical | `includes/integrations/gutenberg/lib/class-ppcart-gutenberg-bootstrap.php` | ppcart_plugin_title |
 | `ppcart_plugin_title` | Filter | `apply_filters` | Public | canonical | `includes/schedule-event.php` | ppcart_plugin_title |
 | `ppcart_plugin_title` | Filter | `apply_filters` | Public | canonical | `includes/scheduled-reports/report-email-template.php` | ppcart_plugin_title |
 | `ppcart_plugin_title` | Filter | `apply_filters` | Public | canonical | `public/partials/csv-export.php` | ppcart_plugin_title |
@@ -729,6 +736,8 @@ The default prefix for new public extension hooks is `ppcart_`. StudioCart-era h
 | `ppcart_template_before_{$slug}` | Action | `do_action` | Public | canonical | `includes/helpers/ppcart-general-functions.php` | ppcart_template_before_{$slug} |
 | `ppcart_theme_template_path` | Filter | `apply_filters` | Public | canonical | `includes/helpers/ppcart-general-functions.php` | ppcart_theme_template_path |
 | `ppcart_transaction_id` | Filter | `apply_filters` | Public | canonical | `includes/functions/orders-products-and-formatting.php` | ppcart_transaction_id |
+| `ppcart_trigger_order_integrations` | Filter | `add_filter` | Public | canonical | `includes/stripe-sync/traits/templates/stripe-sync-import-import-charge.php` | ppcart_trigger_order_integrations |
+| `ppcart_trigger_order_integrations` | Filter | `add_filter` | Public | canonical | `includes/stripe-sync/traits/templates/stripe-sync-import-import-one-time-charge.php` | ppcart_trigger_order_integrations |
 | `ppcart_trigger_order_integrations` | Filter | `add_filter` | Public | canonical | `includes/stripe-sync/traits/templates/stripe-sync-import-import-subscription.php` | ppcart_trigger_order_integrations |
 | `ppcart_trigger_order_integrations` | Filter | `add_filter` | Public | canonical | `includes/stripe-sync/traits/trait-ppcart-stripe-sync-reconciliation.php` | ppcart_trigger_order_integrations |
 | `ppcart_trigger_order_integrations` | Filter | `apply_filters` | Public | canonical | `models/order/traits/templates/order-persistence-store.php` | ppcart_trigger_order_integrations |
@@ -777,7 +786,11 @@ The default prefix for new public extension hooks is `ppcart_`. StudioCart-era h
 | `pre_option` | Filter | `add_filter` | Internal | unclassified | `includes/secrets/traits/trait-ppcart-secrets-config.php` | pre_option |
 | `pre_update_option` | Filter | `add_filter` | Internal | unclassified | `includes/secrets/traits/trait-ppcart-secrets-config.php` | pre_update_option |
 | `pre_update_option__ppcart_tax_rates` | Filter | `add_filter` | Internal | unclassified | `includes/bootstrap/templates/admin-hook-registrar-register.php` | pre_update_option__ppcart_tax_rates |
+| `pre_update_option_{$option}` | Filter | `add_filter` | Internal | dynamic | `admin/settings/class-ppcart-admin-shopping-cart-pages.php` | pre_update_option_{$option} |
 | `publishpress-cart_wp_reviews_allow_display_notice` | Filter | `add_filter` | Internal | unclassified | `includes/class-ppcart-reviews.php` | publishpress-cart_wp_reviews_allow_display_notice |
+| `publishpress_bundled_translations_hub_notice_enabled` | Filter | `add_filter` | Internal | unclassified | `includes/helpers/ppcart-language-pack-notice.php` | publishpress_bundled_translations_hub_notice_enabled |
+| `publishpress_bundled_translations_hub_notice_screens` | Filter | `add_filter` | Internal | unclassified | `includes/helpers/ppcart-language-pack-notice.php` | publishpress_bundled_translations_hub_notice_screens |
+| `publishpress_hub_language_pack_domains` | Filter | `add_filter` | Internal | unclassified | `publishpress-cart.php` | publishpress_hub_language_pack_domains |
 | `query_vars` | Filter | `add_filter` | Internal | unclassified | `includes/bootstrap/class-ppcart-public-hook-registrar.php` | query_vars |
 | `render_block_core/cover` | Filter | `add_filter` | Internal | unclassified | `includes/integrations/gutenberg/templates/class-ppcart-product-template.php` | render_block_core/cover |
 | `render_block_core/group` | Filter | `add_filter` | Internal | unclassified | `includes/integrations/gutenberg/templates/class-ppcart-product-template.php` | render_block_core/group |
@@ -809,6 +822,7 @@ The default prefix for new public extension hooks is `ppcart_`. StudioCart-era h
 | `the_title` | Filter | `add_filter` | Internal | unclassified | `includes/bootstrap/class-ppcart-public-hook-registrar.php` | the_title |
 | `the_title` | Filter | `add_filter` | Internal | unclassified | `includes/functions/orders-products-and-formatting.php` | the_title |
 | `the_title` | Filter | `add_filter` | Internal | unclassified | `includes/integrations/templates/cancel-subscription-products.php` | the_title |
+| `transition_post_status` | Action | `add_action` | Internal | unclassified | `includes/stripe/class-ppcart-stripe-fees.php` | transition_post_status |
 | `update_option__ppcart_activecampaign_secret_key` | Action | `add_action` | Internal | unclassified | `includes/bootstrap/templates/admin-hook-registrar-register.php` | update_option__ppcart_activecampaign_secret_key |
 | `update_option__ppcart_converkit_api` | Action | `add_action` | Internal | unclassified | `includes/integrations/templates/ppcart-kit-init.php` | update_option__ppcart_converkit_api |
 | `update_option__ppcart_email_reminder_enable` | Action | `add_action` | Internal | unclassified | `includes/helpers/ppcart-scheduling.php` | update_option__ppcart_email_reminder_enable |
@@ -820,6 +834,7 @@ The default prefix for new public extension hooks is `ppcart_`. StudioCart-era h
 | `update_option_ppcart_download_slug` | Action | `add_action` | Internal | unclassified | `includes/files/class-ppcart-files.php` | update_option_ppcart_download_slug |
 | `update_option_{$option}` | Action | `add_action` | Internal | dynamic | `admin/settings/class-ppcart-admin-paypal-webhook.php` | update_option_{$option} |
 | `updated_option` | Action | `add_action` | Internal | unclassified | `includes/mcp/class-ppcart-mcp-choice-cache.php` | updated_option |
+| `updated_post_meta` | Action | `add_action` | Internal | unclassified | `includes/stripe/class-ppcart-stripe-fees.php` | updated_post_meta |
 | `upgrader_process_complete` | Action | `add_action` | Internal | unclassified | `includes/mcp/class-ppcart-mcp-choice-cache.php` | upgrader_process_complete |
 | `upgrader_process_complete` | Action | `add_action` | Internal | unclassified | `publishpress-cart.php` | upgrader_process_complete |
 | `upload_dir` | Filter | `add_filter` | Internal | unclassified | `includes/files/class-ppcart-files.php` | upload_dir |
@@ -884,7 +899,9 @@ The default prefix for new public extension hooks is `ppcart_`. StudioCart-era h
 | `wp_ajax_ppcart_update_stripe_order_status` | Action | `add_action` | External | wordpress_core | `includes/bootstrap/class-ppcart-public-hook-registrar.php` |  |
 | `wp_ajax_ppcart_update_stripe_payment_method` | Action | `add_action` | External | wordpress_core | `includes/bootstrap/class-ppcart-public-hook-registrar.php` |  |
 | `wp_ajax_ppcart_update_user_profile` | Action | `add_action` | External | wordpress_core | `includes/functions/payment-actions-and-refunds.php` |  |
+| `wp_ajax_{PPCart_Admin_Stripe_Fees}{::}{AJAX_ACTION}` | Action | `add_action` | External | wordpress_core | `publishpress-cart.php` |  |
 | `wp_ajax_{PPCart_Admin_Stripe_Import}{::}{AJAX_ACTION}` | Action | `add_action` | External | wordpress_core | `publishpress-cart.php` |  |
+| `wp_ajax_{PPCart_Admin_Stripe_Import}{::}{CHARGE_AJAX_ACTION}` | Action | `add_action` | External | wordpress_core | `publishpress-cart.php` |  |
 | `wp_dashboard_setup` | Action | `add_action` | Internal | unclassified | `admin/dashboard/class-ppcart-dashboard-widget.php` | wp_dashboard_setup |
 | `wp_enqueue_scripts` | Action | `add_action` | External | wordpress_core | `includes/bootstrap/class-ppcart-public-hook-registrar.php` |  |
 | `wp_enqueue_scripts` | Action | `add_action` | External | wordpress_core | `includes/functions.php` |  |
@@ -910,7 +927,9 @@ The default prefix for new public extension hooks is `ppcart_`. StudioCart-era h
 | `{$hook}` | Action | `add_action` | Internal | dynamic | `includes/class-ppcart-loader.php` | {$hook} |
 | `{$hook}` | Filter | `add_filter` | Internal | dynamic | `includes/class-ppcart-loader.php` | {$hook} |
 | `{$operation}_post_metadata` | Filter | `add_filter` | Internal | dynamic | `includes/mcp/class-ppcart-mcp-sync-guard.php` | {$operation}_post_metadata |
+| `{PPCart_Stripe_Checkout_Customer}{::}{REF_CLEANUP_HOOK}` | Action | `add_action` | Internal | dynamic | `includes/bootstrap/class-ppcart-dependency-loader.php` | {PPCart_Stripe_Checkout_Customer}{::}{REF_CLEANUP_HOOK} |
 | `{self}{::}{CRON_HOOK}` | Action | `add_action` | Internal | dynamic | `includes/class-ppcart-stripe-sync.php` | {self}{::}{CRON_HOOK} |
+| `{self}{::}{CRON_HOOK}` | Action | `add_action` | Internal | dynamic | `includes/stripe/class-ppcart-stripe-fees.php` | {self}{::}{CRON_HOOK} |
 | `{self}{::}{CRON_HOOK}` | Action | `add_action` | Internal | dynamic | `public/paypal/class-ppcart-paypal-onpage.php` | {self}{::}{CRON_HOOK} |
 
 ## Overlapping And Legacy Hooks
@@ -966,6 +985,7 @@ The default prefix for new public extension hooks is `ppcart_`. StudioCart-era h
 | `ppcartsection-title-{$payment_gateway_key}` | `apply_filters` | Internal | dynamic | `admin/settings/traits/trait-ppcart-admin-settings-sections.php` | `ppcartsection-title-{$payment_gateway_key}` |
 | `ppcartsection-title-{$ppcart_section_key}` | `apply_filters` | Internal | dynamic | `admin/settings/traits/templates/settings-sections-custom-tabs.php` | `ppcartsection-title-{$ppcart_section_key}` |
 | `ppcartsection-title-{$tax_key}` | `apply_filters` | Internal | dynamic | `admin/settings/traits/trait-ppcart-admin-settings-sections.php` | `ppcartsection-title-{$tax_key}` |
+| `pre_update_option_{$option}` | `add_filter` | Internal | dynamic | `admin/settings/class-ppcart-admin-shopping-cart-pages.php` | `pre_update_option_{$option}` |
 | `save_post_{$post}{->}{post_type}` | `add_action` | Internal | dynamic | `includes/files/traits/templates/files-admin-update-order-downloads.php` | `save_post_{$post}{->}{post_type}` |
 | `save_post_{$ppcart_order_type}` | `add_action` | Internal | dynamic | `includes/files/class-ppcart-files.php` | `save_post_{$ppcart_order_type}` |
 | `save_post_{$ppcart_product_type}` | `add_action` | Internal | dynamic | `includes/bootstrap/templates/admin-hook-registrar-register.php` | `save_post_{$ppcart_product_type}` |
@@ -973,9 +993,12 @@ The default prefix for new public extension hooks is `ppcart_`. StudioCart-era h
 | `update_option_{$option}` | `add_action` | Internal | dynamic | `admin/settings/class-ppcart-admin-paypal-webhook.php` | `update_option_{$option}` |
 | `views_edit-{$ppcart_order_type}` | `add_filter` | Internal | dynamic | `includes/bootstrap/templates/admin-hook-registrar-register.php` | `views_edit-{$ppcart_order_type}` |
 | `views_edit-{$typenow}` | `add_filter` | Internal | dynamic | `admin/class-ppcart-admin-filters.php` | `views_edit-{$typenow}` |
+| `wp_ajax_{PPCart_Admin_Stripe_Fees}{::}{AJAX_ACTION}` | `add_action` | External | wordpress_core | `publishpress-cart.php` | `` |
 | `wp_ajax_{PPCart_Admin_Stripe_Import}{::}{AJAX_ACTION}` | `add_action` | External | wordpress_core | `publishpress-cart.php` | `` |
+| `wp_ajax_{PPCart_Admin_Stripe_Import}{::}{CHARGE_AJAX_ACTION}` | `add_action` | External | wordpress_core | `publishpress-cart.php` | `` |
 | `{$action}` | `do_action` | Internal | dynamic | `includes/functions/integrations-and-stock.php` | `{$action}` |
 | `{$hook[...]}]` | `add_action` | Internal | dynamic | `includes/class-ppcart-loader.php` | `{$hook[...]}]` |
 | `{$hook}` | `add_filter` | Internal | dynamic | `includes/class-ppcart-loader.php` | `{$hook}` |
 | `{$operation}_post_metadata` | `add_filter` | Internal | dynamic | `includes/mcp/class-ppcart-mcp-sync-guard.php` | `{$operation}_post_metadata` |
+| `{PPCart_Stripe_Checkout_Customer}{::}{REF_CLEANUP_HOOK}` | `add_action` | Internal | dynamic | `includes/bootstrap/class-ppcart-dependency-loader.php` | `{PPCart_Stripe_Checkout_Customer}{::}{REF_CLEANUP_HOOK}` |
 | `{self}{::}{CRON_HOOK}` | `add_action` | Internal | dynamic | `public/paypal/class-ppcart-paypal-onpage.php` | `{self}{::}{CRON_HOOK}` |

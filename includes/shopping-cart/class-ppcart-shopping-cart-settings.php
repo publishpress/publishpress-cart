@@ -1,8 +1,6 @@
 <?php
 
-if (! defined('ABSPATH')) {
-    exit;
-}
+defined('ABSPATH') || exit;
 
 final class PPCart_Shopping_Cart_Settings
 {
@@ -21,9 +19,10 @@ final class PPCart_Shopping_Cart_Settings
         $urls = [];
         foreach ($this->definitions() as $fields) {
             foreach ($fields as $field) {
-                if (isset($field['settings']['create_page'])) {
+                $role = $field['settings']['create_page']['role'] ?? '';
+                if (in_array($role, ['shop', 'cart', 'checkout'], true)) {
                     $page = $this->option($field['settings']['id']);
-                    $urls[$field['settings']['create_page']['role']] = $page ? (string) get_permalink($page) : '';
+                    $urls[$role] = $page ? (string) get_permalink($page) : '';
                 }
             }
         }
@@ -169,7 +168,14 @@ final class PPCart_Shopping_Cart_Settings
 
     private function page_block(array $page): string
     {
-        return serialize_block(['blockName' => $page['block'], 'attrs' => $page['attributes'], 'innerBlocks' => [], 'innerHTML' => '', 'innerContent' => []]);
+        $content = $page['content'] ?? '';
+        return serialize_block([
+            'blockName' => $page['block'],
+            'attrs' => $page['attributes'],
+            'innerBlocks' => [],
+            'innerHTML' => $content,
+            'innerContent' => [$content],
+        ]);
     }
 
     private function option(string $id): mixed

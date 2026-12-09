@@ -33,6 +33,7 @@ class PPCart_Mcp_Products
     {
         $allowed = [
             '_ppcart_show_address_fields', '_ppcart_button_color', '_ppcart_button_text', '_ppcart_terms_setting', '_ppcart_privacy_setting',
+            '_ppcart_stripe_experience',
             '_ppcart_disable_cod', '_ppcart_disable_stripe', '_ppcart_disable_paypal',
             '_ppcart_product_name', '_ppcart_hide_title', '_ppcart_header_color', '_ppcart_header_image',
             '_ppcart_manage_stock', '_ppcart_limit', '_ppcart_customer_purchase_limit', '_ppcart_customer_limit',

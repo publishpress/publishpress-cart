@@ -1,8 +1,6 @@
 <?php
 
-if (! defined('ABSPATH')) {
-    exit;
-}
+defined('ABSPATH') || exit;
 
 trait PPCart_Checkout_Renderer_Request
 {
@@ -62,6 +60,7 @@ trait PPCart_Checkout_Renderer_Request
                 'plans'               => $plans,
                 'sectionAvailability' => $this->get_product_section_availability($product->ID, $checkout_product, $plans),
                 'defaultTemplate'     => $this->get_product_default_template($product->ID),
+                'editUrl'             => get_edit_post_link($product->ID, 'raw') ?: '',
             ];
         }
 
@@ -380,11 +379,11 @@ trait PPCart_Checkout_Renderer_Request
             'coupon'         => false,
             'contact_info'   => true,
             'payment_method' => ! empty($payment_methods),
-            'payment_details' => is_array($ppcart_stripe),
+            'payment_details' => is_array($ppcart_stripe) && 'hosted' !== ppcart_get_product_stripe_checkout_experience((int) $product_id),
             'order_bumps'    => false,
             'order_summary'  => true,
             'terms_consent'  => $product && (! empty($product->terms_url) || ! empty($product->privacy_url) || ! empty($product->show_optin_cb)),
-            'express_payment' => is_array($ppcart_stripe) && ! empty($ppcart_stripe['is_express_payment']),
+            'express_payment' => is_array($ppcart_stripe) && ppcart_product_stripe_express_payment((int) $product_id),
             'submit_button'  => true,
         ];
 

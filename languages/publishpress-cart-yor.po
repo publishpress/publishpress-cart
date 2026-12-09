@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.1\n"
+"Project-Id-Version: PublishPress Cart - eCommerce for Digital Products 1.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/project\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-10-14T16:18:02+00:00\n"
-"PO-Revision-Date: 2026-11-30 09:46+0000\n"
+"PO-Revision-Date: 2026-12-07 09:40+0000\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: publishpress-cart\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
@@ -32,13 +32,13 @@ msgid ""
 "Create order pages and simplified sales flow creation that helps you sell "
 "digital products, programs, and services."
 msgstr ""
-"Ṣẹda awọn oju-iwe aṣẹ ati ilana tita ti o rọrun ti o ṣe iranlọwọ fun ọ lati "
-"ta awọn ọja digital, awọn eto, ati awọn iṣẹ."
+"Ṣẹda awọn oju-iwe aṣẹ ati ilana tita ti o rọrun ti o ṣe iranlọwọ fun ọ lati ta "
+"awọn ọja digital, awọn eto, ati awọn iṣẹ."
 
 #: publishpress-cart.php:21
-#: admin/class-ppcart-welcome.php:81
 #: admin/partials/settings-page/tabs/topbar.php:9
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:115
+#: admin/welcome/shell.php:20
 #. Author of the plugin
 msgid "PublishPress"
 msgstr "PublishPress"
@@ -59,7 +59,7 @@ msgstr[1] "Àwọn ifagilé tó ń dúró <span class=\"count\">(%s)</span>"
 
 #: admin/class-ppcart-admin-reports.php:89
 #: admin/class-ppcart-admin-reports.php:90
-#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/ppcart-admin-page-settings.php:155
 #: admin/reports/templates/admin-reports-page.php:43
 msgid "Reports"
 msgstr "Iroyin"
@@ -133,13 +133,13 @@ msgstr "A kò fún ọ láṣẹ láti gba àwọn owó iṣẹ́ Stripe."
 
 #: admin/class-ppcart-admin-stripe-import.php:33
 msgid ""
-"Add Stripe subscriptions that are missing from Cart. Each one becomes a "
-"Cart subscription, and its paid invoices become orders. Nothing changes in "
-"Stripe, and integrations don't run."
+"Add Stripe subscriptions that are missing from Cart. Each one becomes a Cart "
+"subscription, and its paid invoices become orders. Nothing changes in Stripe, "
+"and integrations don't run."
 msgstr ""
 "Fi àwọn ìforúkọsílẹ̀ Stripe tí kò sí ní Cart kún un. Ọ̀kọ̀ọ̀kan yóò di "
-"ìforúkọsílẹ̀ Cart, àwọn risiti tí a ti san fún wọn yóò sì di àwọn àṣẹ. Kò "
-"sí ohun tó yí padà ní Stripe, àwọn ìsopọ̀mọ́ra kò sì ní ṣiṣẹ́."
+"ìforúkọsílẹ̀ Cart, àwọn risiti tí a ti san fún wọn yóò sì di àwọn àṣẹ. Kò sí "
+"ohun tó yí padà ní Stripe, àwọn ìsopọ̀mọ́ra kò sì ní ṣiṣẹ́."
 
 #: admin/class-ppcart-admin-stripe-import.php:37
 msgid "Stripe subscription IDs"
@@ -197,8 +197,8 @@ msgstr "Gbigbe wọlé náà kùnà. Gbìyànjú lẹ́ẹ̀kansi pẹ̀lú àw�
 
 #: admin/class-ppcart-admin-stripe-import.php:91
 msgid ""
-"Add a Stripe payment that has no invoice, such as a charge made in the "
-"Stripe Dashboard. Nothing changes in Stripe, and integrations don't run."
+"Add a Stripe payment that has no invoice, such as a charge made in the Stripe "
+"Dashboard. Nothing changes in Stripe, and integrations don't run."
 msgstr ""
 "Fi ìsanwó Stripe tí kò ní risiti kún un, bíi ìsanwó tí a ṣe ní Stripe "
 "Dashboard. Kò sí ohun tó yí padà ní Stripe, àwọn ìsopọ̀mọ́ra kò sì ní ṣiṣẹ́."
@@ -333,9 +333,9 @@ msgstr "Ọjọ"
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:207
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:48
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:216
-#: admin/partials/ppcart-admin-page-settings.php:152
+#: admin/partials/ppcart-admin-page-settings.php:153
 #: admin/partials/settings-page/sections/email-notifications.php:10
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:53
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
 #: public/partials/csv-export.php:22
 #: public/partials/csv-export.php:141
 #: public/templates/functions/plan-coupon-fields.php:584
@@ -436,13 +436,13 @@ msgstr "Awọn ikojọpọ"
 
 #: admin/class-ppcart-pro-menu-previews.php:11
 msgid ""
-"Collections combine multiple products in a single checkout. Add products to "
-"a collection and choose whether to use their existing prices or set custom "
+"Collections combine multiple products in a single checkout. Add products to a "
+"collection and choose whether to use their existing prices or set custom "
 "prices for the collection."
 msgstr ""
-"Awọn ikojọpọ da ọpọlọpọ awọn ọja papọ ni rira kan. Fi awọn ọja kun si "
-"ikojọpọ kan ki o yan boya lati lo awọn idiyele ti wọn ni tẹlẹ tabi lati "
-"ṣeto awọn idiyele aṣa fun ikojọpọ naa."
+"Awọn ikojọpọ da ọpọlọpọ awọn ọja papọ ni rira kan. Fi awọn ọja kun si ikojọpọ "
+"kan ki o yan boya lati lo awọn idiyele ti wọn ni tẹlẹ tabi lati ṣeto awọn "
+"idiyele aṣa fun ikojọpọ naa."
 
 #: admin/class-ppcart-pro-menu-previews.php:12
 msgid "Subscription upgrades"
@@ -450,13 +450,13 @@ msgstr "Awọn ilọsiwaju abo"
 
 #: admin/class-ppcart-pro-menu-previews.php:12
 msgid ""
-"Subscription upgrades let customers switch an existing subscription to "
-"another product or payment plan. Choose which products and payment plans "
-"are available for upgrades or downgrades."
+"Subscription upgrades let customers switch an existing subscription to another "
+"product or payment plan. Choose which products and payment plans are available "
+"for upgrades or downgrades."
 msgstr ""
-"Awọn ilọsiwaju abo n jẹ ki awọn onibara yipada abo ti o wa si ọja miiran "
-"tabi eto isanwo. Yan awọn ọja ati awọn eto isanwo wo ni o wa fun awọn "
-"ilọsiwaju tabi awọn idinku."
+"Awọn ilọsiwaju abo n jẹ ki awọn onibara yipada abo ti o wa si ọja miiran tabi "
+"eto isanwo. Yan awọn ọja ati awọn eto isanwo wo ni o wa fun awọn ilọsiwaju "
+"tabi awọn idinku."
 
 #: admin/class-ppcart-pro-menu-previews.php:13
 msgid "Coupons"
@@ -464,8 +464,8 @@ msgstr "Àwọn kupọ́nù"
 
 #: admin/class-ppcart-pro-menu-previews.php:13
 msgid ""
-"Offer customers discounts across products using coupon codes. Set the "
-"discount amount or percentage and choose when each coupon can be used."
+"Offer customers discounts across products using coupon codes. Set the discount "
+"amount or percentage and choose when each coupon can be used."
 msgstr ""
 "Fun awọn onibara ni awọn ẹdinwo lori awọn ọja nipa lilo awọn koodu kuponi. "
 "Ṣeto iye ẹdinwo tabi ogorun ki o yan nigbati a le lo ọkọọkan awọn kuponi."
@@ -480,8 +480,8 @@ msgid ""
 "Let affiliates earn commissions for referring customers to your products. "
 "Choose whether affiliate sales are enabled and set the commission rules."
 msgstr ""
-"Jẹ ki awọn alabaṣiṣẹpọ gba awọn komishini fun itọkasi awọn onibara si awọn "
-"ọja rẹ. Yan boya awọn tita alabaṣiṣẹpọ ti wa ni agbara ati ṣeto awọn ofin "
+"Jẹ ki awọn alabaṣiṣẹpọ gba awọn komishini fun itọkasi awọn onibara si awọn ọja "
+"rẹ. Yan boya awọn tita alabaṣiṣẹpọ ti wa ni agbara ati ṣeto awọn ofin "
 "komishini."
 
 #: admin/class-ppcart-pro-menu-previews.php:62
@@ -513,68 +513,21 @@ msgstr "Ipo"
 msgid "Active"
 msgstr "Iṣẹ́"
 
-#: admin/class-ppcart-welcome.php:45
-#: admin/class-ppcart-welcome.php:91
+#: admin/class-ppcart-welcome.php:47
 msgid "Welcome to Cart"
 msgstr "Kaabọ si Cart"
 
-#: admin/class-ppcart-welcome.php:72
-#: admin/reports/templates/admin-reports-page.php:121
-#: includes/templates/post-types-create-custom-post-type.php:12
-msgid "Products"
-msgstr "Awọn ọja"
+#: admin/class-ppcart-welcome.php:76
+msgid "Use the setup form to save this step."
+msgstr "Lo fọọmu iṣeto lati fipamọ igbesẹ yii."
 
-#: admin/class-ppcart-welcome.php:72
-msgid "Add a digital product and set its price."
-msgstr "Fi ọja oni-nọmba kan kun ki o ṣeto idiyele rẹ."
+#: admin/class-ppcart-welcome.php:79
+msgid "You cannot manage store setup."
+msgstr "O ko le ṣakoso iṣeto ile-itaja."
 
-#: admin/class-ppcart-welcome.php:73
-msgid "Payments"
-msgstr "Awọn isanwo"
-
-#: admin/class-ppcart-welcome.php:73
-msgid "Choose how customers pay at checkout."
-msgstr "Yan bi awọn onibara ṣe sanwo ni wakati rira."
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Getting started guide"
-msgstr "Itọsọna ibẹrẹ"
-
-#: admin/class-ppcart-welcome.php:74
-msgid "Learn how to publish and share a checkout page."
-msgstr "Kọ ẹkọ bi a ṣe le gbejade ati pin oju-iwe rira."
-
-#: admin/class-ppcart-welcome.php:83
-#: admin/partials/ppcart-admin-page-settings.php:24
-#: admin/partials/settings-page/tabs/shortcodes.php:37
-#: admin/settings/traits/options/shop-cart-fields.php:18
-#: public/templates/shopping-cart/mini-cart.php:17
-msgid "Cart"
-msgstr "Káàtì"
-
-#: admin/class-ppcart-welcome.php:86
-msgid "Get support"
-msgstr "Gba atilẹyin"
-
-#: admin/class-ppcart-welcome.php:92
-msgid "Start selling from your WordPress site"
-msgstr "Bẹrẹ tita lati aaye WordPress rẹ"
-
-#: admin/class-ppcart-welcome.php:93
-msgid ""
-"Create a product, set its price, and share its checkout page with your "
-"customers."
-msgstr ""
-"Ṣẹda ọja kan, ṣeto idiyele rẹ, ki o pin oju-iwe rira rẹ pẹlu awọn onibara "
-"rẹ."
-
-#: admin/class-ppcart-welcome.php:95
-msgid "Create your first product"
-msgstr "Ṣẹda ọja akọkọ rẹ"
-
-#: admin/class-ppcart-welcome.php:110
-msgid "Set up your store"
-msgstr "Ṣeto ile itaja rẹ"
+#: admin/class-ppcart-welcome.php:85
+msgid "This setup step cannot be saved."
+msgstr "A kò lè fi ìgbésẹ̀ ìṣètò yìí pamọ́."
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:49
 msgid "Studiocart custom tracking scripts are not available in PublishPress Cart."
@@ -586,9 +539,9 @@ msgid ""
 "Leftover tracking code on these products is kept in post meta for reference "
 "and is not executed."
 msgstr ""
-"Wọn ti rọpo nipasẹ awọn iṣẹlẹ Meta Pixel ti a ṣeto ati Google Analytics. "
-"Koodu atẹle ti o ku lori awọn ọja wọnyi ni a tọju ni post meta fun itọkasi "
-"ati pe ko ṣe."
+"Wọn ti rọpo nipasẹ awọn iṣẹlẹ Meta Pixel ti a ṣeto ati Google Analytics. Koodu "
+"atẹle ti o ku lori awọn ọja wọnyi ni a tọju ni post meta fun itọkasi ati pe ko "
+"ṣe."
 
 #: admin/controllers/class-ppcart-admin-legacy-tracking-notice-controller.php:51
 msgid "Affected products:"
@@ -730,7 +683,7 @@ msgstr "Ṣe imudojuiwọn ipo si fagile"
 msgid "%s subscription synced from Stripe."
 msgid_plural "%s subscriptions synced from Stripe."
 msgstr[0] "%s alabapin ti a sopọ lati Stripe."
-msgstr[1] ""
+msgstr[1] "Iye àwọn ìforúkọsílẹ̀ tí a mú bá Stripe mu: %s."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:329
 #. translators: %s: number of subscriptions that failed to sync.
@@ -738,47 +691,47 @@ msgstr[1] ""
 msgid "%s failed; see its subscription log for the reason."
 msgid_plural "%s failed; see their subscription logs for the reason."
 msgstr[0] "%s kuna; wo iwe akọọlẹ alabapin rẹ fun idi."
-msgstr[1] ""
+msgstr[1] "Iye àwọn ìkùnà: %s. Wo àkọsílẹ̀ ìforúkọsílẹ̀ fún ìdí rẹ̀."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:339
 msgid ""
-"Each run syncs a limited number of subscriptions. Select the rest and run "
-"it again to continue."
+"Each run syncs a limited number of subscriptions. Select the rest and run it "
+"again to continue."
 msgstr ""
-"Gbogbo ṣiṣe n sopọ nọmba ti o lopin ti awọn alabapin. Yan awọn to ku ki o "
-"tun ṣiṣẹ lẹẹkansi lati tẹsiwaju."
+"Gbogbo ṣiṣe n sopọ nọmba ti o lopin ti awọn alabapin. Yan awọn to ku ki o tun "
+"ṣiṣẹ lẹẹkansi lati tẹsiwaju."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:354
 #. translators: %s: number of orders synced.
 #, php-format
 msgid "%s order synced from Stripe."
 msgid_plural "%s orders synced from Stripe."
-msgstr[0] "%s àṣẹ ni a mú bá láti Stripe."
-msgstr[1] "%s àṣẹ ni a mú bá láti Stripe."
+msgstr[0] "Ìpàṣẹ %s ti ṣiṣẹ́pọ̀ láti Stripe."
+msgstr[1] "Àwọn ìpàṣẹ %s ti ṣiṣẹ́pọ̀ láti Stripe."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:366
 #. translators: %s: number of orders that failed to sync.
 #, php-format
 msgid "%s failed; see its order log for the reason."
 msgid_plural "%s failed; see their order logs for the reason."
-msgstr[0] "%s kùnà; wo àkọọlẹ̀ àṣẹ rẹ̀ fún ìdí náà."
-msgstr[1] "%s kùnà; wo àwọn àkọọlẹ̀ àṣẹ wọn fún ìdí náà."
+msgstr[0] "%s kuna; wo àkọọ́lẹ̀ ìpàṣẹ rẹ̀ láti mọ ìdí rẹ̀."
+msgstr[1] "%s kuna; wo àwọn àkọọ́lẹ̀ ìpàṣẹ wọn láti mọ ìdí rẹ̀."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:379
 #. translators: %s: number of orders skipped.
 #, php-format
 msgid "%s skipped because it has no Stripe payment to sync from."
 msgid_plural "%s skipped because they have no Stripe payment to sync from."
-msgstr[0] "A foju kọ %s nitori wọn kò ní ìsanwó Stripe láti múṣiṣẹpọ̀."
-msgstr[1] "A foju kọ %s nitori kò ní ìsanwó Stripe láti múṣiṣẹpọ̀."
+msgstr[0] "A foju kọ %s nítorí kò ní ìsanwó Stripe láti ṣiṣẹ́pọ̀ láti inú rẹ̀."
+msgstr[1] "A foju kọ %s nítorí wọn kò ní ìsanwó Stripe láti ṣiṣẹ́pọ̀ láti inú rẹ̀."
 
 #: admin/controllers/class-ppcart-admin-order-list-controller.php:389
 msgid ""
-"Each run syncs a limited number of orders. Select the rest and run it again "
-"to continue."
+"Each run syncs a limited number of orders. Select the rest and run it again to "
+"continue."
 msgstr ""
-"Ìṣiṣẹpọ̀ kọ̀ọ̀kan máa ń mú iye àwọn àṣẹ tó ní ààlà ṣiṣẹ́pọ̀. Yan àwọn tó "
-"kù, kí o sì tún ṣiṣẹ́ ẹ́ láti tẹ̀síwájú."
+"Ìgbà kọ̀ọ̀kan tí o bá ṣiṣẹ́, iye ìpàṣẹ díẹ̀ ni a máa ń ṣiṣẹ́pọ̀. Yan àwọn tó "
+"kù kí o sì ṣiṣẹ́ ẹ́ lẹ́ẹ̀kan sí i láti tẹ̀síwájú."
 
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:44
 #: admin/controllers/class-ppcart-admin-order-refund-controller.php:51
@@ -881,7 +834,7 @@ msgstr "Awọn isanpada"
 msgid "%s refund"
 msgid_plural "%s refunds"
 msgstr[0] "%s isanpada"
-msgstr[1] ""
+msgstr[1] "Iye ìdápadà owó: %s"
 
 #: admin/controllers/order/templates/product-form.php:310
 msgid "Total refunded:"
@@ -943,8 +896,8 @@ msgstr "Tun gbe awọn nkan ti a ti sanpada lẹẹkansi"
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:168
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:169
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:87
-#: admin/partials/settings-page/sections/payment-method.php:268
-#: admin/partials/settings-page/tabs/panels.php:457
+#: admin/partials/settings-page/sections/payment-method.php:276
+#: admin/partials/settings-page/tabs/panels.php:458
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:74
 #: public/templates/my-account/subscription-detail.php:56
 #: public/templates/my-account/tabs/user-profile.php:92
@@ -1065,7 +1018,7 @@ msgstr "Tun rán ìméèlì"
 
 #: admin/controllers/order/templates/product-info-metabox.php:169
 msgid "Refresh payment and refund status from Stripe"
-msgstr "Tún ipò ìsanwó àti ìpàṣẹpadà owó ṣe láti Stripe"
+msgstr "Tun ipo ìsanwó àti ìpadà owó ṣe láti Stripe"
 
 #: admin/controllers/order/templates/product-info-metabox.php:178
 msgid "Total paid"
@@ -1140,7 +1093,7 @@ msgstr "Adirẹsi Ìsanwo"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:225
 #: admin/reports/templates/customer-report/page.php:258
 #: admin/traits/trait-ppcart-admin-profile.php:28
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:56
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:55
 #: public/partials/csv-export.php:142
 #: public/templates/my-account/tabs/user-profile.php:32
 #: public/templates/my-account/tabs/user-profile.php:33
@@ -1168,7 +1121,7 @@ msgstr "Nọ́mbà VAT"
 #: admin/controllers/order/templates/product-info-metabox.php:246
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:196
 #: admin/traits/trait-ppcart-admin-profile.php:22
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/templates/functions/payment-address.php:311
 #: public/templates/my-account/order-detail.php:35
 #: public/templates/my-account/tabs/user-profile.php:38
@@ -1189,7 +1142,7 @@ msgstr "Adirẹsi 2"
 #: admin/partials/ppcart-admin-page-settings-tax.php:25
 #: admin/traits/templates/admin-assets-tax-rate-templates.php:39
 #: admin/traits/trait-ppcart-admin-profile.php:24
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:145
 #: public/templates/my-account/tabs/user-profile.php:48
 #: public/templates/my-account/tabs/user-profile.php:49
@@ -1199,7 +1152,7 @@ msgstr "Ìlú"
 #: admin/controllers/order/templates/product-info-metabox.php:258
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:208
 #: admin/traits/trait-ppcart-admin-profile.php:25
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:146
 #: public/templates/my-account/tabs/user-profile.php:53
 #: public/templates/my-account/tabs/user-profile.php:54
@@ -1220,7 +1173,7 @@ msgstr "Zip"
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:129
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:297
 #: admin/traits/trait-ppcart-admin-profile.php:27
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 #: public/partials/csv-export.php:148
 #: public/templates/functions/payment-address.php:300
 #: public/templates/my-account/tabs/user-profile.php:63
@@ -1257,14 +1210,14 @@ msgid "Order status"
 msgstr "Ipo àṣẹ"
 
 #: admin/controllers/order/templates/product-info-metabox.php:297
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 #: public/templates/shopping-cart/summary.php:58
 msgid "Checkout"
-msgstr "Ìsanwó"
+msgstr "Parí rírà"
 
 #: admin/controllers/order/templates/product-info-metabox.php:298
 msgid "Cart order"
-msgstr "Àṣẹ rírà-kẹ̀kẹ́"
+msgstr "Ìpàṣẹ inú kẹ̀kẹ́"
 
 #: admin/controllers/order/templates/product-info-metabox.php:303
 #: public/partials/csv-export.php:158
@@ -1336,7 +1289,10 @@ msgstr "Awọn akọsilẹ aṣẹ"
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:103
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-render.php:26
 #: admin/partials/ppcart-admin-page-settings.php:37
-#: admin/traits/trait-ppcart-admin-profile.php:32, fuzzy
+#: admin/traits/trait-ppcart-admin-profile.php:32
+#: admin/welcome/shell.php:14
+#: admin/welcome/shell.php:55, fuzzy
+#. translators: %s: plugin name.
 msgid "PublishPress Cart"
 msgstr "PublishPress Cart"
 
@@ -1346,7 +1302,7 @@ msgstr "Nigbati ikọja ọja yii ba pari, awọn alejo si oju-iwe yii ni a yipa
 
 #: admin/controllers/order/traits/trait-ppcart-admin-order-metabox.php:126
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:164
-#: admin/settings/traits/options/core-settings.php:187
+#: admin/settings/traits/options/core-settings.php:175
 msgid "None"
 msgstr "Ko si"
 
@@ -1359,8 +1315,8 @@ msgstr "Ko si awọn akọsilẹ ti a ri"
 #, php-format
 msgid "Partially Refunded <span class=\"count\">(%s)</span>"
 msgid_plural "Partially Refunded <span class=\"count\">(%s)</span>"
-msgstr[0] "Ìpàṣẹpadà Owó Apá kan <span class=\"count\">(%s)</span>"
-msgstr[1] "Ìpàṣẹpadà Owó Apá kan <span class=\"count\">(%s)</span>"
+msgstr[0] "A Padà Owó Díẹ̀ <span class=\"count\">(%s)</span>"
+msgstr[1] "A Padà Owó Díẹ̀ <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:38
 #: public/templates/functions/plan-coupon-fields.php:525
@@ -1413,11 +1369,11 @@ msgstr "Ó parí ní %s"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:141
 msgid ""
-"Refresh status and next bill date from Stripe, and import any invoices "
-"missing from the order history"
+"Refresh status and next bill date from Stripe, and import any invoices missing "
+"from the order history"
 msgstr ""
-"Tun ipo ati ọjọ ìwé atẹle lati Stripe, ki o si gbe eyikeyi awọn iwe aṣẹ ti "
-"o padanu lati itan aṣẹ"
+"Tun ipo ati ọjọ ìwé atẹle lati Stripe, ki o si gbe eyikeyi awọn iwe aṣẹ ti o "
+"padanu lati itan aṣẹ"
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:161
 #: admin/controllers/subscription/traits/templates/admin-subscription-info-callback.php:33
@@ -1448,8 +1404,8 @@ msgstr "Padà ìwé ìsanwó tó kẹhin tí a ti san"
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:193
 msgid "Stripe records this refund as a credit note on the latest paid invoice."
 msgstr ""
-"Stripe gba ìpadà yìí gẹ́gẹ́ bí ìwé àkọsílẹ̀ lórí ìwé ìsanwó tó kẹhin tí a "
-"ti san."
+"Stripe gba ìpadà yìí gẹ́gẹ́ bí ìwé àkọsílẹ̀ lórí ìwé ìsanwó tó kẹhin tí a ti "
+"san."
 
 #: admin/controllers/subscription/traits/templates/admin-subscription-form-callback.php:198
 msgid "Don't cancel"
@@ -1557,19 +1513,17 @@ msgstr "Ìforúkọsílẹ̀ àti àwọn ìwé ìsanwó ti wa ni asopọ pẹ̀
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:66
 msgid "Order synced from Stripe by admin. The refund needs a check."
-msgstr ""
-"admin ló mú àṣẹ náà ṣiṣẹpọ̀ láti Stripe. Ó nílò láti ṣe àyẹ̀wò ìpàṣẹpadà "
-"owó náà."
+msgstr "admin ló ṣiṣẹ́pọ̀ ìpàṣẹ láti Stripe. A nílò láti ṣàyẹ̀wò ìpadà owó náà."
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:67
 msgid "Order synced from Stripe by admin"
-msgstr "admin ló mú àṣẹ náà ṣiṣẹpọ̀ láti Stripe"
+msgstr "admin ló ṣiṣẹ́pọ̀ ìpàṣẹ láti Stripe"
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:72
 #. translators: %s: error message.
 #, php-format
 msgid "Error syncing order from Stripe! Message: %s"
-msgstr "Àṣìṣe nígbà mímú àṣẹ ṣiṣẹpọ̀ láti Stripe! Ìfiránṣẹ́: %s"
+msgstr "Àṣìṣe nígbà ṣíṣẹ́pọ̀ ìpàṣẹ láti Stripe! Ìsọfúnni: %s"
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:86
 msgid "Subscription synced from Stripe by admin"
@@ -1586,8 +1540,8 @@ msgid ""
 "Stripe-backed order status was not changed locally. Sync from Stripe or "
 "perform the action in Stripe."
 msgstr ""
-"Ipo aṣẹ ti o da lori Stripe ko yipada ni agbegbe. Ṣopọ lati Stripe tabi ṣe "
-"iṣe ni Stripe."
+"Ipo aṣẹ ti o da lori Stripe ko yipada ni agbegbe. Ṣopọ lati Stripe tabi ṣe iṣe "
+"ni Stripe."
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:131
 msgid "Subscription resumed from Stripe by admin"
@@ -1604,8 +1558,8 @@ msgid ""
 "Stripe-backed subscription was not marked completed locally. Stripe state "
 "remains authoritative."
 msgstr ""
-"Iwe-ẹri ti o da lori Stripe ko ti samisi bi ti pari ni agbegbe. Ipo Stripe "
-"n tẹsiwaju lati jẹ alakoso."
+"Iwe-ẹri ti o da lori Stripe ko ti samisi bi ti pari ni agbegbe. Ipo Stripe n "
+"tẹsiwaju lati jẹ alakoso."
 
 #: admin/controllers/templates/order-list-bulk-action-handler.php:158
 msgid "Subscription canceled by admin"
@@ -1628,7 +1582,7 @@ msgstr "Duro de"
 msgid "Pending <span class=\"count\">(%s)</span>"
 msgid_plural "Pending <span class=\"count\">(%s)</span>"
 msgstr[0] "N bẹ <span class=\"count\">(%s)</span>"
-msgstr[1] ""
+msgstr[1] "N bẹ <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:20
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:158
@@ -1641,7 +1595,7 @@ msgstr "Ti sanwo"
 msgid "Paid <span class=\"count\">(%s)</span>"
 msgid_plural "Paid <span class=\"count\">(%s)</span>"
 msgstr[0] "Ti san <span class=\"count\">(%s)</span>"
-msgstr[1] ""
+msgstr[1] "Ti san <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:38
 #. translators: %s: number of posts.
@@ -1649,7 +1603,7 @@ msgstr[1] ""
 msgid "Refunded <span class=\"count\">(%s)</span>"
 msgid_plural "Refunded <span class=\"count\">(%s)</span>"
 msgstr[0] "Ti da pada <span class=\"count\">(%s)</span>"
-msgstr[1] ""
+msgstr[1] "Ti da pada <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:42
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:160
@@ -1662,7 +1616,7 @@ msgstr "Kuna"
 msgid "Failed <span class=\"count\">(%s)</span>"
 msgid_plural "Failed <span class=\"count\">(%s)</span>"
 msgstr[0] "Kuna <span class=\"count\">(%s)</span>"
-msgstr[1] ""
+msgstr[1] "Kuna <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:53
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:26
@@ -1675,7 +1629,7 @@ msgstr "Aago ti kọja"
 msgid "Past Due <span class=\"count\">(%s)</span>"
 msgid_plural "Past Due <span class=\"count\">(%s)</span>"
 msgstr[0] "Ti kọja due <span class=\"count\">(%s)</span>"
-msgstr[1] ""
+msgstr[1] "Ti kọja due <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:64
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:162
@@ -1688,7 +1642,7 @@ msgstr "Ko le gba"
 msgid "Uncollectible <span class=\"count\">(%s)</span>"
 msgid_plural "Uncollectible <span class=\"count\">(%s)</span>"
 msgstr[0] "Ko le gba <span class=\"count\">(%s)</span>"
-msgstr[1] ""
+msgstr[1] "Ko le gba <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:82
 #. translators: %s: number of posts.
@@ -1696,7 +1650,7 @@ msgstr[1] ""
 msgid "Active <span class=\"count\">(%s)</span>"
 msgid_plural "Active <span class=\"count\">(%s)</span>"
 msgstr[0] "Iṣe <span class=\"count\">(%s)</span>"
-msgstr[1] ""
+msgstr[1] "Iṣe <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:86
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:27
@@ -1709,7 +1663,7 @@ msgstr "Kò san"
 msgid "Unpaid <span class=\"count\">(%s)</span>"
 msgid_plural "Unpaid <span class=\"count\">(%s)</span>"
 msgstr[0] "Ko san <span class=\"count\">(%s)</span>"
-msgstr[1] ""
+msgstr[1] "Ko san <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:97
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:28
@@ -1723,7 +1677,7 @@ msgstr "Dákẹ́"
 msgid "Paused <span class=\"count\">(%s)</span>"
 msgid_plural "Paused <span class=\"count\">(%s)</span>"
 msgstr[0] "Duro <span class=\"count\">(%s)</span>"
-msgstr[1] ""
+msgstr[1] "Duro <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:115
 #. translators: %s: number of posts.
@@ -1731,7 +1685,7 @@ msgstr[1] ""
 msgid "Canceled <span class=\"count\">(%s)</span>"
 msgid_plural "Canceled <span class=\"count\">(%s)</span>"
 msgstr[0] "Fagilee <span class=\"count\">(%s)</span>"
-msgstr[1] ""
+msgstr[1] "Fagilee <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:119
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:159
@@ -1745,7 +1699,7 @@ msgstr "Pari"
 msgid "Completed <span class=\"count\">(%s)</span>"
 msgid_plural "Completed <span class=\"count\">(%s)</span>"
 msgstr[0] "Ti pari <span class=\"count\">(%s)</span>"
-msgstr[1] ""
+msgstr[1] "Ti pari <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:130
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:23
@@ -1758,7 +1712,7 @@ msgstr "Kò pari"
 msgid "Incomplete <span class=\"count\">(%s)</span>"
 msgid_plural "Incomplete <span class=\"count\">(%s)</span>"
 msgstr[0] "Ti ko pari <span class=\"count\">(%s)</span>"
-msgstr[1] ""
+msgstr[1] "Ti ko pari <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-custom-status.php:141
 #: admin/order-metaboxes/traits/templates/order-metabox-render-subscription-edit-details.php:24
@@ -1771,7 +1725,7 @@ msgstr "Ìdánwò"
 msgid "Trialing <span class=\"count\">(%s)</span>"
 msgid_plural "Trialing <span class=\"count\">(%s)</span>"
 msgstr[0] "Igbiyanju <span class=\"count\">(%s)</span>"
-msgstr[1] ""
+msgstr[1] "Igbiyanju <span class=\"count\">(%s)</span>"
 
 #: admin/controllers/templates/order-list-subscription-column.php:36
 #: public/templates/my-account/slm-plan-detail.php:74
@@ -1955,7 +1909,7 @@ msgid "Message"
 msgstr "Ifiranṣẹ"
 
 #: admin/metaboxes/field-groups/message-fields.php:31
-#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:31
+#: public/controllers/page/traits/templates/page-shortcodes-ppcart-product-shortcode.php:35
 #: public/templates/functions/checkout-core.php:389
 msgid "Thank you. We've received your order."
 msgstr "O ṣeun. A ti gba aṣẹ rẹ."
@@ -2034,12 +1988,12 @@ msgstr "Aami ìkìlọ̀"
 
 #: admin/metaboxes/field-groups/message-fields.php:158
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:30
-#: admin/settings/traits/options/core-settings.php:278
-#: admin/settings/traits/options/core-settings.php:336
-#: admin/settings/traits/options/core-settings.php:394
-#: admin/settings/traits/options/payment-fields.php:21
-#: admin/settings/traits/options/payment-fields.php:33
-#: admin/settings/traits/options/payment-fields.php:145
+#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:324
+#: admin/settings/traits/options/core-settings.php:382
+#: admin/settings/traits/options/payment-fields.php:29
+#: admin/settings/traits/options/payment-fields.php:41
+#: admin/settings/traits/options/payment-fields.php:153
 msgid "Enable"
 msgstr "Muu ṣiṣẹ"
 
@@ -2088,13 +2042,13 @@ msgid "Bcc"
 msgstr "Bcc"
 
 #: admin/metaboxes/field-groups/message-fields.php:266
-#: admin/settings/traits/options/core-settings.php:288
-#: admin/settings/traits/options/core-settings.php:346
-#: admin/settings/traits/options/core-settings.php:414
-#: admin/settings/traits/options/core-settings.php:457
-#: admin/settings/traits/options/core-settings.php:500
-#: admin/settings/traits/options/core-settings.php:543
-#: admin/settings/traits/options/core-settings.php:586
+#: admin/settings/traits/options/core-settings.php:276
+#: admin/settings/traits/options/core-settings.php:334
+#: admin/settings/traits/options/core-settings.php:402
+#: admin/settings/traits/options/core-settings.php:445
+#: admin/settings/traits/options/core-settings.php:488
+#: admin/settings/traits/options/core-settings.php:531
+#: admin/settings/traits/options/core-settings.php:574
 msgid "Subject"
 msgstr "Kókó"
 
@@ -2188,8 +2142,8 @@ msgid ""
 "Default: a required Terms checkbox shows when a Terms URL is set in Cart "
 "settings > Pages."
 msgstr ""
-"Aiyipada: apoti ayẹwo Awọn ofin ti o jẹ dandan fihan nigbati URL Awọn ofin "
-"ba ṣeto ni Eto Kẹkẹ > Awọn oju-iwe."
+"Aiyipada: apoti ayẹwo Awọn ofin ti o jẹ dandan fihan nigbati URL Awọn ofin ba "
+"ṣeto ni Eto Kẹkẹ > Awọn oju-iwe."
 
 #: admin/metaboxes/field-groups/sales-checkout-fields.php:42
 msgid "Show terms checkbox"
@@ -2205,15 +2159,15 @@ msgstr "Lo eto aiyipada"
 #: admin/partials/ppcart-admin-field-repeater.php:156
 #: admin/partials/settings-page/render-helpers.php:7
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:137
 msgid "Disabled"
 msgstr "Ti a ko si"
 
 #: admin/metaboxes/field-groups/sales-checkout-fields.php:55
 msgid ""
-"Default: a required Privacy checkbox shows when a Privacy Policy URL is set "
-"in Cart settings > Pages."
+"Default: a required Privacy checkbox shows when a Privacy Policy URL is set in "
+"Cart settings > Pages."
 msgstr ""
 "Aiyipada: apoti ayẹwo Asiri ti o jẹ dandan fihan nigbati URL Ilana Asiri ba "
 "ṣeto ni Eto Kẹkẹ > Awọn oju-iwe."
@@ -2294,6 +2248,18 @@ msgstr "Fihan idiyele deede ti a fi kọ silẹ lakoko tita."
 msgid "Show original price"
 msgstr "Fi owo atilẹba han"
 
+#: admin/metaboxes/field-groups/sales-payment-fields.php:17
+msgid "Stripe checkout experience"
+msgstr "Ìrírí ìsanwó Stripe"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:20
+msgid "Use store default"
+msgstr "Lo ètò àìyípadà ilé ìtajà"
+
+#: admin/metaboxes/field-groups/sales-payment-fields.php:21
+msgid "Stripe-hosted page:"
+msgstr "Ojú-ewé tí Stripe gbàlejò:"
+
 #: admin/metaboxes/field-groups/sales-plan-fields.php:10
 msgid "Hide the plan list at checkout."
 msgstr "Tọju atokọ eto ni isanwo."
@@ -2356,7 +2322,7 @@ msgid "Sale billing"
 msgstr "Iwe isanwo tita"
 
 #: admin/metaboxes/field-groups/sales-plan-fields.php:71
-#: admin/partials/ppcart-admin-page-settings.php:157
+#: admin/partials/ppcart-admin-page-settings.php:158
 #: admin/partials/settings-page/metadata.php:116
 msgid "Advanced"
 msgstr "Ipele"
@@ -2379,11 +2345,11 @@ msgstr "Iye to ku"
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:13
 msgid ""
-"Used in links, shortcodes and plan rules. If you change it, existing links "
-"can break."
+"Used in links, shortcodes and plan rules. If you change it, existing links can "
+"break."
 msgstr ""
-"Lo ninu awọn ọna asopọ, koodu kukuru ati awọn ofin eto. Ti o ba yipada, "
-"awọn ọna asopọ to wa le fọ."
+"Lo ninu awọn ọna asopọ, koodu kukuru ati awọn ofin eto. Ti o ba yipada, awọn "
+"ọna asopọ to wa le fọ."
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:14
 msgid "Plan ID"
@@ -2410,8 +2376,8 @@ msgstr "Aye. Ṣeto slug kan lati yan eto yii lati ọna asopọ checkout."
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:66
 msgid ""
 "For example, enter annual and add ?ppcart-pay-plan=annual to the checkout "
-"link. Use letters, numbers, dashes or underscores. The slug must be unique "
-"for this product."
+"link. Use letters, numbers, dashes or underscores. The slug must be unique for "
+"this product."
 msgstr ""
 "Fun apẹẹrẹ, tẹ ọdun kan ki o si fi ?ppcart-pay-plan=annual kun ọna asopọ "
 "checkout. Lo awọn lẹta, awọn nọmba, awọn dashes tabi awọn underscores. Slug "
@@ -2446,9 +2412,7 @@ msgid "e.g. One payment of $50 (that's 50% off!)"
 msgstr "f.i. Sanwo kan ti $50 (eyi ni 50% pẹlẹbẹ!)"
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:131
-msgid ""
-"Used while the sale is on. Turn the sale on in the Sale card below the "
-"plans."
+msgid "Used while the sale is on. Turn the sale on in the Sale card below the plans."
 msgstr "Lo nigba ti tita wa. Tan tita ni kaadi Tita ni isalẹ awọn eto."
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:133
@@ -2556,8 +2520,8 @@ msgid ""
 "Billing stops after this many payments. Otherwise it continues until the "
 "subscription is canceled."
 msgstr ""
-"Iye owo duro lẹhin awọn sisanwo wọnyi. Bibẹẹkọ, o tẹsiwaju titi ti a fi "
-"fagile ìforúkọsílẹ."
+"Iye owo duro lẹhin awọn sisanwo wọnyi. Bibẹẹkọ, o tẹsiwaju titi ti a fi fagile "
+"ìforúkọsílẹ."
 
 #: admin/metaboxes/traits/fields/pay-plan-fields.php:267
 msgid "Number of payments"
@@ -2652,8 +2616,8 @@ msgstr "Map aaye"
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-01.php:151
 msgid ""
-"Put each field pair on a separate line and use a colon (\":\") to separate "
-"the field key from the field value. For example: field_key:ppcart_field_id"
+"Put each field pair on a separate line and use a colon (\":\") to separate the "
+"field key from the field value. For example: field_key:ppcart_field_id"
 msgstr ""
 "Fi ọkọọkan awọn aaye meji silẹ ni ila kan pato ki o si lo aami (: ) lati ya "
 "awọn bọtini aaye kuro ninu iye aaye. Fun apẹẹrẹ: field_key:ppcart_field_id"
@@ -2702,8 +2666,8 @@ msgstr "Awọn aami ActiveCampaign"
 
 #: admin/metaboxes/traits/templates/integration-fields/fields-02.php:73
 msgid ""
-"Put each field pair on a separate line and use a colon (\":\") to separate "
-"the ActiveCampaign personalization tag from the field value. For example: "
+"Put each field pair on a separate line and use a colon (\":\") to separate the "
+"ActiveCampaign personalization tag from the field value. For example: "
 "%TAG%:ppcart_field_id"
 msgstr ""
 "Fi ọkọọkan awọn aaye meji silẹ ni ila kan pato ki o si lo aami (: ) lati ya "
@@ -2905,7 +2869,7 @@ msgstr "Gbé àwọn tita ga"
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:9
 #: admin/partials/ppcart-admin-page-settings.php:145
 #: admin/partials/settings-page/tabs/topbar.php:12
-#: admin/settings/traits/options/shop-cart-fields.php:9
+#: admin/settings/traits/options/shop-cart-fields.php:7
 msgid "General"
 msgstr "Gbogbogbo"
 
@@ -2918,23 +2882,27 @@ msgid "Availability"
 msgstr "Ìwòlé"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:12
+msgid "Payments"
+msgstr "Awọn isanwo"
+
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
 #: admin/partials/settings-page/tabs/shortcodes.php:9
-#: admin/settings/traits/options/shop-cart-fields.php:30
+#: admin/settings/traits/options/shop-cart-fields.php:31
 msgid "Checkout form"
 msgstr "Fọọ́mù àkóónú"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:13
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Confirmation"
 msgstr "Ijẹrisi"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:14
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
 msgid "Emails"
 msgstr "Ìmélì"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:15
-#: admin/partials/ppcart-admin-page-settings.php:153
-#: admin/partials/settings-page/tabs/panels.php:71
+#: admin/metaboxes/traits/templates/product-metabox-render-get-product-setting-tabs.php:16
+#: admin/partials/ppcart-admin-page-settings.php:154
+#: admin/partials/settings-page/tabs/panels.php:72
 msgid "Integrations"
 msgstr "Iṣọpọ"
 
@@ -2971,13 +2939,13 @@ msgstr "Ìtẹ̀sí ìwé"
 
 #: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:24
 msgid ""
-"Customize the header on the default Cart product page. For the split "
-"layout, set a featured image on the product to change the background. Edit "
-"custom block templates in the Site Editor."
+"Customize the header on the default Cart product page. For the split layout, "
+"set a featured image on the product to change the background. Edit custom "
+"block templates in the Site Editor."
 msgstr ""
-"Ṣatunkọ akọle lori oju-iwe ọja Cart aiyipada. Fun apẹrẹ pipin, ṣeto aworan "
-"ti a ṣe afihan lori ọja lati yi abẹlẹ pada. Ṣatunkọ awọn awoṣe bulọọki aṣa "
-"ninu Ẹlẹda Aaye."
+"Ṣatunkọ akọle lori oju-iwe ọja Cart aiyipada. Fun apẹrẹ pipin, ṣeto aworan ti "
+"a ṣe afihan lori ọja lati yi abẹlẹ pada. Ṣatunkọ awọn awoṣe bulọọki aṣa ninu "
+"Ẹlẹda Aaye."
 
 #: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:31
 msgid "Payment plans"
@@ -3016,47 +2984,47 @@ msgstr "Nígbà tí àkóónú bá ti pa"
 msgid "Before it opens, after it ends, or when stock runs out."
 msgstr "Kíá tó ṣí, lẹ́yìn tó parí, tàbí nígbà tí ìpamọ́ ba parí."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:60
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:65
 msgid "Form fields"
 msgstr "Àwọn pẹpẹ fọọ́mù"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:64
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:69
 msgid "Button and checkboxes"
 msgstr "Bọtini àti àṣàyàn"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:80
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:85
 msgid "Opt-in checkbox"
 msgstr "Àṣàyàn opt-in"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:81
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:86
 msgid "Ask for consent before customers join a mailing list."
 msgstr "Beere fun ìmúrasí kí àwọn oníbàárà tó darapọ mọ àtòjọ ìmélì."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:87
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
 msgid "Default emails"
 msgstr "Awọn imeeli aiyipada"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:88
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
 msgid "Turn an email off to skip it for this product only."
 msgstr "Pa imeeli kan mọ lati foju kọ ọ fun ọja yii nikan."
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:92
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:97
 msgid "Custom notifications"
 msgstr "Awọn ikilọ aṣa"
 
-#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:93
+#: admin/metaboxes/traits/templates/product-metabox-render-tab-sections.php:98
 msgid "Send more emails when someone buys this product."
 msgstr "Ran awọn imeeli diẹ sii nigbati ẹnikan ba ra ọja yii."
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:18
 msgid ""
-"Use integrations to add customers to mailing lists or run actions in "
-"connected services when an order or subscription event occurs. Connect your "
-"services in Cart settings, then choose a service and trigger below."
+"Use integrations to add customers to mailing lists or run actions in connected "
+"services when an order or subscription event occurs. Connect your services in "
+"Cart settings, then choose a service and trigger below."
 msgstr ""
-"Lo awọn ifaminsi lati fi awọn alabara kun awọn atokọ imeeli tabi ṣe awọn "
-"iṣe ni awọn iṣẹ ti o so pọ nigbati iṣẹ-ṣẹ tabi iṣẹ-abọ ba ṣẹlẹ. So awọn iṣẹ "
-"rẹ pọ ni awọn eto Kẹfa, lẹhinna yan iṣẹ kan ki o si fa a silẹ ni isalẹ."
+"Lo awọn ifaminsi lati fi awọn alabara kun awọn atokọ imeeli tabi ṣe awọn iṣe "
+"ni awọn iṣẹ ti o so pọ nigbati iṣẹ-ṣẹ tabi iṣẹ-abọ ba ṣẹlẹ. So awọn iṣẹ rẹ pọ "
+"ni awọn eto Kẹfa, lẹhinna yan iṣẹ kan ki o si fa a silẹ ni isalẹ."
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:24
 msgid "+ Add integration"
@@ -3079,12 +3047,10 @@ msgid "No integrations yet"
 msgstr "Ko si awọn ifaminsi sibẹsibẹ"
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:35
-msgid ""
-"Add one to send customers to a mailing list or another service when they "
-"buy."
+msgid "Add one to send customers to a mailing list or another service when they buy."
 msgstr ""
-"Fi ọkan kun lati ran awọn alabara si atokọ imeeli tabi iṣẹ miiran nigbati "
-"wọn ba ra."
+"Fi ọkan kun lati ran awọn alabara si atokọ imeeli tabi iṣẹ miiran nigbati wọn "
+"ba ra."
 
 #: admin/metaboxes/traits/templates/product-metabox-set-integration-field-group.php:44
 msgid "Refresh mailing lists"
@@ -3115,7 +3081,7 @@ msgstr "Yan"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metabox-integration-options.php:107
 #: admin/order-metaboxes/traits/templates/order-metabox-field-groups-set-field-groups.php:156
-#: admin/settings/traits/options/core-settings.php:253
+#: admin/settings/traits/options/core-settings.php:241
 msgid "-- Select --"
 msgstr "-- Yan --"
 
@@ -3211,8 +3177,8 @@ msgid "Checkbox label"
 msgstr "Aami apoti ayẹwo"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-bump-fields.php:143
-#: admin/settings/traits/options/core-settings.php:309
-#: admin/settings/traits/options/core-settings.php:367
+#: admin/settings/traits/options/core-settings.php:297
+#: admin/settings/traits/options/core-settings.php:355
 msgid "Headline"
 msgstr "Iṣẹ́-ìlà"
 
@@ -3254,11 +3220,11 @@ msgstr "Pa akọle oju-iwe mọ"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:45
 msgid "Show in Shop Page"
-msgstr "Fi hàn lójú-ewé Ọjà"
+msgstr "Fi hàn lójú-ewé ilé ìtajà"
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:46
 msgid "List this product on the Shop page."
-msgstr "Ṣe àkójọ ọjà yìí lójú-ewé Ọjà."
+msgstr "Ṣe àkójọ ọjà yìí lójú-ewé ilé ìtajà."
 
 #: admin/metaboxes/traits/trait-ppcart-product-metaboxes-general-fields.php:58
 msgid "Header background color"
@@ -3336,15 +3302,15 @@ msgstr "Ipo aṣẹ"
 #: admin/order-metaboxes/traits/templates/order-metabox-render-edit-section-before-fields.php:31
 #: admin/order-metaboxes/traits/templates/order-metabox-render-edit-section-before-fields.php:46
 msgid "Stripe fee"
-msgstr "Owo iṣẹ́ Stripe"
+msgstr "Ọ̀ya Stripe"
 
 #: admin/order-metaboxes/traits/templates/order-metabox-render-edit-section-before-fields.php:36
 msgid "Platform fee"
-msgstr "Owo iṣẹ́ pèpéle"
+msgstr "Ọ̀ya pèpéle"
 
 #: admin/order-metaboxes/traits/templates/order-metabox-render-edit-section-before-fields.php:41
 msgid "Net after fees"
-msgstr "Àpapọ̀ lẹ́yìn owó iṣẹ́"
+msgstr "Àpapọ̀ lẹ́yìn àwọn ọ̀ya"
 
 #: admin/order-metaboxes/traits/templates/order-metabox-render-edit-section-before-fields.php:47
 msgid "Not fetched yet"
@@ -3362,10 +3328,10 @@ msgstr "Àtúnṣe tí kò ṣàgbékalẹ̀"
 #: admin/order-metaboxes/traits/trait-ppcart-order-metabox-field-groups.php:88
 #: admin/partials/settings-page/sections/email-notifications.php:121
 #: admin/partials/settings-page/sections/email-notifications.php:122
-#: admin/partials/settings-page/sections/payment-method.php:269
+#: admin/partials/settings-page/sections/payment-method.php:277
 #: admin/partials/settings-page/tabs/form-actions.php:7
 #: admin/partials/settings-page/tabs/form-actions.php:8
-#: admin/partials/settings-page/tabs/panels.php:458
+#: admin/partials/settings-page/tabs/panels.php:459
 #: admin/partials/settings-page/tabs/savebar.php:12
 msgid "Save changes"
 msgstr "Fipamọ́ àtúnṣe"
@@ -3409,12 +3375,10 @@ msgid "Custom Tax Rates"
 msgstr "Iwọn Owo-ori Adani"
 
 #: admin/partials/ppcart-admin-page-settings-tax.php:10
-msgid ""
-"Define country, state, postcode, and city-specific rates used during "
-"checkout."
+msgid "Define country, state, postcode, and city-specific rates used during checkout."
 msgstr ""
-"Ṣe alaye awọn orilẹ-ede, ipinlẹ, koodu ifiweranṣẹ, ati awọn oṣuwọn ti "
-"ilu-ni pato ti a lo nigba ti a n ra."
+"Ṣe alaye awọn orilẹ-ede, ipinlẹ, koodu ifiweranṣẹ, ati awọn oṣuwọn ti ilu-ni "
+"pato ti a lo nigba ti a n ra."
 
 #: admin/partials/ppcart-admin-page-settings-tax.php:13
 msgid "Search tax rates"
@@ -3478,6 +3442,14 @@ msgstr "Gbe CSV jade"
 msgid "Loading&hellip;"
 msgstr "Nṣiṣẹ&hellip;"
 
+#: admin/partials/ppcart-admin-page-settings.php:24
+#: admin/partials/settings-page/tabs/shortcodes.php:37
+#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/welcome/shell.php:14
+#: public/templates/shopping-cart/mini-cart.php:17
+msgid "Cart"
+msgstr "Káàtì"
+
 #: admin/partials/ppcart-admin-page-settings.php:42
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:176
 #. translators: %s: plugin title.
@@ -3506,7 +3478,7 @@ msgid "Stripe webhook log cleared."
 msgstr "Iwe iroyin Stripe ti a ti nu."
 
 #: admin/partials/ppcart-admin-page-settings.php:146
-#: admin/settings/traits/options/shop-cart-fields.php:15
+#: admin/welcome/class-ppcart-welcome-steps.php:20
 msgid "Pages"
 msgstr "Oju-iwe"
 
@@ -3519,30 +3491,34 @@ msgid "Payment Methods"
 msgstr "Awọn ọna isanwo"
 
 #: admin/partials/ppcart-admin-page-settings.php:149
-msgid "Shop & Cart"
-msgstr "Ọjà àti Kẹ̀kẹ́"
+msgid "Taxes"
+msgstr "Owó-orí"
 
 #: admin/partials/ppcart-admin-page-settings.php:150
+msgid "Shop & Cart"
+msgstr "Ilé ìtajà àti Kẹ̀kẹ́"
+
+#: admin/partials/ppcart-admin-page-settings.php:151
 msgid "Invoices"
 msgstr "Ìwé-ìfowopamọ"
 
-#: admin/partials/ppcart-admin-page-settings.php:151
+#: admin/partials/ppcart-admin-page-settings.php:152
 msgid "Downloads"
 msgstr "Awọn igbasilẹ"
 
-#: admin/partials/ppcart-admin-page-settings.php:155
+#: admin/partials/ppcart-admin-page-settings.php:156
 msgid "Debug"
 msgstr "Iṣakoso aṣiṣe"
 
-#: admin/partials/ppcart-admin-page-settings.php:156
+#: admin/partials/ppcart-admin-page-settings.php:157
 msgid "Maintenance"
 msgstr "Itọju"
 
-#: admin/partials/ppcart-admin-page-settings.php:158
+#: admin/partials/ppcart-admin-page-settings.php:159
 msgid "Shortcodes"
-msgstr "Shortcode"
+msgstr "Àwọn shortcode"
 
-#: admin/partials/ppcart-admin-page-settings.php:173
+#: admin/partials/ppcart-admin-page-settings.php:174
 msgid "White Label"
 msgstr "Aami Funfun"
 
@@ -3555,20 +3531,20 @@ msgid "Move down"
 msgstr "Gbe si isalẹ"
 
 #: admin/partials/settings-page/metadata.php:9
-msgid ""
-"Turn the shopping cart on, choose its pages and set up the cart checkout "
-"form."
-msgstr ""
-"Tan kẹ̀kẹ́ ìràjà, yan àwọn ojú-ewé rẹ̀, kí o sì ṣètò fọ́ọ̀mù ìsanwó kẹ̀kẹ́ "
-"náà."
+msgid "Turn the shopping cart on and configure checkout and post-payment behavior."
+msgstr "Tan kẹ̀kẹ́ ìtajà, kí o sì ṣètò ìparí rírà àti ìṣe lẹ́yìn ìsanwó."
 
 #: admin/partials/settings-page/metadata.php:14
 msgid "Currency and pricing defaults for your store."
 msgstr "Iye owo ati awọn idiyele aiyipada fun ile itaja rẹ."
 
 #: admin/partials/settings-page/metadata.php:19
-msgid "Choose the customer account page and policy links."
-msgstr "Yan oju-iwe iroyin onibara ati awọn ọna asopọ ilanu."
+msgid ""
+"Create or select your store pages and set your policy links. Click Save "
+"changes to assign a selected page."
+msgstr ""
+"Ṣẹ̀dá tàbí yan àwọn ojú-ewé ilé ìtajà rẹ, kí o sì ṣètò àwọn ìjápọ̀ ìlànà rẹ. "
+"Tẹ Fipamọ́ àwọn àyípadà láti fi ojú-ewé tí o yàn ṣe iṣẹ́."
 
 #: admin/partials/settings-page/metadata.php:24
 msgid "Set the company details and logo used across customer documents."
@@ -3620,11 +3596,11 @@ msgstr "Ṣe atunṣe awọn aṣayan ile itaja ti ko ni ibamu ninu awọn taabu
 
 #: admin/partials/settings-page/metadata.php:84
 msgid ""
-"Copy a shortcode into a Shortcode block or a page builder. Replace example "
-"IDs with your own."
+"Copy a shortcode into a Shortcode block or a page builder. Replace example IDs "
+"with your own."
 msgstr ""
-"Da shortcode kan sí inú ìdènà Shortcode tàbí ohun èlò ìkọ́ ojú-ewé. Rọ́pò "
-"àwọn ID àpẹẹrẹ pẹ̀lú àwọn tirẹ."
+"Da shortcode kan sínú ìdènà Shortcode tàbí ohun èlò ìkọ́ ojú-ewé. Fi àwọn ID "
+"àpẹẹrẹ rọ́pò pẹ̀lú tìrẹ."
 
 #: admin/partials/settings-page/metadata.php:89
 msgid "Configure plugin branding, menu labels and white-label documentation links."
@@ -3690,11 +3666,11 @@ msgstr "Iṣẹlẹ Ipolowo Facebook"
 
 #: admin/partials/settings-page/metadata.php:168
 msgid ""
-"Send Cart events to an existing Meta Pixel or enter a Pixel ID to load it "
-"on checkout and paid confirmation pages."
+"Send Cart events to an existing Meta Pixel or enter a Pixel ID to load it on "
+"checkout and paid confirmation pages."
 msgstr ""
-"Firanṣẹ awọn iṣẹlẹ Cart si fifi sori Meta Pixel ti o wa tẹlẹ tabi tẹ ID "
-"Pixel lati gbe e lori oju-iwe rira ati awọn oju-iwe ijẹrisi isanwo."
+"Firanṣẹ awọn iṣẹlẹ Cart si fifi sori Meta Pixel ti o wa tẹlẹ tabi tẹ ID Pixel "
+"lati gbe e lori oju-iwe rira ati awọn oju-iwe ijẹrisi isanwo."
 
 #: admin/partials/settings-page/metadata.php:176, fuzzy
 msgid "Google Analytics"
@@ -3706,8 +3682,8 @@ msgid ""
 "installation. PublishPress Cart does not install or connect the analytics "
 "script."
 msgstr ""
-"Ranṣẹ awọn iṣẹlẹ Cart si fifi sori Google Analytics tabi Google Tag Manager "
-"ti o wa. PublishPress Cart ko fi sori ẹrọ tabi sopọ si akọwe analytics."
+"Ranṣẹ awọn iṣẹlẹ Cart si fifi sori Google Analytics tabi Google Tag Manager ti "
+"o wa. PublishPress Cart ko fi sori ẹrọ tabi sopọ si akọwe analytics."
 
 #: admin/partials/settings-page/metadata.php:185, fuzzy
 msgid "Google reCAPTCHA"
@@ -4016,7 +3992,7 @@ msgid "Membership"
 msgstr "Ìmembership"
 
 #: admin/partials/settings-page/metadata.php:490
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:110
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:116
 #: includes/secrets/traits/templates/secrets-render-render-getting-started-encryption-html.php:30
 msgid "Security"
 msgstr "Ààbò"
@@ -4027,7 +4003,7 @@ msgstr "Àwọn Olùdásílẹ̀"
 
 #: admin/partials/settings-page/metadata.php:496
 #: admin/reports/templates/admin-reports-page.php:371
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:34
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:40
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:56
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:176
 #: public/templates/functions/payment-address.php:74
@@ -4040,9 +4016,7 @@ msgstr "Ṣakoso Owo lori Ifijiṣẹ"
 
 #: admin/partials/settings-page/metadata.php:498
 msgid "Allow customers to pay with cash when their order is delivered."
-msgstr ""
-"Gba àwọn onibara laaye láti sanwo pẹ̀lú owó nígbà tí a bá fi ìṣẹ́ wọn "
-"ránṣẹ́."
+msgstr "Gba àwọn onibara laaye láti sanwo pẹ̀lú owó nígbà tí a bá fi ìṣẹ́ wọn ránṣẹ́."
 
 #: admin/partials/settings-page/metadata.php:500
 #: admin/partials/settings-page/sections/email-notifications.php:53
@@ -4052,7 +4026,7 @@ msgid "Manage"
 msgstr "Ṣakoso"
 
 #: admin/partials/settings-page/metadata.php:503
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:35
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:41
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:57, fuzzy
 msgid "Stripe"
 msgstr "Stripe"
@@ -4067,7 +4041,7 @@ msgid "Accept credit cards and other payments securely via Stripe."
 msgstr "Gba kaadi kirediti àti àwọn ìsanwo míràn ní ààbò pẹ̀lú Stripe."
 
 #: admin/partials/settings-page/metadata.php:511
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:36
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:42
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:58
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:173
 #: public/paypal/traits/trait-ppcart-paypal-settings.php:48
@@ -4135,7 +4109,7 @@ msgstr "Ṣeto ifitonileti imeeli aifọwọyi yi."
 
 #: admin/partials/settings-page/render-helpers.php:8
 #: admin/partials/settings-page/sections/email-notifications.php:44
-#: admin/partials/settings-page/tabs/panels.php:350
+#: admin/partials/settings-page/tabs/panels.php:351
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:136
 msgid "Enabled"
 msgstr "Ti mu ṣiṣẹ́"
@@ -4200,17 +4174,17 @@ msgid "Close payment method settings"
 msgstr "Pa awọn eto ọna isanwo"
 
 #: admin/partials/settings-page/sections/payment-method.php:194
-#: admin/settings/traits/options/payment-fields.php:54
+#: admin/settings/traits/options/payment-fields.php:62
 msgid "Test"
 msgstr "Igbeyewo"
 
 #: admin/partials/settings-page/sections/payment-method.php:201
 #: admin/partials/settings-page/sections/payment-method.php:230
-#: admin/settings/traits/options/payment-fields.php:55, fuzzy
+#: admin/settings/traits/options/payment-fields.php:63, fuzzy
 msgid "Live"
 msgstr "Live"
 
-#: admin/partials/settings-page/sections/payment-method.php:274
+#: admin/partials/settings-page/sections/payment-method.php:282
 #. translators: %s is the payment method name.
 #, php-format
 msgid "Save %s"
@@ -4224,103 +4198,103 @@ msgstr "Ṣe ko le rii isopọ ti o nilo?"
 msgid "Request an integration."
 msgstr "Beere isopọ kan."
 
-#: admin/partials/settings-page/tabs/panels.php:51
+#: admin/partials/settings-page/tabs/panels.php:52
 msgid "Payment methods"
 msgstr "Awọn ọna isanwo"
 
-#: admin/partials/settings-page/tabs/panels.php:60
 #: admin/partials/settings-page/tabs/panels.php:61
+#: admin/partials/settings-page/tabs/panels.php:62
 msgid "Search integrations"
 msgstr "Wa awọn isopọ"
 
-#: admin/partials/settings-page/tabs/panels.php:63
+#: admin/partials/settings-page/tabs/panels.php:64
 msgid "Integration categories"
 msgstr "Ẹka isopọ"
 
-#: admin/partials/settings-page/tabs/panels.php:172
+#: admin/partials/settings-page/tabs/panels.php:173
 msgid "Log file:"
 msgstr "Faili log:"
 
-#: admin/partials/settings-page/tabs/panels.php:176
-#: admin/partials/settings-page/tabs/panels.php:190
+#: admin/partials/settings-page/tabs/panels.php:177
+#: admin/partials/settings-page/tabs/panels.php:191
 msgid "Size:"
 msgstr "Iwọn:"
 
-#: admin/partials/settings-page/tabs/panels.php:180
-#: admin/partials/settings-page/tabs/panels.php:194
+#: admin/partials/settings-page/tabs/panels.php:181
+#: admin/partials/settings-page/tabs/panels.php:195
 msgid "Last written:"
 msgstr "Ikọwe ikẹhin:"
 
-#: admin/partials/settings-page/tabs/panels.php:186
+#: admin/partials/settings-page/tabs/panels.php:187
 msgid "Stripe webhook file:"
 msgstr "Faili webhook Stripe:"
 
-#: admin/partials/settings-page/tabs/panels.php:202
+#: admin/partials/settings-page/tabs/panels.php:203
 msgid "Debug log"
 msgstr "Log Debug"
 
-#: admin/partials/settings-page/tabs/panels.php:204
-#: admin/partials/settings-page/tabs/panels.php:225
+#: admin/partials/settings-page/tabs/panels.php:205
+#: admin/partials/settings-page/tabs/panels.php:226
 msgid "View log"
 msgstr "Wo log"
 
-#: admin/partials/settings-page/tabs/panels.php:205
-#: admin/partials/settings-page/tabs/panels.php:226
+#: admin/partials/settings-page/tabs/panels.php:206
+#: admin/partials/settings-page/tabs/panels.php:227
 msgid "Download"
 msgstr "Gba silẹ"
 
-#: admin/partials/settings-page/tabs/panels.php:206
-#: admin/partials/settings-page/tabs/panels.php:227
+#: admin/partials/settings-page/tabs/panels.php:207
+#: admin/partials/settings-page/tabs/panels.php:228
 msgid "Clear log"
 msgstr "Ṣiṣe log"
 
-#: admin/partials/settings-page/tabs/panels.php:212
+#: admin/partials/settings-page/tabs/panels.php:213
 msgid "Showing the latest log entries."
 msgstr "Nfi awọn akọsilẹ log tuntun han."
 
-#: admin/partials/settings-page/tabs/panels.php:217
+#: admin/partials/settings-page/tabs/panels.php:218
 msgid "No debug log entries yet."
 msgstr "Ko si awọn akọsilẹ log debug sibẹsibẹ."
 
-#: admin/partials/settings-page/tabs/panels.php:223
+#: admin/partials/settings-page/tabs/panels.php:224
 msgid "Stripe webhook log"
 msgstr "Log webhook Stripe"
 
-#: admin/partials/settings-page/tabs/panels.php:234
+#: admin/partials/settings-page/tabs/panels.php:235
 msgid "No Stripe webhook log entries yet."
 msgstr "Ko si awọn akọsilẹ log webhook Stripe sibẹsibẹ."
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Configured"
 msgstr "Ti ṣètò"
 
-#: admin/partials/settings-page/tabs/panels.php:357
+#: admin/partials/settings-page/tabs/panels.php:358
 msgid "Not configured"
 msgstr "A kò tíì ṣètò"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin active"
-msgstr "Pílọ́gìnì ṣiṣẹ́"
+msgstr "Àfikún ṣiṣẹ́"
 
-#: admin/partials/settings-page/tabs/panels.php:361
+#: admin/partials/settings-page/tabs/panels.php:362
 msgid "Plugin inactive"
-msgstr "Pílọ́gìnì kò ṣiṣẹ́"
+msgstr "Àfikún kò ṣiṣẹ́"
 
-#: admin/partials/settings-page/tabs/panels.php:397
+#: admin/partials/settings-page/tabs/panels.php:398
 msgid "Configure"
 msgstr "Ṣeto"
 
-#: admin/partials/settings-page/tabs/panels.php:422
+#: admin/partials/settings-page/tabs/panels.php:423
 msgid "Close integration settings"
 msgstr "Pa awọn eto isopọ pọ"
 
-#: admin/partials/settings-page/tabs/panels.php:443
+#: admin/partials/settings-page/tabs/panels.php:444
 #. translators: %s is the integration name.
 #, php-format
 msgid "Learn more about %s"
 msgstr "Kọ ẹkọ diẹ sii nipa %s"
 
-#: admin/partials/settings-page/tabs/panels.php:451
+#: admin/partials/settings-page/tabs/panels.php:452
 msgid "Configuration"
 msgstr "Iṣeto"
 
@@ -4335,7 +4309,7 @@ msgstr "Foju kọ"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:11
 msgid "Embed checkout for a product. Replace 123 with the product ID."
-msgstr "Fi ìsanwó ọjà sínú ojú-ewé. Rọ́pò 123 pẹ̀lú ID ọjà náà."
+msgstr "Fi ìparí rírà ọjà kan sínú ojú-ewé. Fi 123 rọ́pò pẹ̀lú ID ọjà náà."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:16
 msgid "Product form"
@@ -4343,20 +4317,20 @@ msgstr "Fọ́ọ̀mù ọjà"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:18
 msgid "Display a product checkout using its configured template."
-msgstr "Fi ìsanwó ọjà hàn nípa lílo àdàkọ tí a ṣètò fún un."
+msgstr "Fi ìparí rírà ọjà hàn nípa lílo àdàkọ tí a ṣètò fún un."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:23
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop"
-msgstr "Ọjà"
+msgstr "Ilé ìtajà"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:25
 msgid ""
-"Put this on the Shop page. It lists the products that have Show in Shop "
-"Page turned on."
+"Put this on the Shop page. It lists the products that have Show in Shop Page "
+"turned on."
 msgstr ""
-"Fi èyí sí ojú-ewé Ọjà. Ó máa ṣe àkójọ àwọn ọjà tí a ti tan aṣàyàn Fi hàn "
-"lójú-ewé Ọjà fún."
+"Fi èyí sí ojú-ewé ilé ìtajà. Ó máa ṣe àkójọ àwọn ọjà tí a ti tan aṣàyàn Fi hàn "
+"lójú-ewé ilé ìtajà fún wọn."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:30
 msgid "Mini cart"
@@ -4367,54 +4341,56 @@ msgid ""
 "Put this in the site header. It shows a cart icon with the item count and "
 "opens the cart drawer."
 msgstr ""
-"Fi èyí sí àkọ́lé ojú-òpó wẹ́ẹ̀bù. Ó máa fi àmì kẹ̀kẹ́ hàn pẹ̀lú iye àwọn "
-"ohun tó wà nínú rẹ̀, yóò sì ṣí pánẹ́ẹ̀lì kẹ̀kẹ́."
+"Fi èyí sí akọsori ojú-òpó wẹ́ẹ̀bù. Ó máa fi àmì kẹ̀kẹ́ hàn pẹ̀lú iye ohun èlò "
+"inú rẹ̀, yóò sì ṣí pánẹ́ẹ̀lì kẹ̀kẹ́."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:39
 msgid ""
 "Put this on the Cart page. It shows the items in the cart and the order "
 "summary."
 msgstr ""
-"Fi èyí sí ojú-ewé Kẹ̀kẹ́. Ó máa fi àwọn ohun tó wà nínú kẹ̀kẹ́ àti àkótán "
-"àṣẹ hàn."
+"Fi èyí sí ojú-ewé Kẹ̀kẹ́. Ó máa fi àwọn ohun èlò inú kẹ̀kẹ́ àti àkótán ìpàṣẹ "
+"hàn."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:44
 msgid "Cart checkout"
-msgstr "Ìsanwó kẹ̀kẹ́"
+msgstr "Ṣíṣàkọsílẹ̀ ìsanwó rira"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:46
 msgid ""
 "Put this on the Checkout page. It shows the checkout form that pays for the "
 "whole cart."
-msgstr "Fi èyí sí ojú-ewé Ìsanwó. Ó máa fi fọ́ọ̀mù ìsanwó gbogbo kẹ̀kẹ́ hàn."
+msgstr ""
+"Fi èyí sí ojú-ewé Ìsanwó. Ó máa ń ṣàfihàn fọ́ọ̀mù ìsanwó tí a fi ń san gbogbo "
+"ohun inú kẹ̀kẹ́ rira."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:53
 msgid "Display the receipt for the current order on the confirmation page."
-msgstr "Fi ìwé-ẹ̀rí fún àṣẹ lọ́wọ́lọ́wọ́ hàn lójú-ewé ìmúdájú."
+msgstr "Ṣàfihàn ìwé-ẹ̀rí ìsanwó fún àṣẹ lọ́wọ́lọ́wọ́ lórí ojú-ewé ìmúdájú."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:58
 msgid "Account"
-msgstr "Àkáǹtì"
+msgstr "Àkọọ́lẹ̀"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:60
 msgid "Display the standard customer account page."
-msgstr "Fi ojú-ewé àkáǹtì oníbàárà déédéé hàn."
+msgstr "Ṣàfihàn ojú-ewé àkọọ́lẹ̀ oníbàárà déédé."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:65
 msgid "Account page builder"
-msgstr "Olùkọ́ ojú-ewé àkáǹtì"
+msgstr "Olùkọ́ ojú-ewé àkọọ́lẹ̀"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:67
 msgid "Display the account layout with navigation and its sections."
-msgstr "Fi ìṣètò àkáǹtì pẹ̀lú àkójọ ìrìnàjò àti àwọn apá rẹ̀ hàn."
+msgstr "Ṣàfihàn ìṣètò àkọọ́lẹ̀ pẹ̀lú ìṣàwákiri àti àwọn apá rẹ̀."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:72
 msgid "Account navigation"
-msgstr "Àkójọ ìrìnàjò àkáǹtì"
+msgstr "Ìṣàwákiri àkọọ́lẹ̀"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:74
 msgid "Display tab navigation and its account sections."
-msgstr "Ṣàfihàn ìrìnàjò àwọn taabu àti àwọn apá àkọọ́lẹ̀ rẹ̀."
+msgstr "Ṣàfihàn ìṣàwákiri àwọn taabu àti àwọn apá àkọọ́lẹ̀ rẹ̀."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:79
 msgid "Account tab"
@@ -4454,7 +4430,7 @@ msgstr "Ṣàfihàn apá àwọn ètò ìsanwó àkọọ́lẹ̀."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:107
 msgid "Account profile"
-msgstr "Àkọ́ọ̀lẹ̀ profaili"
+msgstr "Profaili àkọọ́lẹ̀"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:109
 msgid "Display the account profile section."
@@ -4462,11 +4438,11 @@ msgstr "Ṣàfihàn apá profaili àkọọ́lẹ̀."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:114
 msgid "Account login"
-msgstr "Wíwọlé àkọọ́lẹ̀"
+msgstr "Ìwọlé àkọọ́lẹ̀"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:116
 msgid "Display the account login section."
-msgstr "Ṣàfihàn apá wíwọlé àkọọ́lẹ̀."
+msgstr "Ṣàfihàn apá ìwọlé àkọọ́lẹ̀."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:121
 msgid "Account downloads"
@@ -4482,7 +4458,7 @@ msgstr "Ọ̀nà asopọ̀ àkọọ́lẹ̀"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:130
 msgid "Link to the customer account page."
-msgstr "Ọ̀nà asopọ̀ sí ojú-ìwé àkọọ́lẹ̀ oníbàárà."
+msgstr "Ṣe asopọ̀ sí ojú-ewé àkọọ́lẹ̀ oníbàárà."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:135
 msgid "Order details"
@@ -4490,7 +4466,7 @@ msgstr "Àlàyé àṣẹ"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:137
 msgid "Display order details on the account page."
-msgstr "Ṣàfihàn àlàyé àṣẹ lórí ojú-ìwé àkọọ́lẹ̀."
+msgstr "Ṣàfihàn àlàyé àṣẹ lórí ojú-ewé àkọọ́lẹ̀."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:142
 msgid "Subscription details"
@@ -4498,7 +4474,7 @@ msgstr "Àlàyé ìforúkọsílẹ̀"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:144
 msgid "Display subscription details on the account page."
-msgstr "Ṣàfihàn àlàyé ìforúkọsílẹ̀ lórí ojú-ìwé àkọọ́lẹ̀."
+msgstr "Ṣàfihàn àlàyé ìforúkọsílẹ̀ lórí ojú-ewé àkọọ́lẹ̀."
 
 #: admin/partials/settings-page/tabs/shortcodes.php:149
 msgid "Order downloads"
@@ -4510,11 +4486,11 @@ msgstr "Ṣàfihàn àwọn ìgbàsílẹ̀ fún àṣẹ kan. Rọ́pò 123 p�
 
 #: admin/partials/settings-page/tabs/shortcodes.php:156
 msgid "Checkout and receipts"
-msgstr "Ṣíṣe àyẹ̀wò àti àwọn ìwé-ẹ̀rí ìsanwó"
+msgstr "Ìsanwó àti àwọn ìwé-ẹ̀rí"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:157
 msgid "Shop and cart"
-msgstr "Ṣọ́ọ̀bù àti kẹ̀ǹtì"
+msgstr "Ilé ìtajà àti kẹ̀kẹ́ rira"
 
 #: admin/partials/settings-page/tabs/shortcodes.php:160
 msgid "Additional shortcodes"
@@ -4567,6 +4543,11 @@ msgstr "Gbogbo awọn ọja"
 msgid "Filters by the order or subscription's primary product"
 msgstr "Àwọn àfihàn nípa ìbèèrè tàbí àbò-ọjà àkọ́kọ́"
 
+#: admin/reports/templates/admin-reports-page.php:121
+#: includes/templates/post-types-create-custom-post-type.php:12
+msgid "Products"
+msgstr "Awọn ọja"
+
 #: admin/reports/templates/admin-reports-page.php:124
 #: admin/reports/templates/customer-report/page.php:83
 msgid "Apply"
@@ -4583,11 +4564,11 @@ msgstr "Gbigba Awọn aṣẹ"
 
 #: admin/reports/templates/admin-reports-page.php:130
 msgid ""
-"The product filter matches the primary product on each order or "
-"subscription, not bump or upsell line items."
+"The product filter matches the primary product on each order or subscription, "
+"not bump or upsell line items."
 msgstr ""
-"Àfihàn ọjà naa ba ọjà àkọ́kọ́ mu lori gbogbo ìbèèrè tàbí àbò, kii ṣe awọn "
-"nkan ìbèèrè tàbí ìtẹ́wọ́gbà."
+"Àfihàn ọjà naa ba ọjà àkọ́kọ́ mu lori gbogbo ìbèèrè tàbí àbò, kii ṣe awọn nkan "
+"ìbèèrè tàbí ìtẹ́wọ́gbà."
 
 #: admin/reports/templates/admin-reports-page.php:390
 #. translators: %s: canceled subscription count.
@@ -4619,26 +4600,26 @@ msgstr "Gbọ́dọ̀ %s kí àwọn owó padà"
 #: admin/reports/templates/admin-reports-page.php:415
 #: admin/reports/templates/customer-report/page.php:94
 msgid "Stripe Fees"
-msgstr "Àwọn ọ̀ya Stripe"
+msgstr "Àwọn owó Stripe"
 
 #: admin/reports/templates/admin-reports-page.php:420
 #. translators: %s: Stripe Connect platform fee total.
 #, php-format
 msgid "Plus %s platform fees"
-msgstr "Pẹ̀lú %s àwọn ọ̀ya pèpéle"
+msgstr "Pẹ̀lú %s owó pèpéle"
 
 #: admin/reports/templates/admin-reports-page.php:423
 msgid "Processing fees on Stripe payments"
-msgstr "Àwọn ọ̀ya ṣíṣe ìsanwó Stripe"
+msgstr "Àwọn owó ṣíṣe ìsanwó Stripe"
 
 #: admin/reports/templates/admin-reports-page.php:426
 #: admin/reports/templates/customer-report/page.php:111
 msgid "Net After Fees"
-msgstr "Owó tí ó kù lẹ́yìn ọ̀ya"
+msgstr "Owó tí ó kù lẹ́yìn owó ìsanwó"
 
 #: admin/reports/templates/admin-reports-page.php:428
 msgid "Net revenue minus all Stripe fees"
-msgstr "Wíwọlé owó àpapọ̀ lẹ́yìn yíyọ gbogbo àwọn ọ̀ya Stripe kúrò"
+msgstr "Owó tí ó wọlé lẹ́yìn yíyọ gbogbo owó Stripe kúrò"
 
 #: admin/reports/templates/admin-reports-page.php:432
 msgid "Customer Lifetime Value"
@@ -4698,12 +4679,10 @@ msgid ""
 msgid_plural ""
 "%s Stripe orders in this period have no fee data yet, so the fee totals are "
 "incomplete."
-msgstr[0] ""
-"%s àṣẹ Stripe ní àkókò yìí kò tíì ní dátà ọ̀ya, nítorí náà àpapọ̀ ọ̀ya kò "
-"pé."
+msgstr[0] "Àṣẹ Stripe %s ní àsìkò yìí kò tíì ní dátà owó, nítorí náà àpapọ̀ owó kò pé."
 msgstr[1] ""
-"%s àwọn àṣẹ Stripe ní àkókò yìí kò tíì ní dátà ọ̀ya, nítorí náà àpapọ̀ ọ̀ya "
-"kò pé."
+"Àwọn àṣẹ Stripe %s ní àsìkò yìí kò tíì ní dátà owó, nítorí náà àpapọ̀ owó kò "
+"pé."
 
 #: admin/reports/templates/admin-reports-page.php:499
 msgid "Revenue Trend"
@@ -4795,8 +4774,8 @@ msgid ""
 "Refunded products will appear here when an order refund is recorded for the "
 "selected date range."
 msgstr ""
-"Awọn ọja ti a pada yoo han nibi nigbati a ba ṣe igbasilẹ pada aṣẹ fun "
-"agbegbe ọjọ ti a yan."
+"Awọn ọja ti a pada yoo han nibi nigbati a ba ṣe igbasilẹ pada aṣẹ fun agbegbe "
+"ọjọ ti a yan."
 
 #: admin/reports/templates/admin-reports-page.php:644
 msgid "Transactions by Payment Gateway"
@@ -4808,8 +4787,8 @@ msgstr "Ko si iṣowo owo-ori ni akoko yii"
 
 #: admin/reports/templates/admin-reports-page.php:649
 msgid ""
-"Paid transactions will be grouped by gateway here after checkout activity "
-"is recorded."
+"Paid transactions will be grouped by gateway here after checkout activity is "
+"recorded."
 msgstr ""
 "Awọn iṣowo ti a sanwo yoo wa ni ẹgbẹ nipasẹ owo-ori nibi lẹhin ti a ti ṣe "
 "igbasilẹ iṣẹ-ṣiṣe checkout."
@@ -4899,9 +4878,7 @@ msgstr "Ko si awọn aṣẹ ni agbegbe ọjọ yii"
 
 #: admin/reports/templates/customer-report/page.php:192
 msgid "Try a broader date range or open the full orders list for this customer."
-msgstr ""
-"Gbiyanju agbegbe ọjọ ti o gbooro tabi ṣii atokọ awọn aṣẹ kikun fun alabara "
-"yii."
+msgstr "Gbiyanju agbegbe ọjọ ti o gbooro tabi ṣii atokọ awọn aṣẹ kikun fun alabara yii."
 
 #: admin/reports/templates/customer-report/page.php:203
 msgid ""
@@ -4938,9 +4915,7 @@ msgid "No subscriptions in this date range"
 msgstr "Ko si awọn iwe iṣowo ni agbegbe ọjọ yii"
 
 #: admin/reports/templates/customer-report/page.php:239
-msgid ""
-"Try a broader date range or open the full subscriptions list for this "
-"customer."
+msgid "Try a broader date range or open the full subscriptions list for this customer."
 msgstr ""
 "Gbiyanju agbegbe ọjọ ti o gbooro tabi ṣii atokọ awọn iwe iṣowo kikun fun "
 "alabara yii."
@@ -5033,16 +5008,14 @@ msgstr "Ko si owo-wiwọle ni akoko yii"
 
 #: admin/reports/traits/templates/reports-render-render-revenue-chart.php:18
 msgid ""
-"Paid orders will appear in this chart after checkout activity is recorded "
-"for the selected date range."
+"Paid orders will appear in this chart after checkout activity is recorded for "
+"the selected date range."
 msgstr ""
 "Awọn aṣẹ ti a san yoo han ni shatti yii lẹhin ti iṣẹ ṣiṣe sisanwo ti wa ni "
 "igbasilẹ fun akoko ọjọ ti a yan."
 
 #: admin/reports/traits/templates/reports-render-render-revenue-chart.php:58
-msgid ""
-"Revenue trend chart. The revenue data table after the chart lists each "
-"period."
+msgid "Revenue trend chart. The revenue data table after the chart lists each period."
 msgstr ""
 "Awọn aworan itọsọna owo-wiwọle. Tabili data owo-wiwọle lẹhin aworan naa ṣe "
 "akojọ gbogbo akoko."
@@ -5085,23 +5058,23 @@ msgstr "PayPal webhook ti forukọsilẹ fun %1$s ipo ni %2$s."
 #. translators: 1: live or sandbox, 2: PayPal error, 3: webhook URL, 4: event names.
 #, php-format
 msgid ""
-"PayPal refused the webhook for %1$s mode: %2$s. Add it yourself in your "
-"PayPal app (Developer Dashboard, your app, Webhooks) with the URL %3$s and "
-"these events: %4$s. Until then, the hourly check completes payments."
+"PayPal refused the webhook for %1$s mode: %2$s. Add it yourself in your PayPal "
+"app (Developer Dashboard, your app, Webhooks) with the URL %3$s and these "
+"events: %4$s. Until then, the hourly check completes payments."
 msgstr ""
-"PayPal kọ silẹ webhook fun ipo %1$s: %2$s. Fi ara rẹ kun ni ohun elo PayPal "
-"rẹ (Developer Dashboard, ohun elo rẹ, Webhooks) pẹlu URL %3$s ati awọn "
-"iṣẹlẹ wọnyi: %4$s. Titi di igba naa, ayẹwo wakati ti pari awọn sisanwo."
+"PayPal kọ silẹ webhook fun ipo %1$s: %2$s. Fi ara rẹ kun ni ohun elo PayPal rẹ "
+"(Developer Dashboard, ohun elo rẹ, Webhooks) pẹlu URL %3$s ati awọn iṣẹlẹ "
+"wọnyi: %4$s. Titi di igba naa, ayẹwo wakati ti pari awọn sisanwo."
 
 #: admin/settings/class-ppcart-admin-paypal-webhook.php:169
 #. translators: %s: webhook URL.
 #, php-format
 msgid ""
-"The PayPal webhook is registered when you save with Client ID and Secret "
-"set. URL: %s"
+"The PayPal webhook is registered when you save with Client ID and Secret set. "
+"URL: %s"
 msgstr ""
-"Webhooks PayPal ti forukọsilẹ nigbati o ba fipamọ pẹlu ID alabara ati Asiri "
-"ti ṣeto. URL: %s"
+"Webhooks PayPal ti forukọsilẹ nigbati o ba fipamọ pẹlu ID alabara ati Asiri ti "
+"ṣeto. URL: %s"
 
 #: admin/settings/class-ppcart-admin-paypal-webhook.php:190
 msgid "PayPal could not be reached."
@@ -5113,26 +5086,26 @@ msgstr "A ko le de PayPal."
 msgid "HTTP %d"
 msgstr "HTTP %d"
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:16
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:15
 msgid "Use the Create missing pages button to create pages."
 msgstr "Lo bọ́tìnì Ṣẹ̀dá àwọn ojú-ìwé tí kò sí láti ṣẹ̀dá àwọn ojú-ìwé."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:19
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:18
 msgid "You cannot create shop pages."
 msgstr "O kò lè ṣẹ̀dá àwọn ojú-ìwé ṣọ́ọ̀bù."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:23
-msgid "Shop, Cart and Checkout pages are ready."
-msgstr "Àwọn ojú-ìwé Ṣọ́ọ̀bù, Kẹ̀ǹtì àti Ṣíṣe àyẹ̀wò ti ṣetán."
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:22
+msgid "Shop, Cart, Checkout, My Account, and Confirmation pages are ready."
+msgstr "Awọn oju-iwe Ile-itaja, Agbọn rira, Isanwo, Àkọọlẹ Mi, ati Ìmúdájú ti ṣetan."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:44
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:43
 #. translators: %s: page title.
 #, php-format
-msgid "The page \"%s\" was empty, so its Shop & Cart block was added."
-msgstr "Ojú-ìwé \"%s\" ṣófo, nítorí náà a fi ìdènà Ṣọ́ọ̀bù àti Kẹ̀ǹtì kún un."
+msgid "The page \"%s\" was empty, so its Cart content was added."
+msgstr "Oju-iwe \"%s\" ṣofo, nítorí náà a fi akoonu Agbọn rira rẹ kun."
 
-#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:53
-#: admin/settings/traits/options/shop-cart-fields.php:20
+#: admin/settings/class-ppcart-admin-shopping-cart-pages.php:52
+#: admin/settings/traits/options/shop-cart-fields.php:21
 msgid "Create missing pages"
 msgstr "Ṣẹ̀dá àwọn ojú-ìwé tí kò sí"
 
@@ -5140,11 +5113,11 @@ msgstr "Ṣẹ̀dá àwọn ojú-ìwé tí kò sí"
 #. translators: %s: the Stripe permission name, wrapped in strong tags.
 #, php-format
 msgid ""
-"Stripe needs a temporary restricted key with %s. We use it once, install "
-"the endpoint, and never store it."
+"Stripe needs a temporary restricted key with %s. We use it once, install the "
+"endpoint, and never store it."
 msgstr ""
-"Stripe nilo bọtini to ni àkóso àkókò pẹ̀lú %s. A lo o lẹ́kan, fi ẹnu-ọna "
-"si, ki a si má ṣe fipamọ́ rẹ."
+"Stripe nilo bọtini to ni àkóso àkókò pẹ̀lú %s. A lo o lẹ́kan, fi ẹnu-ọna si, "
+"ki a si má ṣe fipamọ́ rẹ."
 
 #: admin/settings/templates/stripe-webhook-settings-get-manual-setup-html.php:29
 msgid "Webhook endpoints: Write"
@@ -5204,12 +5177,10 @@ msgid "Some events are missing, so parts of your store will not update."
 msgstr "Diẹ ninu awọn iṣẹlẹ ń kọ́, nítorí náà apá diẹ ninu ìtajà rẹ kò ní ṣe àtúnṣe."
 
 #: admin/settings/templates/stripe-webhook-settings-get-webhook-state.php:103
-msgid ""
-"This account does not let us re-check the endpoint, so no live status is "
-"shown."
+msgid "This account does not let us re-check the endpoint, so no live status is shown."
 msgstr ""
-"Àkọọlẹ yìí kò jẹ́ kí a tún ṣayẹwo ẹnu-ọna naa, nítorí náà, ko si ipo gidi "
-"ti a fi hàn."
+"Àkọọlẹ yìí kò jẹ́ kí a tún ṣayẹwo ẹnu-ọna naa, nítorí náà, ko si ipo gidi ti a "
+"fi hàn."
 
 #: admin/settings/templates/stripe-webhook-settings-get-webhook-state.php:115
 #. translators: %s: error message from Stripe.
@@ -5226,48 +5197,48 @@ msgid ""
 "That key does not look like a Stripe key for the selected mode. Copy a "
 "restricted key that starts with rk_, or a secret key that starts with sk_."
 msgstr ""
-"Bọtini yẹn kò jọ bọtini Stripe fún irú ti a yan. Daakọ bọtini to ni àkóso "
-"ti o bẹ̀rẹ̀ pẹlu rk_, tàbí bọtini asiri ti o bẹ̀rẹ̀ pẹlu sk_."
+"Bọtini yẹn kò jọ bọtini Stripe fún irú ti a yan. Daakọ bọtini to ni àkóso ti o "
+"bẹ̀rẹ̀ pẹlu rk_, tàbí bọtini asiri ti o bẹ̀rẹ̀ pẹlu sk_."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:44
 msgid ""
-"Webhook is active and the signing secret is saved. The key you pasted was "
-"not stored, so you can delete it in Stripe now."
+"Webhook is active and the signing secret is saved. The key you pasted was not "
+"stored, so you can delete it in Stripe now."
 msgstr ""
-"Webhook ti wa ni iṣe ati pe àkọsílẹ fọwọ́si ti fipamọ́. Bọtini ti o "
-"lẹ́ẹ̀kan si fi han kò ti fipamọ́, nítorí náà, o le pa a ni Stripe bayii."
+"Webhook ti wa ni iṣe ati pe àkọsílẹ fọwọ́si ti fipamọ́. Bọtini ti o lẹ́ẹ̀kan "
+"si fi han kò ti fipamọ́, nítorí náà, o le pa a ni Stripe bayii."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:49
 msgid ""
 "Webhook events were updated. The key you pasted was not stored, so you can "
 "delete it in Stripe now."
 msgstr ""
-"Àwọn iṣẹlẹ webhook ti ṣe àtúnṣe. Bọtini ti o lẹ́ẹ̀kan si fi han kò ti "
-"fipamọ́, nítorí náà, o le pa a ni Stripe bayii."
+"Àwọn iṣẹlẹ webhook ti ṣe àtúnṣe. Bọtini ti o lẹ́ẹ̀kan si fi han kò ti fipamọ́, "
+"nítorí náà, o le pa a ni Stripe bayii."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:56
 #: admin/settings/templates/stripe-webhook-settings-maybe-handle-stripe-webhook-setup.php:47
 msgid ""
 "That webhook endpoint already existed, so Stripe did not return a signing "
-"secret. Open the endpoint in your Stripe Dashboard, copy the signing "
-"secret, and paste it below."
+"secret. Open the endpoint in your Stripe Dashboard, copy the signing secret, "
+"and paste it below."
 msgstr ""
-"Ẹnu-ọna webhook yẹn ti wa tẹlẹ, nítorí náà Stripe kò dá àkọsílẹ fọwọ́si "
-"padà. Ṣí ẹnu-ọna naa ní Dashboard Stripe rẹ, daakọ àkọsílẹ fọwọ́si, ki o si "
-"lẹ́ẹ̀kan si fi han ní isalẹ."
+"Ẹnu-ọna webhook yẹn ti wa tẹlẹ, nítorí náà Stripe kò dá àkọsílẹ fọwọ́si padà. "
+"Ṣí ẹnu-ọna naa ní Dashboard Stripe rẹ, daakọ àkọsílẹ fọwọ́si, ki o si lẹ́ẹ̀kan "
+"si fi han ní isalẹ."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:69
 msgid ""
 "A Stripe signing secret starts with whsec_. Copy it again from the webhook "
 "endpoint in your Stripe Dashboard."
 msgstr ""
-"Àkọsílẹ fọwọ́si Stripe bẹ̀rẹ̀ pẹ̀lú whsec_. Daakọ rẹ lẹ́ẹ̀kan si láti "
-"ẹnu-ọna webhook ní Dashboard Stripe rẹ."
+"Àkọsílẹ fọwọ́si Stripe bẹ̀rẹ̀ pẹ̀lú whsec_. Daakọ rẹ lẹ́ẹ̀kan si láti ẹnu-ọna "
+"webhook ní Dashboard Stripe rẹ."
 
 #: admin/settings/templates/stripe-webhook-settings-handle-manual-webhook-setup.php:77
 msgid ""
-"Signing secret saved. Send a test event from Stripe to confirm that your "
-"site accepts it."
+"Signing secret saved. Send a test event from Stripe to confirm that your site "
+"accepts it."
 msgstr ""
 "Àkọsílẹ fọwọ́si ti fipamọ́. Rán iṣẹlẹ ìdánwò láti Stripe láti jẹ́risi pé "
 "ojú-ìtà rẹ gba a."
@@ -5279,12 +5250,12 @@ msgstr "Lẹ́ẹ̀kan si fi bọtini Stripe tàbí àkọsílẹ fọwọ́si �
 #: admin/settings/templates/stripe-webhook-settings-maybe-handle-stripe-webhook-setup.php:30
 msgid ""
 "This connected account cannot update webhooks automatically. Paste a "
-"restricted key with Webhook endpoints: Write, or create the endpoint in "
-"Stripe yourself."
+"restricted key with Webhook endpoints: Write, or create the endpoint in Stripe "
+"yourself."
 msgstr ""
-"Àkọọlẹ ti a so pọ̀ yìí kò le ṣe àtúnṣe awọn webhook laifọwọyi. Lẹ́ẹ̀kan si "
-"fi bọtini to ni àkóso pẹ̀lú Ìbèèrè Webhook: Kọ, tàbí ṣẹda ẹnu-ọna ní Stripe "
-"fúnra rẹ."
+"Àkọọlẹ ti a so pọ̀ yìí kò le ṣe àtúnṣe awọn webhook laifọwọyi. Lẹ́ẹ̀kan si fi "
+"bọtini to ni àkóso pẹ̀lú Ìbèèrè Webhook: Kọ, tàbí ṣẹda ẹnu-ọna ní Stripe fúnra "
+"rẹ."
 
 #: admin/settings/templates/stripe-webhook-settings-maybe-handle-stripe-webhook-setup.php:41
 msgid "Stripe webhook is configured for the selected mode."
@@ -5296,13 +5267,13 @@ msgstr "Kò le tunto awọn webhooks laisi bọtini aṣiri Stripe fun ipo ti n 
 
 #: admin/settings/templates/stripe-webhook-settings-sync-stripe-webhook-for-mode.php:14
 msgid ""
-"Stripe cannot reach local-only webhook URLs (like .test/.local). Use a "
-"public tunnel URL for webhook testing, or use Stripe CLI forwarding while "
-"testing locally."
+"Stripe cannot reach local-only webhook URLs (like .test/.local). Use a public "
+"tunnel URL for webhook testing, or use Stripe CLI forwarding while testing "
+"locally."
 msgstr ""
-"Stripe kò le de ọdọ awọn URL webhook ti agbegbe nikan (gẹgẹbi "
-".test/.local). Lo URL ikanni gbogbogbo fun idanwo webhook, tabi lo ikanni "
-"Stripe CLI ni akoko idanwo agbegbe."
+"Stripe kò le de ọdọ awọn URL webhook ti agbegbe nikan (gẹgẹbi .test/.local). "
+"Lo URL ikanni gbogbogbo fun idanwo webhook, tabi lo ikanni Stripe CLI ni akoko "
+"idanwo agbegbe."
 
 #: admin/settings/templates/stripe-webhook-settings-sync-stripe-webhook-for-mode.php:83
 msgid ""
@@ -5312,270 +5283,266 @@ msgstr ""
 "Bọtini akọọlẹ ti a so pọ ko le ṣakoso awọn webhooks laifọwọyi. Jọwọ ṣẹda "
 "webhook naa ni ọwọ ni dashboard Stripe fun ipo ti n ṣiṣẹ."
 
-#: admin/settings/traits/options/core-settings.php:11
+#: admin/settings/traits/options/core-settings.php:9
 msgid "Currency"
 msgstr "Owó"
 
-#: admin/settings/traits/options/core-settings.php:21
+#: admin/settings/traits/options/core-settings.php:19
 msgid "Default Country"
 msgstr "Orilẹ-ede Aiyipada"
 
-#: admin/settings/traits/options/core-settings.php:31
+#: admin/settings/traits/options/core-settings.php:29
 msgid "Currency Position"
 msgstr "Ipo Owó"
 
-#: admin/settings/traits/options/core-settings.php:41
+#: admin/settings/traits/options/core-settings.php:39
 msgid "Thousand Separator"
 msgstr "Ayẹwo ẹgbẹrun"
 
-#: admin/settings/traits/options/core-settings.php:52
+#: admin/settings/traits/options/core-settings.php:50
 msgid "Decimal Separator"
 msgstr "Ayẹwo oniduro"
 
-#: admin/settings/traits/options/core-settings.php:63
+#: admin/settings/traits/options/core-settings.php:61
 msgid "Number of Decimals"
 msgstr "Iye ti awọn nọmba oniyipada"
 
-#: admin/settings/traits/options/core-settings.php:69
+#: admin/settings/traits/options/core-settings.php:67
 msgid "The number of decimal points shown in prices."
 msgstr "Iye ti awọn aaye oniyipada ti a fihan ninu awọn idiyele."
 
-#: admin/settings/traits/options/core-settings.php:74
-msgid "My Account Page"
-msgstr "Oju-iwe Akọọlẹ Mi"
-
-#: admin/settings/traits/options/core-settings.php:84
+#: admin/settings/traits/options/core-settings.php:72
 msgid "Hide free orders in My Account"
 msgstr "Pa awọn aṣẹ ọfẹ mọ ni Akọọlẹ Mi"
 
-#: admin/settings/traits/options/core-settings.php:89
+#: admin/settings/traits/options/core-settings.php:77
 msgid "Turn on to hide free orders from the \"Orders\" tab in My Account"
 msgstr "Tan-an lati pa awọn aṣẹ ọfẹ mọ lati taabu \"Awọn aṣẹ\" ni Akọọlẹ Mi"
 
-#: admin/settings/traits/options/core-settings.php:94
+#: admin/settings/traits/options/core-settings.php:82
 msgid "When the buyer's email already has an account"
 msgstr "Nígbà tí ímeeli olùrà ti ní àkọọ́lẹ̀ tẹ́lẹ̀"
 
-#: admin/settings/traits/options/core-settings.php:100
+#: admin/settings/traits/options/core-settings.php:88
 msgid "Do nothing"
 msgstr "Má ṣe ohunkóhun"
 
-#: admin/settings/traits/options/core-settings.php:101
+#: admin/settings/traits/options/core-settings.php:89
 msgid "Ask the buyer to log in or reset their password"
 msgstr "Be ẹni tó ń ra lọ́wọ́ pé kó wọlé tàbí tún ọ̀rọ̀ aṣínà rẹ̀ ṣe"
 
-#: admin/settings/traits/options/core-settings.php:103
+#: admin/settings/traits/options/core-settings.php:91
 msgid ""
 "Applies to products that create or update a user account. The checkout then "
 "tells visitors whether an email is registered on this site."
 msgstr ""
 "Ó kan àwọn ọjà tó ń ṣẹ̀dá àkọọ́lẹ̀ olùlò tàbí tó ń ṣe àtúnṣe sí i. Nígbà "
-"ìsanwó, ojúlé náà máa sọ fún àwọn àlejò bóyá a ti forúkọsílẹ̀ ímeèlì kan "
-"lórí ojúlé yìí."
+"ìsanwó, ojúlé náà máa sọ fún àwọn àlejò bóyá a ti forúkọsílẹ̀ ímeèlì kan lórí "
+"ojúlé yìí."
 
-#: admin/settings/traits/options/core-settings.php:108
+#: admin/settings/traits/options/core-settings.php:96
 msgid "Terms and Conditions URL"
 msgstr "URL Awọn ofin ati Awọn ipo"
 
-#: admin/settings/traits/options/core-settings.php:118
+#: admin/settings/traits/options/core-settings.php:106
 msgid "Privacy Policy URL"
 msgstr "URL Ilana Asiri"
 
-#: admin/settings/traits/options/core-settings.php:128
+#: admin/settings/traits/options/core-settings.php:116
 #: public/templates/functions/plan-coupon-fields.php:590
 msgid "Company Name"
 msgstr "Orukọ Ile-iṣẹ"
 
-#: admin/settings/traits/options/core-settings.php:138
+#: admin/settings/traits/options/core-settings.php:126
 msgid "Company Address"
 msgstr "Adirẹsi Ile-iṣẹ"
 
-#: admin/settings/traits/options/core-settings.php:148
+#: admin/settings/traits/options/core-settings.php:136
 msgid "Logo Image"
 msgstr "Aworan Logo"
 
-#: admin/settings/traits/options/core-settings.php:155
+#: admin/settings/traits/options/core-settings.php:143
 msgid "Remove Image"
 msgstr "Yọ Àwòrán"
 
-#: admin/settings/traits/options/core-settings.php:156
+#: admin/settings/traits/options/core-settings.php:144
 msgid "Set Image"
 msgstr "Ṣe Àwòrán"
 
-#: admin/settings/traits/options/core-settings.php:161
+#: admin/settings/traits/options/core-settings.php:149
 msgid "Enable product duplicate action"
 msgstr "Mu iṣe ẹda ọja ṣiṣẹ"
 
-#: admin/settings/traits/options/core-settings.php:165
+#: admin/settings/traits/options/core-settings.php:153
 msgid "Show the Duplicate row action for products in wp-admin."
 msgstr "Fihan iṣe ẹda ila fun awọn ọja ninu wp-admin."
 
-#: admin/settings/traits/options/core-settings.php:172
+#: admin/settings/traits/options/core-settings.php:160
 msgid "Email reports and confirmations to"
 msgstr "Imeeli awọn iroyin ati awọn ìmúdájú si"
 
-#: admin/settings/traits/options/core-settings.php:175, fuzzy
+#: admin/settings/traits/options/core-settings.php:163, fuzzy
 msgid "admin@example.com, another@example.com"
 msgstr "admin@example.com, another@example.com"
 
-#: admin/settings/traits/options/core-settings.php:176
+#: admin/settings/traits/options/core-settings.php:164
 msgid "Recipients for sales reports and order confirmations. Comma-separated."
 msgstr "Awọn olugba fun awọn iroyin tita ati awọn ìmúdájú aṣẹ. Pin pẹlu koma."
 
-#: admin/settings/traits/options/core-settings.php:183
+#: admin/settings/traits/options/core-settings.php:171
 msgid "Email Report Schedule"
 msgstr "Iṣeto Iroyin Imeeli"
 
-#: admin/settings/traits/options/core-settings.php:188
+#: admin/settings/traits/options/core-settings.php:176
 #: includes/schedule-event.php:46
 msgid "Daily"
 msgstr "Ọjọ́gbọn"
 
-#: admin/settings/traits/options/core-settings.php:189
+#: admin/settings/traits/options/core-settings.php:177
 #: includes/schedule-event.php:47
 msgid "Weekly"
 msgstr "Ọsẹ"
 
-#: admin/settings/traits/options/core-settings.php:190
+#: admin/settings/traits/options/core-settings.php:178
 msgid "Semi monthly"
 msgstr "Àkókò osù mejì"
 
-#: admin/settings/traits/options/core-settings.php:192
+#: admin/settings/traits/options/core-settings.php:180
 msgid "How often summary reports should be emailed."
 msgstr "Bawo ni igbagbogbo awọn iroyin akopọ yẹ ki o wa ni imeeli."
 
-#: admin/settings/traits/options/core-settings.php:200
+#: admin/settings/traits/options/core-settings.php:188
 msgid "\"From\" Name"
 msgstr "\"Lati\" Oruko"
 
-#: admin/settings/traits/options/core-settings.php:210
+#: admin/settings/traits/options/core-settings.php:198
 msgid "\"From\" Email"
 msgstr "\"Lati\" Imeeli"
 
-#: admin/settings/traits/options/core-settings.php:220
+#: admin/settings/traits/options/core-settings.php:208
 msgid "Reply-To Email"
 msgstr "Imeeli Idahun-Si"
 
-#: admin/settings/traits/options/core-settings.php:225
+#: admin/settings/traits/options/core-settings.php:213
 msgid ""
-"Optional reply address used by transactional emails and inherited by "
-"product notifications."
+"Optional reply address used by transactional emails and inherited by product "
+"notifications."
 msgstr ""
-"Adirẹsi idahun ti a yan ti a lo nipasẹ awọn imeeli iṣowo ati pe a gba "
-"nipasẹ awọn akiyesi ọja."
+"Adirẹsi idahun ti a yan ti a lo nipasẹ awọn imeeli iṣowo ati pe a gba nipasẹ "
+"awọn akiyesi ọja."
 
-#: admin/settings/traits/options/core-settings.php:231
+#: admin/settings/traits/options/core-settings.php:219
 msgid "Footer text"
 msgstr "Ọrọ ẹsẹ"
 
-#: admin/settings/traits/options/core-settings.php:243
+#: admin/settings/traits/options/core-settings.php:231
 msgid "Test email"
 msgstr "Imeeli idanwo"
 
-#: admin/settings/traits/options/core-settings.php:254
+#: admin/settings/traits/options/core-settings.php:242
 msgid "Order Received"
 msgstr "Aṣẹ ti a gba"
 
-#: admin/settings/traits/options/core-settings.php:255
+#: admin/settings/traits/options/core-settings.php:243
 msgid "New User Welcome"
 msgstr "Ikini Olumulo Tuntun"
 
-#: admin/settings/traits/options/core-settings.php:256
+#: admin/settings/traits/options/core-settings.php:244
 msgid "Purchase Confirmation"
 msgstr "Ẹri Rira"
 
-#: admin/settings/traits/options/core-settings.php:257
+#: admin/settings/traits/options/core-settings.php:245
 msgid "Order Refunded"
 msgstr "Aṣẹ ti da pada"
 
-#: admin/settings/traits/options/core-settings.php:258
+#: admin/settings/traits/options/core-settings.php:246
 msgid "Trial Ending Reminder"
 msgstr "Iṣọra ipari idanwo"
 
-#: admin/settings/traits/options/core-settings.php:259
+#: admin/settings/traits/options/core-settings.php:247
 msgid "Upcoming Renewal Reminder"
 msgstr "Iṣọra imudojuiwọn ti n bọ"
 
-#: admin/settings/traits/options/core-settings.php:260
+#: admin/settings/traits/options/core-settings.php:248
 msgid "Subscription Renewal Confirmation"
 msgstr "Ẹri Imudojuiwọn Iwe-iyẹwo"
 
-#: admin/settings/traits/options/core-settings.php:261
+#: admin/settings/traits/options/core-settings.php:249
 msgid "Failed Renewal Payment"
 msgstr "Iṣeduro Ipadabọ ti kuna"
 
-#: admin/settings/traits/options/core-settings.php:262
+#: admin/settings/traits/options/core-settings.php:250
 msgid "Subscription Canceled Confirmation"
 msgstr "Ẹri Fagile Iwe-iyẹwo"
 
-#: admin/settings/traits/options/core-settings.php:263
+#: admin/settings/traits/options/core-settings.php:251
 msgid "Subscription Paused Confirmation"
 msgstr "Ẹri Iwe-iyẹwo ti dawọ duro"
 
-#: admin/settings/traits/options/core-settings.php:265
+#: admin/settings/traits/options/core-settings.php:253
 msgid "Preview Email"
 msgstr "Iṣafihan Imeeli"
 
-#: admin/settings/traits/options/core-settings.php:266
+#: admin/settings/traits/options/core-settings.php:254
 msgid "Send Test"
 msgstr "Firanṣẹ idanwo"
 
-#: admin/settings/traits/options/core-settings.php:268
+#: admin/settings/traits/options/core-settings.php:256
 msgid "Preview and test emails use sample order data for personalization tags."
 msgstr ""
 "Iṣafihan ati idanwo awọn imeeli lo data aṣẹ apẹẹrẹ fun awọn ami iṣ "
 "personalized."
 
-#: admin/settings/traits/options/core-settings.php:299
-#: admin/settings/traits/options/core-settings.php:357
-#: admin/settings/traits/options/core-settings.php:424
-#: admin/settings/traits/options/core-settings.php:467
-#: admin/settings/traits/options/core-settings.php:510
-#: admin/settings/traits/options/core-settings.php:553
-#: admin/settings/traits/options/core-settings.php:596
+#: admin/settings/traits/options/core-settings.php:287
+#: admin/settings/traits/options/core-settings.php:345
+#: admin/settings/traits/options/core-settings.php:412
+#: admin/settings/traits/options/core-settings.php:455
+#: admin/settings/traits/options/core-settings.php:498
+#: admin/settings/traits/options/core-settings.php:541
+#: admin/settings/traits/options/core-settings.php:584
 msgid "Send to admin?"
 msgstr "Firanṣẹ si admin?"
 
-#: admin/settings/traits/options/core-settings.php:320
-#: admin/settings/traits/options/core-settings.php:378
+#: admin/settings/traits/options/core-settings.php:308
+#: admin/settings/traits/options/core-settings.php:366
 msgid "Body Text"
 msgstr "Ọrọ Ara"
 
-#: admin/settings/traits/options/core-settings.php:404
+#: admin/settings/traits/options/core-settings.php:392
 msgid "Use WordPress Default Notification"
 msgstr "Lo Ifitonileti Aiyipada WordPress"
 
-#: admin/settings/traits/options/core-settings.php:408
+#: admin/settings/traits/options/core-settings.php:396
 msgid ""
 "If enabled, WordPress default new user notification will be used instead of "
 "custom email template."
 msgstr ""
-"Ti o ba ti muu ṣiṣẹ, ifitonileti olumulo tuntun aiyipada WordPress ni a yoo "
-"lo dipo awoṣe imeeli ti adani."
+"Ti o ba ti muu ṣiṣẹ, ifitonileti olumulo tuntun aiyipada WordPress ni a yoo lo "
+"dipo awoṣe imeeli ti adani."
 
-#: admin/settings/traits/options/core-settings.php:434
-#: admin/settings/traits/options/core-settings.php:477
-#: admin/settings/traits/options/core-settings.php:520
-#: admin/settings/traits/options/core-settings.php:563
+#: admin/settings/traits/options/core-settings.php:422
+#: admin/settings/traits/options/core-settings.php:465
+#: admin/settings/traits/options/core-settings.php:508
+#: admin/settings/traits/options/core-settings.php:551
 msgid "Body"
 msgstr "Ara"
 
-#: admin/settings/traits/options/core-settings.php:447
-#: admin/settings/traits/options/core-settings.php:490
-#: admin/settings/traits/options/core-settings.php:533
-#: admin/settings/traits/options/core-settings.php:576
+#: admin/settings/traits/options/core-settings.php:435
+#: admin/settings/traits/options/core-settings.php:478
+#: admin/settings/traits/options/core-settings.php:521
+#: admin/settings/traits/options/core-settings.php:564
 msgid "Enable/Disable"
 msgstr "Muu ṣiṣẹ/Mu ṣiṣẹ"
 
-#: admin/settings/traits/options/core-settings.php:606
+#: admin/settings/traits/options/core-settings.php:594
 msgid "Subscription Canceled"
 msgstr "Iforukọsilẹ ti a fagile"
 
 #: admin/settings/traits/options/invoice-fields.php:10
 #. translators: Invoice prefix/suffix help: date tokens. Do not translate {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, or the example INV-{YYYY}{MM}{DD}.
 msgid ""
-"Use date tokens {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, "
-"and custom alphanumeric characters. Example: INV-{YYYY}{MM}{DD}."
+"Use date tokens {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, {S}, and "
+"custom alphanumeric characters. Example: INV-{YYYY}{MM}{DD}."
 msgstr ""
 "Lo awọn itẹ́wọ́gbà ọjọ́ {D}, {DD}, {M}, {MM}, {YY}, {YYYY}, {H}, {HH}, {N}, "
 "{S}, ati awọn ohun alphanumeric ti a ṣe adani. Àpẹẹrẹ: INV-{YYYY}{MM}{DD}."
@@ -5620,213 +5587,254 @@ msgstr "Àtúnṣe Ìwé ìfowopamọ"
 msgid "Current Invoice Number"
 msgstr "Nọ́mbà Ìwé ìfowopamọ Tó Wà Lọwọ́lọwọ"
 
-#: admin/settings/traits/options/payment-fields.php:43, fuzzy
+#: admin/settings/traits/options/payment-fields.php:22
+msgid ""
+"Create the Client ID and Secret in the PayPal Developer Dashboard, under your "
+"app. Cart uses them for on-page checkout, refunds and subscription changes."
+msgstr ""
+"Ṣẹda ID Oníbàárà ati Asiri ninu PayPal Developer dashboard, labẹ app rẹ. Agbọn "
+"rira lo wọn fun isanwo taara lori oju-iwe, agbapada ati awọn ayipada ṣiṣe "
+"alabapin."
+
+#: admin/settings/traits/options/payment-fields.php:23
+msgid ""
+"Optional. With this token, the confirmation page verifies the payment at once. "
+"Without it, PayPal confirms the payment in the background. Find the token in "
+"PayPal under Account Settings, Website payments, Website preferences."
+msgstr ""
+"Aṣayan. Pẹlu àmì ìfọwọ́sí yii, oju-iwe ìmúdájú máa jẹ́rìí sí isanwo lẹsẹkẹsẹ. "
+"Laisi rẹ, PayPal máa jẹ́rìí sí isanwo naa ni abẹlẹ. Wa àmì ìfọwọ́sí naa ninu "
+"PayPal labẹ Account Settings, Website payments, Website preferences."
+
+#: admin/settings/traits/options/payment-fields.php:51, fuzzy
 msgid "API"
 msgstr "API"
 
-#: admin/settings/traits/options/payment-fields.php:47
+#: admin/settings/traits/options/payment-fields.php:55
 msgid ""
-"GOING LIVE? Click the \"Update\" button on any subscription products "
-"created on the Test API after switching this setting to Live!"
+"GOING LIVE? Click the \"Update\" button on any subscription products created "
+"on the Test API after switching this setting to Live!"
 msgstr ""
-"ṢE IGBÀ LÍVE? Tẹ bọtini \"Ìmúdájú\" lórí eyikeyi awọn ọja àbò tí a ṣẹda "
-"lórí Test API lẹ́yìn tí a yí àṣàyàn yìí sí Live!"
+"ṢE IGBÀ LÍVE? Tẹ bọtini \"Ìmúdájú\" lórí eyikeyi awọn ọja àbò tí a ṣẹda lórí "
+"Test API lẹ́yìn tí a yí àṣàyàn yìí sí Live!"
 
-#: admin/settings/traits/options/payment-fields.php:49
+#: admin/settings/traits/options/payment-fields.php:57
 msgid "More Information"
 msgstr "Alaye diẹ sii"
 
-#: admin/settings/traits/options/payment-fields.php:62
+#: admin/settings/traits/options/payment-fields.php:70
 msgid "Connection Status"
 msgstr "Ipo Asopọ"
 
-#: admin/settings/traits/options/payment-fields.php:71
-#: admin/settings/traits/options/payment-fields.php:182
+#: admin/settings/traits/options/payment-fields.php:79
+#: admin/settings/traits/options/payment-fields.php:190
 msgid "Checkout experience"
 msgstr "Iriri Checkout"
 
-#: admin/settings/traits/options/payment-fields.php:80
+#: admin/settings/traits/options/payment-fields.php:88
 msgid "Express Payment"
 msgstr "Sanwo ni kiakia"
 
-#: admin/settings/traits/options/payment-fields.php:90
+#: admin/settings/traits/options/payment-fields.php:98
 msgid "Customer Portal"
 msgstr "Ẹnu-ọna Onibara"
 
-#: admin/settings/traits/options/payment-fields.php:101
+#: admin/settings/traits/options/payment-fields.php:109
 msgid "Hosted Checkout"
 msgstr "Checkout ti a gbalejo"
 
-#: admin/settings/traits/options/payment-fields.php:111
+#: admin/settings/traits/options/payment-fields.php:119
 msgid "Payment Element"
 msgstr "Elemẹnti Ìsanwo"
 
-#: admin/settings/traits/options/payment-fields.php:121
+#: admin/settings/traits/options/payment-fields.php:129
 msgid "Statement Descriptor"
 msgstr "Apejuwe Iwe-ẹri"
 
-#: admin/settings/traits/options/payment-fields.php:125
+#: admin/settings/traits/options/payment-fields.php:133
 msgid "Required. 22 character maximum, no special characters"
 msgstr "Nilo. 22 kikọ maksima, ko si awọn ohun kikọ pataki"
 
-#: admin/settings/traits/options/payment-fields.php:132
+#: admin/settings/traits/options/payment-fields.php:140
 msgid "Update subscription payment status in webhook only"
 msgstr "Imudojuiwọn ipo sisanwo alabapin ni webhook nikan"
 
-#: admin/settings/traits/options/payment-fields.php:155
+#: admin/settings/traits/options/payment-fields.php:163
 msgid "Enable Sandbox"
 msgstr "Mu Sandbox ṣiṣẹ"
 
-#: admin/settings/traits/options/payment-fields.php:160
+#: admin/settings/traits/options/payment-fields.php:168
 msgid "Yes"
 msgstr "Bẹẹni"
 
-#: admin/settings/traits/options/payment-fields.php:161
+#: admin/settings/traits/options/payment-fields.php:169
 msgid "No"
 msgstr "Rara"
 
-#: admin/settings/traits/options/payment-fields.php:168
+#: admin/settings/traits/options/payment-fields.php:176
 msgid "Verify SSL certificates"
 msgstr "Ṣayẹwo awọn iwe-ẹri SSL"
 
-#: admin/settings/traits/options/payment-fields.php:172
+#: admin/settings/traits/options/payment-fields.php:180
 msgid ""
-"Verifies PayPal TLS certificates and hostname matches for server-side "
-"PayPal API requests."
+"Verifies PayPal TLS certificates and hostname matches for server-side PayPal "
+"API requests."
 msgstr ""
 "Ṣayẹwo awọn iwe-ẹri PayPal TLS ati pe orukọ ẹrọ ibudo baamu fun awọn ìbéèrè "
 "API PayPal ti ẹgbẹ́ iṣẹ́."
 
-#: admin/settings/traits/options/payment-fields.php:187
+#: admin/settings/traits/options/payment-fields.php:195
 msgid "Redirect to PayPal"
 msgstr "Ṣatunṣe si PayPal"
 
-#: admin/settings/traits/options/payment-fields.php:188
+#: admin/settings/traits/options/payment-fields.php:196
 msgid "On this page (PayPal popup)"
 msgstr "Lori oju-iwe yii (PayPal popup)"
 
-#: admin/settings/traits/options/payment-fields.php:190
-msgid ""
-"On-page checkout needs the PayPal Email, Client ID and Secret of the "
-"selected mode. Without the Client ID and Secret the checkout redirects to "
-"PayPal."
-msgstr ""
-"Checkout lori oju-iwe nilo Email PayPal, ID alabara ati Asiri ti ipo ti a "
-"yan. Lai ID alabara ati Asiri, checkout naa yoo tun pada si PayPal."
+#: admin/settings/traits/options/payment-fields.php:201
+msgid "The buyer pays on PayPal, then comes back to your site."
+msgstr "Olùrà sanwo lori PayPal, lẹ́yìn náà ó pada sí ojúlé rẹ."
 
-#: admin/settings/traits/options/payment-fields.php:197
+#: admin/settings/traits/options/payment-fields.php:202
+msgid "The buyer pays in a PayPal popup and stays on your site."
+msgstr "Olùrà sanwo ninu ferese agbejade PayPal, ó sì dúró lori ojúlé rẹ."
+
+#: admin/settings/traits/options/payment-fields.php:210
 msgid "PayPal Email"
 msgstr "Imeeli PayPal"
 
-#: admin/settings/traits/options/payment-fields.php:207
+#: admin/settings/traits/options/payment-fields.php:220
 msgid "Client ID"
 msgstr "ID Onibara"
 
-#: admin/settings/traits/options/payment-fields.php:217
+#: admin/settings/traits/options/payment-fields.php:230
 msgid "Secret"
 msgstr "Ikọkọ"
 
-#: admin/settings/traits/options/payment-fields.php:227, fuzzy
+#: admin/settings/traits/options/payment-fields.php:240, fuzzy
 msgid "PDT Token"
 msgstr "PDT Token"
 
-#: admin/settings/traits/options/payment-fields.php:237
+#: admin/settings/traits/options/payment-fields.php:250
 msgid "Sandbox Email"
 msgstr "Imeeli Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:247
+#: admin/settings/traits/options/payment-fields.php:260
 msgid "Sandbox Client ID"
 msgstr "ID Onibara Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:257
+#: admin/settings/traits/options/payment-fields.php:270
 msgid "Sandbox Secret"
 msgstr "Ikọkọ Sandbox"
 
-#: admin/settings/traits/options/payment-fields.php:267, fuzzy
+#: admin/settings/traits/options/payment-fields.php:280, fuzzy
 msgid "Sandbox PDT Token"
 msgstr "Sandbox PDT Token"
 
-#: admin/settings/traits/options/shop-cart-fields.php:11
+#: admin/settings/traits/options/shop-cart-fields.php:9
 msgid "Enable shopping cart"
 msgstr "Mú kẹ̀kẹ́ ìtajà ṣiṣẹ́"
 
-#: admin/settings/traits/options/shop-cart-fields.php:17
+#: admin/settings/traits/options/shop-cart-fields.php:13
+msgid "Cart pages"
+msgstr "Awọn oju-iwe Agbọn rira"
+
+#: admin/settings/traits/options/shop-cart-fields.php:16
 msgid "Shop page"
 msgstr "Ojú ìtajà"
 
-#: admin/settings/traits/options/shop-cart-fields.php:18
+#: admin/settings/traits/options/shop-cart-fields.php:17
 msgid "Cart page"
 msgstr "Ojú kẹ̀kẹ́ ìtajà"
 
-#: admin/settings/traits/options/shop-cart-fields.php:19
+#: admin/settings/traits/options/shop-cart-fields.php:18
 msgid "Checkout page"
 msgstr "Ojú ìsanwó"
 
-#: admin/settings/traits/options/shop-cart-fields.php:24
+#: admin/settings/traits/options/shop-cart-fields.php:19
+msgid "My Account Page"
+msgstr "Oju-iwe Akọọlẹ Mi"
+
+#: admin/settings/traits/options/shop-cart-fields.php:19
+#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
+msgid "My Account"
+msgstr "Àkọọlẹ Mi"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Confirmation page"
+msgstr "Ojú ìwé ìmúdájú"
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Used when Confirmation is set to Show a page in Shop & Cart."
+msgstr ""
+"A máa lò ó nigbati a ba ṣeto Ìmúdájú si Fihan oju-iwe kan ninu Ile-itaja & "
+"Agbọn rira."
+
+#: admin/settings/traits/options/shop-cart-fields.php:20
+msgid "Order Confirmation"
+msgstr "Ìmúdájú Àṣẹ"
+
+#: admin/settings/traits/options/shop-cart-fields.php:25
 #: includes/shopping-cart/functions-shopping-cart.php:156
 #: public/templates/shopping-cart/shop-card.php:53
 msgid "Add to cart"
 msgstr "Fi sínú kẹ̀kẹ́ ìtajà"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "After add to cart"
 msgstr "Lẹ́yìn fífi sínú kẹ̀kẹ́ ìtajà"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Open the mini cart"
 msgstr "Ṣí kẹ̀kẹ́ ìtajà kékeré"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to the Cart page"
 msgstr "Lọ sí ojú kẹ̀kẹ́ ìtajà"
 
-#: admin/settings/traits/options/shop-cart-fields.php:26
+#: admin/settings/traits/options/shop-cart-fields.php:27
 msgid "Go to checkout"
 msgstr "Lọ sí ìsanwó"
 
-#: admin/settings/traits/options/shop-cart-fields.php:32
+#: admin/settings/traits/options/shop-cart-fields.php:33
 msgid "Show phone field"
 msgstr "Fi pápá fóònù hàn"
 
-#: admin/settings/traits/options/shop-cart-fields.php:33
+#: admin/settings/traits/options/shop-cart-fields.php:34
 msgid "Show address fields"
 msgstr "Fi àwọn pápá àdírẹ́sì hàn"
 
-#: admin/settings/traits/options/shop-cart-fields.php:34
+#: admin/settings/traits/options/shop-cart-fields.php:35
 msgid "Terms checkbox"
 msgstr "Àpótí àmì àwọn òfin"
 
-#: admin/settings/traits/options/shop-cart-fields.php:35
+#: admin/settings/traits/options/shop-cart-fields.php:36
 msgid "Terms URL"
 msgstr "URL àwọn òfin"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay button text"
 msgstr "Ọ̀rọ̀ bọ́tìnì ìsanwó"
 
-#: admin/settings/traits/options/shop-cart-fields.php:36
+#: admin/settings/traits/options/shop-cart-fields.php:37
 msgid "Pay {total}"
 msgstr "San {total}"
 
-#: admin/settings/traits/options/shop-cart-fields.php:40
+#: admin/settings/traits/options/shop-cart-fields.php:41
 msgid "After payment"
 msgstr "Lẹ́yìn ìsanwó"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a message"
 msgstr "Fi ìfiránṣẹ́ hàn"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Show a page"
 msgstr "Fi ojú ìwé hàn"
 
-#: admin/settings/traits/options/shop-cart-fields.php:42
+#: admin/settings/traits/options/shop-cart-fields.php:43
 msgid "Redirect to a URL"
 msgstr "Darí sí URL kan"
-
-#: admin/settings/traits/options/shop-cart-fields.php:43
-msgid "Confirmation page"
-msgstr "Ojú ìwé ìmúdájú"
 
 #: admin/settings/traits/options/shop-cart-fields.php:44
 msgid "Confirmation URL"
@@ -5842,11 +5850,11 @@ msgstr "Ẹ ṣé. Ṣàyẹ̀wò ímeèlì rẹ fún ìwé ẹ̀rí ìsanwó r�
 
 #: admin/settings/traits/options/shop-cart-fields.php:49
 msgid "Storage"
-msgstr "Ìpamọ́"
+msgstr "Ibi ìpamọ́"
 
 #: admin/settings/traits/options/shop-cart-fields.php:51
 msgid "Keep carts for (days)"
-msgstr "Pa àwọn kẹ̀kẹ́ ìtajà mọ́ fún (ọjọ́)"
+msgstr "Pa àwọn kẹ̀kẹ́ rírà mọ́ fún (ọjọ́)"
 
 #: admin/settings/traits/options/tax-fields.php:10
 msgid "Enable Tax"
@@ -5909,12 +5917,10 @@ msgid "We sync your API keys automatically, then walk you through the webhook."
 msgstr "A n ṣepọ awọn bọtini API rẹ laifọwọyi, lẹhinna a yoo dari ọ nipasẹ webhook."
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:58
-msgid ""
-"Your saved keys are not direct Stripe keys, so reconnect before you "
-"continue."
+msgid "Your saved keys are not direct Stripe keys, so reconnect before you continue."
 msgstr ""
-"Awọn bọtini ti o fipamọ rẹ kii ṣe awọn bọtini Stripe taara, nitorina tun so "
-"pọ ki o to tẹsiwaju."
+"Awọn bọtini ti o fipamọ rẹ kii ṣe awọn bọtini Stripe taara, nitorina tun so pọ "
+"ki o to tẹsiwaju."
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:64
 msgid "Stripe checkout is disabled. You can still connect now."
@@ -5959,12 +5965,12 @@ msgstr "Rọpo asiri ifọwọsi webhook"
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:119
 msgid ""
 "Stripe rejects events with \"Invalid Stripe webhook signature\" when this "
-"secret does not match your endpoint. Paste the current signing secret from "
-"the endpoint in your Stripe Dashboard."
+"secret does not match your endpoint. Paste the current signing secret from the "
+"endpoint in your Stripe Dashboard."
 msgstr ""
-"Stripe kọ awọn iṣẹlẹ pẹlu \"Invalid Stripe webhook signature\" nigbati "
-"asiri yii ko baamu pẹlu aaye ipari rẹ. Da asiri ifọwọsi lọwọlọwọ lati aaye "
-"ipari rẹ ni Stripe Dashboard rẹ."
+"Stripe kọ awọn iṣẹlẹ pẹlu \"Invalid Stripe webhook signature\" nigbati asiri "
+"yii ko baamu pẹlu aaye ipari rẹ. Da asiri ifọwọsi lọwọlọwọ lati aaye ipari rẹ "
+"ni Stripe Dashboard rẹ."
 
 #: admin/settings/traits/templates/stripe-connect-render-get-stripe-connect-mode-status-html.php:130
 msgid "1. Stripe account connected"
@@ -6024,19 +6030,19 @@ msgstr "SendFox API Bọtini"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:174
 msgid ""
-"MailPoet is active. Assign lists on each product’s Integrations settings — "
-"no API key is required."
+"MailPoet is active. Assign lists on each product’s Integrations settings — no "
+"API key is required."
 msgstr ""
-"MailPoet ti wa ni iṣẹ. Yan awọn atokọ lori awọn eto Isopọ ọja kọọkan — ko "
-"si bọtini API ti a nilo."
+"MailPoet ti wa ni iṣẹ. Yan awọn atokọ lori awọn eto Isopọ ọja kọọkan — ko si "
+"bọtini API ti a nilo."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:175
 msgid ""
 "Install and activate the MailPoet plugin to sync customers to lists. No API "
 "key is required."
 msgstr ""
-"Fi sori ẹrọ ati muu ṣiṣẹ MailPoet plugin lati sopọ awọn alabara si awọn "
-"atokọ. Ko si bọtini API ti a nilo."
+"Fi sori ẹrọ ati muu ṣiṣẹ MailPoet plugin lati sopọ awọn alabara si awọn atokọ. "
+"Ko si bọtini API ti a nilo."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:183
 msgid "Meta Pixel ID"
@@ -6059,8 +6065,8 @@ msgid ""
 "Sends an InitiateCheckout event to an existing Meta Pixel installation when "
 "the checkout form is displayed."
 msgstr ""
-"Firanṣẹ iṣẹlẹ BẹrẹRira si fifi sori Meta Pixel ti o wa tẹlẹ nigbati fọọmu "
-"rira ba han."
+"Firanṣẹ iṣẹlẹ BẹrẹRira si fifi sori Meta Pixel ti o wa tẹlẹ nigbati fọọmu rira "
+"ba han."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:203
 msgid "Add Payment Info"
@@ -6103,16 +6109,14 @@ msgstr "Nṣiṣẹ iṣẹlẹ rira si fifi sori Google Analytics tabi Data Lay
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:243
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:254
 msgid ""
-"Requires Google Analytics, Google Tag Manager, or another plugin/theme to "
-"load ga, gtag, or dataLayer on the checkout page."
+"Requires Google Analytics, Google Tag Manager, or another plugin/theme to load "
+"ga, gtag, or dataLayer on the checkout page."
 msgstr ""
-"Nilo Google Analytics, Google Tag Manager, tabi plugin/theme miiran lati "
-"gbe ga, gtag, tabi dataLayer lori oju-iwe isanwo."
+"Nilo Google Analytics, Google Tag Manager, tabi plugin/theme miiran lati gbe "
+"ga, gtag, tabi dataLayer lori oju-iwe isanwo."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:253
-msgid ""
-"Sends a generate_lead event when a two-step checkout captures customer "
-"details."
+msgid "Sends a generate_lead event when a two-step checkout captures customer details."
 msgstr "Nṣiṣẹ iṣẹlẹ generate_lead nigbati isanwo igbesẹ meji ba mu alaye alabara."
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:260
@@ -6121,8 +6125,8 @@ msgstr "Iru"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-integration-options.php:265
 msgid ""
-"Choose the event format that matches the analytics script already installed "
-"on this site."
+"Choose the event format that matches the analytics script already installed on "
+"this site."
 msgstr ""
 "Yan ọna kika iṣẹlẹ ti o baamu iwe afọwọkọ itupalẹ ti a ti fi sori ẹrọ tẹlẹ "
 "lori aaye yii."
@@ -6186,16 +6190,18 @@ msgid "Tags"
 msgstr "Tẹ́gí"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:289
+#: admin/welcome/shell.php:55
 #. translators: %s: plugin title.
+#. translators: %s: plugin name.
 #, php-format
 msgid "Welcome to %s"
 msgstr "Kaabọ si %s"
 
 #: admin/settings/traits/trait-ppcart-admin-settings-screen.php:290
 msgid ""
-"To get started, head over to the settings page to connect your Stripe "
-"account and select your currency. Once that's done, you'll be ready to "
-"create your first product!"
+"To get started, head over to the settings page to connect your Stripe account "
+"and select your currency. Once that's done, you'll be ready to create your "
+"first product!"
 msgstr ""
 "Lati bẹrẹ, lọ si oju-iwe eto lati sopọ iroyin Stripe rẹ ki o yan owo rẹ. "
 "Lẹ́yìn ti a ti ṣe eyi, iwọ yoo ti ṣetan lati ṣẹda ọja rẹ akọkọ!"
@@ -6204,23 +6210,23 @@ msgstr ""
 msgid "Get Started!"
 msgstr "Bẹrẹ!"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:65
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:71
 msgid "Tax Options"
 msgstr "Awọn aṣayan Owo-ori"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:85
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:91
 msgid "Invoice Options"
 msgstr "Awọn aṣayan Iwe-owo"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:117
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:123
 msgid "Import Stripe subscriptions"
 msgstr "Gbé àwọn ìforúkọsílẹ̀ Stripe wọlé"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:124
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:130
 msgid "Import a Stripe payment"
 msgstr "Gbé ìsanwó Stripe kan wọlé"
 
-#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:131
+#: admin/settings/traits/trait-ppcart-admin-settings-sections.php:137
 msgid "Stripe fees"
 msgstr "Àwọn owó ìṣàkóso Stripe"
 
@@ -6320,6 +6326,44 @@ msgstr "Square Addon aṣẹ ko ni aṣeyọri."
 msgid "Square Addon deactivation failed."
 msgstr "Square Addon pa aṣẹ ko ni aṣeyọri."
 
+#: admin/templates/extensions-list.php:14
+msgid ""
+"Run referral, influencer, and affiliate programs effortlessly. Recruit "
+"partners, customize commission plans, and automate payouts. The trusted plugin "
+"to expand reach, boost sales, grow your brand, and maximize ROI."
+msgstr ""
+"Ṣe àwọn ètò ìtọ́kasí, àwọn olùgbéga ọjà, àti àwọn alábàáṣiṣẹ́pọ̀ ní rọrùn. Gba "
+"àwọn alábàáṣiṣẹ́pọ̀ sílẹ̀, ṣe àtúnṣe àwọn ètò owó iṣẹ́, kí o sì ṣe àìfọwọ́yí "
+"àwọn ìsanwó jáde. Ohun èlò ìfikún tí a gbẹ́kẹ̀ lé láti mú kí ọ̀pọ̀ ènìyàn mọ̀ "
+"nípa rẹ, mú títà ọjà pọ̀ sí i, mú kí àmì ọjà rẹ dàgbà, àti láti mú ROI pọ̀ sí "
+"i."
+
+#: admin/templates/extensions-list.php:23
+msgid ""
+"Offer global and local payment methods and get onboarded in minutes, with "
+"support in your language."
+msgstr ""
+"Pèsè àwọn ọ̀nà ìsanwó àgbáyé àti ti agbègbè, kí o sì parí ìforúkọsílẹ̀ láàárín "
+"ìṣẹ́jú díẹ̀, pẹ̀lú ìrànlọ́wọ́ ní èdè rẹ."
+
+#: admin/templates/extensions-list.php:32
+msgid ""
+"Accept payments in your PublishPress Cart store with Razorpay. Integration and "
+"online onboarding included."
+msgstr ""
+"Gba ìsanwó nínú ilé ìtajà PublishPress Cart rẹ pẹ̀lú Razorpay. Ìsopọ̀ àti "
+"ìforúkọsílẹ̀ lórí ayélujára wà nínú rẹ̀."
+
+#: admin/templates/extensions-list.php:41
+msgid ""
+"Accepting payments is easy with Square. Clear rates, fast deposits (1-2 "
+"business days). Sell online and in person, and sync all payments, items and "
+"inventory."
+msgstr ""
+"Gbigba ìsanwó rọrùn pẹ̀lú Square. Owó ìṣàkóso tó ṣe kedere, àwọn ìpamọ́ owó tó "
+"yára (ọjọ́ iṣẹ́ 1-2). Ta lórí ayélujára àti ní ojúkojú, kí o sì mú gbogbo "
+"ìsanwó, ọjà àti ọjà inú ìpamọ́ bá ara wọn mu."
+
 #: admin/templates/order-admin-save-post-ppcart-order.php:111
 #. translators: %1$s is replaced with "string"
 #, php-format
@@ -6370,11 +6414,11 @@ msgstr "Aṣiṣe: Jọ̀wọ́ tún gbìmọ̀ lẹ́ẹ̀kan síi."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:65
 msgid "Order ID is missing."
-msgstr "ID àṣẹ kò sí."
+msgstr "A kò rí ID àṣẹ náà."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:66
 msgid "Sync this order with Stripe?"
-msgstr "Ṣe àìṣiṣẹ́pọ̀ àṣẹ yìí pẹ̀lú Stripe?"
+msgstr "Ṣe ìmúṣiṣẹpọ̀ àṣẹ yìí pẹ̀lú Stripe?"
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:68
 msgid "Migration required"
@@ -6385,8 +6429,8 @@ msgid ""
 "You have 1 stored credential in plaintext. After enabling encryption, run "
 "migration from Settings → Maintenance to encrypt it."
 msgstr ""
-"O ni 1 iwe-ẹri ti o tọju ni ọrọ-ọrọ. Lẹhin ti muu ṣiṣẹ ẹniti, ṣiṣe "
-"iṣipopada lati Eto → Itọju lati ṣe encrypt rẹ."
+"O ni 1 iwe-ẹri ti o tọju ni ọrọ-ọrọ. Lẹhin ti muu ṣiṣẹ ẹniti, ṣiṣe iṣipopada "
+"lati Eto → Itọju lati ṣe encrypt rẹ."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:71
 #. translators: %d: number of stored credentials.
@@ -6395,15 +6439,17 @@ msgid ""
 "You have %d stored credentials in plaintext. After enabling encryption, run "
 "migration from Settings → Maintenance to encrypt them."
 msgstr ""
-"O ni %d iwe-ẹri ti o tọju ni ọrọ-ọrọ. Lẹhin ti muu ṣiṣẹ ẹniti, ṣiṣe "
-"iṣipopada lati Eto → Itọju lati ṣe encrypt wọn."
+"O ni %d iwe-ẹri ti o tọju ni ọrọ-ọrọ. Lẹhin ti muu ṣiṣẹ ẹniti, ṣiṣe iṣipopada "
+"lati Eto → Itọju lati ṣe encrypt wọn."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:72
 msgid "Encryption updated"
 msgstr "Encryption ti ni imudojuiwọn"
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:73
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:203
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:189
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:223
 msgid "Continue"
 msgstr "Tẹsiwaju"
 
@@ -6471,8 +6517,8 @@ msgstr "Ṣe ìmúlẹ̀ yìí..."
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:169
 msgid "Email preview could not be generated. Please refresh the page and try again."
 msgstr ""
-"Ìmúlẹ̀ imeeli kò lè ṣẹ́ṣẹ̀. Jọ̀wọ́ tún ojú-ìwé náà ṣe ki o tún gbìmọ̀ "
-"lẹ́ẹ̀kan síi."
+"Ìmúlẹ̀ imeeli kò lè ṣẹ́ṣẹ̀. Jọ̀wọ́ tún ojú-ìwé náà ṣe ki o tún gbìmọ̀ lẹ́ẹ̀kan "
+"síi."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:135
 msgid "Close Preview"
@@ -6493,16 +6539,16 @@ msgid ""
 "Encrypt %d plaintext credential(s) in the database? Take a backup first and "
 "run this during a maintenance window."
 msgstr ""
-"Encrypt %d iwe-ẹri ọrọ-ọrọ ni ibi ipamọ data? Gba afẹyinti akọkọ ki o si "
-"ṣiṣẹ eyi ni window itọju."
+"Encrypt %d iwe-ẹri ọrọ-ọrọ ni ibi ipamọ data? Gba afẹyinti akọkọ ki o si ṣiṣẹ "
+"eyi ni window itọju."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:141
 msgid ""
-"Scan stored credentials and encrypt any plaintext values? Take a backup "
-"first and run this during a maintenance window."
+"Scan stored credentials and encrypt any plaintext values? Take a backup first "
+"and run this during a maintenance window."
 msgstr ""
-"Ṣayẹwo awọn iwe-ẹri ti o tọju ki o encrypt eyikeyi iye ọrọ-ọrọ? Gba "
-"afẹyinti akọkọ ki o si ṣiṣẹ eyi ni window itọju."
+"Ṣayẹwo awọn iwe-ẹri ti o tọju ki o encrypt eyikeyi iye ọrọ-ọrọ? Gba afẹyinti "
+"akọkọ ki o si ṣiṣẹ eyi ni window itọju."
 
 #: admin/traits/templates/admin-assets-enqueue-scripts.php:152
 msgid "Uploading file…"
@@ -6606,14 +6652,13 @@ msgstr "Aṣiṣe sọdọtun Mailchimp tags: %s"
 #: public/controllers/checkout/traits/templates/checkout-validation-check-purchase-limit.php:16
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:14
 #: public/controllers/order/traits/templates/order-cart-ppcart-update-cart-amount.php:13
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:34
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:109
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:32
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:111
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:13
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:35
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:43
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:48
-#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:64
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:11
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:36
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:59
+#: public/controllers/order/traits/templates/order-stripe-update-stripe-order-status.php:73
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:22
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:19
 #: public/controllers/payment/traits/trait-ppcart-public-payment-intent.php:30
@@ -6643,29 +6688,27 @@ msgstr "%s aṣiṣe isopọ."
 msgid ""
 "Unable to connect to the integration(s) listed below. Go to the %1$s <a "
 "href=\"%2$s\" rel=\"noreferrer noopener\" "
-"data-testid=\"ppcart-admin-notice-integration-settings\">settings page</a> "
-"to check your integration settings.</p>"
+"data-testid=\"ppcart-admin-notice-integration-settings\">settings page</a> to "
+"check your integration settings.</p>"
 msgstr ""
 "Ko le sopọ si isopọ (s) ti a ṣe akojọ silẹ ni isalẹ. Lọ si %1$s <a "
 "href=\"%2$s\" rel=\"noreferrer noopener\" "
-"data-testid=\"ppcart-admin-notice-integration-settings\">oju-iwe eto</a> "
-"lati ṣayẹwo awọn eto isopọ rẹ.</p>"
+"data-testid=\"ppcart-admin-notice-integration-settings\">oju-iwe eto</a> lati "
+"ṣayẹwo awọn eto isopọ rẹ.</p>"
 
 #: admin/traits/templates/notices-admin-notices.php:70
 msgid ""
 "Stripe Connect is enabled, but the destination account is missing for the "
 "active API mode."
 msgstr ""
-"Sopọ Stripe ti wa ni mu ṣiṣẹ, ṣugbọn akọọlẹ ibi-afẹde ko si fun ipo API ti "
-"n ṣiṣẹ."
+"Sopọ Stripe ti wa ni mu ṣiṣẹ, ṣugbọn akọọlẹ ibi-afẹde ko si fun ipo API ti n "
+"ṣiṣẹ."
 
 #: admin/traits/templates/notices-admin-notices.php:71
 msgid ""
 "Use the Connect with Stripe button in Stripe settings to connect an account "
 "for this mode."
-msgstr ""
-"Lo bọtini Sopọ pẹlu Stripe ninu awọn eto Stripe lati sopọ akọọlẹ fun ipo "
-"yii."
+msgstr "Lo bọtini Sopọ pẹlu Stripe ninu awọn eto Stripe lati sopọ akọọlẹ fun ipo yii."
 
 #: admin/traits/templates/notices-admin-notices.php:74
 msgid "Stripe Connect destination account format is invalid."
@@ -6694,12 +6737,11 @@ msgstr ""
 
 #: admin/traits/templates/notices-admin-notices.php:83
 msgid ""
-"Stripe is using legacy credentials that are not stored as direct Stripe "
-"keys. Use Connect with Stripe before removing payment decryptor support."
+"Stripe is using legacy credentials that are not stored as direct Stripe keys. "
+"Use Connect with Stripe before removing payment decryptor support."
 msgstr ""
-"Stripe n lo awọn iwe-ẹri atijọ ti a ko tọju gẹgẹbi awọn bọtini Stripe "
-"taara. Lo Connect pẹlu Stripe ṣaaju ki o to yọ atilẹyin decryptor isanwo "
-"kuro."
+"Stripe n lo awọn iwe-ẹri atijọ ti a ko tọju gẹgẹbi awọn bọtini Stripe taara. "
+"Lo Connect pẹlu Stripe ṣaaju ki o to yọ atilẹyin decryptor isanwo kuro."
 
 #: admin/traits/templates/notices-admin-notices.php:86
 msgid "Stripe secret key is missing for the active API mode."
@@ -6725,11 +6767,11 @@ msgstr "Ipo asopọ Stripe nilo ifojusi."
 #. translators: 1: charges enabled status, 2: payouts enabled status, 3: currently due count, 4: past due count.
 #, php-format
 msgid ""
-"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, "
-"past_due: %4$d."
+"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, past_due: "
+"%4$d."
 msgstr ""
-"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, "
-"past_due: %4$d."
+"charges_enabled: %1$s, payouts_enabled: %2$s, currently_due: %3$d, past_due: "
+"%4$d."
 
 #: admin/traits/templates/notices-admin-notices.php:117
 msgid "Open connected account in Stripe"
@@ -6791,13 +6833,13 @@ msgstr "Iṣoro kan wa ni yiyọ %1$s rẹ lati aṣẹ #%2$d."
 
 #: admin/traits/trait-ppcart-admin-privacy.php:193
 msgid ""
-"<p class=\"privacy-policy-tutorial\">This sample language includes the "
-"basics around what personal data your PublishPress Cart installation may be "
-"collecting, storing and sharing, as well as who may have access to that "
-"data. Depending on what settings are enabled and which additional plugins "
-"are used, the specific information shared by your site will vary. We "
-"recommend consulting with a lawyer when deciding what information to "
-"disclose on your privacy policy.</p>\n"
+"<p class=\"privacy-policy-tutorial\">This sample language includes the basics "
+"around what personal data your PublishPress Cart installation may be "
+"collecting, storing and sharing, as well as who may have access to that data. "
+"Depending on what settings are enabled and which additional plugins are used, "
+"the specific information shared by your site will vary. We recommend "
+"consulting with a lawyer when deciding what information to disclose on your "
+"privacy policy.</p>\n"
 "<h2>What we collect and store</h2>\n"
 "<p>We collect information about you during the checkout process as well as "
 "some basic activities such as the dates you make purchases, or cancel your "
@@ -6806,16 +6848,15 @@ msgid ""
 "<ul>\n"
 "   <li>— Products you’ve viewed:  we’ll use this to, for example, send you "
 "reminders about products you’ve recently viewed</li>\n"
-"   <li>— IP address: we’ll use this for purposes like tracking which "
-"products you've purchased and what discounts you’re eligible for</li>\n"
-"   <li>— Name, email and physical address: we’ll ask you to enter this so "
-"we can communicate with you about your order and deliver your order to "
-"you!</li>\n"
+"   <li>— IP address: we’ll use this for purposes like tracking which products "
+"you've purchased and what discounts you’re eligible for</li>\n"
+"   <li>— Name, email and physical address: we’ll ask you to enter this so we "
+"can communicate with you about your order and deliver your order to you!</li>\n"
 "</ul>\n"
-"<p>When you purchase from us, we’ll ask you to provide information "
-"including your name, billing/shipping address, email address, phone number, "
-"credit card/payment details and optional account information like username "
-"and password. We’ll use this information for purposes, such as, to:</p>\n"
+"<p>When you purchase from us, we’ll ask you to provide information including "
+"your name, billing/shipping address, email address, phone number, credit "
+"card/payment details and optional account information like username and "
+"password. We’ll use this information for purposes, such as, to:</p>\n"
 "<ul>\n"
 "   <li>— Send you information about your account and order</li>\n"
 "   <li>— Respond to your requests, including refunds and complaints</li>\n"
@@ -6824,20 +6865,19 @@ msgid ""
 "   <li>— Improve our store offerings</li>\n"
 "   <li>— Send you marketing messages, if you choose to receive them</li>\n"
 "</ul>\n"
-"<p>If you create an account, we will store your name, address, email and "
-"phone number, which will be used to populate the checkout for future "
-"orders.</p>\n"
+"<p>If you create an account, we will store your name, address, email and phone "
+"number, which will be used to populate the checkout for future orders.</p>\n"
 "<p>We generally store information about you for as long as we need the "
-"information for the purposes for which we collect and use it, and we are "
-"not legally required to continue to keep it. For example, we will store "
-"order information for XXX years for tax and accounting purposes. This "
-"includes your name, email address and billing/shipping address.</p>\n"
+"information for the purposes for which we collect and use it, and we are not "
+"legally required to continue to keep it. For example, we will store order "
+"information for XXX years for tax and accounting purposes. This includes your "
+"name, email address and billing/shipping address.</p>\n"
 "<h2>Who on our team has access</h2>\n"
 "<p>Members of our team have access to the information you provide us. For "
 "example, site Owner/Administrators can access:</p>\n"
 "<ul>\n"
-"   <li>— Order information like what was purchased, subscription "
-"information, payment dates and amounts, and</li>\n"
+"   <li>— Order information like what was purchased, subscription information, "
+"payment dates and amounts, and</li>\n"
 "   <li>— Customer information like your name, username / email address, and "
 "address information.</li>\n"
 "</ul>\n"
@@ -6845,53 +6885,51 @@ msgid ""
 "process refunds and support you.</p>\n"
 "<h2>What we share with others</h2>\n"
 "<p><em>\n"
-"  In this section you should list who you’re sharing data with, and for "
-"what purpose. This could include, but may not be limited to, "
-"analytics/reporting tools, marketing services (such as email services like "
-"MailChimp, ActiveCampaign or Kit), payment gateways, and third party "
-"embeds.\n"
+"  In this section you should list who you’re sharing data with, and for what "
+"purpose. This could include, but may not be limited to, analytics/reporting "
+"tools, marketing services (such as email services like MailChimp, "
+"ActiveCampaign or Kit), payment gateways, and third party embeds.\n"
 "</em></p>\n"
 "<p><em>\n"
-"We share information with third parties who help us provide additional "
-"contact services to you; for example – [enter your third party platforms "
-"such as Analytics, Email Marketing, or any others and short description of "
-"their purpose. If you have a DPA from that service, this would be a good "
-"place to include that also.]\n"
+"We share information with third parties who help us provide additional contact "
+"services to you; for example – [enter your third party platforms such as "
+"Analytics, Email Marketing, or any others and short description of their "
+"purpose. If you have a DPA from that service, this would be a good place to "
+"include that also.]\n"
 "</em></p>\n"
 "<h3>Payments</h3>\n"
-"<p class=\"privacy-policy-tutorial\">In this subsection you should list "
-"which third party payment processors you’re using to take payments on your "
-"store since these may handle customer data. We’ve included Stripe as an "
-"example, but you should remove this if you’re not using Stripe.</p>\n"
-"<p>We accept payments through Stripe. When processing payments, some of "
-"your data will be passed to Stripe, including information required to "
-"process or support the payment, such as the purchase total and billing "
-"information.</p>\n"
+"<p class=\"privacy-policy-tutorial\">In this subsection you should list which "
+"third party payment processors you’re using to take payments on your store "
+"since these may handle customer data. We’ve included Stripe as an example, but "
+"you should remove this if you’re not using Stripe.</p>\n"
+"<p>We accept payments through Stripe. When processing payments, some of your "
+"data will be passed to Stripe, including information required to process or "
+"support the payment, such as the purchase total and billing information.</p>\n"
 "<p>Please see the <a href=\"https://stripe.com/privacy\">Stripe Privacy "
 "Policy</a> for more details.</p>"
 msgstr ""
 "<p class=\"privacy-policy-tutorial\">Eyi jẹ́ àpẹẹrẹ èdè tó ní ìmọ̀ nípa "
-"ìmọ̀ràn ẹni kọọkan tí fifi sori PublishPress Cart rẹ̀ lè máa gba, tọ́jú, "
-"àti pin, pẹ̀lú ẹni tó lè ní iraye si ìmọ̀ yẹn. Gẹ́gẹ́ bí àwọn àṣàyàn tí a "
-"ti mu ṣiṣẹ́ àti àwọn afikun tó jẹ́ míì tí a ṣe, ìmọ̀ pàtó tó pin nipasẹ "
-"ojú-ìwé rẹ̀ máa yàtọ̀. A ṣàbẹwò láti bá agbẹjọ́rò kan sọrọ nígbà tí a bá n "
-"pinnu ohun tó yẹ kí a sọ nípa ìpolówó ìmọ̀ràn rẹ.</p>\r\n"
+"ìmọ̀ràn ẹni kọọkan tí fifi sori PublishPress Cart rẹ̀ lè máa gba, tọ́jú, àti "
+"pin, pẹ̀lú ẹni tó lè ní iraye si ìmọ̀ yẹn. Gẹ́gẹ́ bí àwọn àṣàyàn tí a ti mu "
+"ṣiṣẹ́ àti àwọn afikun tó jẹ́ míì tí a ṣe, ìmọ̀ pàtó tó pin nipasẹ ojú-ìwé rẹ̀ "
+"máa yàtọ̀. A ṣàbẹwò láti bá agbẹjọ́rò kan sọrọ nígbà tí a bá n pinnu ohun tó "
+"yẹ kí a sọ nípa ìpolówó ìmọ̀ràn rẹ.</p>\r\n"
 "<h2>Ohun tí a gba àti tọ́jú</h2>\r\n"
-"<p>A gba ìmọ̀ nípa rẹ̀ nígbà ìlànà rira bíi àwọn iṣẹ́ ipilẹ bíi ọjọ́ tí o "
-"ṣe ra, tàbí fagilé ìkànsí rẹ̀ pẹ̀lú wa.</p>\r\n"
+"<p>A gba ìmọ̀ nípa rẹ̀ nígbà ìlànà rira bíi àwọn iṣẹ́ ipilẹ bíi ọjọ́ tí o ṣe "
+"ra, tàbí fagilé ìkànsí rẹ̀ pẹ̀lú wa.</p>\r\n"
 "<p>Nígbà tí o bá ṣàbẹwò ojú-ìwé wa, a máa tọ́pinpin:</p>\r\n"
 "<ul>\r\n"
-"   <li>— Àwọn ọja tí o ti wo: a máa lo eyi láti, fún àpẹẹrẹ, ránṣẹ́ sí ọ "
-"nípa àwọn ọja tí o ti wo laipẹ́</li>\r\n"
-"   <li>— Àdírẹ́s IP: a máa lo eyi fún àwọn ìdí bíi tọ́pinpin àwọn ọja tí o "
-"ti ra àti ohun ìdíyelé tí o yẹ kí o gba</li>\r\n"
-"   <li>— Orúkọ, imeeli àti àdírẹ́s gidi: a máa béèrè pé ki o tẹ̀ síbẹ̀ kí a "
-"lè bá ọ sọrọ nípa àṣẹ rẹ̀ àti fi àṣẹ rẹ̀ ranṣẹ́ sí ọ!</li>\r\n"
+"   <li>— Àwọn ọja tí o ti wo: a máa lo eyi láti, fún àpẹẹrẹ, ránṣẹ́ sí ọ nípa "
+"àwọn ọja tí o ti wo laipẹ́</li>\r\n"
+"   <li>— Àdírẹ́s IP: a máa lo eyi fún àwọn ìdí bíi tọ́pinpin àwọn ọja tí o ti "
+"ra àti ohun ìdíyelé tí o yẹ kí o gba</li>\r\n"
+"   <li>— Orúkọ, imeeli àti àdírẹ́s gidi: a máa béèrè pé ki o tẹ̀ síbẹ̀ kí a lè "
+"bá ọ sọrọ nípa àṣẹ rẹ̀ àti fi àṣẹ rẹ̀ ranṣẹ́ sí ọ!</li>\r\n"
 "</ul>\r\n"
 "<p>Nígbà tí o bá ra lọ́wọ́ wa, a máa béèrè pé ki o pese ìmọ̀ tó ní àkópọ̀ "
-"orúkọ rẹ, àdírẹ́s ìsanwo/ìfiránṣẹ́, àdírẹ́s imeeli, nômba tẹ́lèfóònù, "
-"àkàǹtì kaadi/ìsanwo àti ìmọ̀ àkàǹtì àṣàyàn bí orúkọ olumulo ati ọrọìsirò. A "
-"máa lo ìmọ̀ yìí fún àwọn ìdí, gẹ́gẹ́ bí, láti:</p>\r\n"
+"orúkọ rẹ, àdírẹ́s ìsanwo/ìfiránṣẹ́, àdírẹ́s imeeli, nômba tẹ́lèfóònù, àkàǹtì "
+"kaadi/ìsanwo àti ìmọ̀ àkàǹtì àṣàyàn bí orúkọ olumulo ati ọrọìsirò. A máa lo "
+"ìmọ̀ yìí fún àwọn ìdí, gẹ́gẹ́ bí, láti:</p>\r\n"
 "<ul>\r\n"
 "   <li>— Ránṣẹ́ sí ọ nípa àkàǹtì rẹ̀ àti àṣẹ</li>\r\n"
 "   <li>— Fesi sí àwọn ìbéèrè rẹ, pẹ̀lú àwọn agbapada àti ẹjọ́</li>\r\n"
@@ -6901,12 +6939,12 @@ msgstr ""
 "   <li>— Ránṣẹ́ sí ọ nípa ìkìlọ̀ tita, bí o bá yàn láti gba wọn</li>\r\n"
 "</ul>\r\n"
 "<p>Tí o bá dá àkàǹtì kan, a máa tọ́jú orúkọ rẹ, àdírẹ́s, imeeli àti nômba "
-"tẹ́lèfóònù rẹ, tó máa jẹ́ ìmọ̀ tó máa fi hàn nígbà ìlànà rira fún àwọn àṣẹ "
-"tó n bọ.</p>\r\n"
-"<p>A n tọ́jú ìmọ̀ nípa rẹ fún gbogbo igba tí a bá nílò ìmọ̀ yẹn fún àwọn "
-"ìdí tó jẹ́ pé a gba àti lo, a kò sí ní bẹ̀rẹ̀ sí ní títọ́jú rẹ. Fún àpẹẹrẹ, "
-"a máa tọ́jú ìmọ̀ àṣẹ fún XXX ọdún fún ìdí owó-ori àti ìṣirò. Eyi ní orúkọ "
-"rẹ, àdírẹ́s imeeli àti àdírẹ́s ìsanwo/ìfiránṣẹ́.</p>\r\n"
+"tẹ́lèfóònù rẹ, tó máa jẹ́ ìmọ̀ tó máa fi hàn nígbà ìlànà rira fún àwọn àṣẹ tó "
+"n bọ.</p>\r\n"
+"<p>A n tọ́jú ìmọ̀ nípa rẹ fún gbogbo igba tí a bá nílò ìmọ̀ yẹn fún àwọn ìdí "
+"tó jẹ́ pé a gba àti lo, a kò sí ní bẹ̀rẹ̀ sí ní títọ́jú rẹ. Fún àpẹẹrẹ, a máa "
+"tọ́jú ìmọ̀ àṣẹ fún XXX ọdún fún ìdí owó-ori àti ìṣirò. Eyi ní orúkọ rẹ, "
+"àdírẹ́s imeeli àti àdírẹ́s ìsanwo/ìfiránṣẹ́.</p>\r\n"
 "<h2>Ta ni ní ẹgbẹ́ wa tó ní iraye si</h2>\r\n"
 "<p>Àwọn ọmọ ẹgbẹ́ wa ní iraye si ìmọ̀ tí o fún wa. Fún àpẹẹrẹ, Olùní "
 "ojú-ìwé/Àmúgbá le ní iraye si:</p>\r\n"
@@ -6916,31 +6954,31 @@ msgstr ""
 "   <li>— Ìmọ̀ oníbàárà bí orúkọ rẹ, orúkọ olumulo/imeeli, àti ìmọ̀ "
 "àdírẹ́s.</li>\r\n"
 "</ul>\r\n"
-"<p>Àwọn ọmọ ẹgbẹ́ wa ní iraye si ìmọ̀ yìí láti ran ẹ́ lọwọ láti "
-"fọwọ́sowọpọ̀ àwọn àṣẹ, ṣe agbapada àti ṣe atilẹyin fún ọ.</p>\r\n"
+"<p>Àwọn ọmọ ẹgbẹ́ wa ní iraye si ìmọ̀ yìí láti ran ẹ́ lọwọ láti fọwọ́sowọpọ̀ "
+"àwọn àṣẹ, ṣe agbapada àti ṣe atilẹyin fún ọ.</p>\r\n"
 "<h2>Ohun tí a pin pẹ̀lú àwọn mìíràn</h2>\r\n"
 "<p><em>\r\n"
-"  Nínú apá yìí, o yẹ kí o kàkọ́ nípa ẹnikẹ́ni tí o n pin ìmọ̀ pẹ̀lú, àti "
-"fún kí ni. Eyi lè ní, ṣùgbọ́n kò lé ni kó, àwọn irinṣẹ́ àtúntò/ìròyìn, iṣẹ́ "
-"tita (bíi iṣẹ́ imeeli bí MailChimp, ActiveCampaign tàbí Kit), àwọn ilẹ̀kùn "
-"ìsanwo, àti àwọn ìkànsí ẹlòmíràn.\r\n"
+"  Nínú apá yìí, o yẹ kí o kàkọ́ nípa ẹnikẹ́ni tí o n pin ìmọ̀ pẹ̀lú, àti fún "
+"kí ni. Eyi lè ní, ṣùgbọ́n kò lé ni kó, àwọn irinṣẹ́ àtúntò/ìròyìn, iṣẹ́ tita "
+"(bíi iṣẹ́ imeeli bí MailChimp, ActiveCampaign tàbí Kit), àwọn ilẹ̀kùn ìsanwo, "
+"àti àwọn ìkànsí ẹlòmíràn.\r\n"
 "</em></p>\r\n"
 "<p><em>\r\n"
 "A pin ìmọ̀ pẹ̀lú àwọn ẹlòmíràn tó ṣe iranlọwọ fún wa láti pese àwọn iṣẹ́ "
 "ìbánisọ̀rọ̀ míì sí ọ; fún àpẹẹrẹ – [tẹ̀ síbẹ̀ àwọn pẹpẹ ẹlòmíràn rẹ bíi "
-"Àtúntò, Tita Imeeli, tàbí àwọn mìíràn àti àpejuwe kékèké ti ìdí wọn. Tí o "
-"bá ní DPA láti iṣẹ́ yẹn, eyi jẹ́ ibi tó dára láti fi kún un náà.]\r\n"
+"Àtúntò, Tita Imeeli, tàbí àwọn mìíràn àti àpejuwe kékèké ti ìdí wọn. Tí o bá "
+"ní DPA láti iṣẹ́ yẹn, eyi jẹ́ ibi tó dára láti fi kún un náà.]\r\n"
 "</em></p>\r\n"
 "<h3>Ìsanwo</h3>\r\n"
-"<p class=\"privacy-policy-tutorial\">Nínú apá yìí, o yẹ kí o kàkọ́ nípa "
-"àwọn aṣàyàn ìsanwo ẹlòmíràn tí o n lo láti gba ìsanwo ní ìtajà rẹ, níwọ̀n "
-"bí wọ́n lè ní ìmọ̀ oníbàárà. A ti fi Stripe gẹ́gẹ́ bí àpẹẹrẹ, ṣùgbọ́n o yẹ "
-"kí o yọ́kúrò ní eyi tí o kò bá n lo Stripe.</p>\r\n"
-"<p>A n gba ìsanwo nípasẹ̀ Stripe. Nígbà ìṣàkóso ìsanwo, diẹ ninu ìmọ̀ rẹ "
-"yóò lọ sí Stripe, pẹ̀lú ìmọ̀ tí a nílò láti ṣe ìṣàkóso tàbí ṣe atilẹyin "
-"ìsanwo, bíi apapọ rira àti ìmọ̀ ìsanwo.</p>\r\n"
-"<p>Jọ̀wọ́ wo <a href=\"https://stripe.com/privacy\">Ìpolówó ìmọ̀ràn "
-"Stripe</a> fún àlàyé diẹ sii.</p></source>\n"
+"<p class=\"privacy-policy-tutorial\">Nínú apá yìí, o yẹ kí o kàkọ́ nípa àwọn "
+"aṣàyàn ìsanwo ẹlòmíràn tí o n lo láti gba ìsanwo ní ìtajà rẹ, níwọ̀n bí wọ́n "
+"lè ní ìmọ̀ oníbàárà. A ti fi Stripe gẹ́gẹ́ bí àpẹẹrẹ, ṣùgbọ́n o yẹ kí o "
+"yọ́kúrò ní eyi tí o kò bá n lo Stripe.</p>\r\n"
+"<p>A n gba ìsanwo nípasẹ̀ Stripe. Nígbà ìṣàkóso ìsanwo, diẹ ninu ìmọ̀ rẹ yóò "
+"lọ sí Stripe, pẹ̀lú ìmọ̀ tí a nílò láti ṣe ìṣàkóso tàbí ṣe atilẹyin ìsanwo, "
+"bíi apapọ rira àti ìmọ̀ ìsanwo.</p>\r\n"
+"<p>Jọ̀wọ́ wo <a href=\"https://stripe.com/privacy\">Ìpolówó ìmọ̀ràn Stripe</a> "
+"fún àlàyé diẹ sii.</p></source>\n"
 "<t i=\"3\">Owó ní ìfiránṣẹ́"
 
 #: admin/traits/trait-ppcart-admin-product-duplicate.php:51
@@ -6980,6 +7018,166 @@ msgstr "Ọja ti atunkọ. ID ọja tuntun: %d."
 #: public/templates/functions/payment-address.php:321
 msgid "Address Line 2"
 msgstr "Àkójọpọ̀ Adirẹsi 2"
+
+#: admin/welcome/class-ppcart-welcome-pages.php:10
+msgid "Customers browse your products."
+msgstr "Àwọn oníbàárà ń wo àwọn ọjà rẹ."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:11
+msgid "Customers review what they selected."
+msgstr "Àwọn oníbàárà ń ṣàyẹ̀wò àwọn ohun tí wọ́n ti yàn."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:12
+msgid "Customers enter their details and pay."
+msgstr "Àwọn oníbàárà ń tẹ àwọn àlàyé wọn sí i, wọ́n sì ń sanwó."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:13
+msgid "Customers find their orders and downloads."
+msgstr "Àwọn oníbàárà ń wá àwọn àṣẹ àti àwọn ohun tí wọ́n gbà jáde."
+
+#: admin/welcome/class-ppcart-welcome-pages.php:14
+msgid "Customers see this page after they pay."
+msgstr "Àwọn oníbàárà máa ń rí ojú-ewé yìí lẹ́yìn tí wọ́n bá sanwó."
+
+#: admin/welcome/class-ppcart-welcome-steps.php:12
+#: admin/welcome/store.php:12
+msgid "Store name"
+msgstr "Orúkọ ilé ìtajà"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:17
+msgid "Save and continue"
+msgstr "Fi pamọ́ kí o sì tẹ̀síwájú"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:25
+msgid "Create pages"
+msgstr "Ṣẹ̀dá àwọn ojú-ewé"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:28
+msgid "Finish"
+msgstr "Parí"
+
+#: admin/welcome/class-ppcart-welcome-steps.php:41
+msgid "Enter a store name to continue."
+msgstr "Tẹ orúkọ ilé ìtajà kan sí i láti tẹ̀síwájú."
+
+#: admin/welcome/finish.php:7
+msgid "Set up payments"
+msgstr "Ṣètò àwọn ìsanwó"
+
+#: admin/welcome/finish.php:7
+msgid "Choose how customers pay at checkout."
+msgstr "Yan bi awọn onibara ṣe sanwo ni wakati rira."
+
+#: admin/welcome/finish.php:8
+msgid "Getting started guide"
+msgstr "Itọsọna ibẹrẹ"
+
+#: admin/welcome/finish.php:8
+msgid "Learn how to publish and share a checkout page."
+msgstr "Kọ ẹkọ bi a ṣe le gbejade ati pin oju-iwe rira."
+
+#: admin/welcome/finish.php:9
+msgid "Dashboard"
+msgstr "dashboard"
+
+#: admin/welcome/finish.php:9
+msgid "See your orders and sales."
+msgstr "Wo àwọn àṣẹ àti títà ọjà rẹ."
+
+#: admin/welcome/finish.php:12
+msgid "Your store is ready."
+msgstr "Ilé ìtajà rẹ ti ṣetán."
+
+#: admin/welcome/finish.php:13
+msgid ""
+"Add a product and set its price. Then share its checkout page with your "
+"customers."
+msgstr ""
+"Fi ọjà kan kún un, kí o sì ṣètò iye owó rẹ. Lẹ́yìn náà, pín ojú-ewé ìsanwó rẹ "
+"pẹ̀lú àwọn oníbàárà rẹ."
+
+#: admin/welcome/finish.php:14
+msgid "Create your first product"
+msgstr "Ṣẹda ọja akọkọ rẹ"
+
+#: admin/welcome/finish.php:15
+msgid "Next steps"
+msgstr "Àwọn ìgbésẹ̀ tó kàn"
+
+#: admin/welcome/pages.php:6
+msgid "Create your store pages."
+msgstr "Ṣẹ̀dá àwọn ojú-ewé ilé ìtajà rẹ."
+
+#: admin/welcome/pages.php:7
+msgid ""
+"Customers need these pages. We keep the pages you have and create the missing "
+"ones."
+msgstr ""
+"Àwọn oníbàárà nílò àwọn ojú-ewé wọ̀nyí. A ó pa àwọn ojú-ewé tó ti wà mọ́, a ó "
+"sì ṣẹ̀dá àwọn tí kò sí."
+
+#: admin/welcome/pages.php:15
+msgid "Ready"
+msgstr "Ṣetán"
+
+#: admin/welcome/pages.php:17
+msgid "Will be created"
+msgstr "A ó ṣẹ̀dá"
+
+#: admin/welcome/pages.php:22
+msgid "View page"
+msgstr "Wo ojú-ewé"
+
+#: admin/welcome/shell.php:25
+msgid "Get Support"
+msgstr "Gba ìrànlọ́wọ́"
+
+#: admin/welcome/shell.php:29
+msgid "Setup steps"
+msgstr "Àwọn ìgbésẹ̀ ìṣètò"
+
+#: admin/welcome/shell.php:38
+msgid "(completed)"
+msgstr "(ti parí)"
+
+#: admin/welcome/shell.php:44
+msgid "Exit setup"
+msgstr "Jáde kúrò nínú ìṣètò"
+
+#: admin/welcome/shell.php:58
+#. translators: 1: current step number, 2: number of steps.
+#, php-format
+msgid "Step %1$d of %2$d"
+msgstr "Ìgbésẹ̀ %1$d nínú %2$d"
+
+#: admin/welcome/shell.php:69
+#: public/templates/my-account/order-detail.php:13
+#: public/templates/my-account/slm-plan-detail.php:9
+#: public/templates/my-account/subscription-detail.php:9
+msgid "Back"
+msgstr "Pada"
+
+#: admin/welcome/shell.php:72
+msgid "Skip this step"
+msgstr "Fo ìgbésẹ̀ yìí kọjá"
+
+#: admin/welcome/store.php:10
+msgid "Let’s set up your store."
+msgstr "Ẹ jẹ́ ká ṣètò ilé ìtajà rẹ."
+
+#: admin/welcome/store.php:11
+msgid ""
+"A few short steps and you are ready for your first customer. Start with your "
+"store name."
+msgstr ""
+"Àwọn ìgbésẹ̀ díẹ̀ tó rọrùn, ìwọ yóò sì ti ṣetán láti gba oníbàárà àkọ́kọ́ rẹ. "
+"Bẹ̀rẹ̀ pẹ̀lú orúkọ ilé ìtajà rẹ."
+
+#: admin/welcome/store.php:14
+msgid "Shown on invoices and emails. You can change it later in Settings."
+msgstr ""
+"A máa fi hàn lórí àwọn ìwé-ẹ̀rí ìsanwó àti àwọn ímeèlì. O lè yí i padà nígbà "
+"tó bá yá nínú Ètò."
 
 #: includes/schedule-event.php:28
 #: includes/scheduled-reports/report-email-template.php:25
@@ -7121,8 +7319,8 @@ msgstr "Ìpamọ́"
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:31
 msgid ""
-"Controlled by PPCART_ENCRYPT_SECRETS in wp-config.php. The database setting "
-"is ignored."
+"Controlled by PPCART_ENCRYPT_SECRETS in wp-config.php. The database setting is "
+"ignored."
 msgstr ""
 "A ṣe àkóso rẹ̀ pẹ̀lú PPCART_ENCRYPT_SECRETS ní wp-config.php. Àwọn àṣàyàn "
 "ìkànsí ni a foju kọ."
@@ -7178,23 +7376,30 @@ msgid ""
 "continues to read them normally."
 msgstr ""
 "Nígbà tí ìpamọ́ ti pa mọ́, àwọn àṣẹ tuntun àti ti a ṣe àtúnṣe ni a tọju ní "
-"àkọsílẹ́ àfihàn. Àwọn iye tí a ti pa mọ́ ti wa ni a kò kọ́ àtúnṣe "
-"laifọwọ́si; Káàtì ń ka wọn gẹ́gẹ́ bí àdáni."
+"àkọsílẹ́ àfihàn. Àwọn iye tí a ti pa mọ́ ti wa ni a kò kọ́ àtúnṣe laifọwọ́si; "
+"Káàtì ń ka wọn gẹ́gẹ́ bí àdáni."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:99
 #. translators: %d: number of encrypted credentials.
 #, php-format
-msgid "%d credential remains encrypted in the database until you re-save it or enable encryption again."
-msgid_plural "%d credentials remain encrypted in the database until you re-save them or enable encryption again."
-msgstr[0] "%d credentials remain encrypted in the database until you re-save them or enable encryption again."
+msgid ""
+"%d credential remains encrypted in the database until you re-save it or enable "
+"encryption again."
+msgid_plural ""
+"%d credentials remain encrypted in the database until you re-save them or "
+"enable encryption again."
+msgstr[0] ""
+"%d credentials remain encrypted in the database until you re-save them or "
+"enable encryption again."
+msgstr[1] ""
+"%d credentials remain encrypted in the database until you re-save them or "
+"enable encryption again."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:112
 msgid ""
 "When you enable encryption, any plaintext credentials are encrypted "
 "automatically."
-msgstr ""
-"Nígbà tí o bá ṣe ìpamọ́, gbogbo àṣẹ àfihàn ni a yóò jẹ́ kí a pa mọ́ "
-"laifọwọ́si."
+msgstr "Nígbà tí o bá ṣe ìpamọ́, gbogbo àṣẹ àfihàn ni a yóò jẹ́ kí a pa mọ́ laifọwọ́si."
 
 #: includes/secrets/traits/templates/secrets-render-render-maintenance-secret-storage-html.php:121
 #. translators: %s: formatted datetime.
@@ -7226,16 +7431,16 @@ msgstr "Ìpamọ́ %1$d àṣẹ tí a fipamọ́ (%2$d ti a foju kọ́, %3$d t
 
 #: includes/secrets/traits/templates/secrets-render-render-migration-admin-notice.php:48
 msgid ""
-"Do not change AUTH_KEY or PPCART_SECRETS_KEY without re-entering payment "
-"and integration keys in Cart settings."
+"Do not change AUTH_KEY or PPCART_SECRETS_KEY without re-entering payment and "
+"integration keys in Cart settings."
 msgstr ""
 "Má ṣe yí AUTH_KEY tàbí PPCART_SECRETS_KEY padà láì tún tẹ àṣẹ ìsanwó àti "
 "ìfọwọ́sowọpọ́ rẹ̀ ní ìtọ́sọ́kan Káàtì."
 
 #: includes/secrets/traits/templates/secrets-render-render-migration-admin-notice.php:52
 msgid ""
-"Some credentials could not be encrypted. Re-run migration from Cart → "
-"Settings → Maintenance or re-save keys manually."
+"Some credentials could not be encrypted. Re-run migration from Cart → Settings "
+"→ Maintenance or re-save keys manually."
 msgstr ""
 "Diẹ̀ lára àwọn àṣẹ kò lè jẹ́ kí a pa mọ́. Tun ṣiṣẹ́ ìkànsí láti Káàtì → "
 "Ìtọ́sọ́kan → Ìtúnṣe tàbí tún fipamọ́ bọtìnì ní ọwọ́."
@@ -7259,8 +7464,8 @@ msgid ""
 "Encrypted %1$d stored credentials (%2$d skipped, %3$d failed). Use Encrypt "
 "stored credentials in Maintenance to retry failures."
 msgstr ""
-"Ìpamọ́ %1$d àṣẹ tí a fipamọ́ (%2$d ti a foju kọ́, %3$d ti kuna). Lo Ṣe "
-"ìpamọ́ àṣẹ tí a fipamọ́ ní Ìtúnṣe láti tun gbìmọ̀ kù."
+"Ìpamọ́ %1$d àṣẹ tí a fipamọ́ (%2$d ti a foju kọ́, %3$d ti kuna). Lo Ṣe ìpamọ́ "
+"àṣẹ tí a fipamọ́ ní Ìtúnṣe láti tun gbìmọ̀ kù."
 
 #: includes/secrets/traits/trait-ppcart-secrets-ajax.php:100
 #. translators: 1: migrated count, 2: skipped count.
@@ -7285,21 +7490,39 @@ msgstr "Kò sí"
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:82
 #. translators: %d: number of plaintext credentials.
 #, php-format
-msgid "Encryption is enabled but %d stored credential is still in plaintext. Use Encrypt stored credentials to retry."
-msgid_plural "Encryption is enabled but %d stored credentials are still in plaintext. Use Encrypt stored credentials to retry."
-msgstr[0] "Encryption is enabled but %d stored credentials are still in plaintext. Use Encrypt stored credentials to retry."
+msgid ""
+"Encryption is enabled but %d stored credential is still in plaintext. Use "
+"Encrypt stored credentials to retry."
+msgid_plural ""
+"Encryption is enabled but %d stored credentials are still in plaintext. Use "
+"Encrypt stored credentials to retry."
+msgstr[0] ""
+"Encryption is enabled but %d stored credentials are still in plaintext. Use "
+"Encrypt stored credentials to retry."
+msgstr[1] ""
+"Encryption is enabled but %d stored credentials are still in plaintext. Use "
+"Encrypt stored credentials to retry."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:94
 #. translators: %d: number of plaintext credentials.
 #, php-format
-msgid "You have %d stored credential in plaintext. Enabling encryption will encrypt it automatically."
-msgid_plural "You have %d stored credentials in plaintext. Enabling encryption will encrypt them automatically."
-msgstr[0] "You have %d stored credentials in plaintext. Enabling encryption will encrypt them automatically."
+msgid ""
+"You have %d stored credential in plaintext. Enabling encryption will encrypt "
+"it automatically."
+msgid_plural ""
+"You have %d stored credentials in plaintext. Enabling encryption will encrypt "
+"them automatically."
+msgstr[0] ""
+"You have %d stored credentials in plaintext. Enabling encryption will encrypt "
+"them automatically."
+msgstr[1] ""
+"You have %d stored credentials in plaintext. Enabling encryption will encrypt "
+"them automatically."
 
 #: includes/secrets/traits/trait-ppcart-secrets-migration.php:115
 msgid ""
-"Encryption is not enabled. Enable it in Cart → Settings → Maintenance or "
-"add define( 'PPCART_ENCRYPT_SECRETS', true ); to wp-config.php."
+"Encryption is not enabled. Enable it in Cart → Settings → Maintenance or add "
+"define( 'PPCART_ENCRYPT_SECRETS', true ); to wp-config.php."
 msgstr ""
 "Àkóónú kò tii ṣí. Ṣí i ni Cart → Eto → Itọju tabi fi define( "
 "'PPCART_ENCRYPT_SECRETS', otitọ ); si wp-config.php."
@@ -7310,11 +7533,11 @@ msgstr "Àkóónú nilo AUTH_KEY tabi PPCART_SECRETS_KEY ni wp-config.php."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:35
 msgid "This product cannot be added to the cart."
-msgstr "A kò lè fi ọjà yìí sínú kẹ̀kẹ́ ìtajà."
+msgstr "A kò lè fi ọjà yìí kún àpò ìrajà."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:39
 msgid "This plan cannot be added to the cart."
-msgstr "A kò lè fi ètò yìí sínú kẹ̀kẹ́ ìtajà."
+msgstr "A kò lè fi ètò yìí kún àpò ìrajà."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-catalog.php:87
 #. translators: %s: lowest plan price.
@@ -7324,7 +7547,7 @@ msgstr "Láti %s"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-checkout-input.php:46
 msgid "Check the highlighted fields, then try again."
-msgstr "Ṣàyẹ̀wò àwọn pápá tí a ti sàmì sí, lẹ́yìn náà tún gbìyànjú."
+msgstr "Ṣàyẹ̀wò àwọn pápá tí a ti sàmì sí, kí o sì tún gbìyànjú."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-priced.php:99
 #: public/templates/email/order-table.php:121
@@ -7343,61 +7566,61 @@ msgstr "Tita rẹ ṣofo."
 #: includes/shopping-cart/class-ppcart-shopping-cart-priced.php:112
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:92
 msgid "Your cart changed. Review it, then try again."
-msgstr "Kẹ̀kẹ́ ìtajà rẹ ti yí padà. Ṣàyẹ̀wò rẹ̀, lẹ́yìn náà tún gbìyànjú."
+msgstr "Àpò ìrajà rẹ ti yí padà. Ṣàtúnyẹ̀wò rẹ, kí o sì tún gbìyànjú."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-priced.php:127
 #. translators: %s: product name.
 #, php-format
 msgid "%s does not have enough stock for your cart."
-msgstr "%s kò ní ọjà tó tó fún kẹ̀kẹ́ ìtajà rẹ."
+msgstr "%s kò ní ọjà tó tó fún àpò ìrajà rẹ."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-rest.php:110
 msgid "Your session expired. Please try again."
-msgstr "Àkókò ìpàdé rẹ ti parí. Jọ̀wọ́ tún gbìyànjú."
+msgstr "Àkókò ìpàdé rẹ ti dópin. Jọ̀wọ́ tún gbìyànjú."
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:50
 msgid "First name"
 msgstr "Orúkọ àkọ́kọ́"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:52
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:51
 msgid "Last name"
 msgstr "Orúkọ ìdílé"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Address line 2"
-msgstr "Laini adirẹsi 2"
+msgstr "Lẹ́tà àdírẹ́sì 2"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:59
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:58
 msgid "Postal code"
-msgstr "Kóòdù ìfiránṣẹ́"
+msgstr "Kóòdù ìfìránṣẹ́"
 
-#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:65
+#: includes/shopping-cart/class-ppcart-shopping-cart-settings.php:64
 msgid "I agree to the terms and conditions"
-msgstr "Mo gba àwọn òfin àti àwọn àdéhùn"
+msgstr "Mo gbà pẹ̀lú àwọn òfin àti ìlànà"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:147
 msgid "The cart could not be saved. Please try again."
-msgstr "A kò lè fi kẹ̀kẹ́ ìrajà pamọ́. Jọ̀wọ́ tún gbìyànjú."
+msgstr "A kò lè fi àpò ìrajà pamọ́. Jọ̀wọ́ tún gbìyànjú."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-store.php:160
 msgid "Your cart changed at the same time. Please try again."
-msgstr "Kẹ̀kẹ́ ìrajà rẹ yí padà ní àkókò kan náà. Jọ̀wọ́ tún gbìyànjú."
+msgstr "Àpò ìrajà rẹ yí padà ní àkókò kan náà. Jọ̀wọ́ tún gbìyànjú."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:53
 #. translators: 1: order ID, 2: number of items in the order.
 #, php-format
 msgid "Order #%1$d (%2$d item)"
 msgid_plural "Order #%1$d (%2$d items)"
-msgstr[0] "Pàṣẹ #%1$d (ohun kan %2$d)"
-msgstr[1] "Pàṣẹ #%1$d (àwọn ohun %2$d)"
+msgstr[0] "Pàṣẹ #%1$d (%2$d ohun èlò)"
+msgstr[1] "Pàṣẹ #%1$d (%2$d àwọn ohun èlò)"
 
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:68
 #: public/controllers/checkout/traits/templates/checkout-upsell-ppcart-process-upsell.php:168
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:209
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:220
 #: public/controllers/payment/traits/templates/payment-update-intent-amount.php:75
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:252
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:152
-#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:167
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:251
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:159
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:174
 msgid "This checkout could not be started. Please contact the site administrator."
 msgstr "A ko le bẹrẹ ìtẹ̀siwaju yii. Jọwọ kan si alakoso aaye ayelujara."
 
@@ -7405,24 +7628,24 @@ msgstr "A ko le bẹrẹ ìtẹ̀siwaju yii. Jọwọ kan si alakoso aaye ayeluj
 #: includes/shopping-cart/class-ppcart-shopping-cart-stripe.php:99
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:113
 msgid "The payment is not complete."
-msgstr "Ìsanwó náà kò tíì pé."
+msgstr "Ìsanwó náà kò tíì parí."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:56
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:40
 msgid "The shopping cart is not available."
-msgstr "Kẹ̀kẹ́ ìrajà kò sí nílẹ̀."
+msgstr "Àpò ìrajà kò sí nílẹ̀."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:65
 msgid "This item is already in your cart."
-msgstr "Ohun yìí ti wà nínú kẹ̀kẹ́ ìrajà rẹ tẹ́lẹ̀."
+msgstr "Ohun èlò yìí ti wà nínú àpò ìrajà rẹ tẹ́lẹ̀."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:69
 msgid "Your cart is full."
-msgstr "Kẹ̀kẹ́ ìrajà rẹ ti kún."
+msgstr "Àpò ìrajà rẹ ti kún."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:97
 msgid "This item is not in your cart."
-msgstr "Ohun yìí kò sí nínú kẹ̀kẹ́ ìrajà rẹ."
+msgstr "Ohun èlò yìí kò sí nínú àpò ìrajà rẹ."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:101
 msgid "This quantity is not available."
@@ -7430,36 +7653,36 @@ msgstr "Iye yìí kò sí nílẹ̀."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:110
 msgid "This cart meta key is reserved."
-msgstr "A ti fi kọ́kọ́rọ́ meta kẹ̀kẹ́ ìrajà yìí pamọ́ fún ìlò pàtàkì."
+msgstr "A ti fi kọ́kọ́rọ́ metadata àpò ìrajà yìí pamọ́ fún lílò pàtàkì."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:211
 msgid "An item was removed from your cart because it is no longer available."
-msgstr "A yọ ohun kan kúrò nínú kẹ̀kẹ́ ìrajà rẹ nítorí pé kò sí nílẹ̀ mọ́."
+msgstr "A yọ ohun èlò kan kúrò nínú àpò ìrajà rẹ nítorí kò sí nílẹ̀ mọ́."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:214
 #. translators: %s: product name.
 #, php-format
 msgid "%s was removed from your cart because it is no longer available."
-msgstr "%s ni a yọ kúrò nínú kẹ̀kẹ́ ìrajà rẹ nítorí pé kò sí nílẹ̀ mọ́."
+msgstr "A yọ %s kúrò nínú àpò ìrajà rẹ nítorí kò sí nílẹ̀ mọ́."
 
 #: includes/shopping-cart/class-ppcart-shopping-cart.php:224
 #. translators: 1: product name, 2: old price, 3: new price.
 #, php-format
 msgid "The price of %1$s changed from %2$s to %3$s."
-msgstr "Iye %1$s yí padà láti %2$s sí %3$s."
+msgstr "Iye owó %1$s yí padà láti %2$s sí %3$s."
 
 #: includes/shopping-cart/functions-shopping-cart.php:157
 #: public/templates/shopping-cart/shop-card.php:53
 msgid "✓ In cart"
-msgstr "✓ Wà nínú kẹ̀kẹ́ ìrajà"
+msgstr "✓ Wà nínú àpò ìrajà"
 
 #: includes/shopping-cart/functions-shopping-cart.php:158
 msgid "Added to your cart."
-msgstr "A ti fi kún kẹ̀kẹ́ ìrajà rẹ."
+msgstr "A ti fi kún àpò ìrajà rẹ."
 
 #: includes/shopping-cart/functions-shopping-cart.php:159
 msgid "Removed from your cart."
-msgstr "A ti yọ kúrò nínú kẹ̀kẹ́ ìrajà rẹ."
+msgstr "A ti yọ kúrò nínú àpò ìrajà rẹ."
 
 #: includes/shopping-cart/functions-shopping-cart.php:160
 msgid "Quantity updated."
@@ -7467,19 +7690,19 @@ msgstr "A ti ṣe àtúnṣe iye."
 
 #: includes/shopping-cart/functions-shopping-cart.php:161
 msgid "Already in your cart."
-msgstr "Ó ti wà nínú kẹ̀kẹ́ ìrajà rẹ tẹ́lẹ̀."
+msgstr "Ó ti wà nínú àpò ìrajà rẹ tẹ́lẹ̀."
 
 #: includes/shopping-cart/functions-shopping-cart.php:162
 msgid "The cart could not be updated. Please try again."
-msgstr "A kò lè ṣe àtúnṣe kẹ̀kẹ́ ìrajà. Jọ̀wọ́ tún gbìyànjú."
+msgstr "A kò lè ṣe àtúnṣe àpò ìrajà. Jọ̀wọ́ tún gbìyànjú."
 
 #: includes/shopping-cart/functions-shopping-cart.php:244
 msgid "← Continue shopping"
-msgstr "← Tẹ̀síwájú pẹ̀lú rírajà"
+msgstr "← Tẹ̀síwájú rírajà"
 
 #: includes/stripe-sync/traits/templates/stripe-sync-subscriptions-resume-subscription.php:19
 msgid "Canceled Stripe subscriptions cannot be resumed locally."
-msgstr "A kò lè tún bẹ̀rẹ̀ àwọn ìforúkọsílẹ̀ Stripe tí a fagilé níbí."
+msgstr "A kò lè tún bẹ̀rẹ̀ àwọn ìforúkọsílẹ̀ Stripe tí a ti fagilé ní agbègbè yìí."
 
 #: includes/stripe-sync/traits/templates/stripe-sync-subscriptions-sync-subscription-by-local.php:14
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:29
@@ -7495,13 +7718,11 @@ msgstr "Ìforúkọsílẹ Stripe kò ni ìjápọ̀ pẹ̀lú ìforúkọsíl�
 #. translators: %d: order ID
 #, php-format
 msgid "This payment is already order #%d."
-msgstr "Ìsanwó yìí ti jẹ́ ti pàṣẹ #%d tẹ́lẹ̀."
+msgstr "Ìsanwó yìí ti jẹ́ àṣẹ #%d tẹ́lẹ̀."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-reconciliation.php:179
 msgid "Missing renewal orders imported from Stripe by the background sync"
-msgstr ""
-"Awọn aṣẹ imudojuiwọn ti o padanu ti a gbe wọle lati Stripe nipasẹ iṣọpọ "
-"abẹlẹ"
+msgstr "Awọn aṣẹ imudojuiwọn ti o padanu ti a gbe wọle lati Stripe nipasẹ iṣọpọ abẹlẹ"
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:65
 #. translators: 1: manual refund total, 2: Stripe refund IDs
@@ -7516,7 +7737,7 @@ msgid ""
 "Manual refund of %1$s replaced by Stripe refund %2$s, because Stripe fully "
 "refunded this payment."
 msgstr ""
-"A fi ìsanpadà Stripe %2$s rọ́pò ìsanpadà owó ọwọ́ ti %1$s, nítorí Stripe ti "
+"A rọ́pò ìsanpadà owó ọwọ́ ti %1$s pẹ̀lú ìsanpadà Stripe %2$s, nítorí Stripe ti "
 "san gbogbo owó ìsanwó yìí padà."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:75
@@ -7526,23 +7747,20 @@ msgid ""
 "Stripe refund %1$s (%2$s) was not recorded because the manual refund total "
 "(%3$s) is different. Check the refunds in Stripe and update this order."
 msgstr ""
-"A kò ṣàkọsílẹ̀ ìsanpadà Stripe %1$s (%2$s) nítorí pé àpapọ̀ ìsanpadà owó "
-"ọwọ́ (%3$s) yàtọ̀. Ṣàyẹ̀wò àwọn ìsanpadà owó ní Stripe kí o sì ṣe àtúnṣe sí "
-"pàṣẹ yìí."
+"A kò ṣàkọsílẹ̀ ìsanpadà Stripe %1$s (%2$s) nítorí àpapọ̀ ìsanpadà owó ọwọ́ "
+"(%3$s) yàtọ̀. Ṣàyẹ̀wò àwọn ìsanpadà owó nínú Stripe kí o sì ṣe àtúnṣe àṣẹ yìí."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refund-records.php:121
 #. translators: 1: manual refund total, 2: Stripe refund IDs
 #, php-format
-msgid ""
-"Manual refund of %1$s removed, because Stripe refund %2$s already records "
-"it."
+msgid "Manual refund of %1$s removed, because Stripe refund %2$s already records it."
 msgstr ""
-"A ti yọ ìsanpadà owó ọwọ́ ti %1$s kúrò, nítorí ìsanpadà Stripe %2$s ti "
-"ṣàkọsílẹ̀ rẹ̀ tẹ́lẹ̀."
+"A yọ ìsanpadà owó ọwọ́ ti %1$s kúrò, nítorí ìsanpadà Stripe %2$s ti ṣàkọsílẹ̀ "
+"rẹ̀ tẹ́lẹ̀."
 
 #: includes/stripe-sync/traits/trait-ppcart-stripe-sync-refunds.php:206
 msgid "Payment method set to Stripe by Stripe sync."
-msgstr "Stripe sync ti ṣètò ọ̀nà ìsanwó sí Stripe."
+msgstr "Amuṣiṣẹpọ Stripe ṣeto ọna isanwo si Stripe."
 
 #: includes/stripe/class-ppcart-stripe-checkout-customer.php:472
 #: public/controllers/traits/templates/subscription-create-create-subscription.php:73
@@ -7551,15 +7769,15 @@ msgstr "Àkọsílẹ yìí kò le jẹ́ ìmú ìmúlẹ̀. Jọ tún ṣe ìk�
 
 #: includes/stripe/class-ppcart-stripe-fees.php:149
 msgid "This order has no Stripe payment."
-msgstr "Pàṣẹ yìí kò ní ìsanwó Stripe."
+msgstr "Aṣẹ yii ko ni isanwo Stripe."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:166
 msgid "The Stripe payment has not succeeded."
-msgstr "Ìsanwó Stripe náà kò ṣàṣeyọrí."
+msgstr "Isanwo Stripe naa ko ṣaṣeyọri."
 
 #: includes/stripe/class-ppcart-stripe-fees.php:170
 msgid "Stripe has no balance transaction for this payment yet."
-msgstr "Stripe kò tíì ní ìṣòwò ìwọ̀ntúnwọ̀nsì fún ìsanwó yìí."
+msgstr "Stripe ko tii ni iṣowo iwọntunwọnsi fun isanwo yii."
 
 #: includes/stripe/templates/order-save.php:109
 #. translators: %s: order status.
@@ -7690,12 +7908,12 @@ msgstr "Ti wa ninu iye"
 msgid "accepted"
 msgstr "gba"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:290
+#: models/order/traits/trait-ppcart-order-invoices.php:329
 #: public/templates/my-account/slm-plan-detail.php:129
 msgid "Download Invoice"
 msgstr "Gba Iwe-owo"
 
-#: models/order/traits/trait-ppcart-order-invoices.php:324
+#: models/order/traits/trait-ppcart-order-invoices.php:363
 msgid "Download Receipt"
 msgstr "Gba Iwe-ẹri"
 
@@ -7703,13 +7921,11 @@ msgstr "Gba Iwe-ẹri"
 #. translators: 1: name of the first product in the order, 2: number of other products.
 #, php-format
 msgid "%1$s + %2$d more"
-msgstr "%1$s àti %2$d mìíràn"
+msgstr "%1$s + %2$d míì"
 
 #: models/order/traits/trait-ppcart-order-shopping-cart.php:53
-msgid ""
-"The ppcart_shopping_cart_order_loaded filter must return the order it "
-"received."
-msgstr "Àlẹmọ́ ppcart_shopping_cart_order_loaded gbọ́dọ̀ dá pàṣẹ tí ó gbà padà."
+msgid "The ppcart_shopping_cart_order_loaded filter must return the order it received."
+msgstr "Àlẹmọ ppcart_shopping_cart_order_loaded gbọdọ da aṣẹ ti o gba pada."
 
 #: models/traits/templates/subscription-storage-store.php:26
 #: public/controllers/traits/templates/subscription-create-update-subscription-db.php:27
@@ -7760,12 +7976,8 @@ msgid "Enter a valid email"
 msgstr "Tẹ imeeli to tọ"
 
 #: public/controllers/checkout/traits/templates/checkout-validation-validate-order-form.php:180
-msgid ""
-"There was a problem with your submission, please check your info and try "
-"again:"
-msgstr ""
-"Iṣoro kan wa pẹlu ifisilẹ rẹ, jọwọ ṣayẹwo alaye rẹ ki o si gbiyanju "
-"lẹẹkansi:"
+msgid "There was a problem with your submission, please check your info and try again:"
+msgstr "Iṣoro kan wa pẹlu ifisilẹ rẹ, jọwọ ṣayẹwo alaye rẹ ki o si gbiyanju lẹẹkansi:"
 
 #: public/controllers/checkout/traits/trait-ppcart-public-checkout-connect.php:110
 #: public/controllers/class-ppcart-public-hosted-checkout-controller.php:56
@@ -7784,7 +7996,7 @@ msgstr "Ṣe o ti gbagbe ọrọ igbaniwọle rẹ?"
 
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:104
 msgid "This order was not found."
-msgstr "A kò rí pàṣẹ yìí."
+msgstr "A kò rí aṣẹ yii."
 
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:170
 #: public/templates/functions/payment-address.php:62
@@ -7793,15 +8005,15 @@ msgstr "Kárìkàdì"
 
 #: public/controllers/class-ppcart-public-cart-checkout-controller.php:243
 msgid "Choose a payment method."
-msgstr "Yan ọ̀nà ìsanwó kan."
+msgstr "Yan ọna isanwo kan."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:45
 msgid "Your session expired. Reload the page and try again."
-msgstr "Àkókò ìgbà rẹ ti parí. Ṣe àtúnjọ ojú ìwé náà kí o sì tún gbìyànjú."
+msgstr "Ìgbà ìwọlé rẹ ti parí. Tun ojú ìwé náà gbee, kí o sì tún gbìyànjú."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:50
 msgid "Choose a product and payment plan."
-msgstr "Yan ọjà kan àti ètò ìsanwó kan."
+msgstr "Yan ọjà kan àti ètò isanwo kan."
 
 #: public/controllers/class-ppcart-public-shopping-cart-controller.php:57
 msgid "Choose an item and a quantity."
@@ -7826,9 +8038,18 @@ msgstr "Iye Ti o yẹ"
 msgid "Due Today"
 msgstr "Ti a san loni"
 
-#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:129
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:72
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:48
+msgid "This product is unavailable for checkout."
+msgstr "Ọjà yii kò sí fún isanwo."
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:132
 msgid "No items added"
 msgstr "Ko si awọn nkan ti a fi kun"
+
+#: public/controllers/order/traits/templates/order-save-save-order-to-db.php:141
+msgid "This Stripe payment could not be matched to the checkout."
+msgstr "A kò lè bá isanwo Stripe yii mu mọ́ isanwo ibere."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:25
 msgid "Authentication required."
@@ -7849,9 +8070,7 @@ msgid "Payment processor is unavailable. Please try again later."
 msgstr "Iye to pọ ju ti a ti fi lelẹ. Jọwọ gbiyanju lẹẹkansi nigbamii."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:68
-msgid ""
-"Unable to save the new card. Please check your payment details and try "
-"again."
+msgid "Unable to save the new card. Please check your payment details and try again."
 msgstr "Ko le fipamọ kaadi tuntun. Jọwọ ṣayẹwo alaye isanwo rẹ ki o tun gbiyanju."
 
 #: public/controllers/order/traits/templates/order-stripe-ppcart-update-stripe-card.php:72
@@ -7866,27 +8085,39 @@ msgstr ""
 msgid "The new card was saved, but the payment failed: "
 msgstr "Kaadi tuntun ti fipamọ, ṣugbọn ìsanwo kuna: "
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:201
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:187
+msgid "Waiting for your payment"
+msgstr "A ń dúró de isanwo rẹ"
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:188
+msgid ""
+"We received your order. It is waiting for your payment. Follow the payment "
+"instructions you received, and we will email you when the payment is confirmed."
+msgstr ""
+"A ti gba aṣẹ rẹ. Ó ń dúró de isanwo rẹ. Tẹ̀lé àwọn ìtọ́ni isanwo tí o gbà, a ó "
+"sì fi ìmeeli ránṣẹ́ sí ọ nígbà tí a bá jẹ́rìí isanwo náà."
+
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
 msgid "Processing payment…"
 msgstr "Ṣiṣẹ́ ìsanwo…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:202
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:222
 msgid "Your payment is being confirmed. This page will refresh automatically…"
 msgstr "Ìsanwo rẹ n jẹ́risi. Ibi yii yoo tun ṣe imudojuiwọn laifọwọyi…"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:218
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:238
 msgid "Payment processing"
 msgstr "Ṣiṣẹ́ ìsanwo"
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:219
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:239
 msgid ""
-"We are still confirming your payment. You can leave this page open and "
-"refresh shortly, or check your email for a confirmation."
+"We are still confirming your payment. You can leave this page open and refresh "
+"shortly, or check your email for a confirmation."
 msgstr ""
-"A ṣi n jẹ́risi ìsanwo rẹ. O le fi ibi yii silẹ ki o tun ṣe imudojuiwọn "
-"laipẹ, tabi ṣayẹwo imeeli rẹ fun ìjẹrisi."
+"A ṣi n jẹ́risi ìsanwo rẹ. O le fi ibi yii silẹ ki o tun ṣe imudojuiwọn laipẹ, "
+"tabi ṣayẹwo imeeli rẹ fun ìjẹrisi."
 
-#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:221
+#: public/controllers/page/traits/templates/page-routing-ppcart-hosted-checkout-return.php:241
 msgid "View order status"
 msgstr "Wo ipo aṣẹ"
 
@@ -7894,12 +8125,17 @@ msgstr "Wo ipo aṣẹ"
 msgid "Invalid request."
 msgstr "Ìbéèrè ti ko tọ."
 
-#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:49
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:15
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:55
 msgid "Payment preparation is unavailable for this checkout."
 msgstr "Ikẹkọ isanwo ko si fun iforukọsilẹ yii."
 
+#: public/controllers/payment/traits/templates/payment-intent-create-payment-intent.php:67
+msgid "This payment plan is unavailable for checkout."
+msgstr "Ètò isanwo yii kò sí fún isanwo."
+
 #: public/controllers/payment/traits/templates/payment-setup-intent-create-setup-intent.php:77
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:119
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:118
 msgid "There was an error, please try again."
 msgstr "Aṣiṣe kan wa, jọwọ tun gbiyanju."
 
@@ -7921,13 +8157,11 @@ msgstr "Ẹ̀ka ìmúpọ̀ àtọkànwá"
 msgid "Hosted Checkout is not enabled."
 msgstr "Ìtẹ̀siwaju Hosted Checkout ko ti ṣiṣẹ."
 
-#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:186
+#: public/controllers/templates/hosted-checkout-controller-create-checkout-session.php:185
 msgid ""
 "This subscription is not ready for checkout, please contact the site "
 "administrator."
-msgstr ""
-"Ìforúkọsílẹ yii ko ti ṣetan fun ìtẹ̀siwaju, jọwọ kan si alakoso aaye "
-"ayelujara."
+msgstr "Ìforúkọsílẹ yii ko ti ṣetan fun ìtẹ̀siwaju, jọwọ kan si alakoso aaye ayelujara."
 
 #: public/controllers/traits/templates/account-shortcodes-my-account-page-shortcode.php:37
 #: public/controllers/traits/templates/account-shortcodes-my-account-page-shortcode.php:96
@@ -7939,9 +8173,10 @@ msgstr "Iwọ ko ni igbanilaaye lati wọle si aṣẹ yii."
 msgid "You do not have permission to access this subscription."
 msgstr "Iwọ ko ni igbanilaaye lati wọle si iforukọsilẹ yii."
 
-#: public/controllers/traits/trait-ppcart-public-account-shortcodes.php:91
-msgid "My Account"
-msgstr "Àkọọlẹ Mi"
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:106
+#: public/controllers/traits/templates/subscription-create-create-stripe-subscription.php:136
+msgid "This plan is not ready for checkout yet. Please contact the store."
+msgstr "Ètò yii kò tíì ṣetán fún isanwo. Jọ̀wọ́ kan sí ilé ìtajà náà."
 
 #: public/partials/csv-export.php:20
 #: public/partials/csv-export.php:139
@@ -8004,11 +8239,9 @@ msgstr "Ko ni aṣẹ"
 
 #: public/paypal/class-ppcart-paypal-onpage.php:182
 msgid ""
-"Your PayPal payment is being processed. You will receive a confirmation "
-"email when it completes."
-msgstr ""
-"Iṣeduro rẹ PayPal ti wa ni ilana. Iwọ yoo gba imeeli ijẹrisi nigbati o ba "
-"pari."
+"Your PayPal payment is being processed. You will receive a confirmation email "
+"when it completes."
+msgstr "Iṣeduro rẹ PayPal ti wa ni ilana. Iwọ yoo gba imeeli ijẹrisi nigbati o ba pari."
 
 #: public/paypal/class-ppcart-paypal-onpage.php:183
 msgid "We could not complete your PayPal payment. Please try again."
@@ -8064,7 +8297,7 @@ msgstr "tún ọ̀rọ̀ aṣínà rẹ ṣe"
 #. translators: 1: "Log in" button, 2: "reset your password" link.
 #, php-format
 msgid "You already have an account with this email. %1$s to continue, or %2$s."
-msgstr "O ti ní àkọọ́lẹ̀ kan pẹ̀lú ímeèlì yìí. %1$s láti tẹ̀síwájú, tàbí %2$s."
+msgstr "O ti ní àkọọ́lẹ̀ pẹ̀lú ímeeli yii tẹ́lẹ̀. %1$s láti tẹ̀síwájú, tàbí %2$s."
 
 #: public/templates/checkout/existing-account-notice.php:41
 #: public/templates/my-account/forms/login-form.php:111, fuzzy
@@ -8073,7 +8306,7 @@ msgstr "Password"
 
 #: public/templates/checkout/existing-account-notice.php:46
 msgid "Log in on the account page instead"
-msgstr "Wọlé sí ojú ìwé àkọọ́lẹ̀ dípò èyí"
+msgstr "Wọlé sí ojú ìwé àkọọ́lẹ̀ dípò"
 
 #: public/templates/checkout1.php:218
 #: public/templates/checkout1.php:260
@@ -8102,8 +8335,8 @@ msgstr "Alaye Onibara"
 #, php-format
 msgid ""
 "TEST MODE ENABLED: To make a test (US) purchase, use Credit Card Number "
-"\"4242424242424242\" with any CVC and a valid expiration date. <a "
-"href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\" "
+"\"4242424242424242\" with any CVC and a valid expiration date. <a href=\"%s\" "
+"target=\"_blank\" rel=\"noopener noreferrer\" "
 "data-testid=\"ppcart-checkout-stripe-test-card-link\">Find a test card for "
 "another country</a>."
 msgstr ""
@@ -8120,8 +8353,8 @@ msgstr "Alaye Isanwo"
 
 #: public/templates/functions/payment-address.php:106
 msgid ""
-"Sorry, it seems that there are no payment methods available. Please contact "
-"us for assistance."
+"Sorry, it seems that there are no payment methods available. Please contact us "
+"for assistance."
 msgstr "E ma binu, o dabi pe ko si ọna isanwo ti o wa. Jọwọ kan si wa fun iranlọwọ."
 
 #: public/templates/functions/payment-address.php:148
@@ -8260,8 +8493,8 @@ msgstr "Pada si Wọlé"
 
 #: public/templates/my-account/forms/login-form.php:64
 msgid ""
-"Please enter your username or email address. You will receive an email "
-"message with instructions on how to reset your password."
+"Please enter your username or email address. You will receive an email message "
+"with instructions on how to reset your password."
 msgstr ""
 "Jọ̀wọ́ tẹ orukọ olumulo rẹ tabi adirẹsi imeeli. Iwọ yoo gba ifiranṣẹ imeeli "
 "pẹlu awọn ilana lori bi o ṣe le tun paswọdu rẹ ṣe."
@@ -8285,12 +8518,6 @@ msgstr "Ranti Mi"
 #: public/templates/my-account/forms/login-form.php:113
 msgid "Log In"
 msgstr "Wọle"
-
-#: public/templates/my-account/order-detail.php:13
-#: public/templates/my-account/slm-plan-detail.php:9
-#: public/templates/my-account/subscription-detail.php:9
-msgid "Back"
-msgstr "Pada"
 
 #: public/templates/my-account/order-detail.php:46
 #: public/templates/my-account/slm-plan-detail.php:158
@@ -8430,7 +8657,7 @@ msgstr "Àwọn Àkọsílẹ̀ / Àwọn Ọ̀rọ̀"
 #. translators: %s: price of one item.
 #, php-format
 msgid "%s each"
-msgstr "%s kọ̀ọ̀kan"
+msgstr "%s fún ọ̀kọ̀ọ̀kan"
 
 #: public/templates/shopping-cart/cart-item.php:30
 #, php-format
@@ -8445,7 +8672,7 @@ msgstr "Iye %s"
 #: public/templates/shopping-cart/cart-item.php:32
 #, php-format
 msgid "Increase the quantity of %s"
-msgstr "Mú iye %s pọ̀ sí i"
+msgstr "Ṣe àfikún iye %s"
 
 #: public/templates/shopping-cart/cart-item.php:38
 #: public/templates/shopping-cart/summary.php:41
@@ -8468,7 +8695,7 @@ msgstr "Yọ kúrò"
 #: public/templates/shopping-cart/drawer.php:7
 #: public/templates/shopping-cart/drawer.php:9
 msgid "Your cart"
-msgstr "Àpò ìrà rẹ"
+msgstr "Kẹ̀kẹ́ rírà rẹ"
 
 #: public/templates/shopping-cart/cart.php:31
 #: public/templates/shopping-cart/checkout.php:32
@@ -8484,51 +8711,49 @@ msgstr "Ṣàwárí ilé ìtajà"
 
 #: public/templates/shopping-cart/checkout.php:86
 msgid "No payment method is available. Please contact the site administrator."
-msgstr "Kò sí ọ̀nà ìsanwó tó wà. Jọ̀wọ́ kàn sí alábòójútó ojú òpó náà."
+msgstr "Kò sí ọ̀nà isanwo kankan. Jọ̀wọ́ kan sí alákòóso ojúlé náà."
 
 #: public/templates/shopping-cart/checkout.php:90
 msgid "Payment method"
-msgstr "Ọ̀nà ìsanwó"
+msgstr "Ọ̀nà isanwo"
 
 #: public/templates/shopping-cart/checkout.php:105
 msgid "You pay when you receive your order."
-msgstr "Ìwọ yóò sanwó nígbà tí o bá gba àṣẹ rẹ."
+msgstr "O máa sanwó nígbà tí o bá gba aṣẹ rẹ."
 
 #: public/templates/shopping-cart/checkout.php:108
 msgid "Pay securely with PayPal."
-msgstr "Sanwó láìléwu pẹ̀lú PayPal."
+msgstr "Sanwó ní ààbò pẹ̀lú PayPal."
 
 #: public/templates/shopping-cart/checkout.php:135
 msgid "Turn on JavaScript in your browser to pay for your cart."
-msgstr "Tan JavaScript sí i nínú ẹ̀rọ aṣàwákiri rẹ láti sanwó fún àpò ìrà rẹ."
+msgstr "Tan JavaScript nínú ẹ̀rọ aṣàwákiri rẹ láti sanwó fún kẹ̀kẹ́ rírà rẹ."
 
 #: public/templates/shopping-cart/confirmation.php:21
 msgid ""
-"We are waiting for your payment. This page shows your order when the "
-"payment is complete."
-msgstr ""
-"A ń dúró de ìsanwó rẹ. Ojú ìwé yìí yóò fi àṣẹ rẹ hàn nígbà tí ìsanwó bá "
-"parí."
+"We are waiting for your payment. This page shows your order when the payment "
+"is complete."
+msgstr "A ń dúró de isanwo rẹ. Ojú ìwé yii yóò fi aṣẹ rẹ hàn nígbà tí isanwo bá parí."
 
 #: public/templates/shopping-cart/drawer.php:10
 msgid "Close cart"
-msgstr "Pa àpò ìrà"
+msgstr "Pa kẹ̀kẹ́ rírà"
 
 #: public/templates/shopping-cart/drawer.php:21
 msgid "Loading your cart."
-msgstr "Ń ṣàgbéwọlé àpò ìrà rẹ."
+msgstr "A ń ṣàgbéjáde kẹ̀kẹ́ rírà rẹ."
 
 #: public/templates/shopping-cart/drawer.php:39
 msgid "View cart"
-msgstr "Wo àpò ìrà"
+msgstr "Wo kẹ̀kẹ́ rira"
 
 #: public/templates/shopping-cart/shop-card.php:24
 msgid "Purchased"
-msgstr "Ti rà"
+msgstr "Ti ra"
 
 #: public/templates/shopping-cart/shop-card.php:56
 msgid "Subscribe"
-msgstr "Forúkọ sílẹ̀"
+msgstr "Ṣe alabapin"
 
 #: public/templates/shopping-cart/shop-card.php:56
 msgid "View"
@@ -8536,25 +8761,25 @@ msgstr "Wo"
 
 #: public/templates/shopping-cart/shop-pagination.php:15
 msgid "Load more products"
-msgstr "Ṣàgbéwọlé àwọn ọjà sí i"
+msgstr "Gbé àwọn ọjà síi"
 
 #: public/templates/shopping-cart/shop-pagination.php:19
 msgid "Product pages"
-msgstr "Àwọn ojú ìwé ọjà"
+msgstr "Àwọn ojú-ewé ọjà"
 
 #: public/templates/shopping-cart/shop-pagination.php:21
 msgid "Previous"
-msgstr "Ti ṣáájú"
+msgstr "Ti tẹlẹ"
 
 #: public/templates/shopping-cart/shop-pagination.php:31
 #. translators: 1: current page number, 2: number of pages.
 #, php-format
 msgid "Page %1$d of %2$d"
-msgstr "Ojú ìwé %1$d nínú %2$d"
+msgstr "Ojú-ewé %1$d nínú %2$d"
 
 #: public/templates/shopping-cart/shop-pagination.php:36
 msgid "Next"
-msgstr "Tó kàn"
+msgstr "Tókàn"
 
 #: public/templates/shopping-cart/shop.php:18
 msgid "No products found."
@@ -8567,11 +8792,11 @@ msgstr "Àkótán àṣẹ"
 
 #: public/templates/shopping-cart/summary.php:21
 msgid "Edit cart"
-msgstr "Ṣàtúnṣe àpò ìrà"
+msgstr "Ṣàtúnṣe kẹ̀kẹ́ rira"
 
 #: public/templates/shopping-cart/summary.php:26
 msgid "The items in the cart show here."
-msgstr "Àwọn ohun tó wà nínú àpò ìrà ni yóò hàn níbí."
+msgstr "Àwọn ohun tó wà nínú kẹ̀kẹ́ rira yóò hàn níbí."
 
 #: admin/reports/templates/customer-reports-page.php:48
 #. translators: 1: start date, 2: end date.

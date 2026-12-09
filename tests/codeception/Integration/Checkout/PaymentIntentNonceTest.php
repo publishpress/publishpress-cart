@@ -41,6 +41,37 @@ class PaymentIntentNonceTest extends WPTestCase
         $this->assertSame('Invalid Request', $response['data']['error']);
     }
 
+    public function test_checkout_product_access_matches_wordpress_visibility(): void
+    {
+        $product_type = ppcart_live_post_type('product');
+        $published = self::factory()->post->create(['post_type' => $product_type, 'post_status' => 'publish']);
+        $private = self::factory()->post->create(['post_type' => $product_type, 'post_status' => 'private']);
+        $draft = self::factory()->post->create(['post_type' => $product_type, 'post_status' => 'draft']);
+        $protected = self::factory()->post->create([
+            'post_type' => $product_type,
+            'post_status' => 'publish',
+            'post_password' => 'checkout-test-password',
+        ]);
+
+        wp_set_current_user(0);
+        $this->assertTrue(ppcart_checkout_product_is_accessible($published));
+        $this->assertFalse(ppcart_checkout_product_is_accessible($private));
+        $this->assertFalse(ppcart_checkout_product_is_accessible($draft));
+        $this->assertFalse(ppcart_checkout_product_is_accessible($protected));
+
+        add_filter('post_password_required', '__return_false');
+        try {
+            $this->assertTrue(ppcart_checkout_product_is_accessible($protected));
+        } finally {
+            remove_filter('post_password_required', '__return_false');
+        }
+
+        wp_set_current_user(self::factory()->user->create(['role' => 'administrator']));
+        $this->assertTrue(ppcart_checkout_product_is_accessible($private));
+        $this->assertTrue(ppcart_checkout_product_is_accessible($draft));
+        $this->assertFalse(ppcart_checkout_product_is_accessible(0));
+    }
+
     /**
      * @return callable
      */

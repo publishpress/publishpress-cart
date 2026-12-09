@@ -118,7 +118,14 @@ class SettingsTest extends WPTestCase
     {
         $settings = $this->settings();
         $first = $settings->create_missing_pages();
-        $this->assertCount(3, $first['created']);
+        $this->assertCount(5, $first['created']);
+        $account = $first['created']['account'];
+        $confirmation = $first['created']['confirmation'];
+        $this->assertSame($account, (int) get_option('_ppcart_myaccount_page_id'));
+        $this->assertSame($confirmation, (int) get_option('_ppcart_cart_confirmation_page'));
+        $this->assertStringContainsString('[ppcart_account]', get_post_field('post_content', $account));
+        $this->assertStringContainsString('[ppcart_receipt]', get_post_field('post_content', $confirmation));
+        $this->assertSame('message', get_option('_ppcart_cart_confirmation', 'message'));
         $shop = $first['created']['shop'];
         $cart = $first['created']['cart'];
         $checkout = $first['created']['checkout'];
@@ -127,7 +134,7 @@ class SettingsTest extends WPTestCase
         $this->assertSame(['pid' => 'cart'], parse_blocks(get_post_field('post_content', $checkout))[0]['attrs']);
         $again = $settings->create_missing_pages();
         $this->assertSame([], $again['created']);
-        $this->assertSame(['shop' => $shop, 'cart' => $cart, 'checkout' => $checkout], $again['skipped']);
+        $this->assertSame(['shop' => $shop, 'cart' => $cart, 'checkout' => $checkout, 'account' => $account, 'confirmation' => $confirmation], $again['skipped']);
         wp_trash_post($cart);
         $replaced = $settings->create_missing_pages();
         $this->assertSame(['cart'], array_keys($replaced['created']));

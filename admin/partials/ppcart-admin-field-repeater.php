@@ -158,6 +158,14 @@ if ([] !== $empty_state) {
                         $field_type = $prepared['field_type'];
                         $atts = $prepared['atts'];
                         ?>
+                    <?php if ('checkbox' === $field_type && null !== $k) : ?>
+                    <?php
+                    // An unchecked box posts nothing. The template row posts this box
+                    // as name[], which PHP would then store at this row's index and
+                    // turn the switch back on. Post 0 here so the row keeps its index.
+                    ?>
+                    <input type="hidden" name="<?php echo esc_attr($atts['name']); ?>" value="0" />
+                    <?php endif; ?>
                     <div class="rid<?php echo esc_attr($atts['id']); ?> wrap-field ppcart-repeater-enable ppcart-field--<?php echo esc_attr(sanitize_html_class((string) ($atts['type'] ?? $field_type))); ?> <?php echo esc_attr($atts['class_size']); ?>">
                         <?php
                         if (file_exists(plugin_dir_path(__FILE__) . 'ppcart-admin-field-' . $field_type . '.php')) {
