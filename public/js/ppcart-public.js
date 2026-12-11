@@ -2177,22 +2177,13 @@
                             },
                         });
                         paymentRequest.canMakePayment().then(result => {
-                            console.log('Can make payment result ::', result);
-                            if (result && result.link) {
-                                // Link is supported
+                            if (result && (result.applePay || result.googlePay || result.link)) {
                                 card[form_wrapper].mount($this);
                                 $($this).show();
                             } else {
-                                // Link is not supported (country issue)
                                 $($this).hide();
-
-                                // Show custom message or disable the button
                                 var message = "Sorry, Express Payment is not supported in your region.";
-                                // You can append this message to a specific element in your form or show it in a modal
                                 $('#payment-method-message', form_wrapper).text(message).show();
-
-                                // Optionally disable or hide other parts of the UI
-                                // $('#ppcart_card_button', form_wrapper).prop('disabled', true);
                             }
                         }).catch(error => {
                             console.error('Error checking payment capability:', error);
