@@ -763,8 +763,7 @@
             setSavingState(true);
             // Find the bottom submit control and click it
             // natively so WP's options.php receives the expected `submit` field.
-            var submitButton = $form.find('input[type="submit"]').get(0)
-                || $form.find('button[type="submit"]').get(0);
+            var submitButton = $form.find('.ppcart-settings__bottom-save').get(0);
             if (submitButton && typeof submitButton.click === 'function') {
                 submitButton.click();
             } else if ($form[0] && typeof $form[0].requestSubmit === 'function') {
